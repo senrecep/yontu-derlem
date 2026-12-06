@@ -1,0 +1,3 @@
+Önbellek süresini beş dakikadan bir saate çıkar
+
+Önbellek geçerlilik süresi 5 dakikadan 1 saate yükseltildi.

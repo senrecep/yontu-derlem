@@ -1,0 +1,3 @@
+Multilanguage .po dosyalarının proje içinde konumu değiştirildi
+
+Multilanguage .po dosyalarının proje içinde konumu değiştirildi

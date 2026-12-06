@@ -1,0 +1,3 @@
+Add documentation for the new `all_emails` scope in OIDC (#201)
+
+There is not a SAML implementation at the moment. There's a spot for us to describe that when it is done.

@@ -1,0 +1,3 @@
+shutdown.2 elden geçirildi.
+agetty.8 çevirisi eklendi.
+kullanım bölümlerinde düzeltmeler

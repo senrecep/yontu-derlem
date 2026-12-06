@@ -1,0 +1,3 @@
+ci: Update Go to the current release
+
+Run CI with the latest stable Go version so tests cover the current toolchain.

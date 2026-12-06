@@ -1,0 +1,4 @@
+Dokumantasyonda kullanılan resimler eklendi
+ - Universiteler tablosu için database görüntüsü eklendi
+ - Projeler tablosu için database görüntüsü eklendi
+ - Hobiler tablosu için database görüntüsü eklendi

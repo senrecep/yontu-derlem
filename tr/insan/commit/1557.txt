@@ -1,0 +1,1 @@
+responsive iyileştirildi ve info card bölümleri için responsive yapıldı

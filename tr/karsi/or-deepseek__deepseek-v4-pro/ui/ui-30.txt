@@ -1,0 +1,40 @@
+Değişiklikleri kaydetmek istiyor musunuz?
+Ad alanı boş bırakılamaz.
+Yeni kişi ekle
+Silmek için sola kaydırın.
+Kaydet
+Lütfen geçerli bir e-posta adresi girin.
+Favorilere ekle
+Bu kişiyi silmek istediğinize emin misiniz?
+Profil fotoğrafını değiştir
+Telefon numarası zaten kayıtlı.
+Grup seçin
+Düzenle
+Başarıyla kaydedildi.
+Not yazın
+İptal
+Bir hata oluştu.
+Fotoğraf çek
+Evet
+Hayır
+Adres bilgilerini güncelle
+Doğum tarihi seçin
+Zil sesi seç
+Titreşim modu
+Tüm alanları göster
+Alan ekle
+Kişiyi paylaş
+QR kodunu göster
+Engelle
+Aramayı başlat
+Mesaj gönder
+E-posta gönder
+Lütfen bekleyin...
+Kayıt siliniyor...
+Değişiklikler kaydedildi.
+Bu alan zorunludur.
+En fazla 100 karakter girebilirsiniz.
+Yeni alan eklemek için + düğmesine basın.
+Profil resmini silmek için uzun basın.
+Adınızı girin
+Soyadınızı girin

@@ -1,0 +1,7 @@
+Add missing test for usage over a small period
+
+This is a key property of the function and worth testing explicitly,
+especially as we expect it to change when we consolidate the queries
+that power these reports [^1].
+
+[^1]: https://github.com/alphagov/notifications-api/pull/3548/commits/48de8312aaca9c55a660f977abe7742865141722#diff-6bca20a139110156cad191771c83758f64fd3aaa68e3b39d71ca590d384ee7c7R778

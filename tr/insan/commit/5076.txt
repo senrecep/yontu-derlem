@@ -1,0 +1,8 @@
+Öğrenci Kayıt Ekranı
+
+23.04.2022
+18.20
+
+Kart Id Düzenlenecek
+E-posta Sınırlama Getirelecek
+Başka Bir Eksik Varsa Göz Atılacak

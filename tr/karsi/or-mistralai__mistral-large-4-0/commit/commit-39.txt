@@ -1,0 +1,3 @@
+refactor: kullanıcı rolleri tablosunu yeniden adlandır
+
+Yeni tablo adı için migrasyon dosyası eklendi.

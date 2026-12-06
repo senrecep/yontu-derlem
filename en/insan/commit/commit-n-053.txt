@@ -1,0 +1,8 @@
+When changing an org to NHS type give it NHS letter branding
+
+When updating an organisation to be an NHS org type, we set its letter
+branding to the NHS brand if it has no current letter branding.
+
+We also add the branding to the pool. This behaviour is not NHS specific
+- we add the letter branding for any organisation to the branding pool
+if it's being made the default for that organisation.

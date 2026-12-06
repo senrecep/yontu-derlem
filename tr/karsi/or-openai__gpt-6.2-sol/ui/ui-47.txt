@@ -1,0 +1,36 @@
+Yazı Tipi Ekle
+Dosyadan İçe Aktar
+Yazı Tiplerini Yönet
+Tüm Yazı Tipleri
+Son Eklenenler
+Favoriler
+Koleksiyon Oluştur
+Koleksiyonu Yeniden Adlandır
+Koleksiyondan Kaldır
+Yazı Tipini Etkinleştir
+Yazı Tipini Devre Dışı Bırak
+Sistem Yazı Tiplerini Göster
+Yazı tipi ara…
+Ada Göre Sırala
+Filtreleri Temizle
+Önizleme metninizi yazın…
+Yazı Boyutu
+Karakter Aralığı
+Karakter Tablosu
+Yazı Tipi Bilgileri
+Dosya Konumunu Aç
+Yazı tipi dosyalarını buraya sürükleyin.
+Karşılaştırmak için iki veya daha fazla yazı tipi seçin.
+Önizlemeyi büyütmek için kaydırıcıyı sağa sürükleyin.
+Bu yazı tipi zaten yüklü.
+Yazı tipi dosyası açılamadı.
+Bu dosya biçimi desteklenmiyor.
+Dosya bozuk veya eksik olabilir.
+Yazı tipi etkinleştirilemedi.
+Sistem yazı tipleri kaldırılamaz.
+Aramanızla eşleşen yazı tipi bulunamadı.
+Bu koleksiyonda henüz yazı tipi yok.
+Değişiklikleri Uygula
+Varsayılan Ayarları Geri Yükle
+Yeniden Dene
+Vazgeç

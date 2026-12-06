@@ -1,0 +1,3 @@
+fix: harita bileşeninin yüklenirken sayfayı dondurmasını gider
+
+Harita bileşeni geç yüklenerek ilk açılışta sayfanın donması engellendi.

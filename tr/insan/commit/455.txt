@@ -1,0 +1,3 @@
+admin view katmanına action ve modül değşkenleri eklendi
+
+admin view katmanına action ve modül değşkenleri eklendi

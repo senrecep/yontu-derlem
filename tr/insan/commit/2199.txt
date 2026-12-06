@@ -1,0 +1,1 @@
+Ldap entity modeli için çevirileri ekle

@@ -1,0 +1,3 @@
+server side ve cookie dil seçenekleri ilk giriş yapıldığnda default dil ayarları fix
+
+server side ve cookie dil seçenekleri ilk giriş yapıldığnda default dil ayarları fix

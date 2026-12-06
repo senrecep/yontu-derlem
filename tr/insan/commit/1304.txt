@@ -1,0 +1,5 @@
+Ana güncelleme dosyası....
+
+ID ve CLASS isimleri güncellendi.
+Yazıtipi ailesi değiştirildi.
+CSS üzerinde iyileştirmeler yapıldı.

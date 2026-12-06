@@ -1,0 +1,2 @@
+fdformat.8 silindi.
+6 yeni kılavuz sayfası çevirisi eklendi.

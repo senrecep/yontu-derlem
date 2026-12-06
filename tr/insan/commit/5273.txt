@@ -1,0 +1,19 @@
+[feature] - [6] - [semver:minor] - Git ve branch formatları eklendi (#13)
+
+* Update README.md
+
+* Update README.md
+
+* [feature]-[2]-[semver:minor]-Git ve branch formtları eklendi- sifirdan pull request nasıl yapılır eklendi
+
+* Update README.md
+
+* Update README.md
+
+* "Yazım hataları değiştirildi ve pull request gösterildi"
+
+* Update README.md
+
+* "Bazı yazım Hataları Düzeltildi"
+
+Co-authored-by: Ufuk Yetişkin <73849259+reikotaka@users.noreply.github.com>

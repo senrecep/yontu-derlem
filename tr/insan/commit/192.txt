@@ -1,0 +1,2 @@
+system.3 XML yapısı düzenlendi.
+ext2.5 çeviriye hazırlandı.

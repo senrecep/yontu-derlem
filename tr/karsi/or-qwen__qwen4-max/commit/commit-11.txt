@@ -1,0 +1,13 @@
+perf(siparis): rapor sorgusu için sipariş tablosuna indeks ekle
+
+Aylık satış raporu sorgusu created_at ve status filtrelerinde tam tablo
+taraması yapıyordu. siparis(created_at, status) bileşik indeksi eklendi;
+sorgu artık index range scan kullanıyor.
+
+Ölçüm: üretim kopyası, ~1,2M satır, 10 çalıştırmanın medyanı
+- Önce: 2.450 ms
+- Sonra: 180 ms (~13x hızlanma)
+- EXPLAIN: Seq Scan -> Index Scan, taranan satır 1,2M -> 8,4K
+
+Yazma tarafında INSERT gecikmesi 0,42 ms -> 0,43 ms (~%3) arttı; rapor
+kazanımı karşısında kabul edilebilir.

@@ -1,0 +1,3 @@
+readme güncellendi
+
+VS Code başlığı altındaki tüm içeriklerin görselleri platforma uygun hale getirildi.

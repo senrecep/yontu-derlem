@@ -1,0 +1,1 @@
+Müfredat yarıyılarının dinamik oluşturulmasını sağla

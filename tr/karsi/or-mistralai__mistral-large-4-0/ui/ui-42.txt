@@ -1,0 +1,40 @@
+Yeni anket oluştur
+Şablon galerisi
+Boş anket başlat
+Soru ekle
+Kısa metin
+Uzun metin
+Çoktan seçmeli
+Onay kutusu
+Açılır liste
+Puanlama
+Tarih ve saat
+Dosya yükleme
+E-posta adresi
+Telefon numarası
+Matris
+Bölüm başlığı
+Soru başlığı
+Yardım metni ekle
+Seçenek ekle
+Zorunlu yap
+Koşullu göster
+Kaydet
+Taslağı kaydet
+Önizle
+Yayınla
+Geri al
+Yinele
+Kopyala
+Sil
+Ayarlar
+Tema ve renkler
+Bildirimler
+Cevap sınırları
+Değişiklikler kaydediliyor
+Bu alan boş bırakılamaz
+En az bir seçenek eklemelisiniz
+En fazla 500 karakter girebilirsiniz
+Geçerli bir e-posta adresi girin
+Dosya boyutu 10 MB sınırını aşıyor
+Oturumunuz sona erdi, lütfen tekrar giriş yapın

@@ -1,0 +1,4 @@
+Standardise free allowance for variable rate tests
+
+It's simpler to have all the setup in one place, where we can more
+easily explain the expected outcome.

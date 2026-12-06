@@ -1,0 +1,36 @@
+Gizlilik ve güvenlik
+Tarama verilerini temizle
+Çerezler ve site verileri
+Üçüncü taraf çerezlerini engelle
+Ayarları kaydet
+Değişiklikleri geri al
+Site izinleri
+Konum erişimi
+Kamera ve mikrofon
+Bildirim izinlerini yönet
+Sitelerin konumunuza erişmeden önce izin istemesini sağlayın.
+Bu siteye verdiğiniz izinleri sıfırla
+Tüm siteleri göster
+Listede site bulunamadı.
+Site adresi geçersiz. Adresi kontrol edip yeniden deneyin.
+İstisna ekle
+Gizli pencere aç
+Gizli gezinme, internette sizi anonim yapmaz.
+İzleyici engelleme
+Dengeli koruma
+Sıkı koruma
+Sıkı koruma, bazı sitelerin düzgün çalışmasını engelleyebilir.
+Bu site için izleyici engellemeyi duraklat
+Engellenen izleyicileri göster
+Gizlilik raporu
+Zaman aralığı
+Son bir saat
+Tüm zamanlar
+Çerezleri silmek, bazı sitelerde oturumunuzu kapatabilir.
+Tarama verileri temizlenemedi. Yeniden deneyin.
+Tarayıcı kapatıldığında site verilerini sil
+Kayıtlı izinler yüklenemedi.
+Varsayılan ayarlara dön
+Bu ayar kuruluşunuz tarafından yönetiliyor.
+Güvenli DNS kullan
+Güvenli DNS sağlayıcısına bağlanılamadı.

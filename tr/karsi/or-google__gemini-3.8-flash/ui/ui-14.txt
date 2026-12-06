@@ -1,0 +1,35 @@
+Yeni mesaj bildirimi
+Cevapla
+Okundu olarak işaretle
+Bildirimleri sessize al
+Bildirim ayarları kaydedilemedi, lütfen tekrar deneyin.
+Önizlemeleri göster
+Rahatsız etmeyin modu
+Bildirim izinleri devre dışı bırakılmış.
+8 saat sessize al
+Bildirim sesini değiştir
+Kilit ekranında mesaj içeriğini gizle.
+Tüm bildirimleri temizle
+Gelen aramayı yanıtla
+Reddet
+Cevapsız sesli arama
+Yalnızca bahsedilmelerde bildir
+Anlık bildirimler kapalı olduğunda yeni mesajları kaçırabilirsiniz.
+Titreşimi etkinleştir
+Özel bildirim tonu
+Bildirimler şu anda senkronize edilemiyor.
+Sohbeti sabitle
+Yoksay
+Grup bildirimleri
+Ekran açıkken açılır pencereleri göster.
+Bir medya dosyası aldınız.
+Yeniden bağlanıyor, bildirimler gecikebilir.
+Bildirim geçmişini görüntüle
+Yüksek öncelikli bildirimler
+Sessiz bildirim gönder
+Kişiye özel bildirimleri sıfırla
+Hızlı yanıt gönderilemedi.
+Tepkileri bildir
+Bahsedildiğinizde her zaman ses çalınır.
+Bildirim rozetlerini etkinleştir
+İzinleri ayarla

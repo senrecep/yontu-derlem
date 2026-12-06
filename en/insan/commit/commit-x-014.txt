@@ -1,0 +1,8 @@
+Several naming & conventional changes
+
+  * following the naming convention in sklearn, score module is renamed to be metrics
+  * error functions (lower is better) has _error suffixes and score functions (higher is better) has _score suffixes.
+  * following the convention in sklearn metrics module members are usually bare functions rather than classes with static functions. so we simply implement a bare function rouge1_score
+  * We follow the naming convention in the original paper for function parameters: reference summary (y_ref) and candidate summary (y_cand)
+  * Tokenization functionally is the responsibility of word tokenizers not the scoring function. Removed.
+  * Add reference to original ROUGE paper.

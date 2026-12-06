@@ -1,0 +1,5 @@
+Trim surrounding whitespace from user name on signup
+
+Leading and trailing spaces in the user name field are now stripped
+before validation and submission. This prevents duplicate accounts and
+display issues caused by accidental whitespace.

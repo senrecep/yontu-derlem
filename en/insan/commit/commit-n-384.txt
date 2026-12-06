@@ -1,0 +1,3 @@
+[YTA-1427] Update tabs markup.
+
+* Remove unneeded style for YTA specific scss file, which was causing the tab text to display too far to the left.

@@ -1,0 +1,5 @@
+Use subject name not course title for qualifications needed to satisfy entry requirements.
+
+The reason for this change is because if support changes the course title, the sentence may not make sense to the candidate.
+
+Added a new method for this to handle courses with two subjects.

@@ -1,0 +1,1 @@
+Giriş sayfasında boş parola gönderildiğinde sunucu hatası yerine form uyarısı gösterildi

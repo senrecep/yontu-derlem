@@ -1,0 +1,5 @@
+Don't highlight first FIG menu item on page load
+
+Smaller screens don't show the first section on page load so it doesn't
+make sense to have it highlighted by default. It also causes an a11y concern
+by hijacking the page's focus.

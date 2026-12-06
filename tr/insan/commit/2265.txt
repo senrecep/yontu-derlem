@@ -1,0 +1,5 @@
+Modellerdeki eksik validasyonları ekle
+
+Models:
+ - CourseGroup
+ - CourseGroupType

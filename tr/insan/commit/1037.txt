@@ -1,0 +1,1 @@
+sassdoc yorumları @example'lar tr -> en value

@@ -1,0 +1,40 @@
+{ $hostname } geçersiz bir güvenlik sertifikası kullanıyor.
+Web siteleri, kimliklerini kanıtlamak için sertifika makamları tarafından verilen sertifakaları kullanır.
+Kâr amacı gütmeyen Mozilla tarafından desteklenen Firefox, tamamen açık bir sertifika makamı (CA) deposunu yönetmektedir. CA deposu, sertifika makamlarının kullanıcı güvenliğini sağlamak için en iyi uygulamaları izleyip izlemediğini kontrol eder.
+Firefox bir bağlantının güvenli olup olmadığını doğrulamak için işletim sisteminiz tarafından sağlanan sertifikaları değil, Mozilla CA deposunu kullanır. Dolayısıyla, bir antivirüs programı veya bir ağ, Mozilla CA deposunda bulunmayan bir CA tarafından verilen bir güvenlik sertifikasını kullanarak bağlantınızı dinlerse bağlantı güvensiz kabul edilir.
+Birisi bu siteyi taklit etmeye çalışıyor olabilir. Devam etmemelisiniz.
+Web siteleri, kimliklerini kanıtlamak için sertifikaları kullanır. Firefox { $hostname } sitesine güvenmiyor çünkü sertifika sağlayıcısı tanınmıyor, sertifika kendi kendine imzalanmış veya sunucu doğru ara sertifikaları göndermiyor.
+Sertifikaya güvenilmiyor çünkü geçersiz bir sertifika makamı sertifikası tarafından verilmiş.
+Yayıncısının sertifikasına güvenilmediği için bu sertifikaya güvenilmiyor.
+Güvenli olmadığı için devre dışı bırakılmış bir imza algoritması ile imzalandığından, bu sertifikaya güvenilmiyor.
+Sertifikaya güvenilmiyor çünkü yayıncı sertifikasının süresi dolmuş.
+Bu sertifika kendi kendine imzalandığı için sertifikaya güvenilmiyor.
+GeoTrust, RapidSSL, Symantec, Thawte ve VeriSign tarafından düzenlenen sertifikalar; bu sertifika makamları geçmişte güvenlik prosedürlerini yerine getiremediği için artık güvenli kabul edilmemektedir.
+Sertifika güvenilir bir kaynaktan gelmiyor.
+Web siteleri, kimliklerini kanıtlamak için sertifikaları kullanır. { $hostname } bu site için geçerli olmayan bir sertifika kullandığından Firefox bu siteye güvenmiyor.
+Web siteleri, kimliklerini kanıtlamak için sertifika makamlarının düzenlediği sertifikaları kullanır. Çoğu tarayıcı GeoTrust, RapidSSL, Symantec, Thawte ve VeriSign tarafından düzenlenen sertifikalara artık güvenmeme kararı almıştır. { $hostname } bu makamlardan birine ait bir sertifika kullandığı için sitenin kimliğini doğrulayamıyoruz.
+Web sitesinin sahibine bu sorunla ilgili bilgi vermeyi deneyebilirsiniz.
+HTTP Strict Transport Security: { $hasHSTS }
+HTTP Public Key Pinning: { $hasHPKP }
+Sertifika zinciri:
+Siteyi yeni pencerede aç
+Bu sayfayı başka bir site gömdüyse { $hostname } güvenliğinizi korumak için Firefox tarayıcınızın sayfayı görüntülemesine izin vermez. Bu sayfayı görmek için yeni bir pencerede açmanız gerekir.
+Bağlanılamadı
+Bu adrese erişim kısıtlanmış
+Aradığınız siteyi bulamıyoruz.
+Dosya bulunamadı
+Dosyaya erişim reddedildi
+Hata oluştu.
+Ağa giriş yap
+Bu adres gözümüze düzgün görünmedi.
+Bağlantı kesildi
+Belge zaman aşımına uğradı
+Çevrimdışı kip
+İçerik kodlama hatası
+Güvensiz dosya türü
+Bağlantı sıfırlandı
+Bağlantı zaman aşımına uğradı
+Adres anlaşılamadı
+Vekil sunucu bağlantı kabul etmiyor
+Vekil sunucu bulunamadı
+Sayfa doğru bir şekilde yönlendirilmiyor

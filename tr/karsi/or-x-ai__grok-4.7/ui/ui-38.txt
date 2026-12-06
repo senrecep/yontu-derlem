@@ -1,0 +1,38 @@
+Eklentileri Yönet
+Yüklü Eklentiler
+Keşfet
+Güncellemeler
+Etkinleştir
+Devre Dışı Bırak
+Kaldır
+Güncelle
+Tümünü Güncelle
+Yeniden Yükle
+Ayarlar
+Ayrıntılar
+Sürüm Notları
+Bağımlılıkları Göster
+Eklenti Mağazası
+Ara
+Filtrele
+Sırala
+Yalnızca Etkin Olanlar
+Yalnızca Güncellemesi Olanlar
+Eklenti başarıyla etkinleştirildi
+Eklenti devre dışı bırakıldı
+Eklenti kaldırılamadı
+Güncelleme bulunamadı
+Bağlantı kurulamadı, yeniden deneyin
+Bu eklenti başka bir eklentiye bağımlı
+Uyumsuz sürüm algılandı
+Yetersiz izin
+Dosya bozuk veya eksik
+Eklentiyi yeniden başlatmak için tıklayın
+Kaldırmadan önce devre dışı bırakın
+Değişiklikler yeniden başlatma gerektirir
+Önbelleği temizle
+Günlükleri görüntüle
+Yedekle ve geri yükle
+Eklenti kimliği kopyalandı
+İşlem iptal edildi
+Sunucu yanıt vermiyor

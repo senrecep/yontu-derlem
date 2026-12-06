@@ -1,0 +1,40 @@
+En az bir imzada sorun var: sertifika doğrulanamadı.
+Tercih edilebildiğinde AdES-uyumlu imza kullan
+ODF ve OOXML için XAdES imzalarını, PDF için ise PAdES imzalarını tercih eder.
+Belgenize sayısal imza ekler ve kaldırır. Sertifikaları görüntülemek için iletişim penceresini kullanabilirsiniz.
+Makro Güvenliği
+Güvenlik Düzeyi
+Güvenilir Kaynaklar
+Düşük (önerilmez). Makrolar onay alınmadan çalıştırılır. Bu ayarı, ancak açılacak olan tüm belgelerin güvenli olduğunu emin olduktan sonra kullanınız.
+Bir makro otomatik başlamaya ayarlanabilir ve dosyaları silmek ya da adını değiştimek gibi potansiyel zararlı eylemlerde bulunabilir. Diğer yazarlara ait belgeleri açarken bu ayar önerilmez.
+Orta. Önceden elle onaylanmış güvenilir kaynaklardan gelen makrolar çalıştırılabilir.
+Güvenilen kaynaklar Güvenilen Kaynaklar sekmesinden ayarlanabilir. Güvenilir bir kaynaktan gelen ve imzalanmış makroların çalışma izni vardır. Ayrıca, güvenilen dosya konumundaki tüm makrolar da çalıştırılır. Diğer tüm makrolar sizin onayınıza ihtiyaç duyar.
+Yüksek. Sadece güvenilir yerlerde makro çalıştırılmasına izin verir. İmzalanmamış makrolar çalıştırılmaz.
+Güvenilen kaynaklar Güvenilen Kaynaklar sekmesinden ayarlanabilir. Sadece güvenilir kaynaklardan gelen imzalanmış makroların çalıştırılmasına izin verilir. Ayrıca, güvenilen dosya konumundaki tüm makrolar da çalıştırılır.
+Çok yüksek. Sadece güvenilir yerlerden makro çalıştırılmasına izin verir. Diğer bütün makrolar, imzalanmış olsa bile çalıştırılmaz.
+Güvenilir dosya konumları Güvenilir Kaynaklar sekmesinden ayarlanabilir. Güvenilir dosya alanından herhangi bir makronun çalışmasına izin verilir.
+Görüntüle...
+Seçili sertifika için Sertifikayı Görüntüle iletişim penceresini açar.
+Seçilen sertifikayı güvenilen sertifikalar listesinden siler.
+Şuna düzenlendi
+Düzenleyen
+Son kullanım tarihi
+Güvenilir sertifikaları listeler.
+Güvenilir Sertifikalar
+Belge makroları, aşağıdaki konumlardan birinden açılmış ise her zaman çalıştırılır.
+Ekle...
+Klasör seçim penceresini açar. İçindeki tüm makroların çalıştırma iznine sahip olduğu bir dizin seçin.
+Seçilen klasörü güvenilen klasörler listesinden siler.
+Belge makroları sadece takip eden konumların birinden açılırlarsa çalıştırılırlar.
+Güvenilen Dosya Konumları
+X.509 Sertifikasını Seç
+İmzalamak için kullanmak istediğiniz sertifikayı seçin:
+Şifrelemek için kullanmak istediğiniz sertifikayı seçin:
+Tür
+Sertifika kullanımı
+Mevcut belge ile sayısal imzalamak istediğiniz sertifikayı seçin.
+Seçili sertifikayı inceleyebileceğinizSertifikayı Göster iletişim penceresini açar.
+Tanımlama:
+İmza için bir amaç yazın.
+Sertifikayı Görüntüle
+Genel

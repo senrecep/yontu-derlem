@@ -1,0 +1,3 @@
+build(config): remove the config file yaml and function to parse
+
+this will exist as struct objects in the code in future commits

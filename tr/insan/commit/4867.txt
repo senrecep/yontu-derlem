@@ -1,0 +1,12 @@
+Hobiler tablosu olusturuldu
+	- Hobiler tablosu icin ekle, guncelle, sil ve ara fonksiyonlari
+yaratildi
+	- Hobilerden Kisiler tablosuna baglanti saglandi
+	- hobiler.py dosyasi olusturuldu, ilgi database baglantilari yapildi
+	- Server.py dosyasi hobiler tablosu icin guncellendi
+	- hobiler.html dosyasi olusturuldu, hobiler icin ekleme ve select
+fonksiyon arayuzu yapildi
+	- hobi_guncelle.html dosyasi olusturuldu, hobiler icin gunceller
+fonksiyonu arayuzu yapildi
+	- hobi_ara.html dosyasi olusturuldu, hobiler icin arama fonsiyonu
+arayuzu eklendi

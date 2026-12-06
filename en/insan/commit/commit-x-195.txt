@@ -1,0 +1,5 @@
+Login to docker hub (#3030)
+
+* Login to docker hub
+
+Anonymous access has been rate limited and that is impacting Luigi CI. This PR follows https://blog.travis-ci.com/docker-rate-limits to get it fixed.

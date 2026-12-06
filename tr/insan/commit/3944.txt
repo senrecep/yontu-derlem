@@ -1,0 +1,1 @@
+FIX, Çevirisi eksik olan alanların çevirileri eklendi. rref #5615

@@ -1,0 +1,7 @@
+Add GoWithID method to Environment.
+
+Environment.Go used to issue a new request ID implicitly.
+This may result in unwilling overwrite of the existing ID.
+
+This commit changes Go not to issue ID, and adds GoWithID method
+to issue a new request ID explicitly.

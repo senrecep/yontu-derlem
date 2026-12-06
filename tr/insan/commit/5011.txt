@@ -1,0 +1,3 @@
+İstatistik Sayfası Eklendi
+
+İstatistik Sayfası eklendi, kontrol fonksiyonları atandı. Başka numara yok

@@ -1,0 +1,5 @@
+Add http-server and use it when running Lighthouse
+
+The Jekyll server seems to hang sometimes on the first request, and,
+since we've already built the files, we might as well just serve them
+directly.

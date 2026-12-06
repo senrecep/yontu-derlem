@@ -1,0 +1,6 @@
+Makaleler tablosu oluşturuldu. makaleler.py dosyasında dış anahtar
+olarak uniname alındı ve university tablosuna başvurularak üniversite
+isimlerinin seçilmesi sağlandı. server.py da gerekli değişiklikler
+yapıldı. makaleler.html, makale_ara.html ve makale_guncelle.html
+dosyaları eklendi. Ekleme, silme ve güncelleme işlemleri dış anahtar
+için test edildi.

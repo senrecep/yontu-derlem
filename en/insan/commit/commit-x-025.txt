@@ -1,0 +1,3 @@
+storage/s3: add custom retryer for custom error codes (#132)
+
+We occasionally receive InternalError codes from S3 API. It was on our retry list before. Adding a custom retryer that implements request.Retryer interface.

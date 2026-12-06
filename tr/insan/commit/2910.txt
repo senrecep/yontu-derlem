@@ -1,0 +1,5 @@
+Bitsel Operatörler Düzenlemesi
+
+5-69. satır arası ekleme ve düzenlemeler yapıldı.
+118-196. satır arası örnekler verildi.
+198-206. satır arası kaynaklar verildi

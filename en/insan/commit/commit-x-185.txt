@@ -1,0 +1,7 @@
+smaller reallocation factor
+
+caused segfault when running with 400 trees on c4.2xlarge so setting it smaller
+
+reallocation is fast anyway
+
+obviously this is another symptom that we should just switch to something that already solved these issues, such as LMDB

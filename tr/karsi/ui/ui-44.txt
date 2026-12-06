@@ -1,0 +1,39 @@
+Erişilebilirlik
+Erişilebilirlik ayarları
+Görme
+İşitme
+Hareket ve etkileşim
+Metin boyutu
+Metni büyütmek için kaydırıcıyı sağa sürükleyin.
+Yüksek karşıtlık modunu aç
+Yüksek karşıtlık, metin ile arka plan arasındaki farkı artırır.
+Renk körlüğü filtresi
+Kırmızı-yeşil (Döteranopi)
+Mavi-sarı (Tritanopi)
+Gri tonlamalı
+Animasyonları azalt
+Hareketli öğeler ve geçiş efektleri en aza indirilir.
+Ekran okuyucu desteği
+Ekran okuyucu algılanamadı. Lütfen yazılımın çalıştığından emin olun.
+Altyazıları her zaman göster
+Altyazı stili
+Altyazı dosyası yüklenemedi. Daha sonra yeniden deneyin.
+Mono ses
+Sol ve sağ kanallar tek bir kanalda birleştirilir.
+Görsel uyarılar
+Bildirim geldiğinde ekran kenarı yanıp söner.
+Klavye kısayolları
+Kısayolu değiştir
+Bu tuş birleşimi zaten başka bir işlem için kullanılıyor.
+Yapışkan tuşlar
+Değiştirici tuşları aynı anda basılı tutmanıza gerek kalmaz.
+Dokunma ve basılı tutma gecikmesi
+Odak göstergesini vurgula
+İmleç boyutu
+Değer 50 ile 200 arasında olmalıdır.
+Varsayılanlara sıfırla
+Tüm erişilebilirlik ayarları varsayılan değerlerine döndürülsün mü?
+Değişiklikleri kaydet
+Ayarlar kaydedilemedi. İnternet bağlantınızı kontrol edin.
+Ayarlarınız kaydedildi.
+İptal

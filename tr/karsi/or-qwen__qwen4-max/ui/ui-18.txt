@@ -1,0 +1,40 @@
+Aç
+Farklı Kaydet
+Sayfayı saat yönünde 90° döndür
+Yazdır...
+Bu PDF parola korumalı. Lütfen parolayı girin.
+Yakınlaştır
+Uzaklaştır
+Sayfaya Sığdır
+Genişliğe Sığdır
+Dosya açılamadı: biçim tanınmıyor.
+Önceki Sayfa
+Sonraki Sayfa
+Sayfaya Git...
+Belgedeki metni aramak için tıklayın
+Kenar Çubuğunu Göster
+Küçük Resimler
+Yer İmleri
+Belge bozuk görünüyor; bazı sayfalar yüklenemedi.
+Ekler
+Metin Bul
+Sonrakini Bul
+Tüm Eşleşmeleri Vurgula
+Bu belgede aranabilir metin bulunamadı.
+Metni Kopyala
+El Aracı
+Seçim Aracı
+Not Ekle
+Değişiklikler kaydedilemedi: disk alanı yetersiz.
+İmza Ekle
+Belge Özellikleri
+Tam Ekran
+Sunum Modu
+Gece Modu
+Yazdırma başarısız oldu. Yazıcı bağlantısını denetleyin.
+İki Sayfa Görünümü
+Sürekli Kaydırma
+Sayfa numarası geçersiz. 1 ile 248 arasında bir değer girin.
+Yakınlaştırmayı sıfırla
+Yer imlerini görmek için kenar çubuğunu açın
+Bağlantı zaman aşımına uğradı; belge indirilemedi.

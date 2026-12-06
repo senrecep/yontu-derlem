@@ -1,0 +1,1 @@
+Kampanya listeleme sorgusuna statusId alanı eklendi.

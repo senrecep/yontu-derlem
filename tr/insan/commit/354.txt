@@ -1,0 +1,3 @@
+Urge ve küme koordinatörü login olduğunda yönlendirme işlemi eklendi
+
+Urge ve küme koordinatörü login olduğunda yönlendirme işlemi eklendi

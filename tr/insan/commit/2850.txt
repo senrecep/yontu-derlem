@@ -1,0 +1,3 @@
+Update Readme.md
+
+Volatile konusuna ekleme yapıldı. Tarafımca hazırlanmış olan görsel, konuya eklendi.

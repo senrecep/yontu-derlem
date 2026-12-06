@@ -1,0 +1,15 @@
+Update the 'manually delete namespace' runbook
+
+The pipeline has changed in order to be compatible
+with terraform 0.12, see:
+
+https://github.com/ministryofjustice/cloud-platform-concourse/pull/128
+https://github.com/ministryofjustice/cloud-platform-concourse/pull/130
+
+This change updates the runbook to keep the
+instructions correct by:
+
+* Setting TF_VAR_xxx environment variables instead
+of passing variables as command-line arguments
+* Removing environment variables which are no
+longer used

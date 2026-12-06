@@ -1,0 +1,1 @@
+Dönem için controller ve viewleri ekle

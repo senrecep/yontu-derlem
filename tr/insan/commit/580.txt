@@ -1,0 +1,3 @@
+easyui datagrid detail view plugin eklendi
+
+easyui datagrid detail view plugin eklendi

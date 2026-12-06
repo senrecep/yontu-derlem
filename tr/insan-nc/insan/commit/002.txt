@@ -1,0 +1,1 @@
+gromacs egitim dokumani eklendi, gaussian klavuzu duzenlendi, palamut-cuda bilgisi guncellendi

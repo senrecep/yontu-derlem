@@ -1,0 +1,1 @@
+admin.js debuglandı, style kismi hata veriyordu

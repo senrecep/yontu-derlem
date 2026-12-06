@@ -1,0 +1,1 @@
+java 101 I/O operations konu basligi silindi. aynisindan vardi cunku.

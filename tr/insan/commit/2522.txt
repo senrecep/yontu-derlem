@@ -1,0 +1,6 @@
+Main.tsx güncellendi!
+
+Konum iconu güncellendi ve iconun olduğu butonun mb-2 değeri mb-4 olarak değiştirildi.
+
+mb-2 => margin-bottom: 0.5rem; /* 8px */
+mb-4 => margin-bottom: 1rem; /* 16px */

@@ -1,0 +1,37 @@
+Kullanıcılar kendi geliştirdikleri uygulamaları derlemek için sistemde yüklü MPI (Multi Node) ya da OpenMP (multithread) kütüphanelerini ve derleyicilerini kullanabilirler. Herhangi bir uygulamanın paralel olarak derlenmesi ve paralel olarak çalışabilmesi için uygulamanın buna uygun olarak yazılmış olması gereklidir.
+
+OpenMP derlemesi yapmak için uygulamayı -fopenmp, -lomp5 ya da -lpthread kütüphaneleri ile bağlamak (link) genelde yeterli olurken, MPI derlemesi yapabilmek için, uygulamayı mpicc, mpif90, mpicxx (mpiicc, mpiifort) ile derlemek gerekmektedir.
+
+Sistemde farklı versiyondaki Intel derleyiciler için Intel MPI (impi) ve OpenMPI'ın GCC ve Intel derleyiciler ile derlenmiş farklı versiyonları (3.0.0, 4.0.1, 4.1.1) bulunmaktadır.
+
+impi ile derleme yapabilmek ya da impi ile derlenmiş bir uygulamayı çalıştırmak için Intel çevre değişkenleri aşağıdaki örneklerde olduğu gibi yüklenmelidir.
+
+Farklı versiyonlar için yer alan derleyiciler hakkında bilgiye Levrek arayüz sunucusuna bağlıyken terminalde `module available` komutu ile ulaşılabilir. Ayrıntılı bilgiler için lütfen `moduller-truba` sayfasına bakınız.
+
+OpenMPI ile derleme yapmak için, OpenMPI için oluşturulmuş ilgili modül dosyasının yüklenmesi gerekmektedir.
+
+Derleme GCC derleyicileri ile yapılacak ise ayrıca herhangi bir module yüklemeye gerek bulunmamaktadır. Ancak Intel matematik kütüphanesinin avantajları kullanılmak isteniyorsa, Intel çevre değişkenlerinin kullanılması gerekmektedir.
+
+OpenMP ya da pthread tarzı sadece node içi paralelleştirme kullanan uygulamaları `sbatch` ya da `srun` ile çalıştırırken dikkat edilmesi gereken bazı husular bulunmaktadır.
+
+-n 5 (ya da -c 5): iş tanımı için en az - en fazla 5 çekirdek ayrılır. Sbatch herhangi bir görev çalıştırmadığı için -n parametresi de sorun oluşturmayacaktır. Ancak doğru olan -c 'yi kullanmaktır.
+
+export OMP_NUM_THREADS=5: uygulama kendisi için 5 çekirdeğe kadar izin verildiğinden haberdar edilir. Bazı uygulamalar izin verilen çekirdek sayısını otomatik olarak farkedebilir. Ancak genel olarak bunu yazmaya ihtiyaç vardır.
+
+-c 5: görev başına 5 çekirdeğe izin verilecektir.
+
+Uygulama kaç çekirdek kullanabilecegini otomatik algılayabilmeli ya da, `export OMP_NUM_THREADS=5` komutu, `srun` komutundan önce çalıştırılmalıdır.
+
+Genel olarak tersi olsa da iyi tasarlanmış hibrid uygulamaların (örnegin Intel MKL ile birlikte gelen xhpl) performansı MPI uygulamalardan daha iyi olabilmektedir. Bunun başlıca sebebi, nodelar arası gerçekleşen iletişim ihtiyaçlarının önemli ölçüde azalması, node içerisindeki tasklar arası haberleşmenin, network ya da Infiniband katmanına göre çok daha hızlı olan ortak bellek üzerinde gerçekleşmesidir.
+
+xhpl'in hibrid, mpi ve multitask versiyonları için hazırlanmış olan slurm betiklerini `/truba/sw/script` dizini altında bulabilirsiniz.
+
+Hibrid bir iş çalıştırırken; node sayısı, çalıştırılacak görev sayısı, ve görev başına kullanılacak çekirdek sayısı parametreleri slurm dosyasında belirtilmelidir. Ayrıntılı bilgiye `man sbatch` komutu ile ulaşılabilir.
+
+-N 4: -n tane taskın başlatılacağı node sayısı
+
+-n 16: başlatılacak görev sayısı, node başına eşit sayıda görev düşmesi performansa olumlu etki yapacaktır. O nedenle -N'in katları şeklinde olması önemlidir.
+
+-c 4: görev başına kullanılacak çekirdek sayısı. Burada, node başına düşen görev sayısı x gorev başına düşen çekirdek sayısının, ilgili node'un çekirdek sayısını aşmaması gerekir.
+
+Bu yapılandırma ile her biri 4 çekirdeğe kadar kaynak kullanabilen toplamda 16 görev (16x4 =64 çekirdek) 4 node üzerinde çalıştırılacaktır.

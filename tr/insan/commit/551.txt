@@ -1,0 +1,4 @@
+404 sayfası için error modülü hazırlandı
+
+404 sayfası için error modülü hazırlandı application config içerisinde
+yüklendi ve testleri yapıldı

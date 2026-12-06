@@ -1,0 +1,2 @@
+Apı'de yazılan action isimleri okunurluğu arttırmak için pascal case olarak düzeltildi. Front-End kısmında da bu değişiklik senkronize edildi.
+Eksik SecuredOperation ve CacheAspect'ler business katmanına eklendi.

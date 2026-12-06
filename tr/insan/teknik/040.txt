@@ -1,0 +1,39 @@
+Bu bölüm, daha önce öğrendiğiniz bazı şeyleri daha ayrıntılı olarak açıklamakta ve bazı yeni şeyler de eklemektedir.
+
+Liste veri türünün bazı yöntemleri daha vardır. Liste nesnelerinin tüm metotları şunlardır:
+
+Listenin sonuna bir öğe ekleyin. `a[len(a):] = [x]` ile eşdeğerdir.
+
+Listeyi iterable'daki tüm öğeleri ekleyerek genişletin. `a[len(a):] = iterable` ile eşdeğerdir.
+
+Verilen pozisyona bir öğe ekleyin. İlk argüman, daha önce ekleyeceğiniz öğenin indeksidir, bu nedenle `a.insert(0, x)` listenin önüne ekler ve `a.insert(len(a), x)` komutu `a.append(x)` komutu ile eşdeğerdir.
+
+Değeri x'e eşit olan ilk öğeyi listeden kaldırır. Böyle bir öğe yoksa `ValueError` hatası ortaya çıkar.
+
+Listede verilen konumdaki öğeyi kaldırır ve geri döndürür. Herhangi bir indis belirtilmezse, `a.pop()` listedeki son öğeyi kaldırır ve döndürür. (Yöntem imzasındaki i parametresinin etrafındaki köşeli parantezler, parametrenin isteğe bağlı olduğunu belirtir, o konumda köşeli parantez yazmanız gerektiğini değil. Bu gösterimi Python Kütüphane Referansında sıkça göreceksiniz)
+
+Listeden tüm öğeleri kaldırın. Del a[:]`` ile eşdeğerdir.
+
+İsteğe bağlı start ve end argümanları dilim gösteriminde olduğu gibi yorumlanır ve aramayı listenin belirli bir alt dizisiyle sınırlamak için kullanılır. Döndürülen dizin, start bağımsız değişkeni yerine tam dizinin başlangıcına göre hesaplanır.
+
+Listenin öğelerini yerinde sıralayın (argümanlar sıralama özelleştirmesi için kullanılabilir, açıklamaları için bkz: `sorted`).
+
+Listenin yüzeysel bir kopyasını döndürün. `a[:]` ile eşdeğerdir.
+
+Listeyi yalnızca değiştiren `insert`, `remove` veya `sort` gibi yöntemlerin hiçbir dönüş değeri yazdırmadığını fark etmiş olabilirsiniz. Onlar, varsayılan `None` değerini döndürürler. Bu, Python'daki tüm değiştirilebilir veri yapıları için bir tasarım ilkesidir.
+
+Fark edebileceğiniz bir başka şey de tüm verilerin sıralanamayacağı veya karşılaştırılamayacağıdır. Örneğin, `[None, 'hello', 10]` sıralanamaz çünkü tamsayılar dizelerle karşılaştırılamaz ve None diğer türlerle karşılaştırılamaz. Ayrıca, tanımlanmış bir sıralama ilişkisine sahip olmayan bazı türler de vardır. Örneğin, `3+4j < 5+7j` geçerli bir karşılaştırma değildir.
+
+Liste yöntemleri, bir listeyi, eklenen son öğenin alınan ilk öğe olduğu bir yığın olarak kullanmayı çok kolaylaştırır ("son giren ilk çıkar"). Yığının en üstüne bir öğe eklemek için `append` kullanın. Yığının en üstünden bir öğe almak için, açık bir indeks olmadan `pop` kullanın. Örneğin:
+
+Bir listeyi, eklenen ilk elemanın alınan ilk eleman olduğu bir kuyruk olarak kullanmak da mümkündür ("ilk giren ilk çıkar"); ancak listeler bu amaç için verimli değildir. Listenin sonundan ekleme ve çıkarma işlemleri hızlıyken, listenin başından ekleme veya çıkarma yapmak yavaştır (çünkü diğer tüm öğelerin bir adım kaydırılması gerekir).
+
+Liste kavramaları, listeler oluşturmak için kısa bir yol sağlar. Yaygın uygulamalar, her bir öğenin başka bir dizinin veya yinelenebilir öğenin her bir üyesine uygulanan bazı işlemlerin sonucu olduğu yeni listeler oluşturmak veya belirli bir koşulu karşılayan öğelerin bir alt dizisini oluşturmaktır.
+
+Örneğin, aşağıdaki gibi bir kareler listesi oluşturmak istediğimizi varsayalım:
+
+Bunun, `x` adında bir değişken yarattığına (veya üzerine yazdığına) ve bu değişkenin döngü tamamlandıktan sonra da var olduğuna dikkat edin. Kareler listesini, şunu kullanarak herhangi bir yan etki olmadan hesaplayabiliriz:
+
+Bir liste kavrayışı, bir ifade içeren parantezlerden ve ardından bir `for` cümlesinden, ardından sıfır veya daha fazla `for` veya `if` cümlesinden oluşur. Sonuç, ifadenin kendisini takip eden `for` ve `if` cümleleri bağlamında değerlendirilmesiyle elde edilen yeni bir liste olacaktır. Örneğin, listcomp, eşit değillerse iki listenin öğelerini birleştirir:
+
+Her iki kod parçacığında da `for` ve `if` ifadelerinin sıralamasının aynı olduğuna dikkat edin.

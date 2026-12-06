@@ -1,0 +1,3 @@
+Dil yapılandırması tamamen değişti!
+
+Dil dosyalarında düzenlemeye gidildi. Sadece Türkçe ve İngilizce dil desteği.

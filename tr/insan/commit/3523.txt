@@ -1,0 +1,3 @@
+lang master default lang türkçe yapıldı
+
+lang master default lang türkçe yapıldı

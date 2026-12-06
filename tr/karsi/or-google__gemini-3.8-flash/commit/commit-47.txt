@@ -1,0 +1,5 @@
+fix(mail): aylık rapor e-postasının yanlış alıcılara gitmesi düzeltildi
+
+Alıcı listesini çeken veritabanı sorgusundaki hatalı rol filtrelemesi nedeniyle, aylık raporlar ilgili departman yöneticileri yerine yetkisiz/yanlış kullanıcılara iletiliyordu. 
+
+Kullanıcı yetki kontrolü ve sorgu parametreleri güncellenerek raporların yalnızca hedef kitledeki alıcılara gönderilmesi sağlandı.

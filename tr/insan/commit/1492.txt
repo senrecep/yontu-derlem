@@ -1,0 +1,1 @@
+mobil versiyon için sidebar kapatma tuşu eklendi

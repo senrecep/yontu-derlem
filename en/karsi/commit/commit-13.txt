@@ -1,0 +1,5 @@
+chore(lint): tighten lint rules and fix new warnings
+
+Enable stricter linting rules to catch potential issues earlier and
+keep code style consistent. Fix all warnings raised by the new rules
+across the codebase. No functional changes.

@@ -1,0 +1,42 @@
+Bul
+Değiştir
+Tümünü Değiştir
+Sonrakini Bul
+Öncekini Bul
+Değiştir ve Bul
+Kapat
+İptal
+Seçenekler
+Büyük/küçük harf duyarlı
+Tam sözcük eşleştir
+Düzenli ifade kullan
+Aramayı sar
+Yalnızca seçili alanda ara
+Tüm eşleşmeleri vurgula
+Arama yönü
+Aşağı doğru ara
+Yukarı doğru ara
+Aranan:
+Yeni metin:
+Bul ve Değiştir
+Hızlı Bul
+Gelişmiş Arama
+Aramayı Temizle
+Eşleşmeleri Say
+Son değiştirmeyi geri al
+Aranan metin boş olamaz.
+Eşleşme bulunamadı.
+Aranan metin belgede yok.
+Geçersiz düzenli ifade.
+Değiştirme tamamlandı.
+Seçili alanda eşleşme yok.
+Arama belgenin sonuna ulaştı.
+Arama belgenin başına döndü.
+Bu işlem geri alınamaz.
+Çok sayıda eşleşme bulundu; devam edilsin mi?
+Değiştirilecek bir seçim yok.
+Arama iptal edildi.
+İpucu: Düzenli ifadelerde özel karakterleri kaçışlayın.
+İpucu: Büyük/küçük harf seçeneği sonucu daraltır.
+Menü: Düzen > Bul ve Değiştir
+Kısayol: Sonraki eşleşmeye git

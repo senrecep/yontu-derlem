@@ -1,0 +1,40 @@
+Teslimi:
+Lisans Sözleşmesi
+Lisansı Kabul Et
+Lisans sözleşmesini kabul etmek için burayı tıklayın
+Geçersiz kimlik doğrulaması
+Bu sunucu bu tür kimlik doğrulamaları desteklemiyor ve hiçbir kimlik doğrulamasını desteklemiyor olabilir.
+Parolanızın doğru yazıldığından emin olun. Unutmayın ki çoğu parola büyük küçük harf duyarlıdır ve Caps Lock tuşunuz açık olabilir.
+İletiyi HTML biçiminde göndermek isteğinizden emin misiniz?
+Lütfen aşağıdaki alıcıların HTML e-posta alabileceklerinden ve almak istediklerinden emin olun: {0}
+İletiyi konu olmadan göndermek istediğinizden emin misiniz?
+İletilerinize anlamlı Konu satırı eklemek, alıcıların postanızın neyle ilgili olduğu konusunda fikir edinmelerini sağlar.
+İletinizi yalnızca Saklı Bilgi alıcılarla göndermek istediğinizden emin misiniz?
+Gönderdiğiniz bağlantı listesi alıcıları saklamak üzere yapılandırılmış. Çoğu e-posta sistemi yalnızca saklı bilgi (BCC) içeren iletilere Apparently-To başlığını ekler. Bu başlık, eğer eklenirse, tüm alıcıları iletinizin içerisinde gösterir. Bundan kaçınmak için, en az bir tane Alıcı: ya da Bilgi: alıcısı eklemeniz gerekir.
+Çoğu e-posta sistemi yalnızca saklı bilgi (BCC) içeren iletilere Apparently-To başlığını ekler. Bu başlık, eğer eklenirse, tüm alıcıları iletinizin içerisinde gösterir. Bundan kaçınmak için, en az bir tane Alıcı: ya da Bilgi: alıcısı eklemeniz gerekir.
+İletiyi geçersiz adresle göndermek istediğinizden emin misiniz?
+Aşağıdaki alıcı geçerli e-posta adresi olarak tanımlanamadı: {0}
+İletiyi geçersiz adreslerle göndermek istediğinizden emin misiniz?
+Aşağıdaki alıcılar geçerli e-posta adresi olarak tanımlanamadı: {0}
+Özel yanıt gönderilsin mi?
+E-posta listesinden gelen iletiyi özel olarak yanıtlıyorsunuz, ama liste yanıtınızı yeniden listeye yönlendirmek istiyor. Sürdürmek istediğinize emin misiniz?
+Özel Yanıtla
+E-posta listesinden gelen iletiyi yanıtlıyorsunuz, ama listeye değil; göndericiyi özel olarak yanıtlıyorsunuz. Sürdürmek istediğinize emin misiniz?
+Tüm alıcılara yanıt gönder?
+Birçok alıcıya gönderilen iletiyi yanıtlıyorsunuz. TÜMÜNE birden yanıtlamak istediğinize emin misiniz?
+Bu ileti gönderilemez çünkü alıcı belirtmediniz
+Lütfen Alıcı: alanına geçerli e-posta adresi ekleyin. E-posta adreslerini Alıcı: düğmesinin yanındaki giriş kutusuna tıklayarak arayabilirsiniz.
+Öntanımlı taslak klasörü kullanılsın mı?
+Bu hesap için taslak klasörü açılamadı. Onun yerine sistem taslak klasörü kullanılsın mı? Rapor edilen hata “{0}” idi.
+Öntanımlı Kullan
+“{0}” klasöründeki silinmiş iletileri kalıcı olarak kaldırmak istediğinizden emin misiniz?
+Eğer sürdürürseniz bu iletileri yeniden geri getiremeyeceksiniz.
+Tüm klasörlerdeki silinmiş iletileri kalıcı olarak kaldırmak istediğinizden emin misiniz?
+Çöpü Boşalt
+Aynı anda bir sürü iletiyi birden açmak uzun zaman alabilir.
+İletileri Aç
+Henüz gönderilmemiş iletileriniz var. Yine de çıkmak istiyor musunuz?
+Eğer çıkarsanız Evolution yeniden başlatılana dek bu iletileriniz gönderilmeyecek.
+İşlem sırasında hata.
+Parolayı girin.
+Süzgeç tanımları yüklerken hata oluştu.

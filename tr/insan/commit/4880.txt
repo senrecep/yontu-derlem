@@ -1,0 +1,5 @@
+Member3.rst dosyasına açıklama eklendi.
+	-Sirketler sayfası detaylıca açıklandı
+	-Diller sayfası detaylıca açıklandı
+	-Lokasyonlar sayfası detaylıca açıklandı
+	-Ekran resimleri eklendi

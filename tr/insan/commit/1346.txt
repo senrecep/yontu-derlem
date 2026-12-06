@@ -1,0 +1,1 @@
+Bütün PX değerleri EM formatına dönüştürüldü.

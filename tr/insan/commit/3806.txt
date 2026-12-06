@@ -1,0 +1,1 @@
+FIX kadro save blocking_save ile degistirildi, riak pbc ile problem cikaran kayit dondurma testi duzeltildi

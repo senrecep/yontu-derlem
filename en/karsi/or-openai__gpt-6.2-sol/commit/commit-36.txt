@@ -1,0 +1,5 @@
+Make nightly backups exit with an error when the disk is full
+
+When the disk ran out of space, backup writes failed but the script
+did not report the failure. The script now exits with a nonzero status
+so the failed backup is visible.

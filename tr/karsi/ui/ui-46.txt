@@ -1,0 +1,37 @@
+Güvenlik Duvarını Etkinleştir
+Ayarları Kaydet
+Kuralı Sil
+Gelişmiş Ayarlar
+Yeni Kural Ekle
+Bu kural yalnızca yerel ağdan gelen bağlantılara uygulanır.
+Geçersiz bağlantı noktası numarası girdiniz.
+Varsayılanlara Dön
+Gelen Bağlantılar
+Uygulamanın internete erişmesine izin vermek için onay kutusunu işaretleyin.
+Kural kaydedilemedi. Lütfen yeniden deneyin.
+İptal
+Giden Bağlantılar
+Engellenen Uygulamalar
+Bağlantı noktası 1 ile 65535 arasında olmalıdır.
+Günlük Kayıtlarını Görüntüle
+Bu ayarı değiştirmek için yönetici izni gerekir.
+Tüm Bağlantıları Engelle
+Profil Seç
+Ortak ağlarda daha sıkı kurallar uygulanması önerilir.
+IP adresi biçimi tanınmadı.
+Uygula
+Ağ Profilleri
+Kural adı boş bırakılamaz.
+Kuralları İçe Aktar
+Dışa Aktar
+Güvenlik duvarı hizmeti yanıt vermiyor.
+Bildirimleri Göster
+Engellenen bir uygulama bağlantı kurmaya çalıştığında uyarı alırsınız.
+Aynı ada sahip bir kural zaten mevcut.
+Kuralı Düzenle
+Protokol Seçin
+Güvenlik duvarını kapatmak bilgisayarınızı saldırılara açık hale getirebilir.
+Yapılandırma dosyası okunamadı.
+Yardım
+Değişiklikler yeniden başlatmadan sonra geçerli olacaktır.
+Uzak Adres Aralığı

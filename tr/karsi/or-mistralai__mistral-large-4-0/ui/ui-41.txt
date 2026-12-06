@@ -1,0 +1,38 @@
+Kitaplığım
+Devam Edenler
+Okunacaklar
+Tamamlananlar
+Koleksiyonlar
+Ayarlar
+Ara…
+Sırala
+Filtrele
+Görünüm: Izgara
+Görünüm: Liste
+Okumaya devam et
+Şimdi indir
+Örneği oku
+Yeniden indir
+Aramayı temizle
+Son okunan sayfaya git
+Tümünü seç
+Seçimi kaldır
+Okundu olarak işaretle
+Okunmadı olarak işaretle
+Koleksiyona ekle
+Paylaş
+Bilgi
+Sil
+Başlık (A–Z)
+Yazar (A–Z)
+Son okunan
+Eklenme tarihi
+Sayfa sayısı
+Yalnızca indirilenler
+Senkronizasyonu başlat
+Çıkış yap
+Kitap açılamadı; dosya bozuk görünüyor
+İnternet bağlantısı yok; yalnızca indirilenler gösteriliyor
+Senkronizasyon başarısız oldu, yeniden deneniyor
+Bu cihazda yeterli depolama alanı yok
+Sonuç bulunamadı; başka bir anahtar sözcük deneyin

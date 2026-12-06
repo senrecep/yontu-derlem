@@ -1,0 +1,12 @@
+--WebAPI--
+IAuthService'da iş kuralı şartlara uymuyorsa errorresult döndürecek şekilde düzeltidli.
+Method yetki kontrolü için SecuredOperation eklendi.
+AuthManager refactor edildi.
+Unathorized hatası için özel exception dönüşü oluşturuldu.
+
+--AngularUI--
+AccessToken modeli oluşturuldu.
+Bütün modellerin isminin sonuna dto eklendi ve Dtos klasörüne taşındı.
+AuthService, giriş ve kayıt işlemleri için yazıldı.
+Login sayfası oluşturuldu ve route verildi, test edildi.
+TokenService yazıldı.

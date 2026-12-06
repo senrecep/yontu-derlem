@@ -1,0 +1,1 @@
+Query sonuçları created_at kolonuna göre sıralanarak alındı

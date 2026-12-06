@@ -1,0 +1,1 @@
+FIX, Demirbas rezervasyon adımında baslangic tarihi ile bitis tarihi kontrolu eklendi. rref #5682

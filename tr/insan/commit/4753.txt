@@ -1,0 +1,3 @@
+Create Gantt diyagram.jpeg
+
+Gantt diyagramı oluşturuldu.

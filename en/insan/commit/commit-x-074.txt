@@ -1,0 +1,5 @@
+backup: wait for mysqld to set `super_read_only=1` before restoration
+
+`moco-agent` sidecar container creates MySQL users first, then set
+`super_read_only` to 1.  The restoration process should not begin
+before this point.

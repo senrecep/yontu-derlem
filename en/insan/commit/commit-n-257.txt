@@ -1,0 +1,3 @@
+LG-4792: Remove instances of "Check your email" icon (#5827)
+
+**Why**: As part of the typographical clean-up work of LG-4792, we want to remove all usage of this "Check your email" icon, along with the icon and stylings themselves.

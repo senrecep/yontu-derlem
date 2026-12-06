@@ -1,0 +1,4 @@
+Remove reference to SPACE_SUFFIX
+
+This is a leftover from a previous refactor. The logic is in the
+Makefile and not needed here anymore.

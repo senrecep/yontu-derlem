@@ -1,0 +1,19 @@
+Daha önce bu konuda iki adet yazı paylaşmıştım.
+
+Bu konuda bu üçüncü yazım. Trendyol teknoloji olarak temelli evden çalışma kararını aldı. Tabi bu bazı tercihleri yapmamı kolaylaştırdı. Ek bazı ihtiyaçlar doğdu.
+
+Elektrik destek sistemi de nedir? Elektrikler gittiğinde internetin de gitmesi sorun. Elektrikler gidince bilgisayarın şarjı belli bir saat beni idare ediyor olması güzel. Burada sorunum internet ile ilgili, internetin kesilmesi beni mobil ağa yönlendiriyordu. Youtube'da elektrikler kesilse de modemi idare edebilecek sistemler konusunda 3-5 video seyrettikten sonra bende böyle birşey yapmalıyım dedim.
+
+Xiaomi Redmi 10000 Mah Taşınabilir Hızlı Şarj Cihazı - Powerbank (Talha Turhan'ın önerisiyle aldım. Bu güç kaynağının mac'leri dahi şarj ettiği söyleniyor.)
+
+Üçünü birleştirip bir destek sistemi oluşturdum. Şimdiye kadar bir kere lazım oldu ama elektrikler gittiğinde alternatif bir çözümümün olması beni rahatlatıyor. Ayrıca tümleşik çözümlere göre avantajı güç kaynağını başka amaçlar için de kullanabiliyorum.
+
+Not: Fiber modemler ve Kablonet modemlerinde işe yaramıyor diyorlar.
+
+MacOs bilgisayarımı mönitör kablosu ile şarj ediyorum. Yani hem görüntü aktarıp hem şarj için kullanıyorum. Ancak şöyle bir sorun oluyor; kablo direk makineye girdiği için sağdaki harici mönitörün önüne geliyordu. Bunun için Sercan2ın önerdiği şu aparatı aldım ve iş çözüldü.
+
+Ikea SKARSTA gibi yükseltilebilir olanı görsem yine alabilirim ancak bu da gayet güzel.
+
+Superbox’tan memnunum ancak fiyat vergiler dahil olunca 141 tl oldu. Bazı saatlerde hızda dalgalanmalar oluyor. Fiber bu mahalleye uzun süre gelmeyeceğini düşünürsek SuperBox’a mecburum.
+
+Klavye konusunda çok rahatsız değilim. Ama pil sorunu ve ergonomi nedeniyle yeni bir arayış içindeyim. Bu sıralar ayrık mekanik klavyeler ilgimi çekiyor.

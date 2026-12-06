@@ -1,0 +1,1 @@
+donem danısmanları atama iş akışındaki kayıtlar alfabetik sırada basıyor,closes GH-216

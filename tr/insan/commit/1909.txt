@@ -1,0 +1,3 @@
+veriler7.h düzeltildi by GÖKHAN
+
+Gereksiz boşluklar silindi

@@ -1,0 +1,3 @@
+model düzenlendi
+
+voltajlar 24V 'a düşürüldü. İq_ref +-10A ile sınırlandırıldı. PI lardan kaynaklı ufak bi referansı takip etmeme sorunu var

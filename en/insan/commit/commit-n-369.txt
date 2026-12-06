@@ -1,0 +1,7 @@
+Update chromedriver to remove rendering errors
+
+Chromedriver < v82 aggressively reports a timeout error while waiting
+for activity. This PR bumps us to v83. Note: You'll need to go to
+chrome://settings/help in Chrome and update your browser to v83.
+
+https://stackoverflow.com/a/60140212

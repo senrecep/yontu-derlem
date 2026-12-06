@@ -1,0 +1,3 @@
+fix: "select" event on mobile device
+
+- "select" event is always triggered on mobile devices regardless of touch position at "touchend" event

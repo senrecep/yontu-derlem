@@ -1,0 +1,1 @@
+heading font size ayarlayıcı global yapıldı

@@ -1,0 +1,1 @@
+ci: testleri paralel çalışacak şekilde yapılandır

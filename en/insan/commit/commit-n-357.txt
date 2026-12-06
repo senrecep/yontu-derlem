@@ -1,0 +1,4 @@
+Hide multiselect horizontal scroll, wrap checkbox label text
+
+Remove multiselects' horizontal scrollbar by hiding overflow-x and ensure
+content is never clipped by breaking long words to new lines with overflow-wrap.

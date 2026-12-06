@@ -1,0 +1,1 @@
+Login ekranı components/stacks klasörüne taşındı, react-navigation kuruldu

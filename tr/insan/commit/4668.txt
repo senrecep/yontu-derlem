@@ -1,0 +1,2 @@
+Birden çok filtreyle araç detaylarını getirmek için gereken operasyonlar yazıldı.
+Araç filtreleme ekranı çok filtreli duruma getirildi.

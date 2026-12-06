@@ -1,0 +1,40 @@
+Parolalarınızı güvenle saklayın ve yanınızda taşıyın.
+Gizli gezinti
+Yalnız başınıza gezin. İçerik engelleme ile gizli gezinti özelliği, web’de sizi izleyen çevrimiçi takipçileri engeller.
+Screenshots
+Firefox tarayıcınızdan çıkmadan ekran görüntüleri alın, kaydedin ve paylaşın. İstediğiniz bölgeyi veya sayfanın tamamını kaydedebilir, web’e yükleyip kolayca paylaşabilirsiniz.
+Eklentiler
+Firefox tarayıcınıza daha da fazla özellik ekleyebilirsiniz. Çeviri yapın, hava durumuna bakın ya da yeni bir temayla kişiliğinizi yansıtın.
+Ghostery
+Sinir bozucu reklamları engellemenize izin veren Ghostery gibi eklentilerle daha hızlı, daha akıllı ve daha güvenli gezinebilirsiniz.
+Eşitle
+Yer imlerinizi, parolalarınızı ve açık sekmelerinizi Firefox kullandığınız tüm cihazlarınızla eşitlemek için Firefox Hesabı açın.
+İzlenme koruması
+Firefox web sitelerinin internette sizi izlemesini engeller, reklamların hangi sitelerde gezdiğinizi takip etmesini zorlaştırır.
+Nasıl çalışır?
+Ayarlarınızı yanınızda taşıyın
+Yer imlerinizi, parolalarınızı ve daha fazlasını Firefox kullandığınız her yerde senkronize edin.
+Sync’e giriş yap
+Veri ihlallerinden haberiniz olsun
+Firefox Monitor, e-posta adresinizin veri ihlallerinde yer alıp almadığını takip eder, verileriniz ele geçirilirse sizi uyarır.
+Firefox Monitor, e-posta adresinizin veri ihlallerinde yer alıp almadığını takip eder ve verileriniz ele geçirilirse sizi uyarır.
+Uyarılara kaydol
+Gizlice dolaşın
+Gizli Gezinti, arama ve gezinti geçmişinizi temizleyerek bilgisayarınızı kullanan başkalarının ne yaptığınızı öğrenmesini önler.
+Gizli pencere aç
+Paylaştığınız dosyalar gizli kalsın
+Dosyalarınızı uçtan uca şifreleme ve otomatik olarak kendini imha eden bir linkle paylaşmak için Firefox Send’i kullanın.
+Firefox Send’i dene
+Firefox tarayıcısını telefonunuza yükleyin
+iOS veya Android için Firefox tarayıcısını yükleyin, verilerinize tüm cihazlarınızdan ulaşın.
+Mobil tarayıcıyı indir
+Kendinize sekme gönderin
+Sekme Gönder özelliğiyle, kopyala-yapıştır yapmadan ve tarayıcınızdan ayrılmadan cihazlarınızdan arasında anında sekme paylaşabilirsiniz.
+Linkleri kopyalamaya, tarayıcınızdan çıkmaya gerek yok. Sayfaları cihazlarınız arasında kolayca paylaşın.
+Sekme Gönder’i kullanma başla
+Her yerde okuyun ve dinleyin
+Beğendiğiniz içerikleri Pocket uygulamasına çevrimdışı kaydedin; sonra internetiniz yokken bile onları okuyun, dinleyin ve izleyin.
+Pocket’ı deneyin
+Parolalarınızı yanınızda taşıyın
+Firefox Lockwise ile parolalarınızı güvenle kaydedip saklayın, hesaplarınıza kolayca giriş yapın.
+Uygulamayı indir

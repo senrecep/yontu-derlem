@@ -1,0 +1,3 @@
+login type id constant değişkene yazıldı ve mqmessage extend edildi
+
+login type id constant değişkene yazıldı ve mqmessage extend edildi

@@ -1,0 +1,3 @@
+Dersler için aramaları tekilleştir
+
+Akıllı arama ile detaylı arama birleştirilerek tek bir arama formundan aramaların yapılması sağlandı.

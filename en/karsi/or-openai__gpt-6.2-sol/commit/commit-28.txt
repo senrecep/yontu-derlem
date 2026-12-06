@@ -1,0 +1,3 @@
+Preserve unsaved settings when switching tabs
+
+Keep in-progress form edits when users switch tabs so they can return and save without re-entering their changes.

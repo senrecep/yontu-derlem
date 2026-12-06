@@ -1,0 +1,5 @@
+Add --version flag to the CLI
+
+Print the tool's current version and exit when --version is passed.
+This makes it easier to check which release is installed and to
+include version details in bug reports.

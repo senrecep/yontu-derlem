@@ -1,0 +1,3 @@
+feat(db): veritabanı bağlantı havuzu boyutunu ortam değişkeninden oku
+
+Bağlantı havuzu boyutunun farklı ortamlarda esnek bir şekilde yapılandırılabilmesi için sabit değer yerine ilgili ortam değişkeni kullanılmaya başlandı.

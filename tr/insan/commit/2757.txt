@@ -1,0 +1,1 @@
+Delete golang/paket-oluşturma directory

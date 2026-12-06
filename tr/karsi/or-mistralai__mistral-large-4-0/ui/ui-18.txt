@@ -1,0 +1,39 @@
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Yeni pencerede aç
+Yakınlaştır
+Uzaklaştır
+Sayfa genişliğine sığdır
+Gerçek boyut (%100)
+Önceki sayfa
+Sonraki sayfa
+Sayfa numarasına git
+Yazdır...
+Kaydet
+Farklı kaydet...
+Dışa aktar
+Özellikler
+Çıkış
+Bul
+Metni seç
+Not ekle
+Metni vurgula
+Serbest çizim
+Ek açıklamaları göster/gizle
+Sayfa küçük resimleri
+Yer imleri
+Arama sonuçları
+Sayfa 12 / 240
+Yakınlaştırma: %75
+Dosya açılamadı: erişim reddedildi
+Bu belge parola korumalı
+Lütfen parolayı girin
+Dosya bozuk görünüyor, kurtarılmaya çalışılıyor
+Güncelleme indirilemedi: ağ bağlantısı hatası
+Yazıcı bulunamadı, varsayılan yazıcı kullanılsın mı?
+Kaydedilmemiş değişiklikler var, yine de çıkılsın mı?
+Arama tamamlandı: sonuç bulunamadı
+Belge başarıyla dışa aktarıldı

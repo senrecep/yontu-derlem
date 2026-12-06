@@ -1,0 +1,1 @@
+Rename birlestirme-ve-atama-operatorleri.md to readme.md

@@ -1,0 +1,7 @@
+Add a warning about kubernetes context
+
+When building a cluster, it is easy to accidentally switch
+kubernetes context in a different terminal, which could cause the
+build script to make changes in our production platform.
+
+This commit adds a warning to try and prevent this from happening.

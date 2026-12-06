@@ -1,0 +1,4 @@
+JQUERY üzerinde kod iyileştirmeleri...
+
+Hava durumunu çeken kod betiği tamamlandı.
+Açıklama satırlarında iyileştirmeler yapıldı.

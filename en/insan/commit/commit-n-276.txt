@@ -1,0 +1,3 @@
+Show a message in lower envs explaining how to use test SSNs (#5696)
+
+**Why**: So that users in the test envs will know not to enter real SSNs and how to enter valid test SSNs

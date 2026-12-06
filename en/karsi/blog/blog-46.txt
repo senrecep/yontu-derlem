@@ -1,0 +1,11 @@
+My first computer was a beige, wheezing hand-me-down that my uncle dropped off one summer with the words "it still works, mostly." He wasn't lying about the "mostly." It took about four minutes to boot, the fan sounded like a small aircraft, and the space bar only worked if you hit it slightly left of center.
+
+I loved it immediately.
+
+I didn't have internet in my room, so everything I learned came from a dog-eared programming book I'd bought at a library sale for fifty cents. Someone had underlined random sentences in pencil, and I treated those lines like sacred guidance. I typed in every example line by line and misspelled half of them. Then I spent whole afternoons trying to work out why the screen just said SYNTAX ERROR and blinked at me.
+
+My first real program asked for your name and then insulted you. It was hilarious. To me. My little sister didn't agree, which only proved it was working.
+
+Looking back, I'm struck by how slow everything was and how much that helped. Saving a file took long enough that you thought twice about whether it was worth saving. Running a loop a thousand times gave you time to wonder what it was actually doing. You couldn't search your way out of a problem, so you just sat with it until it made sense.
+
+These days I have a laptop that compiles faster than that old machine could print "hello." It's wonderful. But sometimes when I'm stuck, I still lean back, stare at the screen, and wait for the space bar to cooperate.

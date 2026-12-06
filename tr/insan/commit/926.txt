@@ -1,0 +1,1 @@
+kullanım kolaylığı için attr ve class olarakta atandı

@@ -1,0 +1,6 @@
+Pasif durum imleci çıkartıldı; kaynak buna uygun değil.
+
+Pasif durum imleci çıkartıldı; kaynak buna uygun değil.
+Başlık isimlerinde güncellemeler yapıldı.
+Sütun sayısı azaltıldı; kaynak buna uygun değil.
+Test aşaması için daha fazla satır eklendi.

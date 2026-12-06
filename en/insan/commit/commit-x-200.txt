@@ -1,0 +1,3 @@
+Clarify "external" in summary
+
+The phrase "external" was erroneosly used even when the text was referring to external and non-external dependencies.

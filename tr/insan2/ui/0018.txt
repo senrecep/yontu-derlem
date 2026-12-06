@@ -1,0 +1,40 @@
+Klavye Kısayolları
+Tümünü Sıfırla…
+Tüm kısayolları öntanımlı tuş bağlarına sıfırla
+Klavye kısayolu bulunamadı
+Farklı bir arama deneyin
+İptal etmek için Esc’ye veya klavye kısayolunu sıfırlamak için Backspace’e bas.
+Ad
+Komut
+Kısayol
+Kısayol Belirle…
+Hiçbiri
+Yeni kısayolu girin
+Kaldır
+Yerine Koy
+Belirle
+Ayarlarınızı Sınayın
+Fare ve Dokunmatik Yüzey
+Farenizin veya dokunmatik yüzeyin duyarlılığını değiştirin ve sağ veya sol elle kullanımı ayarlayın
+Genel
+Birincil Düğme
+Fare ve dokunmatik yüzeyler üzerindeki fiziksel tuşların sırasını ayarlar.
+Sol
+Sağ
+Fare
+Fare Hızı
+Çift tıklama zaman aşımı
+Doğal Kaydırma
+Kaydırma, görünümü değil içeriği hareket ettirir.
+Dokunmatik Yüzey
+Dokunmatik Yüzey Hızı
+Tıklamak için Dokun
+İki Parmak Kaydırma
+Kenar Kaydırma
+Tek tıklamayı, çift tıklamayı ve kaydırmayı test edin
+Beş tık, GEGL zamanı!
+Çift tıklama, birincil düğme
+Tek tıklama, birincil düğme
+Çift tıklama, orta düğme
+Tek tıklama, orta düğme
+Çift tıklama, ikincil düğme

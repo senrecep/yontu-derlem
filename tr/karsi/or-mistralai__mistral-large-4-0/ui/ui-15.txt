@@ -1,0 +1,38 @@
+Sepetim
+Ödemeye Geç
+Siparişi Tamamla
+Adresimi Kaydet
+Kart bilgileriniz 256 bit SSL ile şifrelenir.
+Lütfen geçerli bir e-posta adresi girin.
+Kart numarası 16 haneli olmalıdır.
+Son kullanma tarihi geçmiş görünüyor.
+CVV kodu 3 veya 4 haneli olmalıdır.
+Teslimat Adresi
+Fatura Adresi
+Kargo Seçenekleri
+Ödeme Yöntemi
+Kredi Kartı
+Havale / EFT
+Kapıda Ödeme
+İndirim Kodu Uygula
+Sipariş Özeti
+Ara Toplam
+Kargo Ücreti
+Toplam Tutar
+Bu ürün şu an stokta bulunmuyor.
+Sepetiniz boş görünüyor.
+Fatura adresiniz teslimat adresiyle aynı mı?
+Lütfen bir ödeme yöntemi seçin.
+İşlem sırasında bir hata oluştu, lütfen tekrar deneyin.
+Bu alan zorunludur.
+Telefon numarası 10 haneli olmalıdır.
+3D Secure doğrulaması tamamlanamadı.
+Siparişiniz alındı, teşekkürler!
+Alışverişe Devam Et
+Adres Ekle
+Varsayılan Adres Olarak Ayarla
+Kartı Kaydet
+Fatura adresini düzenle
+Kargo firmasını seçin
+Teslimat notu ekle (isteğe bağlı)
+Promosyon kodu geçersiz.

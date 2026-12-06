@@ -1,0 +1,3 @@
+Use .where instead of .select
+
+Deferring the filtering to the db as this is more efficient than using ruby methods.

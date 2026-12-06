@@ -1,0 +1,4 @@
+Silme işleminde servis ilişkisi varsa silme işlemie izin verilmeyecek şekilde değiştirildi
+
+Silme işleminde servis ilişkisi varsa silme işlemie izin verilmeyecek
+şekilde değiştirildi

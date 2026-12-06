@@ -1,0 +1,3 @@
+Mask passwords in logs
+
+Replace plaintext password values with a mask before writing log entries.

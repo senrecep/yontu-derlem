@@ -1,0 +1,5 @@
+Update button labelling to use aria-label
+
+- Compute the label based on the heading, summary and translated message
+- Joins the parts with a comma to maintain screen-reader pause (extra space before comma is kept to match previous accessible name)
+- Keeps comas in the button text to keep their role when CSS hasn't loaded

@@ -1,0 +1,40 @@
+Bağlan
+Bağlantıyı Kes
+Bağlantıyı Sına
+Kaydet
+İptal
+Uygula
+Kapat
+Yeni Bağlantı
+Bağlantıyı Düzenle
+Bağlantıyı Sil
+Bağlantıyı Çoğalt
+Sık Kullanılanlara Ekle
+Bağlantı Geçmişi
+Son Bağlantılar
+İçe Aktar
+Dışa Aktar
+Gelişmiş Ayarlar
+Sunucu
+Bağlantı noktası
+Veritabanı
+Kullanıcı adı
+Parola
+Parolayı göster
+Parolayı anımsa
+SSL kullan
+Bağlantı zaman aşımı
+Sunucu adresini girin.
+Bağlantı noktası 1 ile 65535 arasında olmalıdır.
+Kullanıcı adı boş bırakılamaz.
+Parola gerekli.
+Veritabanı adı bulunamadı.
+Sunucuya ulaşılamıyor.
+Bağlantı zaman aşımına uğradı.
+Kimlik doğrulama başarısız.
+Bu ada sahip bir bağlantı zaten var.
+Bağlantı başarıyla kuruldu.
+Kaydedilmemiş değişiklikler var. Çıkmak istiyor musunuz?
+Seçili bağlantı silinsin mi?
+Sertifika doğrulanamadı.
+Ağ hatası nedeniyle bağlantı kesildi.

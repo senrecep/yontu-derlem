@@ -1,0 +1,7 @@
+Add all supported languages to Django settings
+
+This commit migrates the full list of supported website languages from
+a list in ref.py to Django `settings.LANGUAGES`'
+
+This allows for the creation of alternate mega menus in languages
+besides English and Spanish.

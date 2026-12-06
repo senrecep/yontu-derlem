@@ -1,0 +1,1 @@
+Queue içindeki node listesi değişkeni Global değişkene çekildi

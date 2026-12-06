@@ -1,0 +1,38 @@
+Klavye Düzeni Ayarları
+Yeni düzen ekle
+Seçili düzeni kaldır
+Varsayılan olarak ayarla
+Düzenler arasında geçiş yapmak için Alt+Shift tuşlarını kullanın
+Uygula
+İptal
+Tamam
+Değişiklikler kaydedilemedi. Lütfen yeniden deneyin.
+Giriş dili
+Türkçe Q
+Türkçe F
+İngilizce (ABD)
+Düzeni önizle
+Bu düzen zaten listede bulunuyor.
+Kısayol tuşunu değiştir
+Kısayol tuşu başka bir uygulama tarafından kullanılıyor.
+Her pencere için ayrı düzen kullan
+Düzen göstergesini görev çubuğunda göster
+Fareyi bir tuşun üzerine getirerek karakterini görebilirsiniz
+Varsayılan ayarlara dön
+Tüm özel ayarlar silinecek. Devam etmek istiyor musunuz?
+Düzen dosyası okunamadı veya bozuk.
+Düzeni içe aktar…
+Düzeni dışa aktar…
+Caps Lock davranışı
+Compose tuşunu etkinleştir
+Son düzen kaldırılamaz. En az bir düzen etkin olmalıdır.
+Yukarı taşı
+Aşağı taşı
+Ölü tuşları etkinleştir
+Ayarlar bir sonraki oturum açışınızda geçerli olacak
+Seçili tuş için bir karakter girin
+Geçersiz karakter. Yalnızca tek bir karakter girilebilir.
+Yardım
+Değişiklikleri kaydetmeden kapatmak istiyor musunuz?
+Kaydetme
+Klavye modeli algılanamadı. Lütfen listeden elle seçin.

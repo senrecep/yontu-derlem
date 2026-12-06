@@ -1,0 +1,4 @@
+Fix stale links in the payig-for-college EFIP tool (#7282)
+
+A number of federal websites referred to in the 2017 EFIP tool have been
+revised and given new URLs. This change updates six stale links.

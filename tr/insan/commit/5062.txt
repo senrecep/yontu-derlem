@@ -1,0 +1,6 @@
+Tasarımda Ufak Detaylar
+
+-Bazı pencereler yeniden boyutlandırıldı.
+-Butonlar, TextBoxlar, Labellar vs. gibi ögeler yeniden konumlandırıldı.
+-"Info" sayfası "Ayarlar" sayfasına dönüştürüldü.
+...

@@ -1,0 +1,1 @@
+[feature] - [159] - [semver:minor] - günlük yapılan çalışmalar eklendi.

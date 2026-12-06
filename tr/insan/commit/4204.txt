@@ -1,0 +1,1 @@
+Müşteri detay sayfasına dil desteği eklendi.

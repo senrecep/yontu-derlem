@@ -1,0 +1,1 @@
+👨‍🔧 Linkler PYPI için uyumlu hale alındı (#13)

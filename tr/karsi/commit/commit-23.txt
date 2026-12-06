@@ -1,0 +1,5 @@
+Test verisi üretim betiği yeniden yazıldı
+
+Test verisi üreten betik baştan yazıldı. Kod daha okunur ve
+bakımı daha kolay hale getirildi. Betiğin amacı aynı kaldı,
+geliştirme ve test ortamları için örnek veri üretmeye devam ediyor.

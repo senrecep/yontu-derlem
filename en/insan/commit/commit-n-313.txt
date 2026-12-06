@@ -1,0 +1,4 @@
+Add 1071 FIG search functionality
+
+Index the FIG content and pass it to the client-side search tool
+that lives in the sidebar.

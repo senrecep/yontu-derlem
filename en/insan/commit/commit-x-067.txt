@@ -1,0 +1,6 @@
+Disable nilerr check
+
+nilerr v0.1.1 built with Go 1.17 doesn't seem to take lint comments.
+https://github.com/cybozu-go/moco/runs/4221024784?check_suite_focus=true
+
+Disable the check until it is fixed.

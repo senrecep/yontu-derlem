@@ -1,0 +1,44 @@
+Etkinlik adı girin
+Başlangıç tarihini seçin
+Bitiş tarihini seçin
+Tam gün etkinlik
+Konum ekle
+Not ekleyin
+Tekrarla
+Hatırlatıcı ekle
+Takvim seçin
+Renk etiketi
+Kaydet
+İptal
+Bu alan boş bırakılamaz
+Başlangıç tarihi bitişten sonra olamaz
+Geçersiz tarih biçimi
+Lütfen bir takvim seçin
+Etkinlik başarıyla oluşturuldu
+Değişiklikleri kaydetmek istiyor musunuz?
+Etkinlik çakışması tespit edildi
+Yine de kaydet
+Taslağı sil
+Her gün tekrarla
+Her hafta tekrarla
+Her ay tekrarla
+Her yıl tekrarla
+Özel tekrarlama ayarları
+15 dakika önce hatırlat
+1 saat önce hatırlat
+1 gün önce hatırlat
+Hatırlatıcı zamanı seç
+Konum izni gerekli
+Takvimler yüklenemedi
+İnternet bağlantısı yok
+Bilinmeyen bir hata oluştu
+Saat dilimini değiştir
+Misafir ekle
+Dosya ekle
+Açıklama çok uzun
+Menüyü daralt
+Gelişmiş seçenekleri göster
+Tüm gün etkinlikler için saat ayarlanamaz
+Bu tekrarı düzenle
+Tüm tekrarları düzenle
+Silinen etkinlikler geri alınamaz

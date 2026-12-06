@@ -1,0 +1,40 @@
+Güvenlik Duvarı
+Kaydet
+Ağ profilleri: Ev, İş yeri, Genel
+Bağlantı kurulamadı; lütfen ağ ayarlarınızı kontrol edin.
+Yeni Kural
+Bu işlem geri alınamaz. Devam etmek istiyor musunuz?
+Giden Trafik
+Uygula
+Port numarası 0 ile 65535 arasında olmalıdır.
+Gelen Trafik
+Kuralı Düzenle
+Seçili kuralın sağladığı erişim türünü değiştirir
+Engellenen tehdit sayısı: 128
+Sil
+Bu kural zaten mevcut.
+Gelişmiş Ayarlar
+Dışa Aktar
+Geçersiz IP adresi. Örnek: 192.168.1.10
+Günlükler ve Raporlar
+Sıfırla
+Tüm kurallar varsayılana döndürülecek.
+İçe Aktar
+Kural kaydedilemedi: erişim reddedildi.
+İstisnalar
+Test Et
+Güvenlik duvarı hizmeti şu anda çalışmıyor.
+Koruma Düzeyi: Yüksek
+Vazgeç
+Profil yüklenemedi; dosya bozuk veya uyumsuz.
+Oturumunuzun süresi doldu, lütfen yeniden giriş yapın.
+İzlemeyi Başlat
+En az bir kural seçmelisiniz.
+Güncellemeleri Kontrol Et
+Sunucuyla iletişim kesildi, yeniden deneniyor…
+Hakkında
+Kural başarıyla eklendi.
+Bu ad zaten kullanılıyor.
+Bağlantıyı Kes
+Değişiklikler kaydedildi.
+Güvenlik duvarını devre dışı bırakmak cihazınızı riske atar.

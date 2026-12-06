@@ -1,0 +1,3 @@
+Arama kutusuna debounce eklendi
+
+Kullanıcı her tuşa bastığında istek gönderiliyordu, gereksiz ağ trafiğini önlemek ve performansı artırmak için tuş vuruşlarına gecikme eklendi.

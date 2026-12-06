@@ -1,0 +1,3 @@
+Only render new content if feature flag active
+
+- Only render new content in the _still_interested partial if apply_again_with_three_choices feature flag is active

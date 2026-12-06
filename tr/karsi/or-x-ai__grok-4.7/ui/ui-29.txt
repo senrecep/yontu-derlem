@@ -1,0 +1,40 @@
+Hata Ayıklamayı Başlat
+Duraklat
+Devam Et
+Durdur
+Yeniden Başlat
+Adım İçine Gir
+Adım Üzerinden Geç
+Adım Dışına Çık
+Kesme Noktası Ekle
+Kesme Noktasını Kaldır
+Tüm Kesme Noktalarını Temizle
+Kesme Noktalarını Devre Dışı Bırak
+Koşullu Kesme Noktası
+İzleme İfadesi Ekle
+Değişkenleri İncele
+Çağrı Yığınını Göster
+Yerel Değişkenler
+Genel Değişkenler
+Konsolu Aç
+Hata Ayıklama Konsolu
+İfadeyi Değerlendir
+Geçerli Satıra Kadar Çalıştır
+Buraya Kadar Çalıştır
+İş Parçacıklarını Göster
+Tüm İş Parçacıklarını Duraklat
+Yalnızca Bu İş Parçacığını Sürdür
+Bellek Görünümü
+Kayıtları Göster
+Ayrıştırma Başarısız
+Hata ayıklayıcı bağlanamadı
+Kesme noktası ayarlanamadı
+Kaynak eşlemesi bulunamadı
+Süreç beklenmedik biçimde sonlandı
+Zaman aşımı: yanıt alınamadı
+Değişken değeri okunamadı
+İfade geçersiz
+Yığın çerçevesi kullanılamıyor
+Hata ayıklama oturumu zaten açık
+Hedef süreç bulunamadı
+Yeniden başlatmak için oturumu durdurun

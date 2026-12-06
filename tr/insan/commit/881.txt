@@ -1,0 +1,1 @@
+proje dist ve src klasörlerine ayrıldı

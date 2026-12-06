@@ -1,0 +1,37 @@
+Silverlight 2.0 ile geliştirme yapmanın 1.0'a kıyasla çok sayıda avantajı var fakat unutmayalım ki artık .NET tarafındayız ve JavaScript ile olduğu kadar low level kod yazmıyoruz. Ne demek istediğimi makale boyunca daha net anlayacağınızdan eminim. Peki size neler anlatacağım?
+
+Uygulamanın içindeki kodların açıklamalarını zaten kodlar içerisindeki yorum satırlarında bulabilirsiniz. Yorum satırlarını İngilizce yazdım çünkü uygulamayı yurt dışı ile de paylaşacağım. Önemli olan ve benim özellikle değinmek istediğim noktalar bir Widget hazırlarken karşılaştığım duruma özel sorunlarla ilgili. Gelin daha fazla konuşmak yerine sorunlara el atalım.
+
+Twitter'ın çok güzel bir XML API yapısı var. Sorunlardan ilki bu API için ister Flash ister Silverlight hiç fark etmez ClientAccessPolicy dosyası konmamış, yani Cross-Domain-Request yasak! Durum böyle olunca sunucu tarafında bir proxy oluşturarak veriyi kendi sunucunuzaalıp kendi Widget'ınıza aktarmanız gerekiyor, ama bunu da yapamıyoruz çünkü şöyle bir saçmalık mevcut; istemci başına bir saatte 70 request sınırı var. Eeee? Tüm requestleri benim Web Server'ım yapacak sonuçta tüm ziyaretçiler için, 70 kesinlikle kabul edilebilir bir sınır değil. Büyük ihtimal ile Windows uygulamaları falan düşünülmüş.
+
+Yukarıdaki kod ile rahatlıkla dinamik olarak bir Script tagı yaratıp özelliklerini de ayarlayıp içerisinde bulunduğumuz sayfanın Body'sine ekleyebiliyoruz. Böylece uzaktaki dosya çağrılacaktır. Twitter adresinin içindeki parametrelerin konumuzla şimdilik alakası yok. Ama bu adres üzerinden gönderdiğimiz callback parametresi Twitter'dan data gelince sayfamızda çalıştırılacak olan JavaScript'in ta kendisi. Peki bu durumda data gelince çağrılan JavaScript'ten bizim Silverlight 2.0'ın nasıl haberi olacak?
+
+Şimdi veri geldi elimize ama gelen veri JSON! Bunu nasıl olacak da anlaşılabilir bir hale çevireceğiz ve .NET nesneleri şeklinde kullanabileceğiz?
+
+Ama ben yukarıdaki makalede anlatılanı yapmadım, JSON'dan çekmek istediğim veri belli olduğu için ve twitter'ın JSON formatı basit olduğu için doğrudan aşağıdaki kod ile gelen her JavaScript nesnesine ScriptObject muamelesi yaptım.
+
+Yukarıda JSON değişkeninin içerisinde doğrudan JavaScript tarafından gelen JSON objesi bulunuyor. GetProperty metodu ile herhangi bir diziden istediğimiz öğeyi ve özelliklerini tek tek alabiliyorum.
+
+Bir sonraki sorunumuz hangi Twitter hesabından veri çekeceğimiz Widget'ı kullananların nasıl karar verebileceği. Bunun için Silverlight 2.0'ın sayfaya yerleştirildiği Object taglarının parametrelerini kullanacağız.
+
+Twitter'dan data alma işleminin Widget'ın bulunduğu sayfa tamamen yüklendikten sonra başlasın istiyoruz. Bun durum data yüklendikten sonra DOM'a ulaşıyor olmamızdan kaynaklanıyor, eğer sayfa tam yüklenmemişse daha DOM listeleri sabitlenmemiş olabilir.
+
+Yukarıdaki kod ile yaratmış olduğunuz bir event-handlerı nasıl sayfanın eventların veya bulduğunuz herhangi bir HTML nesnesinin eventlarına ekleyebileceğinizi görebilirsiniz. Kullanım şekli epey basit.
+
+Bir sonraki adımda bir TextBlock içerisine farklı formatlarda yazı eklemek istiyoruz. Bunda zor ne var? diyebilirsiniz :) Ama bir TextBlock'un Text özelliğine baktığınızda String tipinde olduğunu görüyorsunuz. Peki buna nasıl bir formatlama bilgisi aktarabiliriz ki? Aktaramayız :) Aslında TextBlock'un bir de Inlines diye bir dizisi var. Bunun içerisinde satır içi Item'lar saklanıyor. Eğer Inlines ile ilgili bir ayarlama yapılmamışsa ve doğrudan Text özelliği set edilmiş ise arkaplanda otomatik olarak bir Inline Item yaratılarak bu diziye ekleniyor. Tüm bunlar programatik olarak da yapılabilir.
+
+Bir TextBlock'un içindeki belirli bir metnin rengi programatik olarak nasıl değiştirilir?
+
+Yukarıdaki kod içerisinde Current değişkeni aslında bir TextBlock. Bu TextBlock içerisinde URL'i alıp URL'den öncesini ayrı bir Run olarak, URL'i ayrı bir Run olarak, kalanı da ayrı bir Run olarak TextBlock'un Inlines dizisine ekliyoruz. Böylece her bir Run için görsel olarak farklı ayarlar yapabiliyoruz.
+
+Yazımın en başında TwitXR desteği derken ne demek istediğimi biraz anlatıyım. Twitter ile TwitXR beraber çalışan sitelerdir aslında. TwitXR üzerine yolladığınız bir resim ve yazı otomatik olarak Twitter'a da aktarılır. Bizim Widget Twitter'dan Post'ları alırken kontrol edecek eğer o Post TwitXR'dan gelmişse uygun fotoğrafı da bularak gösterecek. Tüm bu hikayede benim istediğim nokta TwitXR'dan alınan resim istemciye yüklenirken yüklemenin durumundan haberdar olmaktı. Yani resmi istedim ama tam olarak yüklendi mi yoksa indiriliyor mu?
+
+Başından beridir Remote-Request'e izin verilmiyor ve Policy dosyaları yok diyoruz! Bu durumda benim normal bir WebClient sınıfı ile resmi indirmem ve sonra gelen Stream'i Image nesnesine bağlayıp sahneye koyma şansım yok. Mecburen Image'ı doğrudan Image nesnesine bağlamak zorundayım, ancak bu şekilde remote resim alabiliyorum. Ama bunu yaparken de zaten Imaging.BitmapImage sınıfını kullanmak zorundayım ve bu sınıfın kendine özel bir DownloadProgress'i var :)
+
+Yukarıdaki kod içerisinde PhotoDownload adındaki BitmapImage'e fotoğrafın URL'ini veriyorum ve sonra da Photo adında Image UIElement nesneme Source olarak veriyorum. Böylece Silverlight resmi BitmapImage ile indirerek Image nesnesine bağlayıp göstermeye çalışıyor. Bu esnada BitmapImage'ın DownloadProgress'i çalışıyor. İlginç bir şekilde bu Progress event'ı içerisindeki Progress özelliği 1 ile 0 arasında olması gerekirken ya 0 ya da 100 döndürüyor. Normalde 0 = indirilemedi ve 1 = indirildi anlamına gelmeliydi. Sanırım bu bir BUG :) Her neyse bir işimizi şimdilik halletik. Unutmayın buradaki Progress WebClient'taki biri Double değil, Integer. Yani aslında bir Progress değil de Status değeri veriyor.
+
+Peki nasıl çözeriz, dinamik olarak Silverlight uygulamasının sayfadaki kapladığı alanı yine kodlarımız ile düzenlememiz gerek. Silverlight'ın OBJECT taglarına bir ID değeri vererek bunun üzerinden OBJECT'in genişliğini değiştirebiliriz.
+
+Bu kod ile kullandığımız OBJECT tagları aşağıdaki gibi.
+
+Birazdan kaynak kodları ile beraber Widget'ı sizinle paylaşacağım. Ama onun öncesinde hemen Widget'ı nasıl kullanırız ona bakalım.

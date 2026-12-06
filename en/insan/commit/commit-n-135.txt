@@ -1,0 +1,4 @@
+Add a helpful tip about using AWS tag editor
+
+This tip was provided by @razvan-moj and has made things much easier to
+navigate deletions.

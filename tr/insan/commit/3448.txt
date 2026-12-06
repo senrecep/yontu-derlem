@@ -1,0 +1,3 @@
+Backoffice dashbordda satış bilgileri kaldırıldı.
+
+Backoffice dashbordda satış bilgileri kaldırıldı. Dil dosyalarına ekleme yapıldı.

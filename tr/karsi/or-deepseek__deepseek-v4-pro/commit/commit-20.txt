@@ -1,0 +1,5 @@
+Türkçe karakterli dosya adı indirme hatası düzeltildi
+
+Dosya adlarında bulunan Türkçe karakterler (ç, ğ, ı, ö, ş, ü vb.) 
+URL kodlamasında doğru şekilde encode edilmediği için istemci 
+dosyayı indiremiyordu. Karakter kodlaması düzeltilerek sorun giderildi.

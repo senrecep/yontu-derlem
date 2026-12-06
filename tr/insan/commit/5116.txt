@@ -1,0 +1,1 @@
+feature-651-semver:minor-diary güncellendi

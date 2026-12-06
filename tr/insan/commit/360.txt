@@ -1,0 +1,4 @@
+Dropdown multiselect olarak değiştirildi ve değer seçilip seçilmediği multiselect özelliğine göre kontrol edildi
+
+Dropdown multiselect olarak değiştirildi ve değer seçilip seçilmediği
+multiselect özelliğine göre kontrol edildi

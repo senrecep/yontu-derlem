@@ -1,0 +1,3 @@
+Fix tax rounding on invoice PDFs
+
+The bug was found while reviewing a generated invoice PDF: the displayed tax amount did not match the expected rounded value.

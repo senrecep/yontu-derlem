@@ -1,0 +1,1 @@
+Bazı autocorrect'leri geri al ve plugin'lerdeki sorunları todo'ya taşı

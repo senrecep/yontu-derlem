@@ -1,0 +1,3 @@
+Parola sıfırlama bağlantısını tek kullanımlık hale getir
+
+Bağlantı ilk kullanımda otomatik olarak geçersiz kılınıyor; böylece linkin paylaşılması veya sızması durumunda parola sıfırlama işlemi tekrar yapılamaz.

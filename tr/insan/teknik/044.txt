@@ -1,0 +1,29 @@
+Sentry'nin uygulama izleme için programlama diline/çerçeveye özel kitaplıkları. Uygulamanıza SDK'larımızdan birini eklediğinizde, uygulamanızdaki olay verileri yakalanır ve Sentry'ye gönderilir, böylece size hata ve performans raporları sağlayabiliriz.
+
+Sentry'nin kullanıcı arayüzü Hizmet Olarak Sunulan YazılımlarSentry'nin bulut tabanlı, hizmet olarak yazılım çözümü.SDK'mız tarafından yakalanan olay verilerinin görselleştirildiği müşteriler. (Kendi kendine barındırılan kullanıcılar için, kullanıcı arabirimi şirketinizin dahili etki alanındadır.)
+
+Neyin hata olarak sayılacağı platforma göre değişir, ancak genel olarak istisna gibi görünen bir şey varsa, Sentry'de hata olarak yakalanabilir. Sentry, platforma bağlı olarak diğer hata türlerinin yanı sıra hataları, yakalanmayan istisnaları ve işlenmeyen reddetmeleri otomatik olarak yakalar.
+
+Bir hata olayına eklenen yapılandırma veya günlük dosyaları gibi depolanan ek dosyalar.
+
+Sorun, benzer hata olaylarının gruplandırılmasıdır. Her hata olayı, kendi adı verilen bir dizi özelliğe sahiptir. parmak iziBir olayı tanımlayan özellikler kümesi., Sentry bunları gruplamak için kullanır. Örneğin, Sentry, kodunuzun aynı bölümü tarafından tetiklendiğinde olayları birlikte gruplandırır. Olayların sorunlara göre gruplandırılması, bir sorunun ne sıklıkla meydana geldiğini ve kaç kullanıcıyı etkilediğini görmenizi sağlar.
+
+İşlem, sayfa yükleme, sayfa gezinme veya eşzamansız görev gibi ölçmek veya izlemek istediğiniz bir işlemi desteklemek için çağrılan hizmetin tek bir örneğini temsil eder. İşlem olayları, işlem adına göre gruplandırılır.
+
+Sentry'ye gönderdiğiniz her şey. Buna olaylar (hatalar veya işlemler), ekler ve olay meta verileri dahildir.
+
+Bir proje, hizmetinizi veya uygulamanızı Sentry'de temsil eder. Uygulamanızda kullanılan belirli bir dil veya çerçeve için proje oluşturabilirsiniz. Örneğin, API sunucunuz ve ön uç istemciniz için ayrı projeleriniz olabilir. Daha fazla bilgi için proje oluşturmaya yönelik en iyi uygulamalarımıza göz atın . Projeler, olayları kuruluşunuzdaki farklı bir uygulamayla ilişkilendirmenize ve kuruluşunuzdaki belirli kullanıcılara ve ekiplere sorumluluk ve sahiplik atamanıza olanak tanır.
+
+Veri Kaynağı Adı. Bir DSN, Sentry SDK'ya olayların nereye gönderileceğini söyler, böylece olaylar doğru projeyle ilişkilendirilir. Sentry, bir proje oluşturduğunuzda size otomatik olarak bir DSN atar. Tam DSN belgelerimizde daha fazla bilgi edinin .
+
+Ekipler, Sentry projelerinizle ilişkilendirilir ve üyeleri, sorun sahibi olmanın yanı sıra sorun bildirimleri alır. Ekip kurma hakkında daha fazla bilgi edinin .
+
+geliştirme, test etme , hazırlama veya üretimenvironment gibi kod dağıtımlarınızın adlandırma kurallarına başvurmayı amaçlayan, SDK'nıza ekleyebileceğiniz, Sentry tarafından desteklenen bir etikettir . Ortamlar, diğer kullanımlar arasında sorunları ve işlemleri daha iyi filtrelemenize yardımcı olur. Tam Ortam belgelerimizde daha fazla bilgi edinin .
+
+Sürüm, kodunuzun bir ortama dağıtılan bir sürümüdür. Sentry'yi bir sürüm hakkında bilgilendirdiğinizde, onunla ilişkili yeni sorunları ve gerilemeleri belirleyebilir, bir sonraki sürümde bir sorunun çözülüp çözülmediğini onaylayabilir ve kaynak haritaları uygulayabilirsiniz. Tam Sürüm belgelerinde daha fazla bilgi edinin .
+
+Yayın sağlığı verileri, kullanıcı deneyiminizle ilgili olduğu ve her yeni sorunla ilgili eğilimleri ortaya koyduğu için, kilitlenmelerin ve hataların etkisine ilişkin bilgi sağlar. Tam sürüm sistem durumu belgelerinde daha fazla bilgi edinin .
+
+Performans izleme, uygulama performansını izleme ve kaç işlemin gönderildiği ve belirli bir işlemin tüm oluşumları için ortalama yanıt süresi gibi metrikleri ölçme eylemidir. Bunu yapmak için Sentry, bireysel hizmetlerin yanı sıra bu hizmetler içindeki işlemleri ölçmek için işlemlerden ve aralıklardan oluşan dağıtılmış izleri yakalar.
+
+Uyarılar, belirli uyarı kuralı koşulları karşılandığında size bildirimler göndererek kodunuzla ilgili sorunları gerçek zamanlı olarak size bildirir. Özelleştirilebilir eşikler ve entegrasyonlarla kullanılabilen çeşitli uyarı türleri vardır.

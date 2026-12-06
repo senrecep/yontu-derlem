@@ -1,0 +1,3 @@
+Gereksiz klasörler temizlendi.
+
+Dosya ismi değiştirildi, readme platform'a uygun hale getirildi.

@@ -1,0 +1,4 @@
+ACl nesnesi veri tabanına yazılırken kolon büyüklüğünü aşıyor ve session 'a yazdırmıyordu
+
+ACl nesnesi veri tabanına yazılırken kolon büyüklüğünü aşıyor ve session
+'a yazdırmıyordu

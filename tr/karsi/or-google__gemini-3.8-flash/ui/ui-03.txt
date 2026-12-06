@@ -1,0 +1,35 @@
+Tarama verilerini temizle
+Çerezler ve diğer site verileri
+Üçüncü taraf çerezlerini engelle
+Bu ayar bazı web sitelerinin düzgün çalışmasını engelleyebilir.
+Gelişmiş takip koruması
+"Beni Takip Etme" isteği gönder
+Güvenli Tarama modu
+Bilinen tehlikeli siteler ve zararlı indirmeler algılandığında uyarılacaksınız.
+Tarama geçmişini temizle
+Önbelleğe alınan resimler ve dosyalar
+Kayıtlı şifreler ve form verileri
+Tarayıcı kapatıldığında geçmişi otomatik olarak sil
+Site izinlerini sıfırla
+Kamera ve mikrofon erişimi engellendi.
+Konum erişim isteklerini sormadan engelle
+HTTPS öncelikli mod
+Güvenli olmayan bir bağlantı üzerinden veri gönderilmek üzere.
+Şifrelenmiş DNS sağlayıcısı kullan
+Geçmiş verileri silinirken bir hata oluştu, lütfen tekrar deneyin.
+Varsayılan gizlilik ayarlarına dön
+Site bazlı izinler ve depolama
+Değişiklikler kaydedilemedi, lütfen tarayıcınızı yeniden başlatın.
+Arama ve adres çubuğu önerilerini kapat
+Kullanım ve çökme raporlarını otomatik olarak gönderme
+İstisna listesini düzenle
+Engellenen siteler
+Bu sitenin çerez kaydetmesine her zaman izin ver
+Güvenlik sertifikası geçersiz veya süresi dolmuş.
+Seçilen zaman aralığı için silinecek öge bulunamadı.
+Cihaz parmak izi korumasını etkinleştir
+İndirme geçmişi başarıyla temizlendi.
+Açılır pencereleri ve istenmeyen yönlendirmeleri engelle
+Sitelerin panoya erişmesine izin vermeden önce sor
+Değişiklikleri Kaydet
+İptal

@@ -1,0 +1,5 @@
+[feature]-[52]-[semver:major]-docs dosyası içerisinde react-tailwind … (#55)
+
+* [feature]-[52]-[semver:major]-docs dosyası içerisinde react-tailwind dosyası oluşturuldu ve kütüphaneler hakkında bilgi verildi.
+
+* React ve Tailwind başlıkları farklı klasörlere ayrıldı. readme.md dosyası içerisinden yönlendirilme yapıldı.

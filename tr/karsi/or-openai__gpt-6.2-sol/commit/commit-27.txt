@@ -1,0 +1,3 @@
+Oturum açma denemelerini dakikada beşle sınırla
+
+Kaba kuvvet saldırılarına karşı oturum açma denemelerine dakika başına en fazla beş deneme sınırı getir.

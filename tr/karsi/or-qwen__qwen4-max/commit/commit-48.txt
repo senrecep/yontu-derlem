@@ -1,0 +1,1 @@
+feat(cli): komut satırı aracına --version bayrağı eklendi

@@ -1,0 +1,1 @@
+metotların success ve error durumları console yerine toastr ile değiştirildi.

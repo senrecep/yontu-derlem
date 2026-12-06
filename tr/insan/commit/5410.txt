@@ -1,0 +1,3 @@
+turkedebiyati.html sayfasi olusturuldu.
+
+header içerisine a etiketi ile olusturlmuş nav, türkedebiyatı hakkında bilgi vermek için ul>li içerisine h3,img,p etiketleri ile article kısmı olusturuldu. En sonunda footer bölümü olusturuldu

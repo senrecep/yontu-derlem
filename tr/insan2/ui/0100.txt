@@ -1,0 +1,34 @@
+İmzalayan anahtarını görüntüle
+Şifre çözme anahtarımı görüntüle
+OpenPGP
+Dijital imza yok
+Bu ileti, gönderenin sayısal imzasını içermiyor. İmzanın yokluğu, başka birisinin bu e-posta adresinden geliyormuş gibi posta göndermesi ihtimalini doğurur. Hatta iletinin ağ üzerinde değiştirilmesi dahi mümkündür.
+Belirsiz dijital imza
+Geçersiz dijital imza
+İyi dijital imza
+Bu ileti bir dijital imza içeriyor ama imzanın doğru olup olmadığı belirsiz. İmzayı doğrulamak için gönderenin ortak anahtarını edinmeniz gerekir.
+Bu ileti bir dijital imza içeriyor ama bir uyuşmazlık tespit edildi. İleti, imzalayanın ortak anahtarıyla eşleşmeyen bir e-posta adresinden gönderilmiş.
+Bu ileti dijital bir imza içeriyor ama imzalayanın anahtarını kabul edip etmeyeceğinize henüz karar vermediniz.
+Bu ileti bir dijital imza içeriyor ama imzalayan anahtarı daha önce reddettiniz.
+Bu ileti bir dijital imza içeriyor ama teknik bir hata tespit edildi. İleti bozuk veya başka birisi tarafından değiştirilmiş.
+Bu ileti, daha önce kabul ettiğiniz bir anahtara ait geçerli bir dijital imza içeriyor. Ancak anahtarın gerçekten göndericiye ait olup olmadığını henüz doğrulamadınız.
+Bu ileti, doğrulanmış bir anahtara ait geçerli bir dijital imza içeriyor.
+Bu ileti, kişisel anahtarınıza ait geçerli bir dijital imza içeriyor.
+İmzalayan anahtar kimliği: { $key }
+Şifre çözme anahtarı kimliğiniz: { $key }
+İleti şifrelenmemiş
+Bu ileti gönderilmeden önce şifrelenmedi. Internet üzerinden gönderilen şifrelenmemiş bilgiler başkaları tarafından görülebilir.
+İleti çözülemedi
+Bu ileti size gönderilmeden önce şifrelenmiş, fakat çözülemedi.
+Bu şifreli iletide bilinmeyen hatalar var.
+İleti şifrelenmiş
+Bilinmeyen anahtar
+Ayrıca, ileti aşağıdaki anahtarların sahiplerine şifrelenmiştir:
+İleti, aşağıdaki anahtarların sahiplerine şifrelenmiştir:
+Şifre çözme başarılı
+Şifre çözme başarısız
+İyi imza
+Kötü imza
+Bilinmeyen imza durumu
+Doğrulanmış imza
+Doğrulanmamış imza

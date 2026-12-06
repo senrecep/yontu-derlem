@@ -1,0 +1,4 @@
+session expire olduğu zaman sanal fabrika land page yönlendirmesi
+
+session expire olduğu zaman sanal fabrika land page yönlendirmesi olarak
+değişiklik yapıldı

@@ -1,0 +1,3 @@
+isilanlari.py sayfasi olusturulup  CREATE TABLE ve INSERT INTO komutlari
+eklendi. server.py dosyasina bazı moduller eklendi. Daha önceki
+isilanlari.html sayfa tasarimi degistirildi.

@@ -1,0 +1,5 @@
+Dışa aktarılan CSV'deki sütun sırasını değiştir
+
+Bu değişiklik, sütunları konumlarına göre okuyan betikleri ve
+entegrasyonları etkileyebilir. CSV'yi içe aktaran araçlardaki sütun
+eşlemelerini yeni sıraya göre güncelleyin.

@@ -1,0 +1,40 @@
+Kasayı Kilitle
+Ana parolayla aç
+Parmak iziyle devam et
+Kasa kilitlendi
+Oturum zaman aşımına uğradı, lütfen yeniden giriş yapın.
+Ana parolayı unutttum
+Yanlış ana parola. 3 deneme hakkınız kaldı.
+Kurtarma anahtarını gir
+Panoya kopyalandı, 30 saniye sonra silinecek
+Bu cihaz güvenilir olarak işaretlensin mi?
+Otomatik kilitlenme süresi
+Ekran koruyucu başladığında kilitle
+Kasa sekmesi arka planda 5 dakika kaldığında kilitlenir.
+Şifre eşleşmiyor
+Büyük harf kilidi açık olabilir
+Yeni ana parola belirle
+Ana parola en az 12 karakter olmalıdır.
+Aynı parolayı tekrar kullanamazsınız.
+Yedek dosyası bulunamadı
+Dışa aktarılan dosya şifrelenmemiş, devam etmek istiyor musunuz?
+Yine de dışa aktar
+Vazgeç
+Senkronizasyon başarısız oldu
+Sunucuya bağlanılamıyor, çevrimdışı kopya gösteriliyor.
+Çakışan kayıt bulundu
+Yerel sürümü koru
+Bulut sürümünü koru
+İki sürümü karşılaştır
+Bu giriş 90 gündür güncellenmedi
+Zayıf parola
+Bu parola bilinen veri sızıntılarında görüldü, hemen değiştirin.
+Aynı parola 4 girişte kullanılıyor
+İki adımlı doğrulama kodu geçersiz
+Kodun süresi dolmuş olabilir, cihaz saatini kontrol edin.
+Kurtarma kodları kaydedilsin mi?
+Kodları yazdır
+Kasayı sıfırla
+Tüm veriler kalıcı olarak silinecek, bu işlem geri alınamaz.
+Silmek için KASA yazın
+Kilit ekranına dön

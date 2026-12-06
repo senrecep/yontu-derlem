@@ -1,0 +1,8 @@
+Lokasyonlar tablosu eklendi.
+ -Lokasyonlar.html, lokasyon_ara.html, lokasyon_guncelle.html dosyaları
+oluşturuldu.
+ -Server.py da Lokasyon tablosu ile ilgili işlemler tanımlandı.
+ -Lokasyonlar ile ilgili fotoğraflar eklendi.
+ -Projeler.html, proje_guncelle.html, proje_ara.html deki sorunlar
+giderildi.
+ -Diller.py ve diller.html de düzenlemeler yapıldı.

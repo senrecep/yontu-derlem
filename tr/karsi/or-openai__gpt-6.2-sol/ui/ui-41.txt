@@ -1,0 +1,36 @@
+Kitaplığım
+Kitap ekle
+Son okunanlar
+Kitaplığınızda ara
+Okumaya devam et
+Henüz kitap eklemediniz.
+Görünümü değiştir
+Izgara görünümü
+Liste görünümü
+Kitaplar yüklenemedi. Yeniden deneyin.
+Sırala
+Yazara göre
+Eklenme tarihine göre
+Bir kitabın seçeneklerini görmek için üzerine basılı tutun.
+Filtrele
+Okunmamış
+Okunuyor
+Bitirildi
+Tüm filtreleri temizle
+Aramanıza uygun kitap bulunamadı.
+Koleksiyon oluştur
+Koleksiyona ekle
+Koleksiyonun adını değiştir
+İndirmeyi duraklat
+İndirme tamamlanamadı. Bağlantınızı kontrol edin.
+Çevrimdışı okumak için kitabı indirin.
+Cihazdan kaldır
+Kitaplıktan kaldır
+Bu kitabı kitaplığınızdan kaldırmak istiyor musunuz?
+Vazgeç
+Yeniden dene
+Bu dosya biçimi desteklenmiyor.
+Okuma ilerlemesi eşitlenemedi.
+Kitap bilgilerini düzenle
+Birden fazla kitap seçmek için Seç düğmesine dokunun.
+Tümünü seç

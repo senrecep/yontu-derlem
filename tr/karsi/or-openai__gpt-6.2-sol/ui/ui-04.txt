@@ -1,0 +1,36 @@
+Yazdır
+Yazıcı seçin
+İptal
+Yazdırma önizlemesi
+Tüm sayfalar
+Geçerli sayfa
+Özel sayfa aralığı
+Sayfa aralığını girin (ör. 1-3, 5, 8).
+Kopya sayısı
+Harmanla
+Tek taraflı yazdır
+Çift taraflı yazdır
+Uzun kenardan çevir
+Kısa kenardan çevir
+Dikey
+Yatay
+Kâğıt boyutu
+Kâğıt kaynağı
+Otomatik tepsi seçimi
+Sayfaya sığdır
+Gerçek boyut
+Yaprak başına sayfa sayısı
+Renkli
+Siyah beyaz
+Yazıcı özellikleri
+PDF olarak kaydet
+Önceki sayfa
+Sonraki sayfa
+Önizlemeyi yakınlaştır
+Yazıcı çevrimdışı. Bağlantıyı kontrol edin.
+Seçili yazıcıda kâğıt kalmadı.
+Kâğıt sıkıştı. Yazıcıdaki yönergeleri izleyin.
+Girilen sayfa aralığı geçersiz.
+Kopya sayısı en az 1 olmalıdır.
+Bu yazıcı çift taraflı yazdırmayı desteklemiyor.
+Belge yazdırma kuyruğuna eklendi.

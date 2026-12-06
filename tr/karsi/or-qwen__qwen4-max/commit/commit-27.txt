@@ -1,0 +1,6 @@
+feat: oturum açma denemelerini dakikada beşle sınırla
+
+Kaba kuvvet saldırılarını yavaşlatmak için oturum açma istekleri
+dakikada en fazla beş denemeyle sınırlandırıldı. Sınır aşıldığında
+ek denemeler reddedilir ve sayaç bir dakikalık pencere sonunda
+sıfırlanır.

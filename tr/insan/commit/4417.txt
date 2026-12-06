@@ -1,0 +1,1 @@
+Fotoğrafları içerecek ImageList componenti oluşturuldu

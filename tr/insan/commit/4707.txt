@@ -1,0 +1,7 @@
+--WebAPI--
+ICustomerService, Customer ve User güncelleme, detay listeleme methodları yazıldı. Managere gerekli işlemler uygulandı.
+
+--AngularUI--
+Müşteri profil güncelleme sayfası oluşturuldu.
+Giriş yap alternatif olarak modal ile oluşturuldu.
+Navbar

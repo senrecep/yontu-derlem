@@ -1,0 +1,1 @@
+ADD Personel modeline kurum_sicil_no metodu eklendi, Atama modelinde personel relation one_to_one olarak ayarlandı rrefs #5274

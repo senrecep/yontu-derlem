@@ -1,0 +1,3 @@
+model düzenlendi
+
+akım ve hız limitleri düşürüldü. hız değişimi sınırlandırıldı

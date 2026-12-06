@@ -1,0 +1,3 @@
+Degisken ismi degistirildi.
+
+İkinci sorudaki toplam degisken ismi carpım olarak degistirildi.

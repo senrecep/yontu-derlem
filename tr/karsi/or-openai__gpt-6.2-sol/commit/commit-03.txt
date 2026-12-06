@@ -1,0 +1,3 @@
+Eski ödeme modülünü kaldır ve yeni sağlayıcıya geç
+
+Ödeme işlemlerini yeni sağlayıcı üzerinden yürütmek için artık kullanılmayan eski modülü kaldır.

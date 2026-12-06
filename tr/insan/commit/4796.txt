@@ -1,0 +1,8 @@
+Sirket tablosundan kişiler tablosunu bağlantı oluşturuldu
+
+- Sirket tablosundan kişiler tablosunu işaret eden CEO_ID foreign
+key'i tanımlandı. 
+- Ekleme, silme ve güncelleme işlemleri gerekli dosyalarda yeniden
+düzenlendi. 
+- ON DELETE CASCADE ve ON UPDATE CASCADE komutları kullanılarak tablolar
+arasında senkronizasyon sağlandı.

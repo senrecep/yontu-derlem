@@ -1,0 +1,36 @@
+Bildirimleri aç
+Tümünü okundu olarak işaretle
+Yeni bir mesajın var.
+Bildirim ayarları
+Bu sohbeti sessize al
+Bildirimler yüklenemedi. Tekrar dene.
+Mesajı görmek için bildirime dokun.
+Mesaj önizlemelerini göster
+Sesi aç
+Grup bildirimleri
+Şu anda yeni bildirimin yok.
+Yanıtla
+Bildirim sesi
+Değişiklikler kaydedilemedi.
+Yalnızca bahsetmeler
+Bir saat sessize al
+Sistem ayarlarından bildirimlere izin ver.
+Bildirim geçmişi
+Okundu olarak işaretle
+Bağlantı yok. Bildirimler güncellenemedi.
+Birisi senden bahsetti.
+Rahatsız etme
+Doğrudan mesaj bildirimleri
+Önizlemeleri kapatarak mesaj içeriğini gizleyebilirsin.
+Tekrar dene
+Tepki bildirimleri
+Sohbetin sesi açıldı.
+Sessize alma süresi
+Bu bildirim artık kullanılamıyor.
+Bildirimleri temizle
+Mesajına tepki bırakıldı.
+Kilit ekranında göster
+Bir sohbetin bildirimlerini kapatmak için sohbet adına dokun.
+Bildirim sesi çalınamadı.
+Titreşim
+Bu sohbet için bildirimler kapalı.

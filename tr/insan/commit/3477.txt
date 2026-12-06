@@ -1,0 +1,1 @@
+funnel sayfasındaki renkler man renkleri ile değiştirildi.

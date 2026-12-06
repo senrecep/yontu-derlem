@@ -1,0 +1,5 @@
+Update requirement for help text to render
+
+- Help text will only render if the provider can sponsor the visa (this is sponsored skilled worker visa for salaried courses, and the student visa for non salaried courses)
+
+- Remove redundant method from view component

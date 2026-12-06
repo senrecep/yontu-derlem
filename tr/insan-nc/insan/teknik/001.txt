@@ -1,0 +1,33 @@
+Şimdi Git sisteminizde kurulu olduğuna göre, Git ortamınızı özelleştirmek için birkaç ayar yapmak isteyebilirsiniz. Bu ayarları bir bilgisayarda yalnızca bir kere yapmanız yeterli, güncelleme yapsanız bile kaybolmayacaklardır. Ayrıca istediğinizde gerekli komutları çalıştırarak onları değiştirebilirsiniz.
+
+Git, `git config` adında, size Git'in tüm yönleriyle nasıl göründüğünü ve çalıştığını kontrol eden yapılandırma değişkenlerini görme ve değiştirme kabiliyetini veren bir araca sahiptir. Bu değişkenler üç farklı yerde saklanabilir:
+
+`/etc/gitconfig` dosyası: Sistemdeki tüm kullanıcılara ve onların repository'lerine uygulanmış olan değerleri içerir. Eğer `git config` komutuna `--system` opsiyonunu eklerseniz, okuma ve yazma işlemlerini bu dosya üzerinden gerçekleştirir. (Çünkü bu bir sistem yapılandırma dosyasıdır, değişiklik yapmak için yönetici veya süper kullanıcı ayrıcalığına ihtiyacınız vardır.)
+
+`~/.gitconfig` ya da `~/.config/git/config` dosyası: Spesifik olarak size, sizin kullanıcı hesabınıza ait olan değerler. `--global` opsiyonunu yazarak Git'in okuma ve yazma işlemlerini spesifik olarak bu dosya üzerinden yapmasını sağlayabilirsiniz, bu durum sisteminizde çalıştığınız tüm reposity'leri etkiler.
+
+Hangi repository'i kullanıyorsanız o repository'deki Git klasöründeki `config`dosyası (tam olarak `.git/config`): O spesifik repository'e özgüdür. Git'i `--local` komutuyla bu dosya üzerinden okuma ve yazma işlemlerini yapmaya zorlayabilirsiniz, hatta bu opsiyon aslında varsayılan olarak gelir. (Unsurprisingly, you need to be located somewhere in a Git repository for this option to work properly.)
+
+Her seviyedeki değerler, kendilerinden bir önceki seviyede olan değerleri geçersiz kılar. Dolayısıyla `.git/config` değerleri `/etc/gitconfig` değerlerini geçersiz kılar.
+
+Windows sistemlerinde Git, `$HOME` klasöründeki `.gitconfig` dosyasını arar. (çoğu kişide `C:\Users\$USER` konumundadır) Git'i bilgisayarınıza kurarken nereye kurulacağını seçtiğiniz `etc/gitconfig` dosyasını, MSys köküne özgü olmasına rağmen, hâlâ arar. Eğer Windows için Git'in 2.x veya daha versiyonunu kullanıyorsanız, Windows XP'de `C:\Documents and Settings\All Users\Application Data\Git\config` sistem-seviyesinde bulunan bir yapılandırma dosyası vardır. Windows Vista ve daha yeni versiyonlardaki konumu ise: `C:\ProgramData\Git\config`. This config file can only be changed by `git config -f ` as an admin.
+
+Tüm ayarlarınızı ve onların nereden geldiğini görmek için şu komutu kullanabilirsiniz:
+
+Git'i ilk kurduğunuzda yapmanız gereken ilk şey, kullanıcı adınızı ve email'inizi belirlemek olmalıdır. Bunu yapmak önemlidir çünkü her Git commit'i bu bilgileri kullanır ve tüm yarattığınız commitlere değişmez bir şekilde gömülmüştür.
+
+`--global` opsiyonunu kullandığınızda bu işlemi yalnızca bir kere yaptığınızı tekrar etmekte fayda var çünkü Git sisteminizde her zaman global olarak tanımladığınız bilgiyi kullanacaktır. Eğer bu bilgileri spesifik bir proje için geçersiz kılmak ve o projeye özgü bilgiler tanımlamak isterseniz, projenin içindeyken komutu `--global` opsiyonu olmadan çalıştırın.
+
+GKA araçlarının çoğu onları ilk çalıştırdığınızda bu bilgileri tanımlamanız için size yardımcı olacaktır.
+
+Şimdi kimliğinizi tanımladığımıza göre, mesaj yazmak için kullanacağınız varsayılan metin editörü ayarınızı yapmanın zamanı geldi. Eğer bu ayarı yapmazsanız, Git, sisteminizin varsayılan editörünü kullanacaktır.
+
+Eğer Emacs gibi farklı bir metin editörü kullanmak isterseniz, şunu yapabilirsiniz:
+
+Windows sisteminde farklı bir metin editörü kullanmak isterseniz o editörün çalıştırılabilir dosyasının tam yolunu belirtmelisiniz. Bu durum da editörünüzün nasıl paketlendiğine bağlı olarak değişiklik gösterebilir.
+
+Popüler bir editör olan Notepad++'i, 64-bit'lik versiyonlar tüm plug-in'leri desteklemediği için yüksek ihtimalle 32-bit'lik versiyonla kullanacaksınız. Eğer 32-bit'lik bir Windows sistemdeyseniz ya da 64-bit'lik sistemde 64-bit'lik editöre sahipseniz, şöyle bir komut girmelisiniz:
+
+Eğer yapılandırma ayarlarınızı gözden geçirmek istiyorsanız, `git config --list` komutunu kullanarak Git'in o aşamada bulabildiği tüm ayarları listelemesini sağlayabilirsiniz.
+
+Anahtarlara birden çok kez rastlayabilirsiniz çünkü Git aynı anahtarı farklı dosyalardan okur (örneğin `/etc/gitconfig` ve `~/.gitconfig`). Bu durumda, Git gördüğü her eşsiz anahtar için son değeri kullanır.

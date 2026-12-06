@@ -1,0 +1,8 @@
+Remove redundant rate column from all SMS function
+
+This isn't returned in the API response [^1] so removing it won't
+cause any problems. We want to get to the point where we (still)
+have a single row for each service, even if the SMS rate changed
+during a financial year - we'll get to this in the next commits.
+
+[^1]: https://github.com/alphagov/notifications-api/blob/ab9c2be813aa885bef201fded6012923dd050fd2/app/platform_stats/rest.py#L87

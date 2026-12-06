@@ -1,0 +1,6 @@
+Gecelik yedekleme görevinin iki kez başlamasını düzelt
+
+Görev, hem sistem zamanlayıcısı (cron) üzerinden hem de uygulama
+başlangıcında iç zamanlayıcıya tekrar kaydedildiği için gece iki kez
+tetikleniyordu. Başlangıçtaki yinelenen kayıt kaldırıldı; görev artık
+yalnızca zamanlayıcı tarafından tek sefer başlatılıyor.

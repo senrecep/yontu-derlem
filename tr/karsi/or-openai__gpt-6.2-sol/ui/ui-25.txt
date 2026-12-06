@@ -1,0 +1,36 @@
+Oturum aç
+E-posta adresi
+Parola
+Beni hatırla
+Parolanızı mı unuttunuz?
+Parolayı göster
+Parolayı gizle
+E-posta adresinizi girin.
+E-posta adresi veya parola hatalı.
+Geçerli bir e-posta adresi girin.
+Hesap oluştur
+Dil seçin
+Yardım merkezi
+Gizlilik politikası
+Parolanızı sıfırlayın
+Hesabınıza bağlı e-posta adresini girin.
+Sıfırlama bağlantısı gönder
+Oturum açma ekranına dön
+Gelen kutunuzu kontrol edin
+Bu adresle ilişkili bir hesap varsa parola sıfırlama bağlantısı gönderdik.
+E-posta gelmediyse istenmeyen posta klasörünü kontrol edin.
+Bağlantıyı yeniden gönder
+Yeni parola
+Yeni parolayı tekrar girin
+Parolanız en az 12 karakter olmalıdır.
+Parolalar eşleşmiyor.
+Yeni parolanız mevcut parolanızdan farklı olmalıdır.
+Parolayı kaydet
+Parolanız güncellendi.
+Yeni parolanızla oturum açabilirsiniz.
+Bu bağlantının süresi dolmuş.
+Bu bağlantı daha önce kullanılmış.
+Yeni bağlantı iste
+Çok fazla deneme yaptınız. Birkaç dakika sonra tekrar deneyin.
+Bağlantı kesildi. İnternet bağlantınızı kontrol edip tekrar deneyin.
+Bir sorun oluştu. Lütfen tekrar deneyin.

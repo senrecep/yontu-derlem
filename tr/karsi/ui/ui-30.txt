@@ -1,0 +1,38 @@
+Kaydet
+İptal
+Değişiklikleri kaydetmek istiyor musunuz?
+Fotoğraf ekle
+Fotoğrafı değiştir
+Fotoğrafı kaldır
+Ad
+Soyad
+Telefon numarası ekle
+E-posta adresi ekle
+Bu alan boş bırakılamaz
+Geçerli bir e-posta adresi girin
+Telefon numarası yalnızca rakam içermelidir
+Etiket seç
+Cep
+İş
+Ev
+Özel etiket oluştur
+Adres ekle
+Doğum günü ekle
+Not ekle
+Şirket adını girin
+Unvan
+Kişiyi sil
+Bu kişi kalıcı olarak silinecek
+Sık kullanılanlara ekle
+Sık kullanılanlardan çıkar
+Kişiyi paylaş
+Başka bir kişiyle birleştir
+Bu numara zaten başka bir kişiye kayıtlı
+Kişi kaydedilemedi, lütfen tekrar deneyin
+Değişiklikler kaydedildi
+Daha fazla alan göster
+Zil sesi ayarla
+Fotoğraf yüklenemedi, dosya çok büyük
+Vazgeç
+Hesap seç
+Bu kişiyi engelle

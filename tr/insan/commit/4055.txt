@@ -1,0 +1,1 @@
+Kampanya görüntüle ekranında sözleşme onay checkbox'ı düzenlendi.

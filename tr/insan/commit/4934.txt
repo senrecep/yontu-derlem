@@ -1,0 +1,3 @@
+init.m düzenlendi
+
+J değişti sadece

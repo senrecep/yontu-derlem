@@ -1,0 +1,38 @@
+Bağlan
+Kullanılabilir kablosuz ağları tarar ve listeyi yeniler
+Ağı Unut
+Bağlantı kurulamadı. Parola hatalı olabilir.
+Gelişmiş Ağ Ayarları
+Ağ adı (SSID)
+Bu ağa otomatik olarak bağlan
+IP adresi alınamadı. DHCP sunucusuna ulaşılamıyor.
+Yeniden Dene
+Ağ profilini dışa aktar
+Uçak modu açık olduğundan kablosuz ağlar devre dışı
+Manuel Ağ Ekle
+Ölçülen bağlantı olarak işaretle
+Ağ sıfırlama tüm kayıtlı profilleri ve VPN yapılandırmalarını siler. Devam edilsin mi?
+Proxy Yapılandırması
+DNS sunucu adresleri
+Ağ geçidi geçerli bir IPv4 adresi değil
+İptal
+Bağlantı özelliklerini panoya kopyala
+Kablosuz bağdaştırıcısı bulunamadı. Sürücünün kurulu olduğundan emin olun.
+Ağ Tanılama Çalıştır
+Kaydet ve Uygula
+Sertifika doğrulanamadı. Kurumsal ağ yöneticinize başvurun.
+Bant genişliği kullanımını son 30 gün için gösterir
+Gizli Ağa Bağlan
+Etkin bağlantı yok
+Ağ Köprüsü Oluştur
+Bağlantı sınırı aşıldı. Veri kullanımı kısıtlandı.
+Port yönlendirme kuralları
+Ağ adı boş bırakılamaz
+Uykudan sonra bağdaştırıcıyı kapat
+İleri Düzey Güvenlik Duvarı Kuralları
+Ethernet kablosu takılı değil
+Ayarlar kaydedilemedi. Yönetici ayrıcalıkları gerekiyor.
+Ağ Durumunu Yenile
+Hotspot paylaşıldığında bu ağ üzerinden internet erişimi diğer cihazlara açılır
+Bağlantıyı Kes
+Kimlik doğrulama zaman aşımına uğradı. Sunucu yanıt vermiyor.

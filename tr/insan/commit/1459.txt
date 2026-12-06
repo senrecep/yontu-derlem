@@ -1,0 +1,4 @@
+Yeni sol menü widget için js ve layout sayfalarında yapılan değişiklikler
+
+Yeni sol menü widget için js ve layout sayfalarında yapılan
+değişiklikler

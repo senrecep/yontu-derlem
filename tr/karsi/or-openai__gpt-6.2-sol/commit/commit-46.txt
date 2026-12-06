@@ -1,0 +1,3 @@
+Harita bileşenine geç yükleme ekle
+
+Harita bileşenini ihtiyaç duyulana kadar yüklemeyerek sayfanın açılışta donmasını önle.

@@ -1,0 +1,3 @@
+Alış, İş Emri, Satış, İcmal Faturaları grafiklerinde YTL düzeltmesi yapıldı.
+
+Console.error textstatus olarak düzenlendi.

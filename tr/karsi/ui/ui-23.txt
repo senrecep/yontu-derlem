@@ -1,0 +1,36 @@
+Paylaş
+Bağlantıyı kopyala
+Bağlantı panoya kopyalandı
+Kişi davet et
+E-posta adresi veya ad girin
+Görüntüleyebilir
+Yorum yapabilir
+Düzenleyebilir
+Erişimi kaldır
+Sahipliği devret
+Herkese açık bağlantı oluştur
+Bağlantıya sahip olan herkes bu notu görüntüleyebilir
+Bağlantı süresini ayarla
+Bağlantının süresi doldu
+Parola ile koru
+Parola en az 6 karakter olmalıdır
+PDF olarak dışa aktar
+Metin olarak dışa aktar
+Başka uygulamayla gönder
+Paylaşımı durdur
+Bu notu paylaşmayı durdurmak istediğinizden emin misiniz?
+Vazgeç
+Davet gönderildi
+Davet gönderilemedi, lütfen tekrar deneyin
+Geçerli bir e-posta adresi girin
+Bu kişiyle zaten paylaşıldı
+Not paylaşılamadı, internet bağlantınızı kontrol edin
+Bu notu paylaşma izniniz yok
+Paylaşılan kişiler
+Yalnızca siz erişebilirsiniz
+Değişiklikler tüm katılımcılarla eşitlenir
+QR kod ile paylaş
+Bildirim gönder
+Paylaşım ayarları kaydedildi
+Dışa aktarma başarısız oldu
+Not çok büyük olduğu için gönderilemiyor

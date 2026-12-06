@@ -1,0 +1,5 @@
+Popup kod betiği tamamlandı.
+
+JQUERY üzerinde iyileştirmeler yapıldı ve gereksiz kod betikleri
+çıkartıldı.
+Popup "close" öğesi çıkartıldı.

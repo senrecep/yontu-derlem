@@ -1,0 +1,3 @@
+Add additional AAMVA states (#5715)
+
+This commit uses [this reference](https://www.aamva.org/DLDV/) to add the following states since they are now supported: `{"KS", "NC", "OH", "OR", "TN"}`

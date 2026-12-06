@@ -1,0 +1,1 @@
+internet bağlantı kontrolü ve kategori sınırlandırma düzeltmesi

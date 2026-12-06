@@ -1,0 +1,5 @@
+Add auto approval on review dates only
+
+This action will check to see if a pull request to this repository
+contains only `reviewed_on` changes. If so, the PR is auto approved by a
+bot user.

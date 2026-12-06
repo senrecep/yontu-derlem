@@ -1,0 +1,3 @@
+Fix #3967 - Remove maven-jsf-plugin
+
+- Use simple name for wrapper types in Base classes instead of full qualified name

@@ -1,0 +1,11 @@
+Increase default request timeout from 5s to 30s
+
+The 5-second default was too aggressive for real-world conditions.
+Slow upstream services, cold starts, large payloads, and high-latency
+networks regularly pushed legitimate requests past the limit. Those
+requests failed even though they would have finished, which caused
+spurious errors and unnecessary retries.
+
+A 30-second default gives normal slow responses enough time to
+complete and still catches requests that are truly hung. Callers that
+need a tighter limit can still set their own timeout.

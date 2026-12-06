@@ -1,0 +1,1 @@
+REFACTOR hitap_kurs_ekle dosya adı hizmet_kurs_ekle olarak değiştirildi rrefs #5036, GH-151

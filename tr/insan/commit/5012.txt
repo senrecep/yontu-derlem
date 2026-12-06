@@ -1,0 +1,3 @@
+ogrencieklesayfasibackend
+
+id gönderme sorunu cozuldu

@@ -1,0 +1,24 @@
+Handle cyclic dependency between RCEA and Flags (#4285)
+
+Motivation:
+
+A cyclic dependency can be introduced while `RequestContextStorageProvider` is being initialized.
+A possible scenario is as follows:
+
+Given that a user defined `RCEA` and enabled `Flags` logging:
+1) A user tries to call `Flags#requestContextStorageProvider`
+2) Before `Flags#requestContextStorageProvider` is fully initialized, a log is appended https://github.com/line/armeria/blob/6585634a41225811d9ca3a2d9f5af10337f99513/core/src/main/java/com/linecorp/armeria/common/Flags.java#L1392
+3) `RequestContextExportingAppender#append` is invoked, which eventually calls https://github.com/line/armeria/blob/6585634a41225811d9ca3a2d9f5af10337f99513/core/src/main/java/com/linecorp/armeria/common/logging/RequestContextExporter.java#L204
+4) The above call tries to initialize a new instance of `RequestContextUtil`, which again calls `Flags#requestContextStorageProvider`. `null` is returned from this call which results in an error. https://github.com/line/armeria/blob/6585634a41225811d9ca3a2d9f5af10337f99513/core/src/main/java/com/linecorp/armeria/internal/common/RequestContextUtil.java#L65-L70
+
+Modifications:
+
+- Define a `FlagsLoaded` class, which contains a static variable `loaded` representing whether `Flags` has been completely loaded.
+- Add a static initializer at the end of `Flags` which sets `FlagsLoaded#loaded` to `true` via `FlagsLoaded#set`.
+- Check `FlagsLoaded#get` from `RequestContextExportingAppender` and don't proceed with the appender if not ready
+- Add an isolated integration test
+
+Result:
+
+- #4287
+- An exception due to cyclic dependency isn't thrown for users who use RCEA and log `Flags`.

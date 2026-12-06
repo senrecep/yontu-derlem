@@ -1,0 +1,3 @@
+Dil tablosundan Lokasyon tablosu ve kişiler tablosuna bağıntı
+oluşturuldu.
+ -Html dosyalarında gerekli düzenlemeler yapıldı.

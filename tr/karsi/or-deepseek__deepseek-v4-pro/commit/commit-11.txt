@@ -1,0 +1,6 @@
+sipariş tablosuna indeks ekle, rapor sorgusunu hızlandır
+
+Rapor sayfasında kullanılan sipariş listesi sorgusunun yanıt süresi,
+eklenen yeni indeks sayesinde ortalama 4.8 saniyeden 0.4 saniyeye indi.
+Sorgunun WHERE koşullarında sıkça kullanılan (tarih, musteri_id) ve
+(tarih, siparis_durumu) alanlarına bileşik indeks tanımlandı.

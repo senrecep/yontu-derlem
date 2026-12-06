@@ -1,0 +1,3 @@
+Record the reason for the completions screen
+
+**Why**: So that when a user is viewing the completions screen, we have a quicky way of knowing why they are there.

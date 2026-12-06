@@ -1,0 +1,3 @@
+Add starter-pack namespaces to system namespaces
+
+This was caught by our failing destroy cluster pipeline that picked starter-pack-0 up as a user namespace.

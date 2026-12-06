@@ -1,0 +1,40 @@
+Kitaplığa Kitap Ekle
+Seçili kitapları sil
+Silme işlemi geri alınamaz. Onaylıyor musunuz?
+Kitap içe aktar
+Buluta yedekle
+Yalnızca okunmamış kitapları göster
+Yazara göre sırala
+Türe göre filtrele
+Kitap adı, yazar veya ISBN ile arayın
+İndirme başarısız oldu. İnternet bağlantınızı kontrol edin.
+Kitap dosyası bulunamadı.
+Yetersiz depolama alanı.
+Bu dosya biçimi desteklenmiyor.
+Kitap DRM korumalı olduğu için açılamıyor.
+Sunucuya erişilemiyor.
+Ayarlar menüsünü aç
+Gece modunu aç/kapat
+Okuma ilerlemesi: %45
+Son eşzamanlama: 3 dakika önce
+Kitap zaten kitaplığınızda mevcut.
+Kapak resmini değiştirmek için uzun basın
+Kitabı açmak için çift dokunun
+Sıralama ölçütünü seçin
+Hesabınız yetkilendirilmedi. Lütfen tekrar giriş yapın.
+Beklenmeyen bir hata oluştu. Lütfen uygulamayı yeniden başlatın.
+Kitaplık görünümünü değiştir
+Tüm kitaplar
+Son eklenenler
+Depolama: 3.2 GB boş, toplam 16 GB
+Bağlantı yok. Çevrimdışı kitaplar gösteriliyor.
+Kitap detaylarını görüntüle
+Okuma istatistikleri
+Bir kitabı silmek için sola kaydırın
+Arkaplan rengini değiştir
+Varsayılan okuma yönü: soldan sağa
+Koleksiyon oluştur
+Yer imlerini göster
+Okuma hedefi belirle
+Kitap kapağı yüklenemedi
+İçe aktarma tamamlandı

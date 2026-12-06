@@ -1,0 +1,7 @@
+Geçen ay nihayet cesaretimi toplayıp Python öğrenmeye başladım. Uzun zamandır erteliyordum, "zaten çok zor", "yaşlandım artık bu saatten sonra", "benim için değil" diyordum ama bir gün YouTube'da gördüğüm rastgele bir video beni fena tetikledi. Adam basit bir oyun yazıyordu ve sanki sihir yapıyordu.
+
+İlk gün tam bir felaketti açıkçası. Bilgisayarımın karşısında saatlerce hareketsiz oturdum ama ekran sadece o kasvetli siyah terminal kutusu gibi görünüyordu. Sadece "print('Merhaba Dünya')" yazmak bile beni terletiyordu. Her satırda bir hata mesajı, her denemede yeni bir kırmızı "SyntaxError" yazısı. Neredeyse pes edecektim, hani o "bu iş bana göre değil" dediğim, laptopu kapatıp gitmek istediğim o anlar...
+
+Ama sonra garip bir şey oldu. Üçüncü denememde nihayet basit bir hesap makinesi yazmayı başardım. Ekranda rakamların toplandığını, bölündüğünü görmek... İnanılmaz bir his. O an anladım ki kod yazmak aslında sadece soğuk mantık değil, aynı zamanda bir yaratma süreciymiş. Küçük bir komutla bilgisayarın sana itaat etmesini sağlamak, kendi ellerinle bir şey inşa etmek kadar tatmin ediciymiş.
+
+Şimdi her akşam en az yirmi dakika ayırıyorum bu işe. Hâlâ çok acemiyim tabii, hatta dün akşam iki saat "IndentationError" ile boğuştum ve pes etmeye çok yaklaştım. Ama artık o ilk günkü o boğucu korku yok içimde. Yerine yavaş yavaş büyüyen bir merak var, her küçük ama çalıştığında nefesimi tutan o sevinç anları. Sıradaki hedefim kendi küçük web sitemi yapmak. Kim bilir, belki bir gün bu bloga kendi yazdığım kodları da eklerim.

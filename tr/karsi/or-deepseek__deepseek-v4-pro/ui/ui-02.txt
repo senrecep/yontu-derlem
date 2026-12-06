@@ -1,0 +1,39 @@
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Yeni Klasör
+Sil
+Yeniden Adlandır
+Kopyala
+Kes
+Yapıştır
+Özellikler
+Geri Al
+İleri Al
+Tümünü Seç
+Seçimi Kaldır
+Büyük Simgeler
+Liste Görünümü
+Ayrıntılı Görünüm
+Ad
+Tür
+Boyut
+Tarih
+Bu dosyayı silmek istediğinizden emin misiniz?
+Dosya zaten var. Üzerine yazılsın mı?
+Hedef klasör yazma korumalı.
+Yeterli disk alanı yok.
+Dosya bulunamadı.
+Erişim reddedildi.
+Bu işlem geri alınamaz.
+Dosya adı geçersiz karakterler içeriyor.
+Dosya adı çok uzun.
+Taşıma işlemi başarısız oldu.
+Kopyalama işlemi tamamlandı.
+Üst klasöre git
+Adres çubuğuna odaklan
+Arama kutusunu göster
+Gizli dosyaları göster
+Dosya uzantılarını göster

@@ -1,0 +1,3 @@
+Fiyat Yönetimi Formu Kodları Oluşturuldu.
+
+Fiyat Yönetimi Formunda Arama ve Güncelleme kodları eklendi. StokTakibi Formunda ise güncellemeler yapıldı.

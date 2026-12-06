@@ -1,0 +1,2 @@
+socket.2.xml'de doğrulama hataları düzeltildi.
+Diğer iki dosyada abecesel sıralama düzeltildi.

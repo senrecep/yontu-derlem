@@ -1,0 +1,40 @@
+Adsız Belge
+%s dizini oluştururken hata.
+%s dosyası oluştururken hata.
+%s içerisinde dizin oluştururken bir hata oluştu.
+Çöp Boşaltılıyor
+Hedef doğrulanıyor
+“%s” çıkarılırken hata oluştu.
+%s’i çıkarmak için yeterli boş alan yok
+Çıkarmaya hazırlanıyor
+Dosyalar Çıkarılıyor
+Dosya %F içerisine kopyalanırken bir hata oluştu.
+Dosyalar Sıkıştırılıyor
+Aranıyor…
+Tüm dosyaları açmak istediğinize emin misiniz?
+Bu %'d ayrı sekme açacak.
+Bu %'d ayrı pencere açacak.
+Tamam
+Eşleşen Ögeleri Seç
+Seç
+Dokular:
+Örnekler:
+Dosyalar yapıştırılamadı
+İzinler dosyaları bu dizine yapıştırmaya izin vermiyor
+Nautilus 3.6 ile bu dizin kullanımdan kaldırıldı ve bu yapılandırma şuraya aktarılmaya çalışıldı: ~/.local/share/nautilus
+(toplam %d öge içeriyor)
+%'d başka öge seçildi
+Taşımak İçin Hedef Seç
+Kopyalamak İçin Hedef Seç
+Çıkarılacak Hedefi Seç
+Duvar kağıtları
+Sürücü durdurulamıyor
+Seçim ile Yeni Klasör (%'d Öge)
+Buraya Çıkar
+Şuraya çıkar…
+Aç
+Başlat
+Bağlan
+Çoklu Disk Sürücü Başlat
+Sürücü Kilidini Kaldır
+Sürücüyü Durdur

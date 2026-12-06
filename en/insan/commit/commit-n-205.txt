@@ -1,0 +1,3 @@
+Remove subjects from ignored list
+
+- Remove Ancient greek, hebrew and Philosophy from the ignored list. We handle empty states on the course list, not by hiding subjects.

@@ -1,0 +1,9 @@
+Geçen hafta bilgisayarımda yer açmaya çalışırken 2018'den kalma bir klasör buldum. Adı "gunluk_final_v3" idi; sondaki v3 bile tek başına bir hikâye anlatıyor. Açmaya niyetim yoktu, silmeden önce bir göz atacaktım sadece. İki saatimi aldı.
+
+Kodun hâli içler acısıydı. Aynı işi yapan üç ayrı fonksiyon, hiçbir şey anlatmayan değişken adları, bir de dosyanın ortasında öylece duran "BURAYA SONRA BAK" yorumu. O zamanki ben, sonraki bene not bırakmış ama neye bakacağını yazmayı unutmuş. Klasörün son kayıt tarihi bir kasım akşamı, saat 02.40. Belli ki o gece bir şeyi çözdüğümü sanmışım. Gülsem mi, o hâlime sarılsam mı bilemedim.
+
+Sonra klasörün içinde bir metin dosyası gördüm: eklenecek özellikler listesi. On yedi madde. Üçü yapılmış, on dördü hâlâ hayal. Ama aralarında bir satır vardı ki orada durdum: "annem de kullanabilsin." Harf boyutu büyütülecek, düğmeler kocaman olacak, hiçbir şey iki tıkadan uzak olmayacak. Yazmışım işte. Yarım kalmış bir uygulama değil, yarım kalmış bir iyi niyetmiş meğer.
+
+Utanmam gerektiğini düşündüğüm şeylerin çoğu, o zaman henüz bilmediğim şeylerdi. Kötü kod yazmamışım; acele etmişim, heyecanlanmışım, bir şeyi bitirmeden ötekine atlamışım. Şimdi daha düzenliyim belki ama o heyecandan biraz kaybetmişim. Bunu fark etmek iyi geldi.
+
+Klasörü silmedim. Kodu düzeltmedim, çalıştırmayı da denemedim; bozulmuş olması umurumda değil. Sadece adını değiştirdim: "başladığım şeyler". Anneme de söylemedim, şimdilik. Ama o listeyi bir yere yazdım yeniden. Bazen bir projeyi bitirmek değil, başladığını hatırlamak gerekiyor.

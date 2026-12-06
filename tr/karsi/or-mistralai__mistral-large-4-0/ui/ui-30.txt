@@ -1,0 +1,43 @@
+Kaydet
+Vazgeç
+Düzenle
+Sil
+Paylaş
+Daha fazla seçenek
+Değişiklikleri kaydet
+Fotoğraf ekle
+Fotoğrafı değiştir
+Fotoğrafı kaldır
+Ad
+Soyadı
+Telefon numarası
+E-posta adresi
+Adres
+Doğum günü
+Notlar
+Gruba ekle
+Yıldızlı kişilere ekle
+Yıldızı kaldır
+SIM karta kopyala
+QR kodu ile paylaş
+Arama geçmişinden kaldır
+Hatırlatma ayarla
+Daha fazla alan ekle
+Ev
+İş
+Cep
+Diğer
+Ad alanı boş bırakılamaz
+Soyadı en az 2 karakter olmalı
+Geçerli bir telefon numarası girin
+Geçerli bir e-posta adresi girin
+Bu telefon numarası zaten kayıtlı
+Fotoğraf yüklenemedi, tekrar deneyin
+Depolama alanı yetersiz
+Bağlantı hatası, internet bağlantınızı kontrol edin
+Değişiklikler kaydedilmedi
+Kaydetmeden çıkmak istediğinize emin misiniz?
+Bu kişi kalıcı olarak silinecek
+Değişiklikler kaydedildi
+Kişi silindi
+Bilgiler panoya kopyalandı

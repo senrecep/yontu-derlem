@@ -1,0 +1,36 @@
+Güvenlik duvarı ayarları
+Güvenlik duvarını etkinleştir
+Genel bakış
+Gelen bağlantılar
+Giden bağlantılar
+Yeni kural ekle
+Kuralı düzenle
+Kuralı sil
+Değişiklikleri uygula
+İptal
+Varsayılan ayarları geri yükle
+Ağ profilleri
+Etkin kuralları göster
+Kurallarda ara
+Tüm profiller
+Bağlantıya izin ver
+Bağlantıyı engelle
+Uygulama seç
+Bağlantı noktası aralığı
+Protokol seçin.
+Kurallar yukarıdan aşağıya doğru değerlendirilir.
+Bir kuralı devre dışı bırakmak, onu silmez.
+Güvenlik günlüğü
+Engellenen bağlantıları kaydet
+Günlüğü dışa aktar
+Değişiklikler kaydedildi.
+Kural kaydedilemedi. Yeniden deneyin.
+Bu adla bir kural zaten var.
+Geçerli bir IP adresi girin.
+Bağlantı noktası 1 ile 65535 arasında olmalıdır.
+Aralığın başlangıcı bitişinden büyük olamaz.
+Bu ayarı değiştirmek için yönetici yetkisi gerekir.
+Aramanızla eşleşen kural bulunamadı.
+Kaydedilmemiş değişiklikleriniz var.
+Değişiklikleri kaydetmeden çık
+Güvenlik duvarı durumunu yenile

@@ -1,0 +1,40 @@
+Ara
+Sesli ara
+Görüntülü ara
+Arama geçmişi
+Son aramalar
+Yeni arama başlat
+Numara veya isim girin
+Arama yapılıyor
+Bağlanıyor
+Çalıyor
+Arama sonlandırıldı
+Aramayı yanıtla
+Aramayı reddet
+Sessize al
+Sesi aç
+Hoparlör açık
+Kulaklık
+Yeni arama ekle
+Aramayı aktar
+Konferans oluştur
+Tuş takımı
+Rehber
+Favoriler
+Arama süresi
+Beklet
+Arama kaydı
+İnternet bağlantısı yok
+Arama başlatılamadı
+Geçersiz numara
+Numara bulunamadı
+Karşı taraf meşgul
+Arama zaman aşımına uğradı
+Sinyal zayıf, yeniden deneniyor
+Bağlantı kesildi
+Mikrofon izni verilmeli
+Arama sırasında bir hata oluştu
+Arama sırasında sessize almak için mikrofona dokunun
+Uçak modu açıkken arama yapılamaz
+Aramaları otomatik kaydetmek için ayarları açın
+Arama bitti

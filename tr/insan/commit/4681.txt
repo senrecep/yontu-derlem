@@ -1,0 +1,1 @@
+CarServicede araç fotoğrafı ile ilgili işlemler yapılmıştı, single responsibilty kuralına aykırı olduğu için refactor edilerek CarImageManager'e alındı.

@@ -1,0 +1,14 @@
+Add index on orders to speed up monthly report
+
+The monthly report query filters and groups orders by <column(s)>,
+which forced a full sequential scan of the orders table. Add a
+<composite> index on orders(<column_a>, <column_b>) so the planner
+can use an index range scan instead.
+
+Measured on <environment> with <N> rows in orders:
+
+  Before: <X> ms (sequential scan)
+  After:  <Y> ms (index scan)
+
+That is about a <Z>x speedup for the monthly report. Write overhead
+on order inserts was <negligible / measured at W%>.

@@ -1,0 +1,40 @@
+Hesap Ayarları
+Yeni E-posta Hesabı Ekle
+Bildirimleri etkinleştir
+İmza metni en fazla 500 karakter olabilir
+Tümünü kaydet
+Sunucu adı zorunludur
+Gelişmiş ayarlar
+Bu klasörü silmek istediğinize emin misiniz?
+Yazı tipi boyutu
+E-postaları toplu olarak sil
+Otomatik yanıtla
+Lütfen geçerli bir e-posta adresi girin
+Şifre alanı boş bırakılamaz
+Ayarlar başarıyla kaydedildi
+Dışa aktar
+İçe aktar
+Sohbet görünümü
+İleti kutusu yoğunluğu
+Bağlantılar için onay iste
+Güvenlik ayarları
+İki adımlı doğrulama
+Oturum açma güvenliği
+E-posta imzaları
+Filtre kuralı ekle
+Klasörleri yönet
+Varsayılan tarayıcı ile aç
+HTML e-postalara izin ver
+Uygulama teması
+Açık tema
+Koyu tema
+Bağlantı noktası numarası geçersiz
+Şifre değiştir
+Hesap bilgileri güncellendi
+Başarısız oturum açma denemesi
+E-posta alım sıklığı
+Her 15 dakikada bir
+Hiçbir zaman
+Tüm ayarları sıfırla
+Varsayılan e-posta istemcisi yap
+Giden sunucu (SMTP)

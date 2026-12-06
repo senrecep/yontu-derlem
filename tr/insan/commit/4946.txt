@@ -1,0 +1,3 @@
+init.m düzenlendi
+
+PM kaldırıldı. Tork sabiti kullandığım için gerek kalmadı

@@ -1,0 +1,4 @@
+Harita bileşenine lazy loading eklendi
+
+Harita yüklenirken sayfa donuyordu; bileşen artık geç
+yükleniyor ve sayfanın ilk açılışı engellenmiyor.

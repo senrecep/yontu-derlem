@@ -1,0 +1,3 @@
+LG-4792: Fix incorrect margins on OTP entry (#5885)
+
+**Why**: Because this was an unintended margin, likely due to contributions from ongoing and overlapping pull requests.

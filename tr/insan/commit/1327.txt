@@ -1,0 +1,5 @@
+JS dosyası üzerindeki hatalar giderildi.
+
+JS dosyası üzerindeki hatalar giderildi.
+Eski tablo isimleri güncellendi.
+Gerekli yerlere açıklama satırları eklendi.

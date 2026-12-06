@@ -1,0 +1,49 @@
+Altyazıyı göster
+Altyazıyı gizle
+Altyazı dilini seç
+Türkçe
+İngilizce
+Otomatik çeviri
+Yazı tipi boyutu
+Küçük
+Orta
+Büyük
+Çok büyük
+Yazı tipi rengi
+Arka plan rengi
+Kenarlık stili
+Yok
+Düz
+Kabartma
+Gölge
+Altyazı eşitleme
+Zamanlamayı sıfırla
+Gecikme ekle
+Öne al
+Altyazı dosyası aç
+Harici altyazı yükle
+Dosya biçimi desteklenmiyor
+Altyazı dosyası yüklenirken hata oluştu
+Altyazı akışı bulunamadı
+İşaretlenen dilde altyazı mevcut değil
+Altyazı ayarları
+Varsayılanlara dön
+Arka plan opaklığı
+Tam opak
+Yarı saydam
+Tamamen şeffaf
+Karakter aralığı
+Varsayılan konum
+Konumu sıfırla
+Altyazıyı üstte göster
+Altta göster
+Kapalı altyazı modu
+Canlı altyazı
+Altyazı önizlemesi
+İpucu: Altyazıyı sağ tıklayıp sürükleyerek konumlandırabilirsiniz
+Altyazı ayarları kaydedildi
+Geçici hata: Sunucudan altyazı alınamadı
+Çift altyazı desteği etkinleştirildi
+Metin kenarlık kalınlığı
+Arka plan bulanıklaştırma
+Altyazı senkronizasyonu manuel ayarlanıyor

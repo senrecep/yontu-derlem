@@ -1,0 +1,40 @@
+Yeni mesajınız var
+Mesaj gönderilemedi, tekrar deneyin
+Bu kişi şu anda çevrimdışı
+Ayarlar
+Sohbeti arşivle
+İletiyi kopyala
+Gönder
+Yazıyor...
+Dosya boyutu 25 MB'ı aşamaz
+Bildirim sesini aç
+Engellenen kişiler
+Duvar kağıdını değiştir
+Konuşmayı sessize al
+Arama sonuçlarında kullanıcı bulunamadı
+Son görülme: dün 21:30
+Mesajı yanıtla
+İleti silinsin mi?
+İnternet bağlantısı kopmuş görünüyor
+Hikayeye ekle
+Profil fotoğrafı güncellenemedi
+Gizlilik ve güvenlik
+Tüm bildirimleri kapat
+Grup oluştur
+Katılımcı ekle
+Kullanıcı adı zaten alınmış
+Şifre en az 6 karakter içermelidir
+Oturum süresi doldu, yeniden giriş yapın
+Mesajı ilet
+Sohbet dışa aktarılıyor
+Hiç bildirim yok
+Kişi ekle
+Sohbetlerde ara...
+Onay kodu gönder
+Yeni grup adı girin
+Bağlantı kopyalandı
+Cihazda yeterli depolama alanı yok
+Sohbet silindi
+Engeli kaldır
+Uygulama güncellenmeli
+Çağrı başlatılıyor...

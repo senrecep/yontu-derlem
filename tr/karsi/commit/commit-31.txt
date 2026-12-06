@@ -1,0 +1,5 @@
+Bağlantı havuzu boyutu ortam değişkeninden okunuyor
+
+Veritabanı bağlantı havuzunun boyutu artık koda gömülü bir değer
+yerine ortam değişkeninden alınıyor. Böylece havuz boyutu, kodu
+değiştirmeden her ortamda ayrı ayrı ayarlanabiliyor.

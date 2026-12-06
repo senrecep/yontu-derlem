@@ -1,0 +1,1 @@
+Backend hatalarının dönüş parametreleri düzenlendi.

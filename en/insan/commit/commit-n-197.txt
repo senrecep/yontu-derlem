@@ -1,0 +1,6 @@
+Notify slack channel on workflow failure
+
+For build, test, lint and deploy jobs
+
+Renamed BRANCH_TAG to GIT_BRANCH so the branch name can be reused in
+different contexts

@@ -1,0 +1,3 @@
+emanetverstok
+
+stok un -ye düşme sorunu çözüldü

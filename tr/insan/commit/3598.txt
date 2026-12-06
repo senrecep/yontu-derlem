@@ -1,0 +1,1 @@
+ADD, Genel Personel Istatistikleri widget datasi eklendi. rref #5584

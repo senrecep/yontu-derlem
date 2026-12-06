@@ -1,0 +1,8 @@
+Repair .govuk-button text testing
+
+Some of the tests that look for buttons on pages broke with the rails
+7.0 defaults upgrade to the config.action_view.button_to_generates_button_tag = true
+
+These changes align all of the tests that broke, plus some others, so
+that we're checking the exact button on the page for the appropriate
+content.

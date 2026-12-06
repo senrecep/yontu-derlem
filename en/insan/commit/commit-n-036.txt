@@ -1,0 +1,5 @@
+Allow re-enabling autofocus using data attributes
+
+There isn't really much of a use case for this, but to make the config system work consistently, we want to allow data attributes to always override the config set in the JavaScript.
+
+Co-authored-by: Romaric Pascal <romaric.pascal@digital.cabinet-office.gov.uk>

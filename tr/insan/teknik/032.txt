@@ -1,0 +1,37 @@
+Aşağıdaki bölümlerde, yorumlayıcıda yerleşik olarak yer alan standart türler açıklanmaktadır.
+
+Başlıca gömülü türler sayısallar, diziler, eşleşmeler, sınıflar, örnekler ve kural dışı durumlardır.
+
+Bazı koleksiyon sınıfları değişebilirdir. Üyelerini yerinde ekleyen, çıkaran veya yeniden düzenleyen ve belirli bir öğe döndürmeyen metotlar, her zaman koleksiyon örneğini değil `None` değerini döndürür.
+
+Bazı işlemler birkaç nesne türü tarafından desteklenir; özellikle, tüm nesneler eşitlik için karşılaştırılabilir, doğruluk değeri için test edilebilir ve bir dizeye dönüştürülebilir (`repr` fonksiyonu veya hafif farklı olan `str` fonksiyonu ile). İkinci fonksiyon, bir nesne `print` ile yazdırıldığında dolaylı olarak kullanılır.
+
+Herhangi bir nesne, `if` veya `while` koşulunda veya aşağıdaki Boolean işlemlerinin işleneni olarak kullanımında doğruluk değeri için test edilebilir.
+
+Varsayılan olarak, bir nesne, sınıfı "False" döndüren bir `__bool__` metodunu veya nesneyle birlikte çağrıldığında sıfır döndüren bir `__len__` metodunu tanımlamadıkça doğru kabul edilir. Yanlış olarak kabul edilen yerleşik nesnelerin çoğu:
+
+herhangi bir sayısal türden sıfır: `0`, `0.0`, `0j`, `Decimal(0)`, `Fraction(0, 1)`
+
+boş diziler ve koleksiyonlar: `''`, `()`, `[]`, `{}`, `set()`, `range(0)`
+
+Boolean sonucu olan işlemler ve gömülü fonksiyonlar, aksi belirtilmedikçe her zaman false için "0" veya "False" ve true için "1" veya "True" döndürür. (Önemli istisna: Boolean işlemleri "or" ve "and" her zaman işlenenlerinden birini döndürür.)
+
+Bu bir kısa devre operatörüdür, bu nedenle ikinci argümanı yalnızca birincisi yanlışsa değerlendirir.
+
+Bu bir kısa devre operatörüdür, bu nedenle sadece ilki doğruysa ikinci argümanı değerlendirir.
+
+`not` Boolean olmayan operatörlerden daha düşük bir önceliğe sahiptir, bu nedenle `not a == b`, `not (a == b)` olarak yorumlanır bu sebeple `a == not b` bir söz dizimi hatasıdır.
+
+Python'da sekiz karşılaştırma işlemi vardır. Hepsinin önceliği aynıdır (Boolean işlemlerinden daha önceliklidir). Karşılaştırmalar isteğe bağlı olarak zincirlenebilir; örneğin, `x < y <= z`, `x < y and y <= z` ile eş değerdir, ancak y yalnızca bir kez değerlendirilir (ancak her iki durumda da `x < y` yanlış olduğu tespit edildiğinde z hiç değerlendirilmez).
+
+Farklı sayısal türler dışında, farklı türdeki nesneler hiçbir zaman eşit olarak karşılaştırılmaz. `==` operatörü her zaman tanımlanır, ancak bazı nesne türleri için (örneğin, sınıf nesneleri) `is` ile eş değerdir. `<`, `<=`, `>` ve `>=` operatörleri yalnızca anlamlı oldukları yerde tanımlanır; örneğin, argümanlardan biri karmaşık bir sayı olduğunda bir `TypeError` hatası oluştururlar.
+
+Normalde, bir sınıfın özdeş olmayan örnekleri, sınıf `object.__eq__` metodunu tanımlamadığı sürece eşit olmayan olarak karşılaştırılır.
+
+Bir sınıfın örnekleri, sınıf yeterli metotları tanımlamadıkça, aynı sınıfın diğer örneklerine veya diğer nesne türlerine göre sıralanamaz `object.__lt__`, `object.__le__` , `object.__gt__` ve `object.__ge__` (karşılaştırma operatörlerin geleneksel anlamlarını istiyorsanız, `object.__lt__` ve `object.__eq__` genellikle yeterli olacaktır).
+
+`is` ve `is not` operatörlerinin davranışı özelleştirilemez; ayrıca herhangi iki nesneye uygulanabilirler ve asla bir hata oluşturmazlar.
+
+Aynı söz dizimsel önceliğe sahip iki işlem daha, `in` ve `not in`, `iterable` olan veya `__contains__` metodunu uygulayan türler tarafından desteklenir.
+
+Üç farklı sayısal tür vardır: `integers`, `floating point numbers`, ve `complex numbers`. Ayrıca, Booleanlar tam sayıların bir alt türüdür. Tam sayıların kesinliği sınırsızdır. Gerçel sayılar genellikle C dilinde `double` kullanılarak uygulanır; programınızın çalıştığı makine için gerçel sayıların kesinliği ve dahili gösterimi hakkında bilgi `sys.float_info` içinde mevcuttur. Karmaşık sayıların her biri bir gerçel sayı olan gerçek ve sanal birer kısımları vardır. Bu parçaları z karmaşık sayısından ayıklamak için `z.real` ve `z.imag` kullanın. (Standart kütüphane, rasyonel sayılar için `fractions.Fraction` ve kullanıcı tarafından tanımlanabilen hassasiyete sahip gerçel sayılar için `decimal.Decimal` ek sayısal türlerini içerir.)

@@ -1,0 +1,3 @@
+Ödeme modülünü yeni sağlayıcıya geçir
+
+Eski ödeme modülü kaldırıldı ve yerine yeni ödeme sağlayıcısı kullanılıyor. Ödeme akışı artık güncel sağlayıcı üzerinden yürütülüyor.

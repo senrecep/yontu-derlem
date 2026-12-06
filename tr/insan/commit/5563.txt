@@ -1,0 +1,1 @@
+Kayıt tamamlama front-end paketine taşındı

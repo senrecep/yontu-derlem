@@ -1,0 +1,12 @@
+Aylık rapor e-postasının yanlış alıcılara gönderilmesi düzeltildi
+
+Aylık rapor e-postası, raporun ait olduğu hesabın kullanıcılarına
+değil, başka hesaplardaki kişilere de gönderiliyordu.
+
+Sorunun nedeni, alıcı listesinin oluşturulduğu sorguda hesap
+(tenant) filtresinin uygulanmamasıydı. Bu yüzden sorgu, rapor
+aboneliği açık olan tüm kullanıcıları döndürüyordu ve e-posta
+ilgisiz kişilere de ulaşıyordu.
+
+Alıcı sorgusuna hesap kimliği filtresi eklendi. Artık rapor
+yalnızca ilgili hesabın abone kullanıcılarına gönderiliyor.

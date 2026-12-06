@@ -1,0 +1,4 @@
+add alt_text as a separate field to email_branding
+
+nullable for now - in time we'll migrate all the existing data and then
+we'll make it non-nullable

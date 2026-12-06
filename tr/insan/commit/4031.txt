@@ -1,0 +1,1 @@
+Hedef kaynağı sekmesinde validation düzenlemeleri yapıldı.

@@ -1,0 +1,5 @@
+Prevent two workers from claiming the same job
+
+Checking whether a job was available and marking it as claimed were
+separate operations. Two workers could both see the job as available
+before either marked it as claimed, causing both to process it.

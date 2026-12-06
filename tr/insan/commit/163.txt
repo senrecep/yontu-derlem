@@ -1,0 +1,3 @@
+send.2 çevirisi eklendi.
+Çeviri için Fatih Koçer'e teşekkür ederiz.
+Closes GH-5.

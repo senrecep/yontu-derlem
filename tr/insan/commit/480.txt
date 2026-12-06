@@ -1,0 +1,4 @@
+multi langauge dosyaları base directory değişti
+
+multi langauge dosyaları base directory değişti , translator service
+application.config dosyasına çekilerek global alana alındı

@@ -1,0 +1,3 @@
+Update app/lib/nokul/sso.rb
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

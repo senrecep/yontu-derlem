@@ -1,0 +1,40 @@
+Bu koşullarda bir satır değişikliği yapılamaz
+Bu koşullarda satır silinemez.
+Sürücü, tablo yeniden isimlendirmeyi desteklemiyor.
+Sürücü, isim değiştirilmesi suretiyle, sütun açıklamalarının değiştirilmesini desteklemiyor.
+Sürücü, dizin değiştirilmesi suretiyle, sütun açıklamalarının değiştirilmesini desteklemiyor.
+"$table$" isminde bir tablo yok.
+"$table$" isminde bir sorgu yok.
+Mevcut sorgu isimleriyle veritabanı tablo isimleri çakışıyor. Bütün tabloları ve sorguları tam olarak kullanabilmek için farklı isimler kullanın.
+Önemli SQL komut hatası: $command$
+SQL komudu için bir sonuç kümesi tanımlanamadı.
+Ad boş olamaz.
+Taşıyıcı NULL nesneler içeremez.
+Bu isimde bir nesne var.
+Bu nesne bu taşıyıcının bir bölümü değil.
+Nesne farklı bir adla taşıyıcının bir bölümdür.
+"$folder$" isminde bir klasör yok.
+İlk kayıttan önceki veya son kayıttan sonraki bir satır silinemez.
+Satır ekleme silinemez.
+Sonuç kümesi salt okunurdur.
+SİLME hakkı kullanılamaz.
+Mevcut satır zaten silinmiş.
+Mevcut satır güncellenemedi.
+EKLEME hakkı kullanılamaz.
+Dahili hata: veritabanı sürücüsü tarafından sağlanan komut nesnesi yok.
+İfade1
+SQL komutu sağlanamadı.
+Geçersiz sütun dizini.
+Geçersiz imleç durumu.
+İmleç ilk satırdan öncesini veya son satırdan sonrasını göstermekte.
+İlk satırdan önce ve son satırdan sonraki satırlar yer imine sahip değildir.
+Mevcut satır silinmiş, bu nedenle bir yer imi bulunmamaktadır.
+Şu URL'ye bir bağlantı istendi "$name$".
+Eklenti kurulmamış.
+Adı geçen isimde tablo ve sorgu doğrulanamıyor. Lütfen henüz kullanılmamış sorgu ya da tablo adı kullanın.
+Tablo
+Kararlaştırılmış bağlantı da geçerli sorgu ve/ya da tablo yok.
+Kararlaştırılmış nesne tablo nesnesi değil.
+Geçersiz bileşim türü - com.sun.star.sdb.tools.CompositionType'dan bir değere ihtiyaç duyuluyor.
+Geçersiz komut türü - com.sun.star.sdb.CommandType'da sadece TABLE ve QUERY'ye izin verilmiştir.
+Tablo Penceresi Ekle

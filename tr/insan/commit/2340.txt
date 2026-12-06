@@ -1,0 +1,6 @@
+Akademik yayın ekranlarını geliştir
+Akademik yayınların listelendiği filtrelenebilir bir ekran eklendi
+Detaylı bilgi ekranına 'Birimlere Göre Makale Sayısı (Max 100)' grafiki eklendi
+Birim detay ekranına 'Yazarlara Göre Makale Sayısı' ve 'Yazar Sayısına Göre Makaleler'
+grafikleri eklendi
+Birim detay ekranına birimin akademik yayınları eklendi

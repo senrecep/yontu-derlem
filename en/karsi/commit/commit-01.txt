@@ -1,0 +1,5 @@
+Fix server error on login when password field is empty
+
+Submitting the login form with an empty password caused an unhandled
+server error. The form now validates the password field and shows a
+warning to the user instead of sending the request.

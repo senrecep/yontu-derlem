@@ -1,0 +1,1 @@
+NavbarComponent'de yazılan back-end kodu navbar service oluşturuldu ve içine alındı. Oluşturma ve Güncellemeyle ilgili sayfalara giriş yapmış olma zorunluluğu getirildi ve bu durum Navbar'da gösterildi.

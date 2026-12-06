@@ -1,0 +1,5 @@
+feat(ödeme): eski ödeme modülünü kaldır, yeni sağlayıcıya geç
+
+Eski ödeme entegrasyonu artık bakımda olmadığı, yeni API değişikliklerini desteklemediği ve daha yüksek işlem maliyeti yarattığı için kaldırıldı.
+
+Yeni sağlayıcı daha düşük komisyon oranları, daha iyi hata yönetimi ve güncel güvenlik standartları (PCI-DSS) ile hem maliyet hem de güvenlik açısından avantaj sağlıyor.

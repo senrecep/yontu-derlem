@@ -1,0 +1,3 @@
+add matrices_5 png
+
+Dizi boyutu örnek tablosu

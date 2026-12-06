@@ -1,0 +1,3 @@
+perf(arama): arama girişine debounce gecikmesi eklendi
+
+Kullanıcı arama kutusuna yazarken her tuş vuruşunda istek gönderilmesi engellendi. Gereksiz ağ trafiğini ve sunucu yükünü azaltmak amacıyla arama tetikleyicisine gecikme mekanizması dahil edildi.

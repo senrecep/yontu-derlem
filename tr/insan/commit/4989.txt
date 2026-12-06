@@ -1,0 +1,4 @@
+Tasarımsal Denemeler / Ufak Eklemeler
+
+Kitap eklemede düzenleme.
+Anasayfa maximize fonksiyonu önizleme.

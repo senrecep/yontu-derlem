@@ -1,0 +1,4 @@
+User Guide kısmı için fotoğraf eklendi
+ - Hobi sayfası ekran resimleri eklendi
+ - Proje sayfası ekran resimleri eklendi
+ - Universiteler sayfası ekran resimleri eklendi

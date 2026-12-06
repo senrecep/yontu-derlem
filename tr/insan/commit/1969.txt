@@ -1,0 +1,22 @@
+Plugin isimlendirmeleri Naming/FileName offense üretmesin
+
+Bu bir sınır durum.  Plugin'leri Rails Engine mimarisine uygun olarak
+adeta public bir gem yayınlayacakmış gibi kurguladık.  Bu durumda gem
+adlarında başa nokul- ön eki geliyor.
+
+Bu vesileyle bir rubocop exclude ilkesi koyalım.  Bu örnekte olduğu gibi
+bazı ofansları (en azından orta vadede) TODO olarak kabul etmiyor ve
+bilnçli olarak istisna koyuyoruz.  Bu yapıldığında aşağıdaki
+aksiyonlardan biri alınmalı:
+
+- Kural istinasını `.rubocop_todo.yml` dosyasından `.rubocop.yml`
+  dosyasına al.  Özellikle grup halinde istisnalarda bunu tercih
+  ediyoruz.
+
+- İstisna çok bilinçli yapılmışsa ("ne yaptığımı biliyorum" durumu)
+  istisnayı ilgili dosyada en kısa kapsamda `rubocop:disable` direktifiyle
+  yerinde etkisiz hale getiriyoruz.  (Dikkat!  Bu tür kararlar
+  review'lerde sorgulanabilir ve sorgulanmalıdır.  Bazen geliştiricinin
+  niyeti anlaşılamayabiliyor.)
+
+Bu komitte ik aksiyona başvuruldu.

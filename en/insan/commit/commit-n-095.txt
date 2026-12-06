@@ -1,0 +1,3 @@
+test(cert-manager): improve certificate invocation with Eventually func
+
+gomega provides an Eventually that checks that an assertion eventually passes. This will be useful here as we're relying on arbitory sleeps. This commit also provides a statement in the test signature that requests it runs 3 times on failure.

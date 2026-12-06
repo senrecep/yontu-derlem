@@ -1,0 +1,3 @@
+Eski API sürümü için kullanımdan kaldırma uyarısı eklendi
+
+Eski uç noktaları kullanan istemcileri bilgilendirmek ve güncel API sürümüne geçişi teşvik etmek amacıyla ilgili yanıtlara kullanımdan kaldırma (deprecation) uyarısı eklendi.

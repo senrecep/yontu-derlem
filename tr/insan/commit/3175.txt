@@ -1,0 +1,1 @@
+VS Code ile Calismak ve ilk HTML Sayfasını WEB Tarayıcıda Gösterilmesi Tamamlandı

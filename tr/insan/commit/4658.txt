@@ -1,0 +1,14 @@
+--Core--
+Businessden UI'a sağlıklı dönüş için Result classları ve interfaceleri oluşturuldu.
+IEntity'de default property silindi.
+
+--Entities--
+Customer, Rental, User entityleri oluşturuldu.
+
+--DataAccess--
+ICustomerDal, IRentalDal, IUserDal ve implemente eden classlar oluşturuldu. ReCapContext'e bu 3 entity eklendi.
+
+--Busines--
+ICustomerService, IRentalService, IUserService oluşturuldu ve implemente eden managerler yazıldı.
+Contants isim yanlışlığı ve namespacesi Constants olarak düzeltildi.
+Messages'e eklemeler yapıldı.

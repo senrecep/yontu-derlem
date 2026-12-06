@@ -1,0 +1,11 @@
+[feature] - [94] - [semver:minor] - diary eklendi (#98)
+
+* git [feature] - [94] - [semver:minor] - diary eklendi
+
+* [bugfix] - [94] - [semver:patch] - README.md güncellendi
+
+* [bugfix] - [94] - [semver:patch] - README.md güncellendi
+
+* [feature] - [94] - [semver:minor] - gitignore dosyası eklendi.
+
+Co-authored-by: Özgür Tıpırdamaz <otipirdamaz@bimser.com.tr>

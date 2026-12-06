@@ -1,0 +1,3 @@
+Split out fallback logic for selecting plural rule
+
+This allows us to test the entire fallback logic together, passing a locale and asserting that we have the same behaviour as Intl.PluralRules, rather than testing the individual functions in i18n.PluralRules.

@@ -1,0 +1,3 @@
+[VIM-2456] Refactor command execution in a way that environment information is collected before running the command.
+
+This also fixes VIM-2397

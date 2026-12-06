@@ -1,0 +1,7 @@
+🚀 Yeni version 2.0.0
+
+- 🍱 Submodule yapısı eklendi
+- 💫 Artık alt sayfaların linkleri otomatik yenilenmekte
+- ✨ Verimlilik üzerine geliştirmeler yapıldı
+- 👨‍💼 Kategorizelendirme yenilendi
+- 🧹 Gereksiz ve verimsiz yapılar kaldırıldı

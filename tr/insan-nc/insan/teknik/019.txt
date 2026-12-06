@@ -1,0 +1,47 @@
+TRUBA üzerinde MATLAB çalıştırmak isteyen kullanıcıların kendilerine ait bir lisansa sahip olması gerekmektedir. Bu lisans akademik ya da floating (kayar) lisans olabilir.
+
+Lisans türleri hakkında bilgiye https://www.mathworks.com/pricing-licensing.html adresinden erişebilirsiniz. Ayrıca üniversitelerin bilgi işlem merkezlerinden de lisansınız hakkında detaylı bilgi edinebilirsiniz.
+
+MATLAB, sahip olunan lisans türüne göre TRUBA üzerinde farklı şekillerde çalıştırılabilir.
+
+EGI ile MATHWORKS arasındaki anlaşma sayesinde kullanıcılar, "MATLAB Parallel Server lisansları" ile EGI üyesi ülkelerin süperbilgisayar merkezlerinde MATLAB çalıştırabilmektedirler. Akademik lisansınızın Mathworks üzerinden doğrulanabilmesi için grafik ekrana ihtiyaç duyulmaktadır. Bu lisansa sahip olarak TRUBA üzerinde MATLAB çalıştıracaksanız birkaç metot bulunmaktadır.
+
+Kullanıcılar tarafından en çok tercih edilen yöntem budur. Bu yöntem ile iş gönderebilmek için kendi bilgisyarınıza TRUBA üzerinde yüklü MATLAB versiyonunu yüklemeniz gerekmektedir.
+
+MATLAB'ın güncel versiyonunu Mathworks sitesinden indirebilirsiniz. Akademik lisansa sahipseniz, kullanıcı adı ve şifrenizle giriş yapıp MATLAB'ı indirebilir ve kişisel bilgisayarınıza kurulumu gerçekleştirebilirsiniz.
+
+Kişisel bilgisayarınızdan çalıştırdığınız MATLAB ile TRUBA’ya iş gönderebilmek için bir seferlik küme ayarının (“parallel cluster”) yapılması gerekmektedir.
+
+İlgili ayar dosyaları `/truba/sw/scripts/matlab/matlabScripts/truba.nonshared.R2021b` klasöründe yer almaktadır. Buradan ilgili klasörü kendi bilgisayarınıza indirebilirsiniz.
+
+Kişisel bilgisayarınızda çalıştırdığınız MATLAB komut penceresinden indirmiş olduğunuz ayar dosyasına gidip, `configCluster` komutunu çalıştırınız. Sonrasında TRUBA kullanıcı adınızı giriniz.
+
+Bu işlemi bir kez gerçekleştirmek yeterlidir. Bundan sonra iş gönderirken çalıştıracağınız işin ihtiyacına göre ilgili iş parametrelerinin belirtilmesi yeterli olacaktır. Aşağıda bir örnek verilmiştir.
+
+MATLAB’ı çalıştıracağınız küme hakkındaki parametrelerinizi ayarlamanız gerekmektedir. "truba.nonshared.R2021b" dizini içerisindeki truba.m dosyası parametreleri otomatik olarak yapılandırmaktadır. İhtiyacınıza göre ilgili parametreleri bu dosyadan değiştirebilirsiniz. Sonrasıda MATLAB komut satırından `truba` komutunun çalıştırılması yeterli olacaktir. Ayrıca küme ve işinizle ilgili ayarları MATLAB komut satırı üzerinden de değiştirebilirsiniz. Parametreler ile ilgili aşağıda bir örnek verilmiştir.
+
+Küme ayarlarınız başarıyla oluşturulmuş durumda. Ayrıca `"Home->Parallel-> Create and Manage Clusters"` sekmesi altından oluşturmuş olduğunuz kümenin özelliklerini görebilir ve değiştirebilirsiniz. MATLAB'ı kapatıp açsanız da oluşturmuş olduğunuz küme ayarlarınız kayıtlı halde duracaktır. Buradan "default profile" seçimini de gerçekleştirebilirsiniz.
+
+İşlerinizi göndermeden önce küme ayarlarını komut satırı yerine bu arayüz üzerinden de değiştirebilirsiniz. Ayar değişikliğinin aktif olması için parcluster komutunu yeniden çalıştırınız `clear c; c=parcluster` .
+
+Herhangi bir parametreyi silmek istediğinizde (örneğin e-posta adresi) değişkeni boş bırakmanız yeterlidir.
+
+MATLAB komut satırından çalıştıracağınız tüm komutlar kişisel bilgisayarınızda çalışacaktır. İşlem gücü gereken fonksiyon ya da dosyaları TRUBA üzerinde çalıştırmak için ilgili kod parçasını `batch` komutu ile kuyruğa göndermeniz gerekecektir. Detaylar için buradan bilgi edinebilir ve aşağıdaki örnekleri inceleyebilirsiniz.
+
+Bu örnekte dahili `pwd` komutu/fonksiyonu kuyruk üzerinde çalıştırılacaktır.
+
+İşinizi gönderdiğinizde, şekilde görüldüğü gibi TRUBA şifrenizin girilmesi istenecektir. Bu sorgu ekranı gelmiyorsa yukarıdaki küme ayarlarınızı kontrol ediniz. Ayrıca `batch` komutunun nasıl kullanılacağı ve ilgili parametrelerin ne olduğu hakkında bilgiye MATLAB yardım merkezinden erişim sağlayabilirsiniz.
+
+İşinizi gönderdiğinizde bir "Slurm Jobid" si atanacaktır. Ayrica levrek1 arayüzünden `squeue` komutu ile de işinizin durumunu öğrenebilirsiniz.
+
+MATLAB komut penceresi üzerinden işinizin durumu hakkında bilgi edinebilirsiniz.
+
+Ayrica iş paketi yöneticisi (slurm) ile ilgili kimi parametrelere de MATLAB üzerinden erişebilirsiniz.
+
+İşinizin durumunu ayrıca "MATLAB Job Monitor Tool" ile de görebilirsiniz. İşinizle ilgili sonucu bu arayüz aracılığıyla da çekebilirsiniz.
+
+Dahili komutlar ve fonksiyonların yanı sıra MATLAB betik dosyalarını da (*.m) kuyrukta çalıştırmanız mümkündür.
+
+komutu ile alabilirsiniz. Ayrıca dosya içerisinde kullanılan değişkenlerin son değerlerini,
+
+Örnek 3: Lokal dosyadan veri okumak ve sonuçları merkezi dizinde dosyaya yazmak

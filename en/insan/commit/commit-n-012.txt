@@ -1,0 +1,3 @@
+Replace test for accordion button accessible name
+
+Use Puppeteer's API to lookup nodes by accessible name rather than just checking the existence of hidden text

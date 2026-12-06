@@ -1,0 +1,4 @@
+Kullanıcı rolleri tablosunu yeniden adlandır ve göç dosyası ekle
+
+Kullanıcı rolleri tablosunun adı değiştirildi. Mevcut veritabanlarının
+yeni tablo adına geçirilmesi için ilgili göç (migration) dosyası eklendi.

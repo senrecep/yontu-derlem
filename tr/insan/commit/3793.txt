@@ -1,0 +1,1 @@
+personel_duzenle workflowu kayıt işleminden sonra endtask'a gitmesi için servicetask'a donusturuldu

@@ -1,0 +1,12 @@
+Fix notification badge counting already-read messages
+
+The unread badge was computed from a locally cached message list that
+only received updates when new messages arrived. Marking a message as
+read updated its state on the server and in the conversation view, but
+the cached copy used by the badge kept the old unread flag. As a result,
+the badge count went up with every new message but never came down when
+messages were read, until the app was restarted and the cache rebuilt.
+
+The badge now recalculates its count whenever a message's read state
+changes, and that recalculation uses the same source of truth as the
+conversation view, so the two can no longer disagree.

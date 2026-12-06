@@ -1,0 +1,1 @@
+default transition kaldırıldı ve konteyner eklendi

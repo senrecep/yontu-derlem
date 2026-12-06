@@ -1,0 +1,3 @@
+Css içerik düzenlemesi.
+
+İçerikler platforma uygun hale getirildi.

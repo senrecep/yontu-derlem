@@ -1,0 +1,4 @@
+Add browser tests for FIG search
+
+Add Cypress tests to confirm the 1071 online FIG search functionality
+behaves nicely with the TOC across all screen sizes.

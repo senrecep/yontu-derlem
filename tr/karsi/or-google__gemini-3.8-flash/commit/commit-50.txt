@@ -1,0 +1,1 @@
+chore: Geliştirme ortamı için örnek ayar dosyası eklendi

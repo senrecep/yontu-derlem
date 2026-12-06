@@ -1,0 +1,3 @@
+Use guicursor instead of editor cursor settings
+
+This changes VIM-1475 and ignores IntelliJ's "use block cursor" setting in favour of guicursor. Also affects caret placement around inlays and handling of template hotspots via idearefactormode

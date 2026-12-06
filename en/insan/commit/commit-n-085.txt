@@ -1,0 +1,3 @@
+refactor(ginkgo): rename file to execute tests from
+
+test_suite_test is confusing in my opinion. At least platform_test suggests it will test the platform.

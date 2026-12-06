@@ -1,0 +1,40 @@
+Uyku Modu
+Gücü Kapat
+Yeniden Başlat
+Hazırda Beklet
+Oturumu Kapat
+Ekranı Kilitle
+Güç Seçenekleri
+Enerji Tasarrufu Modu
+Performans Modu
+Dengeli Güç Planı
+Kapağı Kapatınca Hiçbir Şey Yapma
+Güç Düğmesine Basınca Uykuya Geç
+Uyku Zamanlayıcısını Ayarla
+Ekran Parlaklığını Azalt
+Pil Tasarrufunu Şimdi Aç
+Otomatik Parlaklık
+Pil Yüzdesini Göster
+Düşük Pil Uyarısı
+Kritik Pil Seviyesinde Kapat
+Şarj Durumu Algılandı
+Pil Deşarj Oluyor
+Pil Sağlığı Raporu
+Sistem Kapatılamadı
+Zorla Kapatmayı Onayla
+Kaydedilmemiş Veri Uyarısı
+Uygulama Kapanmayı Engelliyor
+Yönetici Yetkisi Gerekli
+Kapatma Sesi Çal
+Gece Modu
+Karanlık Temada Güç Kazan
+Uyku Modundan Çıkma Sorunu
+Donanım Uykuyu Desteklemiyor
+Enerji Raporu Oluşturuluyor
+Varsayılan Ayarlara Sıfırla
+Güç Zamanlayıcısını İptal Et
+Ağ Bağlantısı Kesilecek
+Zamanlayıcı ile Kapat
+Şimdi Yeniden Başlatılıyor
+USB Aygıt Uyandırmayı Engelliyor
+Uyandırma Zamanlayıcılarına İzin Ver

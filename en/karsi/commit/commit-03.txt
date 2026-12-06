@@ -1,0 +1,12 @@
+Remove legacy payment module in favor of new provider
+
+The old payment module was built against an integration that is no
+longer maintained, and keeping it alongside the new provider meant two
+code paths for the same job. That duplication made payment behavior
+harder to follow, test and debug, and kept dependencies around that
+nothing else needed.
+
+All payment flows now go through the new provider, so the legacy module,
+its configuration and the code that referenced it have been removed.
+This leaves a single integration point for payments and makes future
+changes simpler and less error-prone.

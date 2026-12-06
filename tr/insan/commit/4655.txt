@@ -1,0 +1,2 @@
+Siteye koyu tema eklendi.
+Hover css eklendi ve navda kullanıldı.

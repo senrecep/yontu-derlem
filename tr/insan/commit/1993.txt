@@ -1,0 +1,1 @@
+Müfredat için controller ve views oluştur

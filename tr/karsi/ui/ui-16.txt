@@ -1,0 +1,39 @@
+Yol tarifi al
+Başlangıç noktası seçin
+Varış noktasını girin
+Mevcut konumunuz
+Rotayı başlat
+Duraklar ekle
+Durağı kaldır
+Başlangıç ve varış noktasını değiştir
+Konumunuz belirlenemedi. Lütfen konum izinlerini kontrol edin.
+Araba ile
+Yürüyerek
+Toplu taşıma
+Bisiklet
+Ücretli yollardan kaçın
+Otoyollardan kaçın
+Feribotlardan kaçın
+Rota seçenekleri
+İpucu: Haritada bir noktaya uzun basarak durak ekleyebilirsiniz.
+Bu konuma rota bulunamadı.
+Alternatif rotaları göster
+En hızlı rota
+Trafik yoğunluğu nedeniyle tahmini süre uzayabilir.
+Kalkış saatini ayarla
+Varış saatini ayarla
+Şimdi yola çık
+Sesli yönlendirmeyi aç
+Sesli yönlendirmeyi kapat
+İnternet bağlantısı yok. Çevrimdışı haritalar kullanılıyor.
+Rotayı paylaş
+Favorilere kaydet
+Son aramalar
+Geçmişi temizle
+İpucu: Ev ve iş adreslerinizi kaydederek daha hızlı rota alın.
+Rota hesaplanırken bir hata oluştu. Lütfen tekrar deneyin.
+Adım adım yol tarifi
+Navigasyonu sonlandır
+Rotadan çıktınız. Yeni rota hesaplanıyor…
+Girdiğiniz adres tanınmadı.
+Daha fazla seçenek

@@ -1,0 +1,1 @@
+Birim türlerini gruplamak için enum alanı oluştur

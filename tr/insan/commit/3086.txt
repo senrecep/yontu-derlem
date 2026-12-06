@@ -1,0 +1,1 @@
+vs code icinde terminal kullanarak git temel komutları readme dosyası hazirlandı, resimler eklendi

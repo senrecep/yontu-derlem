@@ -1,0 +1,4 @@
+Modüllerde kullanılacak servisleri eklenmesi
+
+Yeni yaratılan 'Admin' ve 'Login' modüllerin içinde kullanılacak
+'authentication' 'database' ve 'session' servisleri eklenmiştir

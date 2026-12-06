@@ -1,0 +1,1 @@
+her_slider component eklendi

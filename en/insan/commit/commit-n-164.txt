@@ -1,0 +1,3 @@
+Remove the LanguageSectionPolicy service
+
+It was added in #2585 in order to hide the Language section within personal details. As we now ask this question as part of the qualification flow, we have no need to hide it and are removing it completely.

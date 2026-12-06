@@ -1,0 +1,35 @@
+Giriş Yap
+E-posta veya Kullanıcı Adı
+Parola
+Beni Hatırla
+Parolanızı mı unuttunuz?
+E-posta adresi veya parola hatalı.
+Lütfen geçerli bir e-posta adresi girin.
+Parola alanı boş bırakılamaz.
+Google ile Giriş Yap
+Apple ile Devam Et
+Hesabınız yok mu? Kaydolun
+Çok fazla başarısız deneme yaptınız. Lütfen 15 dakika sonra tekrar deneyin.
+Parolayı Göster
+Parola Sıfırlama
+Kayıtlı e-posta adresinizi girin, size bir sıfırlama bağlantısı gönderelim.
+Sıfırlama Bağlantısı Gönder
+Bu e-posta adresine ait bir hesap bulunamadı.
+Giriş Ekranına Dön
+E-posta kutunuzu kontrol edin
+Sıfırlama bağlantısı başarıyla gönderildi.
+E-posta gelmedi mi? Tekrar Gönder
+Yeni Parola
+Yeni Parolayı Tekrar Girin
+Parola en az 8 karakter, bir büyük harf ve bir özel karakter içermelidir.
+Girdiğiniz parolalar eşleşmiyor.
+Parolayı Güncelle
+Parolanız başarıyla güncellendi. Yeni parolanızla giriş yapabilirsiniz.
+Bu sıfırlama bağlantısının süresi dolmuş.
+6 Haneli Doğrulama Kodu
+Geçersiz doğrulama kodu girdiniz.
+Kodu Onayla
+Yardım ve Destek
+Gizlilik Politikası
+Kullanım Koşulları
+Oturumu Açık Tut

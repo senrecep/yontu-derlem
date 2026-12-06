@@ -1,0 +1,21 @@
+Yer üstü depolama tanklarının dış duvarlarının ve tavanının, toplam radyasyon ısı yansıtma seviyesi RAL kodu referans alınarak %70 veya üzerinde olan renkle boyanması gereklidir. Bakanlık; devlet tarafından ilan edilen özel alanların korunması için bu maddeye muafiyet getirebilir.
+
+Bu Yönetmeliğin Ek-1 maddesinde belirtilen alttan dolum şartlarını sağladığına dair yetkilendirilmiş kurum/kuruluşlarca sertifikalandırılan tankerlerin alttan dolumu zorunludur. Söz konusu tankerler üstten açık doluma alınmaz.
+
+İşletmeci, benzin ve naftanın tankerlere dolum ve boşaltım işlemlerinde açığa çıkan uçucu organik buharları, sızdırmaz bir bağlantı hattı vasıtasıyla bir buhar geri kazanım ünitesine yönlendirmek ve sistemin çalışır vaziyette olmasını sağlamakla yükümlüdür.
+
+İşletmeci, buhar geri kazanım sistemi ile bu sisteme bağlı cihazların, buhar geri kazanımı esnasında güvenlik nedeniyle ortaya çıkan emisyonlar haricinde atmosfere buhar salmaması amacıyla, bir iç kilitleme cihazı kullanarak benzin ve naftanın akışının engellenmesini ve sadece buhar geri kazanım sisteminin bağlı olması durumunda akışa izin verilmesini sağlar.
+
+Buhar geri kazanım ünitesi çıkışındaki UOB emisyonu TOK cinsinden Tablo 1’deki sınır değerleri aşamaz.
+
+Terminallerde tankerlerin alttan dolumuna imkan veren dolum adaları bulunması ve çalıştırılması gerekir.
+
+İşletmeci, alttan dolum esnasında bir buhar sızıntısı durumunda dolum adasındaki tüm dolum işlemlerinin durdurulmasını temin edecek ekipmanları dolum adasında kurdurmalı ve bir buhar sızıntısı durumunda durdurma işlemlerini sağlar.
+
+Tankerlere üstten dolum yapılmasına izin verildiği geçiş süreleri boyunca, işletmeci, dolum esnasında sıçramanın engellenmesi için dolum kolu çıkışının tankerin alt bölümüne yakın bir yerde tutulmasını sağlar.
+
+Tankerler benzin/naftanın boşaltılmasının ardından kalıntı buharların tanker içerisinde tutulmasını sağlayacak, terminallerde ve/veya akaryakıt istasyonlarında bulunan depolama tanklarından kaynaklanan buharları alacak ve muhafaza edecek şekilde tasarlanır ve çalıştırılır.
+
+Alttan dolumlu karayolu tankerleri, tehlikeli madde taşımacılığına ilişkin uluslararası mevzuat kapsamında karayolu tankerlerinin muayene faaliyetlerini yürüten ve Bakanlık tarafından yetkilendirilmiş kurum/kuruluş tarafından bu Yönetmeliğin Ek-1’inde belirtilen alttan dolum özelliğine sahip olduğunun kontrolü amacı ile muayene yapılarak sertifikalandırılır.
+
+Benzin ve nafta taşımacılığında kullanılan ve tehlikeli madde taşımacılığına ilişkin uluslararası mevzuatta öngörülen tank koduna göre daha üst teknik seviyede özellikler taşıyan ve bu Yönetmeliğin 7 nci maddesinin birinci fıkrasında belirtilen özellikleri sağlayan, yetkilendirilmiş kurum/kuruluş tarafından sertifikalandırılan kapalı doluma göre tasarlanmış alttan dolumlu tankerlerde bu Yönetmeliğin Ek-1’inde yer alan hükümler aranmaz.

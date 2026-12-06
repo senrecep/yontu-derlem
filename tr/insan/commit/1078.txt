@@ -1,0 +1,1 @@
+yeni node'un katılma süreci iyileştirmeleri yapılıyor.

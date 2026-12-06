@@ -1,0 +1,40 @@
+Genel Internet hatası meydana geldi.
+İstenen İnternet verileri önbellekte bulunmuyor ve çevrim içi kipi etkin olmadığı için aktarılamıyor.
+İçerik oluşturulamadı
+Dosya adı, hedef dosya sistemi için fazla uzun.
+Giriş sözdizimi yanlış.
+En fazla numarası açık olan ve daha önceden açılmış belgeleri ifade eder. Yeni bir belge açmak için bir veya daha fazla belgeyi kapatmanız gerekir.
+Yedek kopya oluşturulamadı.
+Makroyu çalıştırmak için bir girişim yapıldı. Güvenlik nedeniyle, makro desteği devre dışı bırakılmıştır.
+Bu belge makrolar İçeriyor. Makrolar virüs içeriyor olabilir. Makroların çalıştırılması Araçlar - Seçenekler - %PRODUCTNAME - Güvenlik bölümdeki güncel güvenlik ayarları yüzünden kapatılmıştır. Bu nedenle bazı işlevler kullanılamayabilir.
+Şifrelenmiş belge, beklenmeyen ve şifrelenmemiş yerler içermektedir. Bu durum belge düzenlemesi sonucu oluşmuş olabilir. Mevcut belgenin içeriğine güvenmemeniz önerilir. Bu belge için makro çalışma etkisiz hale getirilmiştir.
+Geçersiz veri uzunluğu.
+İşlev kullanılamaz: veri yolu geçerli dizini içeriyor.
+İşlev olanaklı değil: aygıt (sürücü) aynı değil.
+Aygıt (sürücü) hazır değil.
+Hatalı dosya özeti.
+İşlev olanaklı değil: yazma korumalı.
+Paylaşılan çalışma sayfasının parolası belirlenemez ya da değiştirilemez. Önce paylaşımı etkisiz hale getiriniz.
+Dosya biçim hatası $(ARG1)(satır,sütun) bulundu.
+Bu dosya biçimindeki süzgeç yapılandırmada devre dışı bırakılmıştır. Lütfen sistem yöneticinize başvurun.
+Genel OLE hatası.
+Nesnenin şu andaki durumuyla işlem yürütülemez.
+Nesne hiçbir işlemi desteklemiyor.
+Nesne bu işlemi desteklemiyor.
+[Hiçbiri]
+Bilinmeyen
+Varsayılan
+Hollanda Lehçesi (Güney Afrika)
+Arnavutça
+Arapça
+Arapça (Cezayir)
+Arapça (Bahreyn)
+Arapça (Çad)
+Arapça (Komor adaları)
+Arapça (Cibuti)
+Arapça (Mısır)
+Arapça (Eritre)
+Arapça (Irak)
+Arapça (İsrail)
+Arapça (Ürdün)
+Arapça (Kuveyt)

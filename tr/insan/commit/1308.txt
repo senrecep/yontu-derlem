@@ -1,0 +1,5 @@
+CSS üzerinde major güncelleme...
+
+Hatalı olan EM değerleri güncellendi.
+Ana yazıtipi boyutu değiştirildi.
+"transition" efektleri kullanılmadığı için çıkartıldı.

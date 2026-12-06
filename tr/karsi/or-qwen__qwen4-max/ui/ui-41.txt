@@ -1,0 +1,44 @@
+Kitaplığım
+Tüm Kitaplar
+Okunuyor
+Bitirildi
+Okunacaklar
+İçe Aktar
+Yenile
+Kitap Ekle
+Koleksiyon Oluştur
+Izgara Görünümü
+Liste Görünümü
+Sırala: Son Okunan
+Sırala: Yazar Adı
+Kapakları küçült
+Kitaplıkta ara
+Son okuduğun sayfadan devam et
+Okundu olarak işaretle
+Okunmadı olarak işaretle
+Koleksiyona ekle
+Koleksiyondan çıkar
+Cihaza gönder
+Buluta yedekle
+Kitap bilgilerini düzenle
+Kapağı değiştir
+Dosyayı klasörde göster
+Kitaplığımdan kaldır
+Bu kitabı okumaya başladığın tarihi gösterir.
+Açmak için çift tıkla, seçenekler için sağ tıkla.
+Filtreleri temizle
+Çevrimdışı kullanım için indir
+İndirme sürüyor: %42
+Senkronizasyon tamamlandı
+Son senkronizasyon: 3 dakika önce
+Bu kitap başka bir cihazda açık. Sayfa konumu çakışabilir.
+Dosya bulunamadı. Kitap taşınmış veya silinmiş olabilir.
+Desteklenmeyen dosya biçimi. EPUB, PDF ve MOBI dosyaları ekleyebilirsiniz.
+DRM korumalı kitap açılamadı. Adobe kimliğinizle giriş yapın.
+Depolama alanı yetersiz. 240 MB boş alan gerekiyor.
+Bağlantı kurulamadı. İnternet bağlantınızı denetleyip yeniden deneyin.
+Yedekleme başarısız oldu: sunucu yanıt vermiyor (hata 503).
+3 kitap içe aktarıldı, 1 kitap atlandı.
+Bu koleksiyonu silmek istediğinize emin misiniz? Kitaplar kitaplığınızda kalır.
+Kitaplık boş. İlk kitabını ekleyerek başla.
+Aramanla eşleşen kitap yok.

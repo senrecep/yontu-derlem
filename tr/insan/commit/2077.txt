@@ -1,0 +1,3 @@
+GSuite SMTP ayarlarını yap
+
+Closes #79.

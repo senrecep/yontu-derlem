@@ -1,0 +1,4 @@
+Remove unnecessary block class from FIG content
+
+It was creating extraneous padding. Also, solidify the margins of
+the FIG headings and lint the CSS file.

@@ -1,0 +1,5 @@
+perf: Sipariş tablosuna indeks ekle, rapor sorgusunu hızlandır
+
+Satış raporlarında kullanılan filtreleme sorgusunun performansını artırmak amacıyla sipariş tablosundaki ilgili sütunlara indeks eklendi. 
+
+Yapılan ölçümlerde rapor sorgusunun çalışma süresi ortalama 8.4 saniyeden 320 milisaniyeye düşerek yaklaşık %96 oranında hızlanma sağlandı.

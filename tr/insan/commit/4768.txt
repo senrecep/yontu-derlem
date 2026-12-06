@@ -1,0 +1,7 @@
+Grup Ekleme(ADD), Grup Arama(SEARCH) ve Grup Seçme(SELECT) işlemleri
+yapıldı. Gruplar.html sayfasına grup ekleme ve arama özelliği getirildi.
+Gruplar.py içerisinde veritabanına INSERT yapılacak SQL queryleri
+yazıldı. Kullanıcıdan alınan inputlar veritabanına eklendi. Ayrıca
+grup_ara.html dosyası oluşturuldu ve kullanıcıların grup başlıkları
+içerisinde arama yapmaları sağlandı. Bu bölümde SELECT ve SEARCH
+işlemleri yapıldı.

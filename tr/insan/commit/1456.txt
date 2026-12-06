@@ -1,0 +1,3 @@
+ajax request async : false özelliği deprecated , kodda yorum yapıldı
+
+ajax request async : false özelliği deprecated , kodda yorum yapıldı

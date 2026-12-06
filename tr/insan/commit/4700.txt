@@ -1,0 +1,1 @@
+NotFound comp. sisteme eklendi fakat test edilmedi. RentalNewPage comp'da id değişikliğinden kaynaklı modal gösterimi çalışmıyordu, düzeltildi.

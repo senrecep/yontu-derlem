@@ -1,0 +1,1 @@
+Rename hata-raporu.md to bug-report.md

@@ -1,0 +1,36 @@
+Yükle
+Kaldır
+Etkinleştir
+Devre Dışı Bırak
+Güncellemeleri Kontrol Et
+Ayarları Aç
+Yenile
+İptal
+Kaydet
+Şimdi Yeniden Başlat
+Tümünü Seç
+Seçimi Temizle
+Eklenti Ayrıntıları
+Sürüm Geçmişi
+İzinleri Görüntüle
+Geliştirici Sayfası
+Destek Talebi Oluştur
+Bağımlılıkları Göster
+Günlükleri Aç
+Raporla
+Bu eklenti şu anda yüklü değil
+Otomatik güncellemeler bu eklenti için etkin
+Mevcut sürümle uyumluluk doğrulanamadı
+Bu işlem geri alınamaz, emin misiniz?
+Yeterli disk alanı yok
+Çevrimdışı mod: bazı özellikler kullanılamıyor
+İndirme başarısız oldu, bağlantınızı kontrol edin
+Eklenti yüklenirken beklenmeyen bir hata oluştu
+Bu eklenti geçerli bir paket değil
+Güncelleme sunucusuna ulaşılamadı
+Yükleme işlemi zaman aşımına uğradı
+İzin reddedildi: hedef klasöre yazılamadı
+Eklenti zaten en son sürümde
+Uyumlu sürüm bulunamadı
+Güncelleme sıraya alındı
+Lütfen önce bir eklenti seçin

@@ -1,0 +1,3 @@
+Migrations & Initialiser update!
+
+29 tablo eklendi ve initialiser kısmı düzenlendi.

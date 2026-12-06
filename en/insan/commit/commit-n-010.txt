@@ -1,0 +1,4 @@
+Update default fallback message when no maximum is set
+
+Avoid infering that users will count characters if no maximum nor fallback hint is provided and just set an empty description.
+If users provide their own hint to the Nunjucks macro, it will still get forwarded as data attribute in the HTML and interpolated once JavaScript provides the maximum

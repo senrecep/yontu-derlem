@@ -1,0 +1,3 @@
+yeni admin modülleri için layout config eklenmesi
+
+yeni admin modülleri için layout config eklenmesi

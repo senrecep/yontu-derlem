@@ -1,0 +1,1 @@
+İnitialization işlemleri ana sayfadan yapılacak şekilde düzenlendi.

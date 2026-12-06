@@ -1,0 +1,6 @@
+Fix remove link ordering and tag & reorder fraud columns
+
+Feedback from support tells us that there is a bug which can cause the 
+wrong link to render contextually. This PR makes the order of the link 
+fixed and the links themselves ess ambiguous. Also, moves the mark as 
+fraudulent column to the end.

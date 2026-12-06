@@ -1,0 +1,38 @@
+Değiştir
+Tümünü Değiştir
+Yoksay
+Tümünü Yoksay
+Sözlüğe Ekle
+Öneri Yok
+Geri Al
+Yazım Denetimini Başlat
+Denetimi Durdur
+Ayarlar…
+Dili Değiştir…
+Kişisel Sözlüğü Düzenle…
+Önerileri Göster
+Büyük/küçük harfe duyarlı
+Yinelenen sözcükleri atla
+Sayıları yoksay
+Yalnızca seçimi denetle
+Belgeyi baştan denetle
+Bu sözcük sözlükte bulunamadı.
+Seçilen öneriyi belgedeki tüm eşleşmelerle değiştirir.
+Sözcüğü kişisel sözlüğünüze ekler; artık hatalı olarak işaretlenmez.
+Sözcüğün yalnızca bu örneği atlanır, sonraki örnekler işaretlenir.
+Bir sonraki öneriyi gösterir.
+Yazım denetimi tamamlandı.
+Belgenin geri kalanında başka öneri bulunamadı.
+Sözlük dosyası yüklenemedi. Dosyanın bozuk olmadığından emin olun.
+Seçilen dil için yazım denetimi sözlüğü yüklü değil.
+Kişisel sözlük salt okunur; sözcük eklenemedi.
+Bu sözcük kişisel sözlüğünüzde zaten var.
+Değişiklik kaydedilemedi. Lütfen yeniden deneyin.
+Çok uzun sözcükler denetlenmez.
+Metin seçilmedi. Bir bölüm seçin veya tüm belgeyi denetleyin.
+İnternet bağlantısı yok; çevrimiçi öneriler gösterilemiyor.
+Sözlük güncellemesi indirilemedi.
+Öneri listesi boş. Sözcüğü elle düzeltebilirsiniz.
+Denetim sırasında bir hata oluştu ve işlem yarıda kaldı.
+Bu belge salt okunur olduğundan düzeltmeler uygulanamadı.
+Yazım denetimi arka planda çalışıyor; büyük belgelerde biraz sürebilir.

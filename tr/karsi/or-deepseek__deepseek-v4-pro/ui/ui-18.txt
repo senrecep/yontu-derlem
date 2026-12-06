@@ -1,0 +1,43 @@
+Dosya
+Aç
+Son Kullanılanlar
+Farklı Kaydet
+Yazdır
+Kapat
+Dışa Aktar
+Çıkış
+Düzen
+Geri Al
+İleri Al
+Kopyala
+Tümünü Seç
+Bul
+Görünüm
+Sayfa Genişliğine Sığdır
+Gerçek Boyut
+Tam Ekran
+Yer İmleri
+Küçük Resimler
+Araçlar
+El Aracı
+Metin Seçme Aracı
+Yakınlaştırma
+Döndür
+Yardım
+Hakkında
+Güncelleştirmeleri Denetle
+Sonraki Sayfa
+Önceki Sayfa
+Sayfa Numarası
+Yakınlaştır
+Uzaklaştır
+Belgeyi açmak için buraya tıklayın veya sürükleyip bırakın
+Dosya bozuk veya desteklenmeyen bir biçim
+Metni vurgulamak için seçim aracını kullanın
+Dosya bulunamadı
+Sonraki sayfaya geçmek için sağ ok tuşunu kullanın
+Yazdırma sırasında bir sorun oluştu
+Yakınlaştırmak için Ctrl tuşuyla fare tekerleğini çevirin
+Parola korumalı dosya, lütfen parolayı girin
+Tam ekran modundan çıkmak için Esc tuşuna basın
+Bellek yetersiz, belge yüklenemedi

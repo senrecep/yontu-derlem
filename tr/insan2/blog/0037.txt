@@ -1,0 +1,11 @@
+Arayüz geliştiriciler için yeniliklerin takibi çok önemlidir. Yeniliklerin takibi içinde İngilizce önemlidir. İngilizce seviyeniz yeniliklerin takibinde belirleyici etkendir. Bu işe yeni başlayan bir çok insanda bu sorunlara neden oluyor.
+
+Google Çeviri hizmeti daha önce çok iyi sonuçlar vermiyordu. Genelde İngilizce - Türkçe sözlük için kullanıyorduk. Yenilenen Google Çeviri hizmeti artık daha iyi sonuçlar veriyor. Google'un Nöral Makine Çevirisi olarak tanımladığı yeni çeviri hizmeti gayet anlaşılır sonuçlar veriyor.
+
+Nöral sistem, bütün cümleleri birer birer çevirmek yerine bir defada çevirerek bu kapsamlı içeriği, en yakın çeviriyi bulabilmek için uygun bir dilbilgisi ile insan konuşmasına benzer şekilde yeniden ayarlıyor. Böylece her cümleyi anlamak daha kolay olduğundan çevrilmiş paragraflar ve makalelerin okunması çok daha kolay hale geliyor.
+
+Benim açımdan çok güzel bir gelişme. Okuma hızımın yavaş olması nedeni ile bazı makaleler tarayıcımın bir sekmesinde haftalarca bekliyordu. Artık Google Çeviri sayesinde daha hızlı okuyarak bu sorunu azaltmış oldum.
+
+Gayet başarılı bence. Ayrıca kendini geliştirme özelliği sayesinde ileride mükemmele yakın çeviriler alacağımızı ümit ediyorum.
+
+Tek sıkıntı 5000 karakter limiti olması. Ben Chrome'un translate eklentisini kullanıyorum. Normalde tooltip ile hızlıca çeviriye erişme imkanı tanısa da 5000 karakterden sonrası için sağ üstteki eklenti ikonunu tıklamamı istiyor. Umarım ilerde bu sınır kaldırılır.

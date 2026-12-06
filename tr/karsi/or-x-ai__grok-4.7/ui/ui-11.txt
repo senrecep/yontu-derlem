@@ -1,0 +1,40 @@
+Ağ ayarlarını aç
+Bağlantı durumunu yenile
+Kablosuz ağı aç
+Kablosuz ağı kapat
+Kullanılabilir ağları tara
+Ağa bağlan
+Bağlantıyı kes
+Ağı unut
+Bu ağı kaydet
+Otomatik bağlan
+Ağ önceliğini değiştir
+Gelişmiş ağ seçenekleri
+Proxy kullan
+Proxy ayarlarını düzenle
+VPN ekle
+VPN bağlantısını başlat
+VPN bağlantısını durdur
+DNS sunucusunu değiştir
+IP adresini elle gir
+IP adresini otomatik al
+MAC adresini göster
+Ağ kartını etkinleştir
+Ağ kartını devre dışı bırak
+Ethernet kablosu algılanmadı
+Kablosuz bağdaştırıcı bulunamadı
+Seçili ağa bağlanılamadı
+Parola hatalı, yeniden deneyin
+Ağ adı boş bırakılamaz
+Bu ağ adı zaten kayıtlı
+Sinyal çok zayıf, bağlantı kurulamadı
+IP adresi geçersiz
+Ağ geçidi adresi eksik
+DNS sunucusuna ulaşılamıyor
+İnternet erişimi yok
+Bağlantı zaman aşımına uğradı
+Güvenlik türü desteklenmiyor
+Sertifika doğrulanamadı
+VPN sunucusuna bağlanılamadı
+Değişiklikler kaydedilemedi
+Ayarları varsayılana döndür

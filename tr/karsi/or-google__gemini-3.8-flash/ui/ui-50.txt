@@ -1,0 +1,35 @@
+Yeni Kaynak Ekle
+RSS, Atom bağlantısı veya web sitesi adresi girin
+Kaynağı Doğrula
+Popüler Kaynaklara Göz At
+OPML Dosyası İçe Aktar
+Geçersiz bağlantı biçimi, lütfen kontrol edin
+Belirtilen adreste okunabilir bir haber akışı bulunamadı
+Bu kaynak zaten kütüphanenizde ekli
+Kaynak Adı (İsteğe bağlı)
+Kategori Seçin
+Akış taranıyor, lütfen bekleyin...
+Takip Et
+Takipten Çık
+Akış Önizlemesi
+Web sitesi adresini girdiğinizde RSS beslemesi otomatik algılanır
+Özel Akış Oluştur
+Bağlantı zaman aşımına uğradı, lütfen tekrar deneyin
+Dosya formatı desteklenmiyor (.xml veya .opml olmalı)
+Kaynağı Kaydet
+Vazgeç
+Konulara Göre Keşfet
+Teknoloji, bilim ve ekonomi gibi kategorilere göre filtreleyin
+Haber Bildirimlerini Aç
+Otomatik Yenileme Sıklığı
+Kaynak başarıyla listenize eklendi
+En son yayınlanan 5 haber gösteriliyor
+Kaynak simgesi yüklenemedi, varsayılan simge atanacak
+Manuel Besleme Yapılandırması
+Doğrulanmış Kaynak
+Akış dilini seçin
+Haber bülteni bağlantısını buraya yapıştırabilirsiniz
+Kaynak sunucusu yanıt vermiyor (Hata 503)
+Tüm Kaynakları Listele
+Giriş gerektiren ücretli yayınlar şu an desteklenmemektedir
+Önbelleği Temizle ve Yeniden Dene

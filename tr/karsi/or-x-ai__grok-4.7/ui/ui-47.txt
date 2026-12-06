@@ -1,0 +1,42 @@
+Yazı Tiplerini Yönet
+Yazı Tipi Ekle
+Yazı Tipini Kaldır
+Yükle
+Kaldır
+Etkinleştir
+Devre Dışı Bırak
+Önizle
+Uygula
+İptal
+Kaydet
+Dışa Aktar
+İçe Aktar
+Yazı Tipi Ailesi
+Stiller
+Ağırlık
+Boyut
+Örnek Metin
+Sistem Yazı Tipleri
+Kullanıcı Yazı Tipleri
+Son Kullanılanlar
+Sık Kullanılanlar
+Ara
+Filtrele
+Sırala
+Ayrıntıları Göster
+Koleksiyon Oluştur
+Yazı tipi yüklenemedi.
+Bu yazı tipi zaten yüklü.
+Dosya biçimi desteklenmiyor.
+Yazı tipi dosyası bozuk.
+Yetersiz disk alanı.
+Yazı tipi kaldırılamadı.
+Seçili yazı tipi bulunamadı.
+İşlem tamamlandı.
+Değişiklikler kaydedildi.
+Önizleme güncellenemedi.
+Yazı tipinin üzerine gelerek ayrıntıları görün.
+Yüklenecek yazı tipi dosyalarını seçin.
+Etkin yazı tipleri uygulamalarda kullanılabilir.
+Kaldırmadan önce yazı tipinin kullanımda olup olmadığını kontrol edin.
+Koleksiyona eklemek için yazı tipini sürükleyin.

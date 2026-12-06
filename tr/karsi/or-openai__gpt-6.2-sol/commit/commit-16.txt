@@ -1,0 +1,3 @@
+Dockerfile'ı sadeleştir
+
+Dockerfile'daki düzenlemelerle imaj boyutu yarıya indirildi.

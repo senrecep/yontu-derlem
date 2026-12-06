@@ -1,0 +1,3 @@
+Ana sayfa, Beğendiklerin, Yüklemeler sayfaları oluşturuldu.
+
+Ana sayfa logosu değiştirildi.

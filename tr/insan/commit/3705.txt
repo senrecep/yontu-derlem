@@ -1,0 +1,1 @@
+HOTFIX class dokümantasyonları güncellendi rrefs #5036, refs GH-151

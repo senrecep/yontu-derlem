@@ -1,0 +1,4 @@
+fix(localize): remove unnecessary normalization for Belgium
+
+Belgium does not need to be normalized always (e.g. not in "fr-BE").
+But Dutch language does need normalization always, because this is where Intl really makes it wrong, both for "nl-Nl" and "nl-BE".

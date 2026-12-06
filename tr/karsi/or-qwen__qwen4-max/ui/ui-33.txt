@@ -1,0 +1,43 @@
+Çevir
+Kaynak dili seç
+Hedef dili seç
+Dilleri değiştir
+Metni panodan yapıştır
+Kaynak metni temizle
+Çeviriyi kopyala
+Sesli oku
+Mikrofonla konuş
+Görselden metin çıkar
+Belge yükle
+Çeviri geçmişi
+Kaydedilenler
+Sözlük
+Ayarlar
+Yardım ve destek
+Geri bildirim gönder
+Çeviriyi paylaş
+Daha fazla seçenek
+Otomatik algıla
+Çevrimdışı dil paketini indir
+Karakter sınırı aşıldı
+Çeviri tamamlanamadı. Lütfen bağlantınızı kontrol edip yeniden deneyin.
+Bu dil çifti henüz desteklenmiyor.
+Metin çok uzun. En fazla 5000 karakter girebilirsiniz.
+Kaynak ve hedef dil aynı olamaz.
+Mikrofon erişimi reddedildi. Lütfen tarayıcı izinlerini kontrol edin.
+Dosya biçimi desteklenmiyor. Yalnızca PDF, DOCX ve TXT yükleyebilirsiniz.
+Dosya boyutu 10 MB sınırını aşıyor.
+Sunucuya ulaşılamıyor. Biraz sonra tekrar deneyin.
+Oturum süreniz doldu. Lütfen yeniden giriş yapın.
+Çeviri panoya kopyalandı.
+Dil paketi indiriliyor, lütfen bekleyin.
+Bu çeviri kaydedildi.
+Günlük çeviri kotanız doldu.
+Metin alanı boş. Çevrilecek bir metin girin.
+Ses tanınamadı. Daha net konuşmayı deneyin.
+Görselde okunabilir metin bulunamadı.
+Bağlantı yavaş, çeviri gecikebilir.
+Çeviriyi düzenle
+Alternatif çevirileri göster
+Karanlık temaya geç
+Hesabımdan çıkış yap

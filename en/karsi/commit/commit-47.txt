@@ -1,0 +1,5 @@
+Bump Go version in CI to the latest release
+
+Update the CI workflow to build and test with the current stable Go
+release, so CI matches the toolchain used in development and picks up
+the latest fixes and improvements.

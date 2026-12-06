@@ -1,0 +1,16 @@
+Describe building new cluster via the tools image
+
+* Remove packages from the pre-requisites
+* Adjust the instructions for running build script
+* Remove kubectl context warning
+* Remove unused links
+* Add a link to the tools image repo
+
+Using the tools image means all test clusters will
+be built using the same software versions.
+The tools image has all necessary software
+installed, so users don't need to have it on their
+own machines.
+The tools image container maintains its own
+kubectl context, so we don't need to warn the
+user about this anymore.

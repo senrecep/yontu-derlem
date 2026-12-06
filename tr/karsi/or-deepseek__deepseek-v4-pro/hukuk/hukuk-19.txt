@@ -1,0 +1,19 @@
+MADDE 15 – Belge saklama süreleri  
+(1) Kurumda üretilen, işlem gören veya herhangi bir suretle kuruma intikal eden her türlü belgenin saklama süreleri aşağıda belirtilmiştir.  
+(2) Saklama süreleri:  
+a) İdari ve hukuki nitelikteki evrak: İşlemin sonuçlandığı tarihten itibaren 10 yıl.  
+b) Mali işlemlere ilişkin belgeler: İlgili mali yılın kapanışından başlamak üzere 10 yıl; özel kanunlarda yer alan zamanaşımı süreleri saklıdır.  
+c) Personel özlük dosyaları: İş akdinin sona ermesinden itibaren 50 yıl.  
+ç) Sağlık hizmeti kayıtları: Hasta dosyaları son işlemden itibaren 20 yıl, personel sağlık dosyaları işten ayrılıştan itibaren 15 yıl.  
+d) Yapı ruhsatı, proje ve teknik altyapı belgeleri: Yapının yıkımına kadar saklanır.  
+e) Sözleşme ve taahhütnameler: Sona erme tarihinden itibaren 10 yıl; teminat mektupları iade edilinceye kadar.  
+f) Arşiv envanter defterleri, kataloglar ve imha tutanakları: Süresiz saklanır.  
+(3) Yasal mevzuatta daha uzun süre öngörülen belgeler için o süreler uygulanır.  
+(4) Saklama süreleri dolan belgeler, Arşiv Değerlendirme Komisyonu kararı ile imha edilir.
+
+MADDE 16 – Dijital belgelerin saklanması  
+(1) Elektronik ortamda oluşturulan belgeler, uzun dönemli koruma standartlarına uygun olarak, veri kaybına yol açmayacak biçimde depolanır.  
+(2) Dijital belgeler için de fiziksel belgeler için öngörülen saklama süreleri geçerlidir.  
+(3) Kurum, teknoloji yenileme ve format dönüşüm planlarını düzenli aralıklarla gözden geçirir.  
+(4) Elektronik imza ve zaman damgası bilgileri belgeyle bütünlük içinde muhafaza edilir.  
+(5) Felaket kurtarma ve yedekleme işlemleri, veri bütünlüğünü sağlayacak şekilde yapılır.

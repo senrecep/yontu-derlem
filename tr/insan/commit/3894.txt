@@ -1,0 +1,1 @@
+add, bap duyurular testi yazildi permissionlar eklendi. rref #5695

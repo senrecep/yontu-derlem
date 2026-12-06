@@ -1,0 +1,1 @@
+Testlerde ve ldap servislerde ufak düzeltmeler yap

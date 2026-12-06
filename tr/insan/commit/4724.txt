@@ -1,0 +1,1 @@
+Student sınıfı düzenlendiğinde Student.loadFromFile metodu InvalidClassException veriyordu düzelttim

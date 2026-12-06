@@ -1,0 +1,10 @@
+Fix crash on report screen when no data is available
+
+The report screen assumed the data source always returned at least one
+record. When the query came back empty, the code still read the first
+element and computed summary values such as totals and averages from it.
+That caused a null/undefined access, and the average calculation
+divided by zero, so the screen crashed.
+
+Check for an empty result before rendering. When there is no data, show
+an empty-state message and skip the summary calculations.

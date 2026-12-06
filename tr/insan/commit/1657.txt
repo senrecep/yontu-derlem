@@ -1,0 +1,1 @@
+javascript defer ile çağrıldı

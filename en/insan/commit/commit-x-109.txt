@@ -1,0 +1,4 @@
+Updated to v2.001
+
+— Corrected proportion string in metadata in Italic #266
+— Changed the naming of source files to match previous

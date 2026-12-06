@@ -1,0 +1,38 @@
+Yeni Fatura
+Faturayı Düzenle
+Taslak Olarak Kaydet
+Faturayı Onayla
+Fatura Listesi
+Müşteri Seç
+Müşteriyi unvanı veya vergi numarasıyla arayabilirsiniz.
+Müşteri seçmeden faturayı kaydedemezsiniz.
+Fatura numarası zaten kullanılıyor.
+Fatura Tarihi
+Vade Tarihi
+Vade tarihi, fatura tarihinden önce olamaz.
+Kalem Ekle
+Kalemi Kaldır
+Ürün veya hizmet seçin.
+Miktar sıfırdan büyük olmalıdır.
+Birim fiyatı KDV hariç girin.
+İndirim Uygula
+İndirim oranı %0 ile %100 arasında olmalıdır.
+KDV Oranı
+Vergi Özeti
+Ara Toplam
+Ödenecek Tutar
+Para Birimi
+Döviz kurunu girin.
+Ödeme Bilgileri
+Not Ekle
+Bu not, müşteriye gönderilen faturada görünür.
+Önizle
+PDF İndir
+Yazdır
+E-postayla Gönder
+Göndermeden önce müşterinin e-posta adresini kontrol edin.
+Fatura gönderilemedi. Lütfen tekrar deneyin.
+Değişiklikleri Kaydet
+Kaydedilmemiş değişiklikleriniz var.
+Faturayı İptal Et
+Fatura Listesine Dön

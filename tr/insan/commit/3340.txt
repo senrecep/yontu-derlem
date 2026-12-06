@@ -1,0 +1,3 @@
+Hierarchical Inheritance
+
+Kaynakça ve örnek uygulamaları ilerleyen günlerde ekleyeceğim.

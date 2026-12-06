@@ -1,0 +1,35 @@
+Hata Ayıklamayı Başlat
+Devam Et (F5)
+Üzerinden Adımla (F10)
+İçine Adımla (F11)
+Dışına Adımla (Shift+F11)
+Yürütmeyi Duraklat
+Oturumu Sonlandır
+Yeniden Başlat (Ctrl+Shift+F5)
+Değişkenler
+Yerel Değişkenler
+Genel Kapsam
+İzleme İfadesi Ekle
+İfadeyi Değerlendir
+Çağrı Yığını
+Kesme Noktaları
+Koşullu Kesme Noktası Ekle...
+Günlük Noktası Ekle...
+Yakalanmayan İstisnalarda Duraklat
+Tüm Kesme Noktalarını Devre Dışı Bırak
+Tüm Kesme Noktalarını Kaldır
+Hata Ayıklama Konsolu
+Giriş bekleniyor...
+Kesme noktası doğrulanamadı; kod optimize edilmiş olabilir.
+Değerini incelemek için bir değişkenin üzerine gelin.
+Yürütme duraklatıldı: Kesme noktasına ulaşıldı.
+Hedef işleme bağlanılamıyor: Bağlantı zaman aşımına uğradı.
+Geçersiz izleme ifadesi: Sözdizimi hatası.
+Değişken geçerli kapsamda tanımlı değil.
+İş parçacığı sonlandı (Çıkış kodu: 0).
+Hata ayıklayıcı başarıyla iliştirildi.
+İmlece Kadar Çalıştır
+Sonraki İfade Olarak Ayarla
+Değeri Kopyala
+Değeri Düzenle
+Bellek Görünümünü Aç

@@ -1,0 +1,11 @@
+fix(watcher): ignore node_modules to prevent 100% CPU usage
+
+The file watcher monitored every path under the project root, including
+node_modules. In large projects that folder can contain tens of thousands
+of files and directories. Registering a watch on each one, and handling
+the flood of change events during package installs, kept the watcher
+busy all the time and pushed CPU usage to 100%.
+
+node_modules is now excluded from watching. Changes to dependencies do
+not need live reloading, so this removes the main source of load without
+losing useful functionality.

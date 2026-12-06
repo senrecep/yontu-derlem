@@ -1,0 +1,6 @@
+Restrict filepaths for runbooks publishing
+
+If the runbooks publishing action runs on a change which doesn't alter
+the files below runbooks/, it fails.
+
+Also, change the title of the github action to make its purpose clearer.

@@ -1,0 +1,6 @@
+open-browser: spawn instead of exec
+
+If the browser is not yet opened, exec will wait until the browser is
+closed to receive data and ask for tokens.
+spawn allow to start the browser if not already opened and it stays alive
+after clever-tools is closed

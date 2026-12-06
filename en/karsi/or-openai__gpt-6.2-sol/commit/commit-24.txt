@@ -1,0 +1,3 @@
+Replace the logging dependency with the standard library logger
+
+Use the built-in logger to remove a third-party dependency and simplify maintenance.

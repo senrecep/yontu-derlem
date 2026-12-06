@@ -1,0 +1,1 @@
+Main sınıfı eklendi ve anlatılacak konu Main sınıfı uzerinden nesne olusturulup metotlara nasıl erisim olacagı anlatıldı.

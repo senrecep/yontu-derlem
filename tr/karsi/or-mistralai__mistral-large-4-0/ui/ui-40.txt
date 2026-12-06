@@ -1,0 +1,36 @@
+Yazım Denetimi
+Değiştir
+Tümünü Değiştir
+Yoksay
+Tümünü Yoksay
+Sözlüğe Ekle
+Otomatik Düzelt
+Kapat
+İptal
+Kaydet
+Yeniden Dene
+Geri Al
+Bul ve Değiştir
+Dil Ayarları
+Yazım Kurallarını Göster
+Kenar Çubuğunu Gizle
+Önerileri Yenile
+Tüm Belgeleri Denetle
+Geçerli Sayfayı Denetle
+Büyük/Küçük Harfe Duyarsız
+Seçili kelimeyi öneriyle değiştirir
+Bu kelimeyi bu belgede bir daha gösterme
+Kelimeyi kalıcı olarak sözlüğe ekler
+Tüm örnekleri aynı anda günceller
+Hızlı menüyü açar
+Dil: Türkçe (Türkiye)
+Sözlük yüklenemedi, lütfen tekrar deneyin
+Sunucuya ulaşılamadı
+Bağlantı zaman aşımına uğradı
+Öneri bulunamadı
+Seçili metin boş görünüyor
+Bu kelime zaten sözlükte kayıtlı
+Değişiklikler kaydedilemedi
+Denetim tamamlandı, olası hata bulunamadı
+Lütfen önce denetlenecek bir kelime seçin
+Bu işlem geri alınamaz

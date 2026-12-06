@@ -1,0 +1,3 @@
+Kubernetes dağıtımına kaynak sınırları eklendi
+
+CPU ve bellek istek/limit değerleri tanımlanarak pod'ların aşırı kaynak tüketimi engellendi ve küme kararlılığı artırıldı.

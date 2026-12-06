@@ -1,0 +1,1 @@
+px2rem ve em için $root-font-size eklendi

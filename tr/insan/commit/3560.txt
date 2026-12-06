@@ -1,0 +1,1 @@
+icmal faturaları düzenlemeleri ve parsefloat formatter fonk. eklendi

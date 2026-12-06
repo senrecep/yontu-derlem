@@ -1,0 +1,4 @@
+Update dependencies to fix security warnings.
+
+These didn't actually affect us, but it's still a good idea to update
+for good hygiene.

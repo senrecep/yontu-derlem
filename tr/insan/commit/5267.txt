@@ -1,0 +1,7 @@
+[feature] - [72] - [semver:minor] - Android ve IOS developer için döküman güncellendi (#81)
+
+* [feature] - [72] - [semver:minor] - Android ve IOS developer için döküman hazırlandı.
+
+* [feature] - [72] - [semver:minor] - Android ve IOS developer için döküman güncellendi
+
+* [feature] - [72] - [semver:minor] - Sunum dosyası eklendi.

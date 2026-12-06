@@ -1,0 +1,40 @@
+GNOME Takvim’inden takvim içe aktarması yapıldı
+GNOME Takvim’indeki takvimin içe aktarılıp aktarılmadığı
+GNOME Takvim’inden görevlerin içe aktarması yapıldı
+GNOME Takvimʼindeki görevlerin içe aktarılıp aktarılmadığı
+Evolutionʼun öntanımlı postacı olup olmadığını denetle
+Evolution her açıldığında, öntanımlı postacı olup olmadığını denetle.
+İletiler yazılırken kullanılacak öntanımlı karakter kümesi
+İletiler yazılırken kullanılacak öntanımlı karakter kümesi. Ayarlanmamışsa UTF-8 kullanır.
+İleti düzenleyicide yeğlenecek virgülle ayrılmış düzenleyici adları
+Eğer ad herhangi bir bilinen düzenleyiciye karşılık gelmiyorsa gömülü WebKit düzenleyici kullanılır. Kip isteğe bağlıdır, belirtilmezse düzenleyici desteklediği tüm kiplerde kullanılır. Kipler şunlardır: “plain” (düz), “html”, "markdown-plain", "markdown-html" and "markdown". Örnek değerler: “webkit” (düz ve html için WebKit kullan), “plain:first-editor,html:second-editor” (“plain” [düz] için “first-editor” [ilk düzenleyici] kullan ve “html” için “second-editor” [ikinci düzenleyici] kullan)
+Resim galerisinin içerği arayacağı yol
+Bu değer boş bir karakter dizisi olabilir, bu, genellikle ~/Resimlerʼe ayarlı, sistem Resimler klasörü kullanılacak demektir. Bu klasör, verilen klasör yolu var olmadığında da kullanılacaktır
+Metin içinde imla denetimi
+Yazarken imla hatası belitecini sözcükler üzerine çiz.
+Kendiliğinden bağ algılama
+Metinlerdeki bağları algıla ve bağ olarak değiştir.
+Kendiliğinden duygusimgesi hatırlaması
+Metinlerdeki yüz ifades simgelerini tanı ve resim veya Evrensel karekterlerle değiştir.
+Unicode gülen yüzleri
+Gülen yüzler için Unicode karakterlerini kullan.
+Öznitelik iletisi
+Bir iletiyi yanıtlarken metni özgün yazarına mal etmek için eklenen metin
+İletiyi yönlendir
+Bir iletiyi iletirken iletilen iletinin takip ettiğini söyleyen metin
+Özgün ileti
+Bir iletiyi yanıtlarken (üstten gönderi) özgün iletinin takip ettiğini söylemek için eklenen metin
+Küme Yanıtlama, listeye yanıtlar
+Sıradan “Herkese Yanıtla” davranışı yerine, bu seçenek “Kümeye Yanıtla” araç çubuğu düğmesinin yalnızca yanıtladığınız iletinin kopyasını aldığınız e-posta listesine yanıtlamaya çalışmasını sağlar.
+İmleçi yanıtlananları en altına yerleştir
+Kullanıcılar ileti yanıtlarken imlecin nerede konumlanması gerektiği konusunda sürekli tartışırlar. Bu imlecin iletinin üstüne mi altına mı gideceğine karar verir.
+Herzaman okundu bildirimi iste
+Her iletiye öntanımlı olarak bir okundu bildiriminin eklenmesi.
+Düzenleyicinin hangi kiple açılacağı
+İmla denetimi dilleri
+İmla denetimi için kullanılacak sözlük dil kodlarını listesi.
+Son kullanılan imla denetimi dillerinin listesi
+İmla denetimi için kullanılan ve son zamanlarda kullanılan sözlük dil kodlarının listesi.
+Kaç tane son kullanılan imla denetimi dillerinin anımsanacağı
+Posta iletisi gönderirken “Bcc” alanını göster
+Posta iletisi gönderirken “Bcc” alanını göster. Bu, posta hesabı seçildiğinde Görünüm menüsü tarafından denetlenir.

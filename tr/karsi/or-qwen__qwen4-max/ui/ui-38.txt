@@ -1,0 +1,37 @@
+Eklentileri Yenile
+Bu eklentiyi etkinleştirmek istediğinizden emin misiniz?
+Yüklü eklenti bulunamadı.
+Eklenti Detaylarını Göster
+Güncellemeleri Denetle
+Devre Dışı Bırak
+Eklenti paketi doğrulanamadı, dosya bozuk olabilir.
+Tümünü Etkinleştir
+Filtreleri Temizle
+Ada göre sırala
+Sürüm uyumsuzluğu: bu eklenti mevcut uygulama sürümünü desteklemiyor.
+Yerel Dosyadan Yükle
+Eklenti dizinine yazma izni yok.
+Yapılandırmayı Düzenle
+Bağımlılıklar eksik, kurulum tamamlanamadı.
+Depoyu Yeniden Tara
+Seçilenleri Kaldır
+İndirme zaman aşımına uğradı, bağlantınızı kontrol edin.
+Etkin eklentileri en üstte göster
+Ayarları Sıfırla
+Bu eklenti kaldırıldıktan sonra verileri silinecek.
+Günlükleri Görüntüle
+Yalnızca güncellenebilir eklentileri göster
+İmza doğrulaması başarısız oldu.
+Eklentiyi Yeniden Başlat
+Katalog çevrimdışı, önbellek gösteriliyor.
+Sürüm Notlarını Aç
+Yetersiz disk alanı.
+Güvenli Modda Başlat
+Aramanızla eşleşen eklenti yok.
+Bağımlı eklentiler de devre dışı bırakılacak.
+Yükleme kuyruğuna ekle
+Eklenti yanıt vermiyor, zorla kapatılsın mı?
+Kimlik Doğrulaması Gerekiyor
+Değişiklikler yeniden başlatıldıktan sonra uygulanacak.
+Eklenti listesini dışa aktar
+Bilinmeyen yayıncı, yine de kurulması önerilmez.

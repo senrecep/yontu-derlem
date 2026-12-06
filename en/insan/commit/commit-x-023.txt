@@ -1,0 +1,8 @@
+command/run: fix concurrent writes to the flags list (#335)
+
+The `run` command iterates over the commands list, where each item is a
+pointer to the command. `urfave/cli` packages implicitly adds `-h` flag
+to each command, which introduces data race because `s5cmd` executes
+them in parallel.
+
+Fixes #301

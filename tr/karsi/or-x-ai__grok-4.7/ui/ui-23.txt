@@ -1,0 +1,41 @@
+Paylaş
+Bağlantıyı kopyala
+Kişilerle paylaş
+Herkese açık yap
+Yalnızca ben
+Düzenleyebilir
+Görüntüleyebilir
+Yorum yapabilir
+Davet gönder
+Erişimi kaldır
+Bağlantı süresi doldu
+Paylaşım başarısız oldu
+Bu not zaten paylaşılmış
+Geçersiz e-posta adresi
+Davet gönderilemedi
+Bağlantı kopyalandı
+Paylaşımı durdur
+Salt okunur bağlantı
+Düzenleme bağlantısı
+Şifreyle koru
+Şifre gerekli
+Yanlış şifre
+İzinler güncellenemedi
+Kullanıcı bulunamadı
+Paylaşım sınırı aşıldı
+Bağlantıyı yenile
+QR kodu göster
+Dışa aktar ve paylaş
+Ekip ile paylaş
+Herkese açık bağlantı
+Özel bağlantı
+Erişim iste
+İstek gönderildi
+İstek reddedildi
+Paylaşım bağlantısı oluşturulamadı
+Bu bağlantı artık geçerli değil
+Yorumlar kapalı
+İndirmeye izin ver
+Yazdırılabilir paylaş
+Son kullanma tarihi seç
+Süresi dolmadan önce hatırlat

@@ -1,0 +1,5 @@
+Remove WarnAboutComposeWithSerialization.kt (#1167)
+
+Since kotlin 1.5.30, kotlinx.serialization plugin is forced to run its transformations before any other plugin. This made compose and kotlinx.serialization compatible, therefore no need to warn about their simultaneous usage.
+
+Co-authored-by: Oleksandr Karpovich <oleksandr.karpovich@jetbrains.com>

@@ -1,0 +1,3 @@
+Correct documentation for Accordion
+
+Entirely my fault – I suggested these changes originally but whilst testing I've realised I had the behaviour backwards – the only case where 'Hide all sections' is used is if *every* section is expanded.

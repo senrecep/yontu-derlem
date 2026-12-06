@@ -1,0 +1,5 @@
+Utilise caption text component
+
+To add course name and code to edit course views (the pages which are editable and don't already have them)
+
+Also remove duplicate text on skilled worker page

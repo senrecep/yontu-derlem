@@ -1,0 +1,1 @@
+ADD: auth model yetki kurallarina gore yeniden duzenlendi. yetkilerin hesaplanmasi kurallara uygun hale getirildi. rref #5223 p80 #5223

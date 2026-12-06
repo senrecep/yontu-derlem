@@ -1,0 +1,3 @@
+test(cert-man): change flaky test retry from 3 to 2
+
+This means we don't fail by timing out (25mins), but rather fail because of the test failing.

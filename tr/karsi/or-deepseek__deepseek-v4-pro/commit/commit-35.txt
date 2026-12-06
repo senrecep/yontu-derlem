@@ -1,0 +1,3 @@
+Gece yedekleme görevinin çift başlaması düzeltildi
+
+Yedekleme görevi hem crontab hem de systemd timer üzerinde tanımlı olduğu için her gece iki kez tetikleniyordu. Zamanlayıcılar arasındaki bu çakışma, systemd timer kaldırılarak giderildi; görev artık yalnızca cron aracılığıyla başlatılıyor.

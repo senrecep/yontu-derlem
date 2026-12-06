@@ -1,0 +1,8 @@
+Projeler Tablosu Eklendi
+	- Projeler icin add, search, update, delete fonksiyonlari yapildi
+	- kisiler, meslekler ve university tablolariyla baglanti yapildi
+	- projeler.html sayfasi yaratildi
+	- proje_ara.html sayfasi yaratildi
+	- proje_guncelle.html sayfasi yaratildi
+	- server.py sayfasina ilgili baglantilar yapildi
+	- home.html sayfasina ilgili baglantilar eklendi

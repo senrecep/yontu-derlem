@@ -1,0 +1,5 @@
+Quote CSV export fields that contain commas
+
+Fields with embedded commas used to be written as-is, which split
+them across columns and broke the row structure. The exporter now
+wraps these fields in double quotes so they stay in one column.

@@ -1,0 +1,1 @@
+gruplar kapatıldı prettier edildi ve dosya seviyesi dökümanastasyon eklendi

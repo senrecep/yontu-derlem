@@ -1,0 +1,5 @@
+web: update COMPOSE_CORE_VERSION=0.0.0-master-build316
+
+the build from master contains an important fix for using compose in kotlin/js (composables in constructors).
+
+following (default) builds will include the fix, so normal version can be used again.

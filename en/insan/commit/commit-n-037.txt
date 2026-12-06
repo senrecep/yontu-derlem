@@ -1,0 +1,5 @@
+Allow notification banner configuration to be passed at construction
+
+Update the notification banner to merge the config from the config object passed at the point of construction with any data attributes, following the conventions established as part of #2808.
+
+Co-authored-by: Romaric Pascal <romaric.pascal@digital.cabinet-office.gov.uk>

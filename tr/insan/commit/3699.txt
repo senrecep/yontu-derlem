@@ -1,0 +1,1 @@
+ADD, Dönem modelinin pre_save methoduna eklenen kontrollerle birlikte geçmeyen testler düzeltildi. rref #5439

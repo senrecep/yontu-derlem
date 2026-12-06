@@ -1,0 +1,8 @@
+Add support for optional local backend
+
+Add support for and document running against a local GitHub proxy server
+instead of against the live branch on GitHub.com.
+
+This is a beta feature of Netlify CMS:
+
+https://www.netlifycms.org/docs/beta-features/#working-with-a-local-git-repository

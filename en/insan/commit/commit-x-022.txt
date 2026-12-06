@@ -1,0 +1,14 @@
+goreleaser: move formula to `github.com/peak/homebrew-tap` repo (#429)
+
+This change will affect how users install from homebrew.
+
+Previously, it was:
+
+    brew tap peak/s5cmd https://github.com/peak/s5cmd
+    brew install s5cmd
+
+Now it'll be:
+
+    brew install peak/tap/s5cmd
+
+Fixes #356

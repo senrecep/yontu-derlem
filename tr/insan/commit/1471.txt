@@ -1,0 +1,1 @@
+sınıf silindiğinde öğrencilerden de silinme özelliği eklendi

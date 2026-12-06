@@ -1,0 +1,35 @@
+İşim gereği bir süredir Windows kullanmam gerekiyordu. Özellikle benim gibi uzun sürelerden beri GNU/Linux Distrolarını kullanıyorsanız alışma süreci sancılı geçiyor. Pek çok KDE masaüstü ortamında bulunan özellikten feragat ettim, GNU’nun pek çok güzel özelliğinden aynı şekilde feragat ettim. Ancak bir diğer yandan da bazı kazanımlar da elde etmedim değil.
+
+Bir işletim sistemi ekosisteminden diğerine geçiş aslında ev taşımak gibi bir şey. İlk zamanlarında “ah eski mahallem” demeye başlıyorsunuz. Gerçi ben kısa zamanlı olarak Windows kullanacağım için dualboot yapıp geçtim. Ama bir diğer yandan da Windows 7'den beri kullanmadığım (2018'de birkaç ay zorunlu olarak kullandığım Windows 1804 hariç) Windows’a tekrar bir şans vermedim de değil. Ancak her ekosistem gibi bunda da zamanla kullanıp alışkanlık elde ettikçe işlerinizi kolaylaştırmak için farklı arayışlara giriyorsunuz.
+
+Bu süreçte işlerimi kolaylaştırması için kullandığım bazı araçlar oldu. Bazı değişimler yaparak Windows’u daha kullanılır kılmam gerekti. Şimdi sizlerle de bu yaptığım değişimleri paylaşacağım ve kullandığım araçlardan bahsedeceğim. Kullandığım araçlar da tamamen Microsoft tarafından açık kaynak olarak sağlanan araçlar olacak (gözünü seveyim açık kaynağın)
+
+Not: İş bu makale yazıldığı tarihte Windows 11 betada olduğu için Windows 10 özelinde anlatıyorum. Zaten zannetmem ki gelecekte de işe yaramasın.
+
+Kurulum esnasında kesinlikle ama kesinlikle adınızı Türkçe karakter içeren bir formda yazmayın. Kullanıcı adınızda boşluk karakteri bulunmasın. Çünkü gerçekten saçma bir şekilde özellikle Java’da kullanıcı adından dolayı alakasız hatalar yiyorsunuz. Bunu da Windows’un UTF-8 desteğinin özürlü olmasına bağlıyorum.
+
+Benim yegane tavsiyem bunların tamamını kapatın. Gerek yok yani boşuna bunlarla uğraşmaya “bence”. Kaç kere Cortana kullanıyorsunuz ki normal hayatınızda, veya kaç kere cihazımı bul özelliğini kullanıyorsunuz ki. Ben kullanmadım hiç gerek de duymadım. Bu yüzden kapatıyorum.
+
+Başlat menüsünde şu yandaki gibi görünen bir sürü gereksiz simge var. Eminim son kullanıcı da bu simgelerden neredeyse çoğunu kullanmıyordur. Bu simgeler gereksiz yere arka planda veri çekiyor (Finans, Hava Durumu, Önerilen Uygulamalar, Haber ve dahası), bazı durumlarda gereksiz yere başlat menüsünün yavaş açılmasına sebep veriyor. Öncelikli olarak ben bu simgelerden kurtularak şöyle temiz bir başlat menüsü görünümü elde ettim.
+
+Zaten Windows’ta rendering her manada kütük gibi çalışıyor (Hatta böyle bir şeyin olduğuna bile şüpheliyim, hele hele MacOSX kullandıktan sonra daha da şüphe etmeye başladım). O yüzden bunları sıra sıra kapatıyoruz. Bunun içinse Görev Çubuğuna sağ tıklamak yeterli oluyor.
+
+Windows’un bir diğer özelliği ise pano. KDE’de güzel bir panomuz vardı ve Windows’a geçince bir panonun olmayışından çok yakındım. Aslında varmış ama biraz arka tarafta kalmış bir özellik Pano.
+
+Panoyu açmak için “Windows — V” tuşlarına basıyoruz.
+
+Bunun gelmesinin temel sebebi PowerShell’in yeni bir sürümünün oluşu ancak lisans kısıtlamaları sebebiyle bu sürümünü kurulum isosu içerisinde dağıtamaması (gözünü seveyim açık kaynak lisanslarının) Öncelikle tavsiyem yeni sürüm PowerShell kullanmanız çünkü yeni sürümleri eskiye nazaran hem çok daha hızlı hem de daha güzel özelliklere sahip. Ayrıca çapraz platform, yani diğer platformlarda da PowerShell (son sürümleri ile beraber) kullanılabiliyor.
+
+Özellikle Azure ve WSL kullanan insanlar için oldukça yararlı bu sekmeler, ayrıca kendi sekmenizi de ekleyebiliyorsunuz.
+
+Bir diğer güzel yanı ise Özelleştirebilmeye izin vermesi ve Windows Terminalin beraberinde getirdiği bazı araçlar. Hala düzeltemediğim bir şey ise Administator olarak shell nasıl açarım onu bilemiyorum.
+
+Ancak gerek PowerShell, gerekse Windows Terminalde sağ tıklayınca bir menü açılmamasına ve sadece seçili metnin kopyalanmasına alışamadım.
+
+Yani herkes duymuştur sanırım. WSL veya Windows için Linux Alt Sistemi dediğimiz araç Hypervisor kullanarak sanallaştırılmış bir Linux çekirdeğini kullanarak Windows altında bir Linux ekosistemi kullanmaya yarıyor. Özellikle çapraz platform uygulama geliştirirken (C# artık çapraz platform, ona da bir sonraki yazımda değinirim) oldukça işe yarar bir şey bu WSL.
+
+Bu araç üzerinden istediğiniz herhangi bir paketi kolaylıkla kurabiliyoruz. 3. parti dağıtılanlar da dahil.
+
+Yani işte Microsoft’un verimlilik araç kiti işte. Bikaç güzel özelliği var. En sevdiğim hiçbir ayarla uğraşmadan, komut verip kısa süreliğine sistemin uykuya geçmesini süresiz engellemek. Yani böyle bir kısayol neden KDE’de yok dedirtti bana.
+
+Çok fazla anlatmaya gerek yok herhalde. Eski Visual Studio aklımda canlandıkça midem bulanıyor.

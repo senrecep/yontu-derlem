@@ -1,0 +1,3 @@
+Önceki commit'i geri al
+
+Üretim ortamında hataya yol açtığı için bu değişiklik geri alındı.

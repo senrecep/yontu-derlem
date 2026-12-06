@@ -1,0 +1,4 @@
+OnlyNumbersDirective; input taglerine sadece sayı girilebilmesi için eklendi.
+
+BrandAddWithForm, CarAddWithForm, ColorAddWithForm, Payment, CarListByParametersPage, RentalNewPage sayfalarında validasyon mesajları düzenlendi.
+Validasyon yapılmadan butona tıklayamama eklendi.

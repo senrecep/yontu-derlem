@@ -1,0 +1,41 @@
+Hata Ayıklamayı Başlat
+Duraklat
+Devam Et
+Yeniden Başlat
+Oturumu Sonlandır
+Adım Adım İlerle
+İçine Gir
+Dışına Çık
+İmlecin Bulunduğu Satıra Kadar Çalıştır
+Kesme noktasını geçici olarak devre dışı bırakır; tanımlı koşullar korunur.
+Kesme Noktası Ekle
+Kesme Noktasını Kaldır
+Tüm Kesme Noktalarını Devre Dışı Bırak
+Koşullu Kesme Noktası Düzenle…
+Hata ayıklayıcı başlatılamadı: yapılandırmada "program" alanı eksik.
+İşlev Kesme Noktası Ekle…
+Günlük Noktası İletisi
+Programı duraklatır ve geçerli çağrı yığınını gösterir.
+İzleme İfadesi Ekle
+Değeri Kopyala
+Değeri Düzenle
+Bu ifadeyi izleme listesine ekler ve her duraklamada yeniden değerlendirir.
+Bağlantı kurulamadı; uzak hata ayıklama sunucusu yanıt vermiyor.
+Değişkenler
+İzlemeler
+Çağrı Yığını
+Yüklü Modüller
+Çerçeveyi Yeniden Başlat
+Kesme noktası doğrulanamadı; kaynak dosya derlenmiş kodla eşleşmiyor.
+Bir üst çerçeveye döner ve geçerli işlevin dönüş değerini gösterir.
+Yapılandırma Seç…
+launch.json Dosyasını Aç
+Yalnızca Kendi Kodumda Adımla
+Satır İçi Değerleri Göster
+İfade değerlendirilemedi: değişken bu bağlamda tanımlı değil.
+Hata Ayıklama Konsolu
+Konsolu Temizle
+İşleme eklenemedi; yeterli izin yok.
+Hata ayıklanan işlem beklenmedik şekilde sonlandı.
+Bu çerçeve için değişkenler yüklenemedi.
+Değişken değerleri yalnızca program duraklatıldığında düzenlenebilir.

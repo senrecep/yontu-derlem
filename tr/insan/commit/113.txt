@@ -1,0 +1,1 @@
+View::exists metodu açıklaması eklendi.

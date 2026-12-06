@@ -1,0 +1,7 @@
+DTD'ye structname ve structfield eklendi
+ext2.5 dosyasının adı ext4.5 yapıldı.
+dumpe2fs.8 dosyasında id hatası düzeltildi.
+id karşılığı olmayan linkend'lerin hata vermemesi sağlandı,
+böyle bir durumda basitçe bağ oluşturulmuyor.
+birden fazla aynı id için hala hata veriliyor.
+çeşitli dosyalarda bunlara uygun değişiklikler yapıldı

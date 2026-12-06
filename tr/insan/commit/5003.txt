@@ -1,0 +1,3 @@
+ogrenciduzenlebackendtaslak1
+
+back end kısmının belli bir kısmı yapıldı

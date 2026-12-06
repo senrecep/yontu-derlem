@@ -1,0 +1,38 @@
+Madde 1 - İç Değerlendirme Tanımı ve Amacı
+(1) İç değerlendirme, kurumun kalite yönetim sistemi çerçevesinde, faaliyetlerin ve süreçlerin belirlenen hedeflere, standartlara ve mevzuata uygunluğunun periyodik olarak gözden geçirilmesidir.
+(2) İç değerlendirmenin amacı, kurumun güçlü ve gelişime açık yönlerini belirleyerek sürekli iyileştirmeyi sağlamaktır.
+
+Madde 2 - İç Değerlendirme İlkeleri
+(1) İç değerlendirme şu ilkelere dayanır:
+a) Tarafsızlık ve objektiflik.
+b) Gizlilik ve etik kurallara uygunluk.
+c) Katılımcılık ve iş birliği.
+ç) Kanıta dayalılık.
+d) Sürekli öğrenme ve gelişim odaklılık.
+
+Madde 3 - İç Değerlendirme Süreci
+(1) İç değerlendirme süreci şu aşamalardan oluşur:
+a) Planlama: Değerlendirme kapsamı, kriterleri ve takvimi belirlenir.
+b) Veri toplama ve analiz: Görüşmeler, anketler, doküman incelemesi gibi yöntemlerle veri toplanır.
+c) Değerlendirme: Toplanan veriler kriterlere göre değerlendirilir.
+ç) Raporlama: Bulgular ve öneriler raporlanır.
+d) İzleme: İyileştirme faaliyetlerinin etkinliği izlenir.
+
+Madde 4 - Değerlendirme Kriterleri
+(1) İç değerlendirme kriterleri, kurumun stratejik hedefleri, kalite politikaları ve yasal yükümlülükler doğrultusunda belirlenir.
+(2) Kriterler şunları içerebilir:
+a) Hizmet kalitesi.
+b) Çalışan memnuniyeti.
+c) Kaynak yönetimi.
+ç) Risk yönetimi.
+d) İnovasyon ve sürekli iyileştirme.
+
+Madde 5 - Sorumluluklar
+(1) Kalite yönetim birimi, iç değerlendirme sürecinin koordinasyonundan sorumludur.
+(2) Birim yöneticileri, iç değerlendirme için gerekli desteği sağlamak ve sonuçlara göre eylem planları oluşturmakla yükümlüdür.
+(3) Tüm personel, iç değerlendirme sürecine katılım sağlamak ve gerekli bilgileri sunmakla sorumludur.
+
+Madde 6 - Raporlama ve Kayıt Yönetimi
+(1) İç değerlendirme raporları yazılı olarak düzenlenir ve en az beş yıl süreyle saklanır.
+(2) Raporlar, üst yönetime sunulur ve kalite yönetim sistemi gözden geçirme toplantılarında değerlendirilir.
+(3) Rapor sonuçlarına göre düzeltici ve önleyici faaliyetler başlatılır ve sonuçları kayıt altına alınır.

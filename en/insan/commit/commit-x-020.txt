@@ -1,0 +1,3 @@
+Add 'options' argument to ResultSet.next, ResultSet.prior, ResultSet.fetch methods.
+
+options has 'objectRows' boolean property. If set false returned rows are in array form, otherwise rows will be objects.

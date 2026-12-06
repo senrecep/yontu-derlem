@@ -1,0 +1,2 @@
+commit and push isleminde push calismiyordu. Bazi islemler yaptim ve su
+an calisip calismadigini kontrol ediyorum.

@@ -1,0 +1,1 @@
+node pool listesi görünür hale getirildi

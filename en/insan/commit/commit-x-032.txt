@@ -1,0 +1,5 @@
+Update Address component validation
+
+- Trigger a change in all fields when changing the country in order to check possible changes in the validation such as optional fields.
+- Remove unset values from the data object.
+- Show fallback value for optional fields without a value.

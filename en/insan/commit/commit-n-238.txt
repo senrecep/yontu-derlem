@@ -1,0 +1,3 @@
+Fix tests
+
+This is a temp solution as this test will be removed shortly, once the new navigation has been active for a while.

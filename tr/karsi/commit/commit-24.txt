@@ -1,0 +1,15 @@
+Fatura PDF'inde vergi tutarının yanlış yuvarlanmasını düzelt
+
+Bir müşterinin bildirdiği faturada, PDF'te görünen KDV tutarı ile
+sistemde kayıtlı tutar arasında 1 kuruşluk fark vardı. Aynı faturayı
+yerelde yeniden oluşturunca farkı tekrar ürettik ve hesaplama adımlarını
+tek tek karşılaştırdık.
+
+Sorunun kaynağı PDF oluşturma katmanıydı. Vergi her satır için ayrı ayrı
+yuvarlanıp sonra toplanıyordu; sistemin geri kalanı ise önce toplayıp
+sonra yuvarlıyor. Ayrıca kayan noktalı sayı kullanıldığı için ,xx5 ile
+biten tutarlar bazen aşağı yuvarlanıyordu.
+
+Vergi hesabı artık ondalık tipiyle yapılıyor ve fatura toplamı üzerinden
+tek seferde, yarımı yukarı (half-up) kuralıyla yuvarlanıyor. Bu
+durumların tekrar oluşmaması için birim testleri eklendi.

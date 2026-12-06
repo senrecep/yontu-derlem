@@ -1,0 +1,1 @@
+ADD, zaman_tablosu is akisina ait user, role, abstractrole, permission lar eklendi. p60 #5359, rref #5359

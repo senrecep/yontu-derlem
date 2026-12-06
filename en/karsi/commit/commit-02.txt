@@ -1,0 +1,6 @@
+Add pagination to user list
+
+Return users in pages instead of loading the whole list at once.
+Clients can pass page and page size parameters, and the response
+includes metadata such as the total count. This makes large user
+lists faster to load.

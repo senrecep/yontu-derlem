@@ -1,0 +1,3 @@
+Update README.md
+
+Dizi metotlarının kullanımı ve dizi içerisinde dizi oluşturma

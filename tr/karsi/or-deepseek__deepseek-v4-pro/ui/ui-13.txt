@@ -1,0 +1,39 @@
+Yedeklemeyi Başlat
+Geri Yükle
+Ayarlar
+Yardım
+Çıkış
+Yedekleme başarıyla tamamlandı.
+Kaynak dizin seçilmedi.
+Hedef diske yazma izni yok.
+İşlem iptal edildi.
+Dosyalar taranıyor...
+Lütfen bekleyin...
+Sıkıştırma düzeyi
+Zamanlanmış Görevler
+Günlük Kaydı
+Geri Bildirim Gönder
+Yedekleme planlayıcısını aç
+Seçili dosyaları dışa aktar
+Hata oluştu: Hedef dolu.
+Bağlantı zaman aşımına uğradı.
+Yetersiz bellek.
+Şifreleme anahtarı geçersiz.
+Parola doğrulaması başarısız.
+Güncelleme denetleniyor...
+Yedek imajı bozuk.
+Ağ sürücüsüne bağlanılamadı.
+Tümünü Seç
+Seçimi Kaldır
+Önceki sürümlerle karşılaştır
+Sürükle ve bırak
+İşlem önceliği
+Yedekleme türü: Tam
+Artımlı yedekleme etkin
+Güvenli silme yapılıyor...
+Hedef dizin mevcut değil.
+Sürüm uyuşmazlığı saptandı.
+Yedekleme iptal ediliyor...
+Oturum zaman aşımı.
+Yeni Görev Ekle
+Profil Kaydet

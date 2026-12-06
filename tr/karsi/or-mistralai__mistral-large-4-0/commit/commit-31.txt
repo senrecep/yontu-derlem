@@ -1,0 +1,3 @@
+Veritabanı bağlantı havuzu boyutu ortam değişkeninden okunuyor
+
+Havuz boyutu artık sabit değer yerine `DB_POOL_SIZE` ortam değişkeninden okunuyor; böylece farklı ortamlar için yapılandırma daha esnek hale geliyor.

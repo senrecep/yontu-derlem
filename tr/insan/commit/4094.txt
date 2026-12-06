@@ -1,0 +1,1 @@
+navbar butonlarına ve new butonlarına yetki componenti eklendi.

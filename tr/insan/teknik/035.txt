@@ -1,0 +1,39 @@
+Az önce tanıtılan `while` deyiminin yanı sıra Python, bazı değişikliklerle birlikte diğer dillerden bilinen olağan akış kontrol deyimlerini kullanır.
+
+Belki de en iyi bilinen deyim türü `if` deyimidir. Örneğin:
+
+Sıfır veya daha fazla `elif` bölümü olabilir ve `else` bölümü isteğe bağlıdır. '`elif`' anahtar sözcüğü 'else if' ifadesinin kısaltmasıdır ve aşırı girintiden kaçınmak için kullanışlıdır. Bir `if` ... `elif` ... `elif` ... dizisi, diğer dillerde bulunan `switch` veya `case` deyimlerinin yerine geçer.
+
+Aynı değeri birkaç sabitle karşılaştırıyorsanız veya belirli türleri veya nitelikleri kontrol ediyorsanız, `match` deyimini de yararlı bulabilirsiniz. Daha fazla ayrıntı için `tut-match` bölümüne bakınız.
+
+Python'daki `for` deyimi, C veya Pascal'da alışkın olduğunuzdan biraz farklıdır. Her zaman sayıların aritmetik ilerlemesi üzerinde yineleme yapmak (Pascal'daki gibi) veya kullanıcıya hem yineleme adımını hem de durma koşulunu tanımlama yeteneği vermek (C gibi) yerine, Python'un `for` deyimi, herhangi bir dizinin (bir liste veya bir dize) öğeleri üzerinde, dizide göründükleri sırayla yineler. Örneğin (kelime oyunu yapmak istemedim):
+
+Aynı koleksiyon üzerinde yineleme yaparken bir koleksiyonu değiştiren kodun doğru yazılması zor olabilir. Bunun yerine, koleksiyonun bir kopyası üzerinde döngü yapmak veya yeni bir koleksiyon oluşturmak genellikle daha kolaydır:
+
+Bir sayı dizisi üzerinde yineleme yapmanız gerekiyorsa, yerleşik `range` fonksiyonu kullanışlı olur. Aritmetik ilerlemeler üretir:
+
+Verilen bitiş noktası asla oluşturulan dizinin bir parçası değildir; `range(10)` 10 değer üretir, 10 uzunluğundaki bir dizinin öğeleri için yasal indisler. Aralığın başka bir sayıdan başlamasına izin vermek veya farklı bir artış (negatif bile olsa; bazen buna 'adım' denir) belirtmek mümkündür:
+
+Bir dizinin indisleri üzerinde yineleme yapmak için `range` ve `len` öğelerini aşağıdaki gibi birleştirebilirsiniz:
+
+Ancak bu tür durumların çoğunda `enumerate` fonksiyonunu kullanmak uygundur, bkz `tut-loopidioms`.
+
+Sadece bir aralık yazdırırsanız garip bir şey olur:
+
+Birçok yönden `range` tarafından döndürülen nesne bir listeymiş gibi davranır, ancak aslında öyle değildir. Üzerinde yineleme yaptığınızda istenen dizinin ardışık öğelerini döndüren bir nesnedir, ancak listeyi gerçekten oluşturmaz, böylece yerden tasarruf sağlar.
+
+Böyle bir nesnenin `iterable` olduğunu, yani arz tükenene kadar ardışık öğeler elde edebilecekleri bir şey bekleyen fonksiyonlar ve yapılar için bir hedef olarak uygun olduğunu söylüyoruz. Daha önce `for` deyiminin böyle bir yapı olduğunu görmüştük, bir yinelenebilir alan bir fonksiyon örneği ise `sum`:
+
+Daha sonra yinelenebilirleri döndüren ve argüman olarak yinelenebilirleri alan daha fazla fonksiyon göreceğiz. Ref:`tut-structures` bölümünde, `list` hakkında daha ayrıntılı olarak tartışacağız.
+
+C'de olduğu gibi `break` deyimi, en içteki `for` veya `while` döngüsünü keser.
+
+Döngü deyimleri bir `else` cümlesine sahip olabilir; bu cümle döngü yinelenebilirin tükenmesiyle sonlandığında (`for` ile) veya koşul yanlış olduğunda (`while` ile) çalıştırılır, ancak döngü bir `break` deyimiyle sonlandırıldığında çalıştırılmaz. Bu, asal sayıları arayan aşağıdaki döngü ile örneklendirilmiştir:
+
+(Evet, bu doğru koddur. Yakından bakın: `else` cümlesi `for` döngüsüne aittir, değil `if` deyimine)
+
+Bir döngü ile kullanıldığında, `else` cümlesinin `try` deyiminin `else` cümlesiyle `if` deyimlerininkinden daha fazla ortak noktası vardır: `try` deyiminin `else` cümlesi herhangi bir istisna oluşmadığında çalışır ve bir döngünün `else` cümlesi herhangi bir `break` oluşmadığında çalışır. Keyword:`!try` deyimi ve istisnalar hakkında daha fazla bilgi için `tut-handling` bölümüne bakınız.
+
+Yine C'den ödünç alınan `continue` deyimi, döngünün bir sonraki yinelemesiyle devam eder:
+
+`pass` deyimi hiçbir şey yapmaz. Sözdizimsel olarak bir deyim gerektiğinde ancak program hiçbir eylem gerektirmediğinde kullanılabilir. Örneğin:

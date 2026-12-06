@@ -1,0 +1,1 @@
+href yerine navigate kullanıldı

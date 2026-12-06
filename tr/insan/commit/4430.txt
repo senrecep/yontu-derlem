@@ -1,0 +1,1 @@
+Database den fotoğraf adreslerini çekip görüntüleme eklendi

@@ -1,0 +1,1 @@
+fix, ZatoHitapService classi hitap klasorunun altina tasindi. bu classi kullanan py dosyalarinin importlari degistirildi. rref#5639

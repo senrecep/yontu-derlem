@@ -1,0 +1,40 @@
+Gelen sunucusu
+Protokol:
+Sunucu:
+Port:
+Otomatik algılama için port numarasını 0 olarak ayarlayın
+Thunderbird, boş bırakılan alanları otomatik olarak algılamaya çalışır.
+Bağlantı güvenliği:
+Giden sunucusu
+Otomatik algıla
+Yetkilendirme yok
+Normal parola
+Şifrelenmiş parola
+Yok
+Yetkilendirme yöntemi:
+Kullanıcı adı:
+Gelişmiş yapılandırma
+Uyarı!
+Gelen posta ayarları:
+Giden posta ayarları:
+{ $server } sunucusu şifreleme kullanmıyor.
+Güvensiz posta sunucuları, parolalarınızı ve özel bilgilerinizi korumak için şifrelenmiş bağlantı kullanmaz. Bu sunucuya bağlanarak parolanızı ve özel bilgilenizi ifşa ediyor olabilirsiniz.
+Riskleri anladım
+Thunderbird, mevcut yapılandırmayı kullanarak e-postalarınızı almanızı sağlayabilir ama sorunlu bağlantılarla ilgili olarak sistem yöneticinizle veya e-posta sağlayıcınızla iletişime geçmelisiniz. Daha fazla bilgi için Thunderbird SSS'ye bakın.
+Ayarları değiştir
+Onayla
+Thunderbird, { $domain } üzerinde hesap kurulum bilgilerinizi buldu. Devam etmek ve hesap bilgilerinizi göndermek ister misiniz?
+Giriş yap
+Vazgeç
+Yapılandırılmış E-posta Hesabı Yok
+Thunderbird’ü e-posta hesabı olmadan kullan
+Kuruluma devam et
+Kurulumdan çık
+Hesap Oluşturma Hatası
+Gelen sunucusu zaten var.
+Gelişmiş Yapılandırmayı Onayla
+Bu iletişim kutusu kapatılacak ve yapılandırma hatalı olsa bile mevcut ayarlarla bir hesap oluşturulacaktır. Devam etmek istiyor musunuz?
+Yükle
+Üçüncü taraflarca geliştirilen bir eklenti, bu sunucudaki e-posta hesabınıza erişmenize olanak sağlayabilir:
+Hesap ayarları
+Uçtan uca şifreleme

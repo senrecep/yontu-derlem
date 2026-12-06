@@ -1,0 +1,36 @@
+Geçişi Uygula
+Tüm Slaytlara Uygula
+Geçişi Kaldır
+Önizle
+Sıfırla
+Geçiş Ekle
+Süreyi Ayarla
+Kaydet
+İptal
+Geçişler
+Solma
+Kaydırma
+İtme
+Kaplama
+Dönüş
+Yakınlaştırma
+Çözülme
+Silme
+Bölme
+Perde
+Rastgele Geçiş
+Geçiş Yok
+Gelişmiş Seçenekler
+Seçili slayta geçiş efekti ekler
+Geçiş süresini saniye cinsinden belirleyin
+Geçişi tüm slaytlara kopyalar
+Geçiş önizlemesini başlatır
+Geçiş yönünü değiştirir
+Otomatik ilerlemeyi açar veya kapatır
+Geçiş uygulanamadı. Lütfen tekrar deneyin.
+Geçiş süresi 0 ile 59 saniye arasında olmalıdır.
+Önizleme başlatılamadı. Slayt boş olamaz.
+Geçiş efekti kaydedilemedi.
+Ses dosyası bulunamadı. Geçiş sessiz uygulanacak.
+Aynı anda birden fazla geçiş seçilemez.
+Geçiş kaldırılırken bir hata oluştu.

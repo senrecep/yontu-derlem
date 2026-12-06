@@ -1,0 +1,3 @@
+sessionId controller
+
+registration sayfasinda session id tempinsert servisi icin eklendi

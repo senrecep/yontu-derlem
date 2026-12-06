@@ -1,0 +1,38 @@
+Yeni form oluştur
+Form başlığı
+Anketinizin amacını kısaca açıklayın.
+Soru ekle
+Soru türü
+Çoktan seçmeli
+Onay kutuları
+Kısa yanıt
+Uzun yanıt
+Açılır liste
+Derecelendirme
+Seçenek ekle
+Diğer seçeneğine izin ver
+Bu soruyu zorunlu yap
+Soruyu çoğalt
+Soruyu sil
+Sıralamayı değiştirmek için soruyu sürükleyin.
+Bölüm ekle
+Bölüm başlığını girin.
+Görünüm
+Form ayarları
+Yanıt ayarları
+Kişi başına tek yanıtla sınırla
+Yanıt kabulünü durdur
+Teşekkür mesajını düzenle
+Önizle
+Mobil görünüm
+Taslağı kaydet
+Tüm değişiklikler kaydedildi.
+Formu yayımla
+Paylaşım bağlantısını kopyala
+Bağlantı kopyalandı.
+Form başlığı boş bırakılamaz.
+Bu soru için en az iki seçenek ekleyin.
+Aynı seçenek birden fazla kez kullanılamaz.
+Değişiklikler kaydedilemedi. Tekrar deneyin.
+Kaydedilmemiş değişiklikleriniz var.
+Düzenlemeye dön

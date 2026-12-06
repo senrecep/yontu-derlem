@@ -1,0 +1,3 @@
+Kullanıcı silindiğinde ilişkili dosyaları sil
+
+Kullanıcı hesabı kaldırıldığında depolama alanında yetim dosya kalmasını önlemek amacıyla, kullanıcıya ait tüm dosyaların da sistemden otomatik olarak silinmesi sağlandı.

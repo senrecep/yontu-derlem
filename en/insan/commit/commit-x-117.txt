@@ -1,0 +1,7 @@
+export pp/0
+
+Often it is useful to get a one-time snapshot of the current state of
+ponos instead of getting the information spammed every 2 seconds. Export
+the pp/0 function previously only accessible through start/0.
+
+Also add some documentation to start/0 and stop/0

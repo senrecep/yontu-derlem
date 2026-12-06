@@ -1,0 +1,7 @@
+A complete change in vocabulary
+
+  Sadedegel now uses hdf (h5) file format to store vocabulary words, document and term frequency per term and word vector (icu tokenizer for now) per tokenizer. Compared to json based vocabulary storage there are a lot of benefits in using such a binary format.
+
+  We store two different vocabularies (sub vocabulary if you like) for case sensitve and case insensitve token types. Allowing us to write better test cases.
+
+  Due to this recent change we have also upgraded our prebuilt models accordingly.

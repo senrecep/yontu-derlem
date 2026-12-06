@@ -1,0 +1,4 @@
+test: test verisi üreten betiği yeniden yaz
+
+Betik sıfırdan yeniden yazıldı; yapı sadeleştirilerek okunabilirlik
+ve bakım kolaylığı artırıldı.

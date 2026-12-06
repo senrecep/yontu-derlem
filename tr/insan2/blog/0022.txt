@@ -1,0 +1,11 @@
+Webjobs konusunda daha önce sizlerle birkaç makale paylaşmıştım. Tam yeni bir makale ile konuya devam edelim diyecektim ki Azure SDK 2.5 çıktı :) Yeni sürüm ile beraber WebJobs tarafında da süper yenilikler geldi. Yeniliklerin çoğu doğrudan Visual Studio içerisindeki WebJobs geliştirme deneyimine dair yeni araçlardan oluşuyor. Gelin bu yazıda Azure SDK 2.5'te WebJobs ile ilgili ne yenilikler varmış bir göz atalım.
+
+İlk göreceğiniz yenilik "Solution Explorer" içerisinde herhangi bir WebJobs projesine sağ tıklayınca karşınıza gelecek. Artık WebJobs Publish etmek için bir Wizard / Sihirbaz var :) Aşağıda ekran görüntüsünü görebileceğiniz sihirbaz farklı Job tipleri arasındaki geçişleri ve ayarları kolaylaştırıyor.
+
+Sihirbaz içerisinde yapılan tüm ayarlar webjob-publish-settings.json dosyasında proje içerisinde saklanıyor. İsterseniz sonradan elle değiştirme şansınız da var.
+
+Bir diğer yenilik de artık WebJobs'ların "Server Explorer"da kendini göstermiş olması. Buradan rahatlıkla WebJobs'ları listeleyerek OnDemand Job'ları da Visual Studio içerisinden çalıştırabiliyorsunuz.
+
+Son güzellik ise artık WebJobs'ları doğrudan Visual Studio içerisinden Debug edebilmek. Bunun için WebJobs çalışırken Server Explorer'da söz konusu Job'a sağ tıklayıp "Attach Debugger" demeniz yeterli olacak. Böylece WebJobs için de Remote Debugging yapabileceksiniz.
+
+SDK 2.5 içerisinde Webjobs yenilikleri bunlar. Webjobs da kendi içinde olgun bir ürün/servis olmaya doğru ilerliyor. Özellikle şu son gelen yeniliklerle WebJobs SDK'de GA olduğuna göre ürünün ilk sürümü her şeyi ile ortada demektir.

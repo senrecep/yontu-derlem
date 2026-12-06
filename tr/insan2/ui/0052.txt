@@ -1,0 +1,40 @@
+Formüller
+Değerler
+Notlar
+Yön:
+Satırlar
+Sütunlar
+Diğer seçenekler
+Aranmasını istediğiniz metni girin veya listeden daha önce yapılmış bir aramayı seçin.
+Büyük harfler ile küçük harfler arasındaki farklılıkları dikkate alır.
+Aramaya sayı biçimlendirme karakterlerini dahil eder.
+Arama metnine tam uyan tüm kelimeleri veya hücreleri arar.
+Yalnızca tam hücreler
+Değiştirme metnini girin, veya daha önceki değiştirme metnini veya biçemini listeden seçin.
+Şununla Değiştir:
+Metnin tüm örneklerini veya belgede aradığınız biçimi (sadece Writer ve Calc belgelerinde geçerlidir) bulur ve seçer.
+Belgede aranılan metnin veya biçemin bir önceki görüldüğü yeri bulur ve seçer.
+Belgede aranılan metnin veya biçemin bir sonraki görüldüğü yeri bulur ve seçer.
+Aranılıp bulunan metni veya biçemi değiştirir, ve bir sonrakini bulur.
+Değiştirmek istediğiniz metnin veya biçemin hepsini bularak değiştirir.
+Sadece seçilmiş metni veya hücreleri arar.
+Özel metin biçimlendirmelerini bulur; yazı tipleri, yazı tipi efektleri ve metin akışı gibi.
+Biçimsiz
+Biçemlerde ara
+Belirlemiş olduğunuz biçeme sahip metini arar. Bu onay kutusunu seçin ve Bul listesinden biçemi seçin. Değiştirme biçemi tanımlamak için, Değiştir listesinden bir biçem seçin.
+Tam genişlik ile yarım genişlik karakter formları arasındaki farkları da kontrol eder.
+Benzerlik araması yap
+Ara metinde benzer terimleri bulur. Bu onay kutusunu seçin, ve sonra benzerlik seçeneklerini belirlemek için Benzerlikler düğmesine tıklayın.
+Benzerlik araması için seçenekleri ayarlayın.
+Japonca metinlerde arama seçeneklerinde benzer sesler için kontrol imkanı sağlar. Bu onay kutusunu seçin, ve sonra ... düğmesine basarak arama seçeneklerini belirleyin.
+Japonca metinlerde benzer sesler için arama seçeneklerini ayarlar.
+Yorumlar
+Writer belgelerinde aramalarınıza açıklama metinlerini de dahil edebilirsiniz.
+Arama imlecin bulunduğu konumdan başlar ve belge başına doğru devam eder.
+Burada ara:
+Daha fazla veya daha az arama seçenekleri görüntüler. Genişletilmiş arama seçeneklerini gizlemek için bu etikete tekrar tıklayın.
+Geçerli belgede arama yapar veya metinleri, biçimleri değiştirir.
+Açı:
+Geçiş gölgelendirme biçemi için dönme açısını belirtin.
+Saatin ters yönünde 45 derece döndür.
+Saat yönünde 45 derece döndür.

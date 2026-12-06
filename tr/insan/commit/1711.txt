@@ -1,0 +1,1 @@
+bp mixin dinamik veri yapısı ve ayarları eklendi

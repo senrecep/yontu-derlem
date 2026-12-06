@@ -1,0 +1,1 @@
+[resolved #2] Yenileme aralığı açıklamaya göre düzeltildi.

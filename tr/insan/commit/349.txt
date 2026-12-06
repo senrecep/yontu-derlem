@@ -1,0 +1,3 @@
+rol ve yetki atama admin sayfasında çoklu loading image bug fix
+
+rol ve yetki atama admin sayfasında çoklu loading image bug fix

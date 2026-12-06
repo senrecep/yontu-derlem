@@ -1,0 +1,1 @@
+Uyumluluk sayfasi olusturuldu. Datatables eklendi.

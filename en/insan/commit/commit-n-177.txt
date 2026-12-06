@@ -1,0 +1,6 @@
+Fix empty sha input to deploy action
+
+The action doesn't receive the sha as input so the main tag is used by
+default. Then terraform doesn't update the app.
+
+We now output the sha from the test job to read it in the deploy job.

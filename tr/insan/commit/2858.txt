@@ -1,0 +1,3 @@
+Update readme.md
+
+VTYS, Veri, Veritabanı kavramları ve VTYS'nin amaçları eklenmiştir.

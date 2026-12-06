@@ -1,0 +1,3 @@
+Correctly clean metrics when node info cannot be retrieved
+
+ + Some false metrics can be created when a node start to be un-responsive and that nodeInfo contains only partial information. Those false metrics will never be cleaned as the jmx connection still exist

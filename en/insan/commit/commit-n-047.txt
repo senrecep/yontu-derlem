@@ -1,0 +1,6 @@
+Add default letter branding for orgs to branding pools
+
+This adds the default letter branding for each organisation to the
+letter branding pool. We have already added the NHS branding for NHS
+orgs in a previous migration. In future work, we will look at adding
+brandings for services to the pool too.

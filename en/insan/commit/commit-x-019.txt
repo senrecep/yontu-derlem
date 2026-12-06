@@ -1,0 +1,5 @@
+Redesigned connection and plugin features.
+
+Removed cross reference plugin relationship.
+Renamed ResultSet to Dataset, plus Dataset object can handle static array rows.
+Added TestPool driver for testing connection features without needing any real database connection

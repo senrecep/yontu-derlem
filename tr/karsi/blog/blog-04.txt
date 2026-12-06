@@ -1,0 +1,9 @@
+Geçen sonbahar bir akşam, elimde soğumuş bir çayla Python öğrenmeye karar verdim. Yıllardır "bir gün başlarım" deyip duruyordum ama o gün içimden bir ses "ya şimdi ya hiç" dedi. Bilgisayarı açtım, ilk dersi buldum ve ekrana o meşhur "Merhaba Dünya" yazısını bastırdım. İtiraf edeyim, uzaya roket fırlatmışım gibi sevindim.
+
+İlk haftalar tahmin ettiğimden hem kolay hem zor geçti. Değişkenler, döngüler, koşullar... Kâğıt üzerinde her şey mantıklı görünüyordu. Ama kendi başıma küçük bir hesap makinesi yazmaya kalkınca işler karıştı. Bir girinti hatası yüzünden yarım saat ekrana bakıp durduğumu hatırlıyorum. Bence en büyük dönüm noktam, hata mesajlarını okumayı öğrenmek oldu. Onları düşman gibi görmeyi bırakıp birer ipucu olarak okumaya başlayınca her şey değişti.
+
+En çok zorlandığım şey sabırdı. İnternette herkes birkaç ayda uygulama geliştirmiş gibi görünüyordu, ben ise bir listeyi sıralamakla uğraşıyordum. Bir noktada kendimi başkalarıyla kıyaslamayı bıraktım. Yarım saat bile olsa her gün kod yazacağıma kendime söz verdim. Bu küçük alışkanlık beni şaşırtıcı derecede ileri taşıdı.
+
+Şimdi geriye dönüp baktığımda, öğrendiğim en değerli şeyin dilin kendisi olmadığını fark ediyorum. Asıl kazancım, bir problemi küçük parçalara bölmeyi ve takıldığımda pes etmemeyi öğrenmek oldu. Hâlâ bilmediğim çok şey var, her gün yeni bir hatayla karşılaşıyorum. Ama artık o hatalar beni korkutmuyor, tam tersine merakımı kamçılıyor.
+
+Sen de "bir gün başlarım" diyorsan, o gün bugün olsun. Soğumuş bir çay ve biraz cesaret yeter.

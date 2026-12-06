@@ -1,0 +1,40 @@
+Kaydet
+Ad alanı boş bırakılamaz
+Fotoğrafı değiştir
+Değişiklikleri kaydetmeden çıkmak istediğinizden emin misiniz?
+Yeni alan ekle
+Bu numaraya sahip bir kişi zaten var
+Kişiyi paylaş
+Alanı sürükleyerek sırasını değiştirebilirsiniz
+Vazgeç
+E-posta adresi biçimini kontrol edin, örneğin ad@ornek.com
+Etiketi düzenle
+Bu kişi salt okunur bir hesapta kayıtlı, düzenlenemez
+Favorilere ekle
+Kaydediliyor…
+Alanı kaldır
+Bağlantı kurulamadı, değişiklikler cihazda saklandı
+Tüm alanları göster
+Telefon numarası en az 7 haneli olmalıdır
+Hesap seç
+Yıldız simgesine dokunarak kişiyi sık kullanılanlara ekleyin
+Doğum günü
+Kopyala
+En fazla 5 fotoğraf ekleyebilirsiniz
+Değişiklikler kaydedildi
+Kişiyi birleştir
+Adres defterine erişim izni verilmedi
+Notlar
+Bu alanı doldurmak isteğe bağlıdır
+Bağlantıyı kaldır
+Soyadı okunuşu
+Alan adında en fazla 40 karakter kullanabilirsiniz
+Yapıştır
+QR kodu göster
+Gruplardan çıkar
+Fotoğraf yüklenemedi, dosya boyutu 2 MB'ı aşmamalı
+Sil
+Diğer
+Sesli etiket oluştur
+Bu hesapta kişi oluşturma yetkiniz yok
+Geri al

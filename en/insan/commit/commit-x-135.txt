@@ -1,0 +1,8 @@
+fix(plugin): fix sparkline dimension & tooltip
+
+- Make to override padding values when there's no option
+given and when padding != false.
+- Append tooltip node when tooltip is enabled and bind
+events when is necessary only.
+
+Fix #2682

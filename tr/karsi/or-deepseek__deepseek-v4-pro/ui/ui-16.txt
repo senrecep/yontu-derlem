@@ -1,0 +1,40 @@
+Başlat
+Yol Tarifi Al
+Konumumu Kullan
+Rotayı Ters Çevir
+Gitmek İstediğiniz Yeri Yazın
+Ara
+Alternatif Rotaları Göster
+Navigasyonu Başlat
+Sesli Yönlendirmeyi Aç
+Sesi Kapat
+Trafik Durumunu Göster
+Haritayı Yenile
+Tarifi Bildir
+Rotayı Paylaş
+Tarifi Kaydet
+Çevrimdışı Kullan
+Gece Modu
+Uydu Görünümü
+Katmanları Düzenle
+Toplu Taşıma Seçenekleri
+Arabayla
+Yürüyerek
+Bisikletle
+Taksiyle
+Tahmini Varış Süresi Hesaplanıyor
+Ücretli Geçişlerden Kaçın
+Otoyollardan Kaçın
+Vapur Dahil Et
+Planlanan Kalkış Saati
+Şimdi Yola Çık
+Konum İzni Verilmedi
+İnternet Bağlantısı Zayıf
+Girilen Adres Bulunamadı
+Bu Bölgede Rota Oluşturulamıyor
+Navigasyonu Durdur
+Adım Adım Listeyi Göster
+Trafik Yoğunluğu Üzerine Alınıyor
+Ayarlar
+Çıkış Yap
+Beklenmeyen Bir Hata Oluştu

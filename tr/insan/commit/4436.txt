@@ -1,0 +1,3 @@
+Fotoğraf detaylarının gösterileceği arayüz eklendi
+
+Diğer ufak düzenlemeler

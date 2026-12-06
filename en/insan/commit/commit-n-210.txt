@@ -1,0 +1,3 @@
+Render content fon edit pages from within the h1.
+
+This is to prevent the string rendering above the validation when it's triggered

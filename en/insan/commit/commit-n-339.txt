@@ -1,0 +1,13 @@
+Remove empty link from Conducting Research
+
+The Conducting Research page [0] currently has an empty link that points to a non-existing bookmark.
+
+When the page was first created, the word "harmful" linked to an "Identify hazards and" bookmark [1].
+This link was seemingly removed during the editing process [2] but an empty link was left behind, perhaps due to a Netlify CMS issue.
+
+This empty link fails the Lighthouse accessibility audit for this page, see report at [3].
+
+[0] https://cfpb.github.io/design-system/guidelines/conducting-research
+[1] https://github.com/cfpb/design-system/commit/a7f05aa5a37c07a68892a5b76d5c6a1fdb55330e#diff-9f71e1d32f07f2458729149d0ab03d428cf4d8a10424439f8e3ee7628e98cc8dR23
+[2] https://github.com/cfpb/design-system/commit/ea4493eb510d02a9fbcbaa0b36d2ca5bd3472cab#diff-9f71e1d32f07f2458729149d0ab03d428cf4d8a10424439f8e3ee7628e98cc8dR23
+[3] https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1667348141624-87814.report.html

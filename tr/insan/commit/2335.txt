@@ -1,0 +1,4 @@
+Birim modelini ve controller'ı düzenle
+
+- Scope'ları düzenle
+- Dinamik arama özelliğini yeni düzene geçir

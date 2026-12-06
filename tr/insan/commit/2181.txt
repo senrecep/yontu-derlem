@@ -1,0 +1,3 @@
+Update doc/helpers/component_helper.md
+
+Co-Authored-By: Emre Can Yılmaz <emrecan@ecylmz.com>

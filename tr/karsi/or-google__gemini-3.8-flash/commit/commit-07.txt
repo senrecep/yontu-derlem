@@ -1,0 +1,3 @@
+chore(deps): bağımlılıkları güncelle ve ana sürüm geçişi yap
+
+Proje bağımlılıkları güncellendi. Bir kütüphanede ana sürüm (major) yükseltmesi yapıldığı için ilgili kodlar yeni sürüme uyumlu hale getirildi.

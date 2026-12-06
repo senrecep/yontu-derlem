@@ -1,0 +1,1 @@
+[feature] - [122] - [semver:minor] - Diary güncellemesi (#124)

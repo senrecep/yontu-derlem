@@ -1,0 +1,4 @@
+Fix cybozu::reactor to process available data when a resource HUPed.
+
+Remove stdin dependency from test/reactor.cpp.  The test failed
+when stdin was a regular file.

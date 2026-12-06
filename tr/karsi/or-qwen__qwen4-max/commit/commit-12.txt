@@ -1,0 +1,1 @@
+Mobil görünümde tıklanamayan menü butonu düzeltildi

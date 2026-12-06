@@ -1,0 +1,5 @@
+Allows to listen unix socket file.
+
+It allows passing socket file with .sock extension into the -local.
+When the arguments of -local has suffix .sock, thumberd starts listening
+the given socket file.

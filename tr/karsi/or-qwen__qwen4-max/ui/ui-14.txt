@@ -1,0 +1,38 @@
+Bildirimleri etkinleştir
+Tümünü okundu işaretle
+Sessize al
+Sohbeti arşivle
+Bildirim ayarları
+Yeni mesaj sesi
+Sadece bahsetmeler
+Bu sohbeti 8 saat boyunca sessize alır
+Bildirim izni verilmedi. Tarayıcı ayarlarından izin verin.
+Mesaj gönderilemedi, yeniden dene
+Bağlantı kuruluyor…
+Çevrimdışısınız, bildirimler gecikebilir
+Yanıtla
+Kopyala
+İlet
+Mesajı sil
+Grup bildirimlerini kapat
+Önizlemeyi gizle
+Ekran kilitliyken mesaj içeriği gösterilmez
+Bildirim sesi çalınamadı
+Sohbet bulunamadı
+Karşı taraf yazıyor…
+3 okunmamış mesaj
+Daha eski bildirimleri yükle
+Rahatsız etme modunu aç
+Bildirim geçmişi
+Mikrofon erişimi reddedildi
+Sesli arama bildirimi gönderilemedi
+Yönetici bildirimleri her zaman açıktır
+Bu iletişi spam olarak bildir
+Engellenen kişiler
+Sohbetten çık
+Arşivlenen sohbetlerde bildirim alınmaz
+Push aboneliği süresi doldu, yeniden giriş yapın
+Deneyiminizi iyileştirmek için bildirim izni istiyoruz
+Şimdi değil
+İzin ver
+Sohbet sabitlendi

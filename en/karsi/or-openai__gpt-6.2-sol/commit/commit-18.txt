@@ -1,0 +1,3 @@
+Add a --version flag to the CLI
+
+Users can now check the tool’s version by running it with --version.

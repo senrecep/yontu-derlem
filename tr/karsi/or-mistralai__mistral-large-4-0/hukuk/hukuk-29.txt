@@ -1,0 +1,15 @@
+MADDE 5 – (1) Kurum içi yazışmalar, aksine bir düzenleme bulunmadığı sürece, ilgili birimin üst yöneticisinin veya onun 6'ncı maddeye göre yetkilendirdiği bir yetkilinin imzasıyla sonuçlandırılır.
+(2) Üst yöneticinin imza yetkisini bizzat kullanması esastır. Bu yetki, yalnızca 6'ncı ve 7'nci maddelerde öngörülen hallerde ve usullerde devredilebilir.
+
+MADDE 6 – (1) İmza yetkisi; kapsamı, girdiği konular ve süresi açıkça belirtilmek suretiyle, yazılı bir olurla aynı veya alt kademedeki bir personele devredilir.
+(2) Devir süresi bir yıldan fazla olamaz; sürenin bitiminde devir yenilenir, aksi takdirde kendiliğinden sona erer.
+(3) Yetkisi devredilen personel, bu yetkiyi bizzat kullanır; başkasına devredemez.
+
+MADDE 7 – (1) Üst yöneticinin geçici yokluğunda (izin, hastalık, geçici görevlendirme gibi) imza yetkisi, yerine vekâlet eden merciin onayı alınarak aynı veya bir alt kademedeki bir personele geçici olarak devredilir. Bu durumda belgeye "vekâleten" ibaresi konularak imza atılır.
+(2) Vekâlet süresi, asıl yetkilinin dönüşüne kadar devam eder; dönüşte vekâlet kendiliğinden sona erer.
+
+MADDE 8 – (1) Kanun veya cumhurbaşkanlığı kararnamesiyle bizzat imza zorunluluğu getirilen hususlar ile disiplin cezaları, soruşturma ve kovuşturma evrakları ve mali taahhüt içeren belgeler imza yetkisi devrine konu edilemez.
+(2) Üst yöneticinin imzasını gerektiren yazışmalar, vekâlet veya devir yoluyla sonuçlandırılamaz.
+
+MADDE 9 – (1) İmza atan kişinin adı, soyadı ve unvanı, imzanın altında okunaklı şekilde ve büyük harflerle yazılır. Yetki devri hâlinde "adına", vekâlet hâlinde "vekâleten" ibaresi eklenir.
+(2) Elektronik ortamda yapılan yazışmalarda imza, güvenli elektronik imza ile atılır; imza yetkisi bu madde hükümlerine göre elektronik ortamda da kullanılabilir.

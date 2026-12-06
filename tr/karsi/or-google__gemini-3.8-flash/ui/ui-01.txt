@@ -1,0 +1,35 @@
+Genel
+Hesaplar ve Kimlikler
+Görünüm ve Tema
+İleti Yazma
+Güvenlik ve Gizlilik
+Bildirimler ve Sesler
+İmzalar ve Şablonlar
+Gelişmiş Sunucu Ayarları
+Yeni Hesap Ekle
+Değişiklikleri Kaydet
+İptal
+Varsayılana Sıfırla
+Bağlantıyı Sına
+Şimdi Eşitle
+Hesabı Kaldır
+İmzayı Düzenle
+Karanlık modu sistem temasıyla eşitle
+İletileri konuşma görünümünde grupla
+Gönderilen iletilere otomatik olarak varsayılan imzayı ekle
+Bilinmeyen gönderenlerden gelen harici görselleri engelle
+Yeni e-posta geldiğinde masaüstü bildirimi göster
+Çevrimdışı okuma için iletilerin yerel kopyalarını sakla
+Göndermeden önce iletideki eksik ekleri denetle
+Tüm bağlantılarda güvenli SSL/TLS şifrelemesi kullan
+Bu seçenek, sunucu ile istemci arasındaki tüm veri trafiğini şifreler.
+IMAP gelen posta sunucusu için varsayılan bağlantı noktası 993'tür.
+Otomatik yanıtlayıcı etkinleştirildiğinde gelen iletilere anında cevap verilir.
+Lütfen geçerli bir e-posta adresi biçimi girin.
+Gelen sunucu adresi (IMAP/POP3) boş bırakılamaz.
+Kimlik doğrulama başarısız: Kullanıcı adı veya parola hatalı.
+Sunucu zaman aşımına uğradı, bağlantı kurulamıyor.
+SMTP bağlantı noktası numarası geçersiz.
+İçe aktarılan ayar dosyası bozuk veya desteklenmiyor.
+Kaydedilmemiş değişiklikler var; pencereyi kapatmak istediğinize emin misiniz?
+Sunucu sertifikası doğrulanamadı, işlem iptal edildi.

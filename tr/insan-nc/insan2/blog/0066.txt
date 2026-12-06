@@ -1,0 +1,15 @@
+Bu makalenin kodlarına Github üzerinde polatengin hesabımda yer alan Asp.Net Core SignalR aracılığıyla erişebilirsiniz.
+
+Sevgili arkadaşım Bora Kaşmer yeni yapacağı bir proje ile ilgili konuşurken Asp.Net Core üzerinde SignalR çalıştırmak istediğini söyledi, ben de bu makaleyi yazdım :)
+
+Bu makalede adım adım ilerleyerek, dotnet CLI ile projeyi oluşturacak, Visual Studio Code ile geliştirecek ve Microsoft Edge tarayıcısı ile test edeceğiz.
+
+Projeyi oluşturduğumuz dizinde Program.cs ve project.json dosyaları oluşmuş olmalı.
+
+Satır satır inceleyecek olursak, öncelikle Application Server olarak IIS değil, Kestrel kullanacağımızı tanımlıyoruz, html, js, css, jpg gibi static dosyaların wwwroot dizininde olacağını tanımlıyoruz, uygulamanın açılışı esnasında yapılacak işleri Startup isimli class içerisine yazacağımızı tanımlıyoruz ve son olarak uygulamayı çalıştırmaya başlıyoruz.
+
+Böylece, WebSocket ve SignalR kullanacağımızı .Net Core uygulamamızda tanımlamış olduk.
+
+Basitçe, mesajların sayfada görüntülenebilmesi için bir textarea, mesaj göndermek için bir text ve bir button ekledik. Javascript ile buton'a her tıklandığında SignalR Hub'ına mesajın gönderilmesini, SignalR Hub'ından gelen mesajların da textarea içerisinde gösterilmesini sağladık.
+
+Projenin kodlarını Github hesabım üzerinden dotnet-core-signalr dizininde bulabilirsiniz.

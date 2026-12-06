@@ -1,0 +1,15 @@
+--Api--
+CustomerDetailDto'da Status kısmı stringe çevirildi.
+Araç stokta yok mesajı daha düzgün bir mesaja çevrildi.
+
+--AngularUI--
+CustomerService'de yapılan hatalı method ismi düzeltildi.
+Navbarda araç için Renge ya da Markaya göre listele seçildiğinde boş sayfa geliyordu, tüm araçların listeleneceği şekilde route verildi.
+ApiUrlHelper eklendi.
+Dictionary adında bir class queryString gönderirken işlemi kolaylaştırması için oluşturuldu.
+
+Parametrelerle araç listelerken parametrelerin undefined olması durumunda toast mesajı eklendi.
+
+Api bağlanma url'leri kötüydü, ana url environmente alındı ve ApiUrlHelper yardımıyla daha düzgün bir hale getirildi.
+
+Servicelerin hepsinde api url düzenlemesi yapıldı.

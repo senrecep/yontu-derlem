@@ -1,0 +1,5 @@
+Add FIG functional browser tests
+
+Run them with: `yarn cypress open --config baseUrl=https://<DEMO-SERVER>.cfpb.gov`
+
+If you have a FIG page locally, you don't need to point it at the remote demo server.

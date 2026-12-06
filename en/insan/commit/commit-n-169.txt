@@ -1,0 +1,4 @@
+Replace deprecated Time.to_s with to_fs
+
+The Rails upgrade has deprecated calling .to_s on a time or integer
+object, and instead would prefer .to_fs is used.

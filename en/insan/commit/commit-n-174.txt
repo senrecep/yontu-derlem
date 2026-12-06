@@ -1,0 +1,4 @@
+Ignore immigration_right_to_work column from cache
+
+- In preparation for the removal of the column
+- Adding this to the other four which will be removed in the same PR

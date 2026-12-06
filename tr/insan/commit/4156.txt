@@ -1,0 +1,1 @@
+GetGoalResultByCustomerIdAndMonthCountData servis parametrelerine campaignId eklendi.

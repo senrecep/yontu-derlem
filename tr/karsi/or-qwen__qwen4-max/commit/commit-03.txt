@@ -1,0 +1,14 @@
+refactor(ödeme): eski ödeme modülünü kaldır, yeni sağlayıcıya geç
+
+Eski ödeme modülü artık bakım maliyeti yüksek ve güncel gereksinimleri
+karşılamayan bir yapıdaydı; sağlayıcı tarafındaki API değişikliklerini
+takip etmek için sürekli ek yama gerekiyordu.
+
+Yeni sağlayıcı, ihtiyaç duyduğumuz akışları (kayıtlı kart, iade ve
+webhook tabanlı durum bildirimi) tek bir entegrasyon üzerinden sunuyor.
+Bu sayede iki ayrı ödeme yolunu birlikte sürdürmek zorunda kalmıyoruz
+ve sağlayıcıya özel kod çağrı noktalarından tek bir arayüz arkasına
+toplanıyor.
+
+Eski modüle ait kod, yapılandırma anahtarları ve testler kaldırıldı;
+çağıran taraflar yeni sağlayıcı adaptörüne yönlendirildi.

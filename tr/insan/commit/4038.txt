@@ -1,0 +1,1 @@
+Çatı limiti tutar ve oran'a currency-mask eklendi.

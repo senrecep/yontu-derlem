@@ -1,0 +1,1 @@
+istatistikte histogram, distributions, mean-std eklendi

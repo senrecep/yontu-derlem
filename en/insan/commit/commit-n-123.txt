@@ -1,0 +1,5 @@
+Update Switch-ingress-to-v1-ingress-controller
+
+The `new` tag has been left on the current, zero weighted, example
+
+Question - is having the current ingress labelled as `servicename-green` and the new version `servicename-new-green` okay, or should we be using the blue/green split we did when transitioning the clusters?

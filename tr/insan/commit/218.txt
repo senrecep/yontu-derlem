@@ -1,0 +1,4 @@
+belgeler.dtd'ye yapılan eklemeler nedeniyle
+docbook.rng hata vermeye başlayınca belgeler.dtd'den
+belgeler.rng üretildi ve doğrulama için belgeler.rng
+kullanılmaya başlandı.

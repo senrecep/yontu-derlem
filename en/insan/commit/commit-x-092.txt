@@ -1,0 +1,7 @@
+web: remove Options for event listeners (#1470)
+
+Options were never actually applied and there was no way to use anything beside Options.DEFAULT
+
+It's still possible to set options using k/js `addEventListener` on the element's reference
+
+Co-authored-by: Oleksandr Karpovich <oleksandr.karpovich@jetbrains.com>

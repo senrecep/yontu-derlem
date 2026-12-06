@@ -1,0 +1,38 @@
+Hata ayıklamayı başlat
+Devam et
+Duraklat
+Adım adım geç
+İçine gir
+Dışarı çık
+Yeniden başlat
+Durdur
+Kesme noktası ekle
+Tüm kesme noktalarını kaldır
+Kesme noktalarını devre dışı bırak
+Koşullu kesme noktası düzenle
+İzleme ifadesi ekle
+Değişkenler
+Çağrı yığını
+Hata ayıklama konsolu
+Yapılandırma dosyasını aç
+Yeni yapılandırma ekle
+İmlece kadar çalıştır
+Değeri panoya kopyala
+Bellekte görüntüle
+Kesme noktası belirtilen satırda doğrulanamadı.
+Hata ayıklayıcı bağdaştırıcısı başlatılamadı.
+Hedef işleme bağlanılamadı: bağlantı reddedildi.
+Kaynak dosya bulunamadı. Yolu kontrol edin.
+İfade değerlendirilemedi: tanımsız değişken.
+Hata ayıklama oturumu beklenmedik şekilde sonlandı.
+Yapılandırmada "program" özelliği eksik.
+Bir değişkenin değerini değiştirmek için çift tıklayın.
+Koşul doğru olduğunda yürütmeyi durdurur.
+Yalnızca kullanıcı kodunda adım atmak için bu seçeneği etkinleştirin.
+İfadeyi değerlendirmek için Enter tuşuna basın.
+Çalışan iş parçacığı yok.
+Oturum zaman aşımına uğradı. Yeniden denemek ister misiniz?
+Yakalanmamış özel durumlarda durdur
+Tüm özel durumlarda durdur
+Günlük noktası ekle
+Çıktıyı temizle

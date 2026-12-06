@@ -1,0 +1,1 @@
+api bağlantisi değiştirildi ve axios'a gecildi

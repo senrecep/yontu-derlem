@@ -1,0 +1,23 @@
+Use `innerText` instead of `textContent`
+
+IE8 does not support `Node.textContent` [1] but does support `HTMLElement.innerText` [2].
+
+This means at the minute in IE8:
+- we're seeing the error "'textContent' is null or not an object" on any page that uses the Character Count or Accordion (which also causes script execution to stop, affecting other components on the page)
+- the Accordion is missing text for the 'Show/Hide all sections' and 'Show/Hide section' buttons
+- the Character Count is displaying the fallback message
+
+According to MDN [3], the main differences between `Node.textContent` and `HTMLElement.innerText` are:
+
+- `textContent` gets the content of all elements, including `<script>` and `<style>` elements. In contrast, `innerText` only shows "human-readable" elements.
+- `textContent` returns every element in the node. In contrast, `innerText` is aware of styling and won't return the text of "hidden" elements.
+   Moreover, since `innerText` takes CSS styles into account, reading the value of `innerText` triggers a reflow to ensure up-to-date computed styles. (Reflows can be computationally expensive, and thus should be avoided when possible.)
+- Both `textContent` and `innerText` remove child nodes when altered, but altering `innerText` in Internet Explorer (version 11 and below) also permanently destroys all descendant text nodes. It is impossible to insert the nodes again into any other element or into the same element after doing so.
+
+Other than triggering a reflow, I don't think any of these are relevant where we're currently using `textContent`, so we should use `innerText` in order to support these older browsers.
+
+(We might want to consider swapping back to `textContent` once we have dropped support for IE8 to avoid the unneccesary reflows)
+
+[1]: https://caniuse.com/textcontent
+[2]: https://caniuse.com/innertext
+[3]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent#differences_from_innertext

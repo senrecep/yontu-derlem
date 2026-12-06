@@ -1,0 +1,1 @@
+Kiralama sayfasında anlık fiyat hesaplaması için CalculateTotalPrice methodu back-end tarafı için oluşturuldu.

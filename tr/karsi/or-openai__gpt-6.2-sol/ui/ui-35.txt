@@ -1,0 +1,36 @@
+Diskleri Yenile
+Disk Yönetimi
+Seçili diskteki tüm veriler silinecek. Devam etmek istiyor musunuz?
+İptal
+Değişiklikleri Uygula
+Yeni Bölüm Oluştur
+Bölümü Biçimlendir
+Biçimlendirmeden önce önemli dosyalarınızı yedekleyin.
+Sürücü Harfini Değiştir
+Bu sürücü harfi zaten kullanılıyor.
+Disk Bilgilerini Görüntüle
+Disk algılanmadı. Bağlantıyı kontrol edip yeniden deneyin.
+Yeniden Dene
+Salt Okunur Olarak Bağla
+Disk yazmaya karşı korumalı.
+Birimi Genişlet
+Birimi genişletmek için bitişiğinde yeterli ayrılmamış alan yok.
+Birimi Küçült
+Bu birim belirtilen boyuta küçültülemiyor.
+Bekleyen İşlemleri Göster
+Değişiklikler, Uygula düğmesine basana kadar diske yazılmaz.
+Bekleyen Değişiklikleri At
+Bölümü Sil
+Bölümü silerseniz içindeki tüm verilere erişiminizi kaybedersiniz.
+Disk Sağlığını Denetle
+Diskte hata algılandı. Önemli dosyalarınızı en kısa sürede yedekleyin.
+Güvenle Çıkar
+Disk kullanımda. Açık dosyaları kapatıp yeniden deneyin.
+Dosya Sistemi Seç
+Seçilen dosya sistemi bu birim boyutunu desteklemiyor.
+Bağlama Noktası Ekle
+Bağlama noktası olarak boş bir klasör seçin.
+Ayrıntıları Göster
+İşlem sürüyor. Tamamlanana kadar diskin bağlantısını kesmeyin.
+İşlem tamamlanamadı. Ayrıntılar için işlem günlüğünü açın.
+İşlem Günlüğünü Aç

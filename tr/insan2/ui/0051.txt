@@ -1,0 +1,40 @@
+Veri değerleri için 3-B bakış etkinleştirir.
+3-B bakış türünü seçilir.
+Lİsteden bir şekil seçer.
+Çizgi grafikleri için yığılmış seriler görüntüler.
+Yığılmış seriler değerleri birbirlerinin üzerine konulmuş görüntüler.
+Yığılmış seriler değerleri yüzde olarak görüntüler.
+Düz çizgi
+Çizilecek çizginin türünü seçin.
+Çizginin veya eğrinin özelliklerini ayarlayabileceğiniz bir iletişim penceresi açar.
+XY dağılım grafiğinde, verilerin sıralanma düzeni farklı olsa bile, noktaları artan x değerleriyle bağlar.
+Sütun ve Çizgi grafik türünde çizgi sayılarını ayarlar.
+Temel bir çizelge türü seçin.
+Dönem
+En uygun
+Orta
+Kaynağın yanında
+Metni Çevir
+Gösterge girişini gizle
+Seçilen veri serisi veya veri noktası için gösterge girdisini gösterme.
+Gösterge Girişi
+Veri serisi:
+Çizelgedeki tüm veri serilerinin listesini görüntüler. Veri serilerini düzenlemek için giriş üzerine tıklayın. Listede seçilmiş olan veri serisinin arkasına yeni seri eklemek için Ekle düğmesine tıklayın.
+Ekle
+Veri Serileri listesinde seçili girişin altına yeni bir seri ekler. Eğer bir giriş seçilmiş ise, yeni veri serisi için aynı çizelge türü getirilir.
+Yukarı
+Veri Serileri listesinde seçilmiş girişi yukarı taşır.
+Kaldır
+Seçilmiş olan girişi Veri Serileri listesinden siler.
+Aşağı
+Veri Serileri listesinde seçilmiş girişi aşağı taşır.
+Veri aralıkları:
+Veri Serileri liste kutusunda seçilmiş olan veri serisi tarafından kullanılan tüm veri aralıklarını görüntüler. Her bir veri aralığı, rol ismini ve kaynak aralık adresini görüntüler.
+Veri aralığı liste kutusundan İkinci sütunun veri kaynağı adresini görüntüler. Aralığı metin kutusunda girebilir veya belgede fareyle sürükleyerek seçebilirsiniz. Calc'da veri aralığı seçerken iletişimi küçültmek için, Veri aralığı seçin düğmesine tıklayın.
+Veri etiketleri
+Kategorilerin kaynak veri adresini gösterir (bir kategori çizelgesinde x-ekseninde görebileceğiniz metinler). Bir XY çizelgesi için, veri noktalarında görüntülenen veri etiketlerinin kaynak aralığı, metin kutusunda görülür. Calc'da veri aralığı seçerken iletişimi küçültmek için, Veri aralığı seçin düğmesine tıklayın.
+Kişisel veri serisi için veri aralığını özelleştir
+Açıklamayı çizelgenin soluna yerleştirir.
+Açıklamayı çizelgenin sağına yerleştirir.
+Açıklamayı çizelgenin üstüne yerleştirir.
+Açıklamayı çizelgenin altına yerleştirir.

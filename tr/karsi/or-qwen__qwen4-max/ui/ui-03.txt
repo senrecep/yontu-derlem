@@ -1,0 +1,38 @@
+Gizlilik ve güvenlik
+Çerezleri engelle
+Üçüncü taraf çerezlerini engelle
+Tarama verilerini temizle
+Gizli pencere aç
+İzlenme Koruması
+Sıkı
+Dengeli
+Özel
+Konumunuza erişmek isteyen siteler
+Kamera ve mikrofon izinleri
+Bildirim göndermek isteyen siteler
+Açılır pencereleri ve yönlendirmeleri engelle
+Beni İzleme istekleri gönder
+Güvenli DNS kullan
+Kayıtlı parolaları yönet
+Ödeme yöntemlerini kaydet ve doldur
+Site ayarları
+İzin verilenler
+Engellenenler
+Varsayılana sıfırla
+Değişiklikleri kaydet
+Vazgeç
+Tüm çerezleri ve site verilerini sil
+Bu site için korumayı kapat
+Koruma bu sitede devre dışı
+Ayarlar kaydedilemedi. Lütfen yeniden deneyin.
+Bağlantı kurulamadı. Ağınızı denetleyip tekrar deneyin.
+Bu ayar yöneticiniz tarafından kilitlendi.
+Tarama verileri temizlenirken bir hata oluştu.
+Bu alan boş bırakılamaz.
+Geçerli bir adres girin, örneğin https://ornek.com
+Gizli pencerede geçmişiniz ve çerezleriniz kaydedilmez.
+Sıkı koruma, bazı sitelerin düzgün çalışmamasına yol açabilir.
+Son temizleme: bugün 14.32
+Şimdi temizle
+Uygula ve yeniden başlat
+Tarayıcıyı kapatırken çerezleri sil

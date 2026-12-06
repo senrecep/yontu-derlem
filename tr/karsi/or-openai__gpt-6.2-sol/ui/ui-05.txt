@@ -1,0 +1,36 @@
+Oynat
+Duraklat
+Sonraki parça
+Bu parça oynatılamıyor.
+Önceki parça
+Kuyruğa ekle
+Oynatmak veya duraklatmak için boşluk tuşuna basın.
+Karışık çal
+Sırayı tekrarla
+Bu parçayı tekrarla
+Oynatma sırasını göster
+İnternet bağlantısı kesildi.
+Sesi kapat
+Sesi aç
+Parçada ileri veya geri gitmek için ilerleme çubuğunu sürükleyin.
+Dosya aç
+Bu ses biçimi desteklenmiyor.
+Albüme git
+Sanatçıyı görüntüle
+Ses çıkışını seç
+Ses aygıtı bulunamadı.
+Çalma listesine ekle
+Çalma listesinden kaldır
+Bir sonraki parça olarak çal
+Oynatma sırası boş.
+Yeniden dene
+Oynatma hızını değiştir
+Parçanın başına dön
+Dosya taşınmış veya silinmiş olabilir.
+Ekolayzır
+Tam ekrandan çıkmak için Esc tuşuna basın.
+Küçük oynatıcıya geç
+Parça yüklenirken bir hata oluştu.
+Kitaplığı yenile
+Son çalınanlar
+Çevrimdışı dinlemek için indir

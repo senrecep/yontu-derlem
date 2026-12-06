@@ -1,0 +1,41 @@
+Girintili bir kod bloğu için kod girerken, eşleşen bir çift sol ve sağ sınırlayıcı (parantez, köşeli parantez, kaşlı ayraç veya üçlü tırnak) içindeyken veya bir dekoratör belirttikten sonra etkileşimli kabuğun varsayılan Python istemi.
+
+Kaynağı ayrıştırarak ve ayrıştırma ağacında gezinerek tespit edilebilecek uyumsuzlukların çoğunu işleyerek Python 2.x kodunu Python 3.x koduna dönüştürmeye çalışan bir araç.
+
+2to3, standart kitaplıkta `lib2to3'; bağımsız bir giriş noktası şu şekilde sağlanır`Tools/scripts/2to3`. Bakınız `2to3-referans`.
+
+Soyut temel sınıflar `duck-typing`i, `hasattr` gibi diğer teknikler beceriksiz veya tamamen yanlış olduğunda arayüzleri tanımlamanın bir yolunu sağlayarak tamamlar (örneğin `sihirli yöntemlerle`). ABC'ler, bir sınıftan miras almayan ancak yine de `isinstance` ve `issubclass` tarafından tanınan sınıflar olan sanal alt sınıfları tanıtır; `abc` modül belgelerine bakın. Python comes with many built-in ABCs for data structures (in the `collections.abc` module), numbers (in the `numbers` module), streams (in the `io` module), import finders and loaders (in the `importlib.abc` module). `abc` modülü ile kendi ABC'lerinizi oluşturabilirsiniz.
+
+Yerel değişkenlerin açıklamalarına çalışma zamanında erişilemez, ancak global değişkenlerin, sınıf niteliklerinin ve işlevlerin açıklamaları, sırasıyla modüllerin, sınıfların ve işlevlerin `__annotations__` özel özelliğinde saklanır.
+
+Bu işlevi açıklayan `variable annotation`, `function annotation`, `484` ve `526`'e bakın. Ek açıklamalarla çalışmaya ilişkin en iyi uygulamalar için ayrıca bkz. `annotations-howto`.
+
+`keyword argument`: bir işlev çağrısında bir tanımlayıcının (ör. `ad=`) önüne geçen veya bir sözlükte `**` ile başlayan bir değer olarak geçirilen bir argüman. Örneğin, "3" ve "5", aşağıdaki `complex`: çağrılarında anahtar kelimenin bağımsız değişkenleridir:
+
+`positional argument`: anahtar kelime argümanı olmayan bir argüman. Konumsal bağımsız değişkenler, bir bağımsız değişken listesinin başında görünebilir ve/veya "*" ile başlayan bir :term:"iterable" öğesinin öğeleri olarak iletilebilir. Örneğin, "3" ve "5", aşağıdaki çağrılarda konumsal bağımsız değişkenlerdir:
+
+Bağımsız değişkenler, bir işlev gövdesindeki adlandırılmış yerel değişkenlere atanır. Bu atamayı yöneten kurallar için `calls` bölümüne bakın. Sözdizimsel olarak, bir argümanı temsil etmek için herhangi bir ifade kullanılabilir; değerlendirilen değer yerel değişkene atanır.
+
+`async with` ifadesinde görülen ortamı `__aenter__` ve `__aexit__` yöntemlerini tanımlayarak kontrol eden bir nesne. `492` de anlatıldı.
+
+Bir `asynchronous generator literatör' döndüren bir işlev. Bir `async for` döngüsünde kullanılabilen bir dizi değer üretmek için `yield` ifadeleri içermesi dışında `async def` ile tanımlanmış bir eşyordam işlevine benziyor.
+
+Genellikle bir asenkron üreteç işlevine atıfta bulunur, ancak bazı bağlamlarda bir *asynchronous generator iterator*e karşılık gelebilir. Amaçlanan anlamın net olmadığı durumlarda, tam terimlerin kullanılması belirsizliği önler.
+
+Bir asenkron üretici fonksiyonu, `await` ifadelerinin yanı sıra `async for` ve `async with` ifadeleri içerebilir.
+
+Bir `asynchronous generator` ` işlevi tarafından oluşturulan bir nesne.
+
+Bu, `__anext__` yöntemi kullanılarak çağrıldığında, bir sonraki `yield` ifadesine kadar asynchronous generator işlevinin gövdesini yürütecek, beklenebilir bir nesne döndüren bir `asynchronous iterator.
+
+Her `yiald`, konum yürütme durumunu hatırlayarak (yerel değişkenler ve bekleyen try ifadeleri dahil) işlemeyi geçici olarak askıya alır.
+
+Bir `async for` ifadesinde kullanılabilen bir nesne. `__aiter__` yönteminden bir `asynchronous iterator` ` döndürmelidir. `492` de tanıtıldı.
+
+Noktalı ifadeler kullanılarak adıyla başvurulan bir nesneyle ilişkili değer. Örneğin, o nesnesinin a özniteliği varsa, bu nesneye o.a olarak başvurulur.
+
+`await` ifadesinde kullanılabilen bir nesne. Bir `coroutine` veya `__await__` yöntemine sahip bir nesne olabilir. Ayrıca bakınız `492`.
+
+Benevolent Dictator For Life, namı diğer Guido van Rossum, Python'un yaratıcısı.
+
+Bir `dosya nesnesi` `bayt benzeri nesneler` okuyabilir ve yazabilir. İkili dosya örnekleri, ikili modda açılan dosyalardır (`'rb'`, `'wb'` veya `'rb+'`), `sys.stdin.buffer`, :data: "sys.stdout.buffer" ve `io.BytesIO` ve `gzip.GzipFile` örnekleri.

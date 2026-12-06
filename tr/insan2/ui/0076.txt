@@ -1,0 +1,40 @@
+Bu uzantıyı Mozilla’ya şikâyet et
+Bu temayı Mozilla’ya şikâyet et
+Sorun nedir?
+Hangi sorunu seçeceğinize karar veremediniz mi? Uzantıları ve temaları şikâyet etme hakkında daha fazla bilgi alın
+Sorunu açıklayın (isteğe bağlı)
+Elimizde ayrıntılı bilgi olursa sorunu çözmemiz kolaylaşır. Lütfen yaşadığınız sorunu açıklayın. Web’in sağlığını korumaya yardımcı olduğunuz için teşekkür ederiz.
+Not: Kişisel bilgilerinizi (ad, e-posta adresi, telefon numarası, fiziksel adres vb.) yazmayın. Mozilla bu raporları kalıcı olarak saklar.
+Vazgeç
+İleri
+Geri dön
+Gönder
+{ $addon-name } şikâyeti iptal edildi.
+Şikâyetinizi bizimle paylaştığınız için teşekkür ederiz. { $addon-name } eklentisini kaldırmak ister misiniz?
+Şikâyetinizi bizimle paylaştığınız için teşekkür ederiz.
+Şikâyetinizi bizimle paylaştığınız için teşekkür ederiz. { $addon-name } uzantısını kaldırdınız.
+Şikâyetinizi bizimle paylaştığınız için teşekkür ederiz. { $addon-name } temasını kaldırdınız.
+{ $addon-name } şikâyeti gönderilirken bir hata oluştu.
+Kısa bir süre önce başka bir rapor gönderdiğiniz için { $addon-name } raporu gönderilmedi.
+Evet, kaldır
+Hayır, kalsın
+Yeniden dene
+Bilgisayarıma zarar verdi veya verilerimi tehlikeye attı
+Örnek: Kötü amaçlı yazılım yüklüyor veya veri çalıyor
+Spam içeriyor veya istenmeyen reklamlar ekliyor
+Örnek: Web sayfalarına reklam yerleştiriyor
+Bana haber vermeden veya sormadan arama motorumu, giriş sayfamı veya yeni sekmemi değiştirdi
+Uzantıyı şikâyet etmeden önce ayarlarınızı değiştirmeyi deneyebilirsiniz:
+Varsayılan arama ayarlarınızı değiştirin
+Giriş sayfanızı ve yeni sekmenizi değiştirin
+Olduğunu iddia ettiği gibi bir şey değil
+Örnek: Yanıltıcı açıklama veya görüntü
+Çalışmıyor, web sitelerini bozuyor veya Firefox tarayıcımı yavaşlatıyor
+Çalışmıyor veya tarayıcı ekranını bozuyor
+Örnek: Özellikler yavaş, kullanması zor veya çalışmıyor; sitelerin bazı kısımları yüklenmiyor veya bozuk görünüyor
+Bir hata (bug) bulmuş olabilirsiniz. Buradan rapor göndermenin yanı sıra, işlevsellik sorunlarını çözmenin en iyi yolu uzantının geliştiricisiyle iletişime geçmektir. Geliştirici bilgilerine ulaşmak için uzantının sitesini ziyaret edin.
+Bir hata (bug) bulmuş olabilirsiniz. Buradan rapor göndermenin yanı sıra, işlevsellik sorunlarını çözmenin en iyi yolu temanın geliştiricisiyle iletişime geçmektir. Geliştirici bilgilerine ulaşmak için temanın sitesini ziyaret edin.
+Nefret söylemi, şiddet veya yasa dışı içerik içeriyor
+Not: Telif hakkı ve ticari marka sorunlarını ayrı bir yerden rapor etmeniz gerekiyor. Sorunu rapor etmek için bu yönergeleri kullanın.
+Bunu yüklemek istemedim ve nasıl kurtulacağımı bilmiyorum
+Örnek: Bir yazılım, bu eklentiyi benim iznim olmadan yüklemiş

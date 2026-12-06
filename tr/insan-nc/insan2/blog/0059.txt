@@ -1,0 +1,19 @@
+Windows 8 üzerinde geliştirme yapabilmemiz için öncelikle bilgisayarımıza Windows 8 ve Visual Studio 2011 kurmuş olmamız lazım.
+
+Windows 8 Programlama makalemde kurulumlar ile ilgili bilgi vermiştim.
+
+Eğer MSDN üyeliğiniz varsa, Visual Studio 2011 Ultimate Edition kurmanızı tavsiye ederim.
+
+Hemen hemen her Visual Studio sürümü ilk çalıştırıldığında bu ekrana benzer bir ekran ile karşılaşırız. Ben Visual C# Development Settings tercihini yaptım, Local Help Documentation seçeneğinden de None seçtim.
+
+Kısa bir yapılandırmanın ardından Visual Studio 2011 Splash Screen ekrana geldi.
+
+Başlangıç ekranımız Visual Studio 2010'dan farklı değil, Visual Studio 2008'den beri çok az değişiklik gösterdi.
+
+Help / About Microsoft Visual Studio menüsünden Hakkında penceresini açtığımızda, bilgisayarımıza Visual Studio bileşenlerinin 11. versiyonlarının ve .Net 4.5 versiyonunun kurulu olduğunu görüyoruz.
+
+File / New Project menüsünden yeni bir proje oluşturmak için New Project dialog kutusunu açtığımızda Metro Style proje şablonlarının geldiğini görüyoruz.
+
+Bu ekranda Grid Application ve Split Application seçeneklerinden birini seçebiliriz.
+
+Windows 8 Programlama başlığını takip ederek özellikle Metro Style uygulama geliştirme konusunda daha ayrıntılı bilgiye sahip olabilirsiniz.

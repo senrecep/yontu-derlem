@@ -1,0 +1,3 @@
+Update hint text on both support and candidate
+
+As we don’t think that "permanent residency" is technically an immigration status, and candidates don't need to put "I have" at the start.

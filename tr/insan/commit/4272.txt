@@ -1,0 +1,1 @@
+Çatı limitleri listeleme ekranında decimal alanlara currency mask düzeltmesi yapıldı.

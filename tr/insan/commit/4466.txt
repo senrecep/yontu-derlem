@@ -1,0 +1,1 @@
+stacks ve tabs klasörleri screens altına taşındı, navigator ler Navigation.js içinde birleştirildi

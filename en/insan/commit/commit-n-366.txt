@@ -1,0 +1,6 @@
+Ensure slugs don't start with a number
+
+Some pages have variations that start with numbers, e.g. the grid
+component has "12 columns w/ 1200px max width". HTML's `id` attribute
+is not allowed to start with a number so adding `details-` to the front
+of slugs ensures we don't break `id`s.

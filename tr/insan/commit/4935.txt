@@ -1,0 +1,3 @@
+inner loop değişti
+
+pre control lü olan kontrolcü pre-control ü olmayan blok kullanıldı

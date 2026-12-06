@@ -1,0 +1,2 @@
+Developer için yazılan ilgili dosyalarda bazı kod bölümlerinin görünümü
+sağlandı.

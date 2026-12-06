@@ -1,0 +1,3 @@
+fom_model_pmsm_edited file created
+
+motor modelini eklemeye başlıyorum

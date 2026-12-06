@@ -1,0 +1,5 @@
+Birkaç ay önce sürekli tekrarladığım bir iş için çözüm aramaya başladım. Her gün onlarca sekmeyi kategorilere ayırıp kaydediyordum ama mevcut eklentiler ya çok karmaşıktı ya da tam istediğim gibi çalışmıyordu. "Madem öyle, kendim yaparım," dedim. Aslında sıfırdan bir eklenti yazmak gözümde büyüyordu, meğerse düşündüğüm kadar zor değilmiş. Temel düzeyde JavaScript ve biraz HTML/CSS bilgisiyle işe koyuldum.
+
+Önce manifest.json dosyasını oluşturup eklentinin temel ayarlarını yaptım. Ardından arka planda çalışacak JavaScript kodunu yazdım; amacım, açık sekmeleri belirlediğim etiketlere göre gruplayıp tek tıkla yer imlerine dönüştürmekti. En zor kısmı, tarayıcının API'lerini doğru kullanmaktı. Tarayıcının geliştirici dökümantasyonunu satır satır okudum, deneme-yanılma yöntemiyle ilerledim. Kodun ilk halinde hatalar aldıkça sinirlensem de her çözüm bulduğumda çocuk gibi sevindim.
+
+Sonunda çalışan ilk sürümü bitirdiğimde inanılmaz bir tatmin duydum. Kendi yazdığım bir araçla hayatımı kolaylaştırmak paha biçilemezdi. Üstelik bu süreç bana, "bir şeyi kendin yapabilme" özgüvenini kazandırdı. Şimdi sırada yeni özellikler var; çünkü insan üretince durmak bilmiyor.

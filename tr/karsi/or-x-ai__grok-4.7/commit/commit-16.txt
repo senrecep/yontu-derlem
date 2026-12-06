@@ -1,0 +1,3 @@
+Dockerfile küçültüldü
+
+İmaj boyutu gereksiz katmanlar kaldırılarak yaklaşık yarıya indirildi.

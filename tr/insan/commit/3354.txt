@@ -1,0 +1,2 @@
+java-oop/instanceof için readme.md içeriği düzenlendi ve soru eklendi.
+java-oop/single-inheritance için readme.md içeriği düzenlendi ve resim eklendi.

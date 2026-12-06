@@ -1,0 +1,1 @@
+[feature]-[22]-[semver-minor]-Rebase ve Conflict başlıkları eklendi ve açıklamlar ile anlatıldı. (#33)

@@ -1,0 +1,1 @@
+DEV ortamında Admin Panel linki .env değeri

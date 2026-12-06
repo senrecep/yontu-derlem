@@ -1,0 +1,3 @@
+sfdm modülü view katmanına controller ve modül değşkenleri eklendi
+
+sfdm modülü view katmanına controller ve modül değşkenleri eklendi

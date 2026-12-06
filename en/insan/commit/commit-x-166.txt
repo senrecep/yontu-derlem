@@ -1,0 +1,11 @@
+[INTERNAL] Move some verbose logging to silly level
+
+This should help analysing issues.
+
+* bundle/Resolver: The list of resolved modules typically gets truncated
+  by the console.log anyways: "... xx more items". So we should think of
+  a better way to output something usefull there if needed (maybe the
+  count of modules?).
+* bundle/Builder: We typically find lots of source maps.
+* buildThemes: Not sure about this one, but I think it is typically OK
+  to not find theme libraries, since they might just not be requested.

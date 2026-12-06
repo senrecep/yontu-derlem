@@ -1,0 +1,1 @@
+Rename artirme-ve-azaltma-operatorleri.md to readme.md

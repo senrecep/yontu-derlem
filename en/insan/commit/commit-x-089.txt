@@ -1,0 +1,5 @@
+Refactor FallingBalls MPP sample to follow KMM project structure. (#2478)
+
+Refactor FallingBalls MPP sample to follow KMM project structure.
+
+- as a result iOS target can be run and debugged using KMM IDE tooling.

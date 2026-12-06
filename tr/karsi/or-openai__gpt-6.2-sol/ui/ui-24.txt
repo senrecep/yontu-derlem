@@ -1,0 +1,36 @@
+Eşitleniyor…
+Tüm dosyalar güncel
+Eşitlemeyi duraklat
+Eşitlemeyi sürdür
+Şimdi eşitle
+Eşitleme ayarları
+Eşitlenecek klasörleri seç
+Son eşitleme: {saat}
+Değişiklikler denetleniyor…
+Yükleme bekleniyor
+İndirme bekleniyor
+{dosya_sayısı} dosya eşitleniyor
+İnternet bağlantısı yok. Bağlantı kurulduğunda eşitleme devam edecek.
+Eşitleme duraklatıldı
+Yalnızca Wi-Fi üzerinden eşitle
+Eşitleme geçmişini görüntüle
+Bulut depolama alanınız dolu. Yeni dosyaları yüklemek için yer açın.
+Çevrimdışı kullanıma aç
+Cihazda yer aç
+Yalnızca çevrimiçi
+Dosya indirilemedi. Yeniden deneyin.
+Yeniden dene
+Başka bir cihazda yapılan değişiklikler alınıyor…
+Bu dosya iki cihazda değiştirildi. Saklamak istediğiniz sürümü seçin.
+Her iki sürümü de sakla
+Yerel sürümü sakla
+Buluttaki sürümü sakla
+Eşitlemeyi 1 saat duraklat
+Dosya adı desteklenmiyor. Dosyayı yeniden adlandırın.
+Dosya kullanımda. Dosyayı kapatıp yeniden deneyin.
+Bu klasöre erişim izniniz yok.
+Eşitleme sorunlarını göster
+Eşitlemeye devam etmek için yeniden oturum açın.
+Bu klasör artık eşitlenmiyor.
+Dosyalarınız güncel. Uygulamayı kapatabilirsiniz.
+Eşitlenen klasörü aç

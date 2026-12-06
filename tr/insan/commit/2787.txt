@@ -1,0 +1,1 @@
+Javascript klasörleri ve index'i oluşturuldu.

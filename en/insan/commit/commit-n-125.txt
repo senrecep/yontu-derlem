@@ -1,0 +1,4 @@
+Feat: remove kops from create cluster
+
+Removing reference to  Kops from `Provisioning EKS clusters`, file `Create a new cluster`
+is a duplicate and no longer needed

@@ -1,0 +1,38 @@
+Alarm kur
+Yeni alarm
+Alarmı düzenle
+Alarmı sil
+Ertele
+Erteleme süresi
+Tekrar günleri
+Zil sesi seç
+Titreşim
+Alarm etiketi
+Kaydet
+Vazgeç
+Zamanlayıcıyı başlat
+Duraklat
+Devam et
+Sıfırla
+Hazır süreler
+Süre ekle
+Süre doldu
+Uyanmak için ekranı yukarı kaydırın
+Ertelemek için ekrana dokunun
+Kapatmak için düğmeyi basılı tutun
+Süre bitince bildirim gönder
+Alarm yok. Başlamak için Yeni alarm düğmesine dokunun.
+Çalışan zamanlayıcı yok.
+Geçersiz saat. Lütfen geçerli bir saat girin.
+Geçmiş bir saat için alarm kurulamaz.
+Bu saatte zaten bir alarm var.
+Zamanlayıcı süresi sıfır olamaz.
+Süre en fazla yirmi dört saat olabilir.
+Erteleme süresi bir ile altmış dakika arasında olmalı.
+Etiket en fazla kırk karakter olabilir.
+Zil sesi yüklenemedi, varsayılan ses kullanılacak.
+Bu alarmı silmek istediğinize emin misiniz?
+Değişiklikler kaydedilmedi. Çıkmak istiyor musunuz?
+Pil tasarrufu modu alarmı geciktirebilir.
+Sessiz mod alarmları etkilemez.
+Bildirim izni verilmedi, alarm sesi duyulmayabilir.

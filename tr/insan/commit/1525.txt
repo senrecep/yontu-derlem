@@ -1,0 +1,1 @@
+modal silme tuşu değişkeni değiştirildi

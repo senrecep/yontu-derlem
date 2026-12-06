@@ -1,0 +1,6 @@
+Dil Tablosu oluşturuldu.
+-Dil tablosu içeriği oluşturuldu.
+-Arama, güncelleme, silme ve ekleme fonksiyonları tanımlandı.
+-Database'e diller eklendi.
+-Server.py da diller sayfası ile ilgili gerekli eklemeler yapıldı.
+-Diller.py oluşturuldu.

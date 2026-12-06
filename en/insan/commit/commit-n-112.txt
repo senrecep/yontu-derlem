@@ -1,0 +1,3 @@
+style: :art: Move certificate functions to helper package
+
+By organising the code this way it allows other packages to import and use these functions. Other tests and Cloud Platform code bases require cert creation, so this could be useful in the future. It also keeps the `integration_tests` package small and lightweight.

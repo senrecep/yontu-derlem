@@ -1,0 +1,20 @@
+Yeni Rubocop ofanslarını düzelt
+
+Ofansların pek çoğu yeni eklenen Style/StringConcatenation cop'undan
+kaynaklanıyor.  Bunların düzeltmesi görece basit.
+
+Fakat yeni eklenen Lint/MissingSuper cop'u biraz sorunlu.  Bu cop'u
+etkisizleştirmek yerine korumayı tercih ettim.  Yararı şu: meta
+programlamada sık yapılan bir hata yazılan meta kodun miras almalarda
+aksaması.  Bu cop'un zorladığı üzre miras alan tarafta önce super'in
+çalışması bu hataların yakalanması açısında çok faydalı.  Fakat cop
+miras alan tarafta `initialize` metodunda da super kullanılmasını
+istiyor ki bu istek çoğu zaman yersiz ve hatalara yol açabiliyor
+(muhtelemen gelecekte bir opsiyon koyacaklardır).  Bu nedenle şöyle
+yaptım:
+
+- `included` ve `extended` gibi meta hooklarında `super` kullanarak
+  Cop'a uydum (testlerde hata olursa meta kodda sorun olduğu anlamına
+  gelir)
+
+- `initialize`'da ön tanımlı olarak inline şekilde disable yaptım.

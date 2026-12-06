@@ -1,0 +1,40 @@
+Güncellemeleri Denetle
+Şimdi Yükle
+Daha Sonra Hatırlat
+Bu sürümü atla
+Güncelleme indiriliyor, lütfen bekleyin.
+Yeni bir sürüm kullanıma hazır.
+Sunucuya bağlanılamadı. İnternet bağlantınızı denetleyip yeniden deneyin.
+Yeniden Dene
+İptal
+Sürüm notlarını görüntülemek için tıklayın.
+Ayarlar
+Otomatik güncellemeleri etkinleştir
+Yalnızca kablosuz ağa bağlıyken indir
+Güncelleme paketi doğrulanamadı. Dosya bozulmuş olabilir.
+Kurulumu tamamlamak için uygulamayı yeniden başlatın.
+Yeniden Başlat
+Güncelleme Geçmişi
+Diskte yeterli boş alan yok. En az 500 MB yer açın.
+Bu düğme, bekleyen tüm güncellemeleri sırayla yükler.
+Kurulum sırasında bilgisayarınızı kapatmayın.
+İndirmeyi Duraklat
+İndirmeyi Sürdür
+Uygulamanız güncel.
+Güncelleme sunucusu yanıt vermiyor. Daha sonra yeniden deneyin.
+Beta sürümlerini al
+Bu seçenek açıkken deneme sürümleri de indirilir ve kararsız olabilir.
+Önceki Sürüme Dön
+Yönetici izni gerekiyor. Devam etmek için parolanızı girin.
+Ayrıntıları Göster
+Ayrıntıları Gizle
+Son denetim: bugün 09:42
+Kurulum başarısız oldu. Hata kodu: UPD-1043
+Güncellemeleri denetleme sıklığını buradan değiştirebilirsiniz.
+Her gün denetle
+Her hafta denetle
+Hiçbir zaman denetleme
+Güncelleme başarıyla yüklendi.
+Günlük Dosyasını Aç
+Bu güncelleme önemli güvenlik düzeltmeleri içeriyor.
+Kapat

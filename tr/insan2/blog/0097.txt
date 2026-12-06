@@ -1,0 +1,41 @@
+Git’i diğer sürüm kontrol sistemlerinden ayıran bece en büyük artısı açık kaynak kodlu pek çok proje tarafından kullanılması olmuştur. Tabi ki SVN ve BZR’nin de bu konudaki getirdiği özellikleri de yadsımak pek mümkün olmasa da şu an geliştirme pazarında Git rakiplerini gerek esnek ve kullanışlı yapısı gerekse Github, Gitlab ve Bitbucket gibi büyük geliştirme ortamlarında yer bularak arkada bıraktı. Benim git ile tanışmam da Python ile tanışmam ile neredeyse eş zamanlı olarak gerçekleşti.
+
+Bu yazımda sıkça hayatımı kurtaran bazı git kullanımlarından ve en çok kullandığım git uygulamalarından bahsedeceğim.
+
+Github 2008 yılında servise alınmış bir git projeleri için web tabanlı bir depolama servisidir. Sayısı yüz milyonları bulan kullanıcı ve organizasyon havuzu ile milyarlarca depoya ev sahipliği yapan bir sunucu servisi olmakla beraber, forum ve proje bazlı discussion board gibi özellikleri ile ayrıca bir topluluk ve actions özelliği ile de bir continious integration gibi bir rolü bulunmakta.
+
+Açık kaynak kodlu bir git servisidir. Pek çok özelliği ile github için açık kaynak kodlu bir alternatiftir diyebiliriz. Ağustos 2017 itibarıyla kullanıma sunulmuştur. Ayrıca yerel sunucunuza gitlab-ce ismindeki açık kaynak kodlu sunucusunu kurarak kendinize ait bit git sunucusu oluşturabilirsiniz. Ben de bizatihi kendisini bu sebeple kullanıyorum.
+
+Gitkraken tam teşekküllü bir git editörüdür. Kolaylıkla branchlerinizi ve depolarınızı yönetebilir, depo geçmişinizi inceleyebilir ve en sevdiğim özelliği olan kendi editörü ile projenizde değişiklikler yapabilirsiniz. Ayrıca bu editörü bir difftool olarak çalışmakta. Özellikle onlarca branch arasında git gel yapan ve merge işlemlerinde çıkan conflictlerden yılan birisiyseniz tam size göre bir özellik.
+
+Bu komut ile dosyayı sildikten sonra bir force-push atarsanız bütün sorunlarınız düzelecektir.
+
+Zamanla farklı farklı branchler ile çalışıp bazılarını master ile mergeledikten sonra silmeyi unutabiliriz. Bu durumda aşağıdaki komut işimizi görecektir.
+
+Bu komut halihazırda master ile birleştirilmiş branchleri listeleyip bunların silinmesini sağlayacaktır.
+
+Eğer ki bir önceki commiti yanlışlıkla başka bir isimde attıysanız bu commiti sahiplenmek için aşağıdaki komutu kullanabilirsiniz.
+
+Bu işlemden sonra eğer sunucudaki kopyanızdaki commit sahibini değiştirmek istiyorsanız force-push atmanız gerektiğini hatırlatmalıyım.
+
+Pek çoğumuz Github’da deponun network’üne (örneğin bu sayfa) bakmayı adet edinmiş olabilir. Bunu yapmak için bir git servisi kullanmanıza gerek yok. Kendiniz de komut satırından bunu kolaylıkla görebilirsiniz.
+
+Hepimiz bazen yazım hataları yaparız, ancak Git’in otomatik düzeltme özelliğini etkinleştirdiyseniz, Git’in yanlış yazılmış bir alt komutu otomatik olarak düzeltmesine izin verebilirsiniz.
+
+Bunun sadece mevcut deponuza uygulanmasını istiyorsanız, —global seçeneğini atlayın.
+
+UYARI: 'statis' adında bir Git komutunu çağırdınız, ancak böyle bir komut yok. 0.1 saniye içinde sürdürülüyor, 'status' demek istediğiniz varsayılacak. Üzerinde bulunulan dal: main Dalınız 'origin/main' ile güncel.
+
+Kod deponuz sadece sizin için değil bazen beraber çalıştığınız kişiler için de değerlidir. Birkaç basit uygulama ile deponuzu temiz ve güncel tutabilirsiniz.
+
+Bildiğiniz gibi gitte depoyu temiz tutmanın yollarından birisi .gitignoredosyasını kullanmaktır. Bu dosyayı kullanarak Git’e ikili dosyalar, geçici dosyalar gibi birçok istenmeyen dosyayı saklamamasını söylüyorsunuz.
+
+Deponuzu daha fazla optimize etmek için Git çöp toplamayı kullanabilirsiniz.
+
+Bu komut, siz veya ekibiniz yoğun şekilde bir kodu çekmesini veya düzenleyip değişimleri göndermesi esnasında biriken, deponuzdaki erişilemeyen veya “sahipsiz” git nesnelerini temizleyen dahili bir yardımcı programdır.
+
+Klonlama komutu ile, uzak deponun tamamını kopyalıyorsunuz. Ancak uzak bir depodan yalnızca belirli bir dalı klonlamak istiyorsanız ne olacak?
+
+Eğer ki bash’ın otomatik tamamlama özelliklerinden yararlanmak istiyorsanız git için gerekli bazı bash-completion betikleri ile bunu başarabilirsiniz.
+
+Git, ücretsiz ve açık kaynaklı bir dağıtılmış sürüm kontrol sistemidir. Bu nedenle, özel komut dosyaları yazarak işlevselliğini genişletmeniz kolaydır.

@@ -1,0 +1,1 @@
+Yüklenen PyTorch'un CUDA cihazlarını görmeme problemi düzeltildi

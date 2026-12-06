@@ -1,0 +1,1 @@
+configuration paketi config olarak değiştirildi, SqlUserDetailsService sınıfı oluşturuldu

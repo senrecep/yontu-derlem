@@ -1,0 +1,1 @@
+"status_other" CSS sınıfı ihtiyaç fazlası olduğu için çıkartıldı.

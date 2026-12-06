@@ -1,0 +1,44 @@
+Yazdır
+İptal
+Uygula
+Önizleme
+Yazıcı seçin
+Kopya sayısı
+Tüm sayfalar
+Geçerli sayfa
+Sayfa aralığı
+Seçili alanı yazdır
+Çift taraflı yazdır
+Tek taraflı
+Uzun kenardan çevir
+Kısa kenardan çevir
+Yönlendirme
+Dikey
+Yatay
+Kağıt boyutu
+Kenar boşlukları
+Dar
+Normal
+Geniş
+Özel kenar boşlukları
+Renkli yazdır
+Siyah beyaz
+Taslak kalitesi
+Yüksek kalite
+Sığdır
+Sayfaya sığdır
+Ölçek
+Üst bilgi ve alt bilgi
+Arka planda yazdır
+Yazıcı çevrimdışı
+Kağıt tepsisi boş
+Yazıcı yanıt vermiyor
+Seçilen sayfa aralığı geçersiz
+Kopya sayısı bir ile dokuz yüz doksan dokuz arasında olmalıdır
+Bu yazıcı renkli yazdırmayı desteklemiyor
+Yazdırma işi sıraya alındı
+Yazdırma iptal edildi
+Ayarlar kaydedilemedi
+Varsayılan yazıcıyı kullan
+Son kullanılan ayarlar
+Yazdırma tercihlerini aç

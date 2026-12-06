@@ -1,0 +1,1 @@
+Özellik eklemeleri, hata düzeltmeleri, polyfill

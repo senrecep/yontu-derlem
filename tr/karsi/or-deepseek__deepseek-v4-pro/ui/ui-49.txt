@@ -1,0 +1,40 @@
+Aboneliği Başlat
+Aboneliği İptal Et
+Planı Yükselt
+Planı Düşür
+Ödeme Yöntemini Güncelle
+Fatura Geçmişi
+Sonraki Fatura Tarihi
+Abonelik Detayları
+Kullanıcı Profili
+Çıkış Yap
+Pro Plan
+Temel Plan
+Aylık
+Yıllık
+Şu anki planınız
+Aboneliğiniz aktif değil
+Ödeme başarısız oldu, lütfen tekrar deneyin
+Kredi kartı bilgileri geçersiz
+Yetersiz bakiye
+Abonelik süreniz doldu
+Yeni bir ödeme yöntemi ekleyin
+Varsayılan ödeme yöntemi
+Kart numarası
+Son kullanma tarihi
+Güvenlik kodu
+Ödemelerim
+Faturayı İndir
+Aboneliği Yenile
+Otomatik yenileme açık
+Otomatik yenilemeyi kapat
+Değişiklikleri Kaydet
+İptal Et
+Geri Bildirim Gönder
+Yardım Merkezi
+Sık Sorulan Sorular
+İletişime Geç
+Abonelik avantajlarınızı keşfedin
+Hata: Abonelik bulunamadı
+Lütfen bekleyin
+Aboneliği duraklat

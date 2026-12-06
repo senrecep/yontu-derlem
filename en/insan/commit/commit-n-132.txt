@@ -1,0 +1,3 @@
+Add link checker to create issues on broken links
+
+The link checker will run once per day and create an issue if it finds a broken link.

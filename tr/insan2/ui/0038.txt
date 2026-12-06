@@ -1,0 +1,40 @@
+Sınıf oluşturma dizisi.
+Doğrusal regresyonun parametrelerini matris olarak hesaplar.
+Veri Y
+Y veri dizisi.
+Veri X
+X veri dizisi.
+Doğrusal tür
+Tür=0 olursa doğrular, sıfır noktası üzerinden hesaplanır, diğer durumlarda taşınmış doğrular da hesaplanır.
+Parametreler=0 olursa yalnızca regresyon katsayıları hesaplanır. Diğer durumlarda diğer değerler de hesaplanır.
+Üstel regresyonun parametrelerini matris olarak hesaplar.
+İşlev türü
+Tür=0 olursa y=m^x biçiminde işlevler hesaplanır, diğer durumlarda y=b*m^x şeklinde işlevler de hesaplanır.
+Regresyon doğrusu üzerinde noktalar hesaplar.
+Regresyon temeli olarak X veri dizisi.
+Yeni veri X
+Değerlerin yeniden hesaplanması için X veri dizisi.
+Tür=0 olursa doğrular, sıfır noktası üzerinden hesaplanır. Diğer durumlarda taşınmış doğrular da hesaplanır.
+Üstel regresyon işlevi üzerinde nokta hesaplar.
+Tür=0 olursa y=m^x biçiminde işlevler hesaplanır. Diğer durumlarda y=b*m^x şeklinde işlevler da hesaplanır.
+Değişken listesinin içerdiği sayı miktarını belirler.
+Değer 1; değer 2;... değişik veri tipleri içeren ancak yalnızca sayıların sayıldığı değişkenlerdir.
+Değişken listesinin içerdiği değer sayısını belirler.
+Değer 1; değer 2;... sayılacak değerleri temsil eden değişkenlerdir.
+Değişken listesinin en büyük sayısını verir.
+Sayı 1; sayı 2;... en büyük olanı belirlenecek sayısal değerlerdir.
+Değişken listesinin en büyük değerini verir. Metin sıfır olarak değerlendirme.
+Değer 1; değer 2;... en büyük değerleri belirlenecek olan değişkenlerdir.
+Değişken listesinin en küçük sayısını verir.
+Sayı 1; sayı 2;... en küçük sayıları belirlenecek sayısal değişkenlerdir.
+Değişken listesinin en küçük değerini verir. Metin sıfır olarak değerlendirilir.
+Değer 1; değer 2;... en küçük sayıları belirlenecek olan değişkenlerdir.
+Bir örneğe dayanarak varyansı hesaplar.
+Sayı 1; sayı 2;... popülasyondan alınmış bir örneği temsil eden sayısal değişkenlerdir.
+Bir örnekten yola çıkarak varyansı hesaplar. Metin sıfır olarak değerlendirilir.
+Değer 1; değer 2;... popülasyondan alınan bir örneği temsil eden değişkenlerdir.
+Tüm popülasyona dayanarak varyansı hesaplar.
+Sayı 1; sayı 2;... bir popülasyonu temsil eden sayısal değişkendir.
+Sayı 1; sayı 2;... bir popülasyonu temsil eden sayısal değişkenlerdir.
+Tüm popülasyondan yola çıkarak varyansı hesaplar. Metin sıfır olarak değerlendirilir.
+Değer 1; değer 2;... bir popülasyonu temsil eden değişkenlerdir.

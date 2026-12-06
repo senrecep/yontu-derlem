@@ -1,0 +1,2 @@
+Gruplar sayfasının içeriği güncellendi.
+Sidebar eklendi ve javascript düzenlemesi yapıldı.

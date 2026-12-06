@@ -1,0 +1,34 @@
+Kitaplığa ekle
+Kitap bulunamadı.
+Okumaya devam et
+Başlığa göre sırala
+Yazara göre sırala
+Son okunanlar
+Bir kitabı açmak için üzerine dokunun.
+Dosya biçimi desteklenmiyor.
+Koleksiyon oluştur
+Koleksiyondan kaldır
+Kitaplıkta ara
+Uzun basarak birden fazla kitap seçebilirsiniz.
+Kitap indirilemedi. İnternet bağlantınızı kontrol edin.
+Sil
+İptal
+Tümünü seç
+Okundu olarak işaretle
+Kitap bilgileri
+Dosya bozuk ya da eksik.
+Izgara görünümü
+Liste görünümü
+Kitaplığınız henüz boş. İlk kitabınızı eklemek için + simgesine dokunun.
+Eşitleme başarısız oldu. Daha sonra yeniden deneyin.
+Yeniden dene
+Paylaş
+Bu kitap DRM ile korunuyor ve açılamıyor.
+Kitapları cihazlar arasında eşitlemek için oturum açın.
+Filtrele
+Okunmamış kitaplar
+Depolama alanı yetersiz.
+Kapak resmini değiştir
+Kaydırarak kitaplar arasında gezinebilirsiniz.
+Bu kitabı silmek istediğinizden emin misiniz?
+Ayarlar

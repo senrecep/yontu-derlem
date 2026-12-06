@@ -1,0 +1,39 @@
+Yeni Klasör
+Dosyayı Aç
+Farklı Kaydet…
+Kes
+Kopyala
+Yapıştır
+Yeniden Adlandır
+Çöp Kutusuna Taşı
+Kalıcı Olarak Sil
+Özellikler
+Gizli dosyaları göster
+Sıralama ölçütü: Ad
+Sıralama ölçütü: Değiştirilme tarihi
+Simge görünümü
+Liste görünümü
+Tümünü Seç
+Geri Al
+İptal
+Tamam
+Değiştir
+Atla
+Seçili öğeleri sıkıştırmak için sağ tıklayın.
+Dosyaları buraya sürükleyerek taşıyabilirsiniz.
+Ctrl tuşuna basılı tutarak birden fazla öğe seçebilirsiniz.
+Klasör yolunu kopyalamak için adres çubuğuna tıklayın.
+Bu dosya bulunamadı. Taşınmış ya da silinmiş olabilir.
+Bu klasöre yazma izniniz yok.
+Diskte yeterli boş alan yok.
+Aynı adda bir dosya zaten var.
+Dosya adı şu karakterleri içeremez: \ / : * ? " < > |
+Dosya başka bir uygulama tarafından kullanıldığı için silinemedi.
+Ağ sürücüsüne bağlanılamadı. Bağlantınızı denetleyip yeniden deneyin.
+Bu öğeyi kalıcı olarak silmek istediğinizden emin misiniz?
+Çöp kutusu boşaltılsın mı? Bu işlem geri alınamaz.
+Kopyalama tamamlandı.
+Arşiv bozuk ya da desteklenmeyen bir biçimde.
+Arşivi Buraya Çıkar
+Birlikte Aç…
+Terminalde Aç

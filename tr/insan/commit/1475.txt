@@ -1,0 +1,1 @@
+modal kapaninca select box sıfırlanma özelliği eklendi

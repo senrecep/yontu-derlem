@@ -1,0 +1,35 @@
+Yeni Alarm Ekle
+Alarmı Kur
+Ertele
+Kapat
+Zamanlayıcıyı Başlat
+Duraklat
+Sıfırla
+Sürdür
+Alarm 6 saat 45 dakika sonra çalacak
+Zamanlayıcı süresi sıfırdan büyük olmalıdır
+Erteleme Süresi
+Zil Sesi Seç
+Titreşimi Etkinleştir
+Hafta İçi Her Gün
+Yalnızca Bir Kez
+Alarmı susturmak için ekranı yukarı kaydırın
+Geçerli bir zaman aralığı belirleyin
+Süre Bittiğinde
+Özel Etiket Ekle
+En az bir gün seçmelisiniz
+Alarm başarıyla kaydedildi
+Ses dosyası yüklenemedi, varsayılan ton kullanılacak
+Hızlı Zamanlayıcı Önayarları
+Tüm Alarmları Kapat
+Zamanlayıcı arka planda çalışmaya devam ediyor
+Ses açma tuşuyla ertelemeye izin ver
+Maksimum alarm sınırına ulaşıldı
+Süreyi Düzenle
+Değişiklikleri Kaydet
+Alarmı Sil
+Alarm adı 25 karakterden uzun olamaz
+Kalan Süre
+Yavaşça Artan Ses Düzeyi
+Uygulama bildirimlerine izin verilmediğinden alarm çalmayabilir
+Yeni Önayar Kaydet

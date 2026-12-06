@@ -1,0 +1,3 @@
+sessionId eklendi
+
+Registration sayfasi icin sessionId eklendi ve servis ten gonderiliyor

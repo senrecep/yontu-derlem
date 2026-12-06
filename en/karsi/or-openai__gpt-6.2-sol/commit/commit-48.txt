@@ -1,0 +1,3 @@
+Trim whitespace around usernames on signup
+
+Remove leading and trailing whitespace from usernames submitted through the signup form.

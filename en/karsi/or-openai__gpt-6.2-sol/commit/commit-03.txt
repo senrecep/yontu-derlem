@@ -1,0 +1,3 @@
+Replace the legacy payment module with the new provider
+
+Remove the old module so payment processing uses a single integration, leaving one payment path to maintain.

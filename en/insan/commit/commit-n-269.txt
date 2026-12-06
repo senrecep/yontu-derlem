@@ -1,0 +1,3 @@
+Fix Webpack locale string extraction for split chunks (#5740)
+
+**Why**: So that strings for all chunks are generated, even if not directly associated with an entry module.

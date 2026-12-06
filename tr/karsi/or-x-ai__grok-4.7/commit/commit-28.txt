@@ -1,0 +1,3 @@
+Üretimde hataya yol açan commit geri alındı
+
+Bir önceki commit üretim ortamında hataya neden olduğu için geri alındı.

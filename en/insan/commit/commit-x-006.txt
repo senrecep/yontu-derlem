@@ -1,0 +1,3 @@
+Delete unwanted code
+
+Even though it was not added, optimization code arrived here as an empty file. Deleting it completely.

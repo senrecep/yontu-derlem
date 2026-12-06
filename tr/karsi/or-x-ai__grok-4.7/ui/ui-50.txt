@@ -1,0 +1,44 @@
+Kaynak Ekle
+RSS veya Atom adresini yapıştırın
+Kaynak adı
+Site adresi
+Kategori seçin
+Kaydet
+İptal
+Önizle
+Doğrula
+Sık kullanılanlara ekle
+Bildirimleri aç
+Sessiz ekle
+Otomatik yenile
+Yenileme sıklığı
+Her saat
+Günde bir
+Manuel
+Klasöre taşı
+Yeni klasör
+Etiket ekle
+Gelişmiş seçenekler
+Tam makaleyi indir
+Yalnızca başlıkları göster
+Görselleri kaydet
+Bağlantı doğrulanamadı
+Geçersiz adres
+Kaynak adı boş bırakılamaz
+Bu kaynak zaten ekli
+Sunucuya ulaşılamıyor
+Zaman aşımı
+Besleme bulunamadı
+Desteklenmeyen biçim
+Ağ bağlantısı yok
+İzin gerekli
+Adres http veya https ile başlamalı
+Çok fazla kaynak eklediniz
+Klasör adı çok uzun
+Önizleme yüklenemedi
+Değişiklikler kaydedilmedi
+Kaynak eklendi
+Tekrar dene
+Geri
+Kapat
+Yardım

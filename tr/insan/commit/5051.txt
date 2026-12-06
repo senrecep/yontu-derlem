@@ -1,0 +1,4 @@
+Ufak Tefek Düzenleme
+
+- "Öğrenci İşleri" sayfasında Buton eklendi.
+- "Giriş" ekranından "Öğrenci İşleri" ekranına geçici bağlantı kuruldu.

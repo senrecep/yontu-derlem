@@ -1,0 +1,1 @@
+Tckn listesi ekleme işleminde kazanım kontrolü eklendi

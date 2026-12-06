@@ -1,0 +1,5 @@
+Önceki commit'i geri al: üretimdeki hata giderildi
+
+Bir önceki commit ile gelen değişiklikler üretim ortamında hataya
+yol açtığı için geri alındı. Sorunun kök nedeni incelendikten sonra
+düzeltilmiş bir sürüm ayrıca gönderilecektir.

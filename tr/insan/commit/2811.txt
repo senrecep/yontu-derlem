@@ -1,0 +1,3 @@
+readme güncellendi
+
+terminal kullanımı içeriğindeki görseller platforma uygun hale getirildi

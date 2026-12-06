@@ -1,0 +1,7 @@
+Added rpm signature.
+
+- Added some pretty colored messages at start/end of tasks ;)
+- Added some required variables for GPG sign.
+- Added gpg setup and gpg sign to the scripts, as well as .rpmmacros
+  file generation.
+- Not using fpm's --rpm-sign, but directly rpm --add-sign as per: https://github.com/jordansissel/fpm/issues/1720

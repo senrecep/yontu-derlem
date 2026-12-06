@@ -1,0 +1,39 @@
+Öneriyi uygula
+Tümünü düzelt
+Yok say
+Tümünü yok say
+Sözlüğe ekle
+Bu kelimeyi sözlüğe eklemek için tıklayın
+Yazım denetimini başlat
+Yazım denetimi tamamlandı, hata bulunamadı
+Öneri bulunamadı
+Sözlük yüklenemedi. Lütfen daha sonra tekrar deneyin.
+Dili değiştir
+Türkçe (Türkiye)
+Yazarken denetle
+Dilbilgisi hatalarını göster
+Bu kelime sözlükte yok
+Şunu mu demek istediniz: "değil"?
+"de" bağlacı ayrı yazılmalıdır
+Önceki hata
+Sonraki hata
+Denetimi durdur
+Sözlüğü düzenle
+Özel sözlük boş
+Kelime zaten sözlükte mevcut
+Kelime sözlükten kaldırıldı
+Sözlükten kaldır
+Büyük harfle yazılan kelimeleri atla
+Sayı içeren kelimeleri atla
+Bağlantıları ve e-posta adreslerini yoksay
+Denetim sırasında bir hata oluştu
+Metin çok uzun, yalnızca ilk 10.000 karakter denetlendi
+Bağlantı kesildi, öneriler alınamıyor
+Cümle büyük harfle başlamalıdır
+Gereksiz boşluk kaldırılsın mı?
+Yinelenen kelime: "ve ve"
+Ayarları sıfırla
+Yazım denetimi ayarları
+Değişiklikler kaydedilemedi
+Tüm önerileri görmek için sağ tıklayın
+Kapat

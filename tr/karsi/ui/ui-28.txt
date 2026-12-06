@@ -1,0 +1,37 @@
+Yeni Bağlantı
+Bağlan
+Bağlantıyı Sına
+İptal
+Kaydet ve Kapat
+Sunucu adresini veya IP numarasını girin
+Bağlantı Türü
+Varsayılan bağlantı noktası 5432'dir
+Kimlik doğrulama başarısız oldu. Kullanıcı adınızı ve parolanızı denetleyin.
+Dosya
+Bağlantıyı Çoğalt
+Bağlantıyı Sil
+Parolayı kaydet
+Sunucuya ulaşılamıyor. Ağ ayarlarınızı gözden geçirin.
+Veri tabanı adı boş bırakılamaz
+SSH Tüneli Kullan
+Özel Anahtar Dosyası Seç…
+Bağlantı zaman aşımına uğradı
+Gelişmiş Ayarlar
+Bu seçenek açıkken tüm trafik şifrelenir
+SSL Modu
+Sertifika doğrulanamadı. Yine de devam etmek istiyor musunuz?
+Sürücüyü İndir
+Gerekli sürücü bulunamadı
+Bağlantı adı bu klasörde zaten kullanılıyor
+Salt okunur bağlantı olarak aç
+Sık Kullanılanlara Ekle
+Bağlantı başarılı
+Geçersiz bağlantı noktası numarası. 1 ile 65535 arasında bir değer girin.
+Bağlantı ayarlarını içe aktar
+Dışa Aktar…
+Bağlantı dizesini panoya kopyala
+Boş bırakırsanız parola her bağlantıda sorulur
+Sunucu bağlantıyı reddetti
+Yardım
+Karakter Kodlaması
+Değişiklikleri kaydetmeden çıkmak istiyor musunuz?

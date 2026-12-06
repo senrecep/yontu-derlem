@@ -1,0 +1,1 @@
+angular projesini github pages'de yayınlamak için gerekli olan satır package.json'a eklendi.

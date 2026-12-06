@@ -1,0 +1,35 @@
+Bağlan
+Sunucu Adı veya IP Adresi
+Kimlik doğrulama başarısız oldu.
+Genel
+Port
+İptal
+SSL sertifikası doğrulanamadı. Devam edilsin mi?
+Bağlantıyı Test Et
+Dosya
+Veritabanı
+Bu adla zaten bir bağlantı mevcut. Üzerine yazılsın mı?
+Şifre
+Kaydet
+Bağlantı zaman aşımına uğradı.
+Gelişmiş
+Kullanıcı Adı
+Araçlar
+Port numarası 1-65535 arasında olmalıdır.
+Şifreyi Göster
+SSH Tüneli
+Yardım
+Bağlantı başarıyla kuruldu.
+Bağlantı Havuzu
+Uygula
+Belirtilen veritabanı bulunamadı.
+Görünüm
+Kullanıcı adı boş bırakılamaz.
+Çıkış
+TAB tuşu ile alanlar arasında hızlı geçiş yapabilirsiniz.
+Düzenle
+Sunucuya ulaşılamadı. Ağ bağlantınızı kontrol edin.
+Yeni Bağlantı
+Şifre bu cihazda şifrelenmeden saklanacaktır.
+Bağlantı Adı
+Hata: Sunucu SSL bağlantısını reddetti.

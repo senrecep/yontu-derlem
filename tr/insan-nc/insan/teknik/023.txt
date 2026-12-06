@@ -1,0 +1,45 @@
+Amber programını derlemek için ev dizininizde bir klasör oluşturup ilgili klasöre gidiniz ve gerekli kurulum dosyalarını bu klasöre kopyalayınız.
+
+Kurulumu `barbun` kuyruğu için optimize bir şekilde kurmak için terminalden `levrek1` arayüzüne bağlandıktan sonra `ssh barbun1` komutu ile barbun kullanıcı arayüzüne geçip kurulum işlemlerinize orada devam edebilirsiniz.
+
+komutu ile listeleyebilirsiniz. Herhangi bir çakışma olmaması açısından kurulum işlemlerine başlamadan önce
+
+komutu ile kullanıcınızda tanımlı olan tüm modül dosyalarını kaldırmanız önerilmektedir.
+
+Barbun hesaplama kümesinde `Centos 7.3` işletim sistemi yüklü bulunmaktadır. Amber programı kullanım kitapçığındaki standart CMake prosedürünü izler. Kurulumu `CMake` ile yapmak için ilgili modülü yükleyiniz:
+
+Amber programını GNU derleyicileri ile kurmak için programın gereksinimlerini karşılayan, uyumlu olan GCC modülünü yükleyebilirsiniz.
+
+Kurulum için amber_src dizini altındaki `build` klasörüne gidiniz.
+
+Kuruluma dair gerekli değişiklikleri yapmak için `run_cmake` komut dosyasını düzenlemeniz gerekmektedir. Çoğu kullanıcının bunu yapması gerekmez. Seri kurulum için herhangi bir değişiklik yapmadan kuruluma devam edeceğiz.
+
+Tanımladığınız derleyicilerin path'leri listelenecektir ve devamında da gerekli olan (miniconda vb.) kurulum dosyalarını internet üzerinden indirerek kurulum için gerekli ortam hazırlanacaktır. Süreç sorunsuz olarak ilerlediğinde terminalde aşağıdaki ekran görüntüsüne benzer bir çıktı elde edeceksiniz. Burada kuruluma dair ayrıntılar (derleyiciler, kütüphaneler vb.) listelenmektedir. Seri kullanım için kurulum yaptığımızdan ekran görüntüsünde MPI, OpenMP, CUDA gibi parametrelerin `OFF` durumda olduğunu göreceksiniz.
+
+İlgili ekran çıktısının sonunda Amber programının nereye kurulacağına dair bilgi ile birlikte sonraki adımda uygulamanız gereken komut bilgileri yer alacaktır:
+
+Yukarıdaki ekran çıktısında yaptığınız kontrol sonucunda kurulum parametrelerinin doğru olduğunu düşünüyorsanız kurulum adımına geçebilirsiniz:
+
+Bu işlem uzun sürecektir. Kurulum adımı, kurulum dizininizde (/truba/home/username/amber-install/amber22/) bir `amber.sh` kaynak dosyası oluşturacaktır. Bu dosya, `source` edildiğinde kabuk (shell) ortamınızı Amber için doğru şekilde kuracaktır:
+
+Seri kurulum sonucunda kurulum dizininizin altında `bin` klasöründe `sander` isimli çalıştırılabilir dosya oluşacaktır.
+
+Kurulum tamamlandıktan sonra kontrol etmek amacıyla test adımına geçebilirsiniz.
+
+Amber programı için öğretici örneklere programın kendi web sayfasından ulaşabilirsiniz (https://ambermd.org/tutorials/).
+
+CMake ve de GNU derleyicileri ile kurulum için öncelikle ilgili modülleri yüklemeniz gerekmektedir:
+
+OpenMP ile kurulum için `run_cmake` komut dosyasında `-DOPENMP=TRUE` olarak düzenleyip kaydetmeniz gerekmektedir. Bunun için vi, vim, nano, emacs gibi editörleri kullanabilirsiniz.
+
+Bu işlem adımı ile birlikte ekranda çıkan bilgilerde öncelikle tanımladığınız derleyicilerin path'leri listelenecektir ve gerekli çevre değişkenleri kontrol edilecektir. Süreç sorunsuz olarak ilerlediğinde terminalde aşağıdaki ekran görüntüsüne benzer bir çıktı elde edeceksiniz. Burada kuruluma dair ayrıntılar (derleyiciler, kütüphaneler, kurulum dizini vb.) listelenmektedir. OpenMP ile kurulum yaptığımızdan ekran görüntüsünde OpenMP parametresinin `ON`, MPI, CUDA gibi diğer parametrelerin `OFF` durumda olduğunu göreceksiniz.
+
+OpenMP ile kurulum sonucunda kurulum dizininizin altında `bin` klasöründe `sander.OMP` isimli çalıştırılabilir dosya oluşacaktır.
+
+MPI, işleri hem node içerisinde hem de nodelar arasında dağıtarak paralelleştirme sağlar. Amber'in paralel (MPI) sürümünü derlemek için aşağıdaki adımları izleyiniz (seri sürümü başarıyla kurduktan sonra).
+
+GNU derleyicileri ve de OpenMPI kütüphanesi ile kurulum için öncelikle ilgili ve de uyumlu modülleri yüklemeniz gerekmektedir:
+
+MPI ile kurulum sonucunda kurulum dizininizin altında (/truba/home/username/amber-install/amber22) `bin` klasöründe `sander.MPI` isimli çalıştırılabilir dosya oluşacaktır.
+
+CUDA, Nvidia GPU'larında çalışan özel uygulamalar oluşturmak için Nvidia'nın yazılım geliştirme kitidir. Amber öncelikle `pmemd.cuda` da CUDA'yı kullanır, ancak aynı zamanda AmberTools'daki `cpptraj, mdgx, pbsa` gibi diğer bazı uygulamaları hızlandırmak için de kullanılır. Mevcut durumda Amber, 7.5 ile 11.x dahil CUDA sürümlerini desteklemektedir (yalnızca 11.2'ye kadar test edilmiştir).

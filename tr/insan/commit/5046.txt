@@ -1,0 +1,3 @@
+Öğrenci Ekle Ekranı Tasarım Detay
+
+"Öğrenci Ekle" ekranında yapılan tasarım değişikliği detaylandırıldı.

@@ -1,0 +1,35 @@
+Güç ve Pil Ayarları
+Güç Modu
+En İyi Güç Verimliliği
+Dengeli
+En İyi Performans
+Ekranı kapatmak için beklenecek süre
+Cihazı uyku moduna geçirmek için beklenecek süre
+Hiçbir zaman
+Kapağı kapattığımda
+Güç düğmesine basıldığında
+Hazırda Beklet
+Kapat
+Uyku
+Değişiklikleri Kaydet
+Varsayılanlara Sıfırla
+Pil Tasarrufu
+Pil seviyesi %20'nin altına düştüğünde otomatik olarak aç
+Pil tasarrufu sırasında ekran parlaklığını azalt
+Performans profili pil tüketimini artırabilir.
+Arka plan etkinliklerini sınırla
+Pil durumu bilgisi alınamıyor.
+Kritik Pil Eylemi
+Kritik pil seviyesi
+Seçilen güç profili uygulanamadı.
+Pil Sağlığı: %87 (Normal)
+Güç tasarrufu etkinken bazı görsel efektler kapatılır.
+Prize takılıyken performansı optimize et
+Boşta kalma zamanlayıcısı başlatılamadı.
+Bu donanım hazırda bekletme modunu desteklemiyor.
+Düşük Pil Uyarısı
+Şarj cihazı bağlı değil, pil kritik seviyede!
+Şimdi Uyut
+Hızlı Başlatmayı Etkinleştir
+Boştayken sabit diskleri kapat
+Pil tamamen şarj oldu.

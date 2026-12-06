@@ -1,0 +1,1 @@
+Kampanya kazanımlar kazanım oranı ve çatı limiti oranı max 100 uyarısı eklendi.

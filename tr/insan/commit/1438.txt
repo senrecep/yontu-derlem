@@ -1,0 +1,4 @@
+makina özellikleri atama sayfasında makina widget easyui elemanlarıyla değiştirildi
+
+makina özellikleri atama sayfasında makina widget easyui elemanlarıyla
+değiştirildi

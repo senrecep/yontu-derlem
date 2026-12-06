@@ -1,0 +1,1 @@
+Kampanya tanımında sıralama alanı dropdown olacak şekilde değiştirildi.

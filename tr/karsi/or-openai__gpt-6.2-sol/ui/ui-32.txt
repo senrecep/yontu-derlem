@@ -1,0 +1,36 @@
+Görev oluştur
+Başlığı düzenle
+Sorumlu ata
+Son tarih ekle
+Önceliği değiştir
+Etiket ekle
+Alt görev oluştur
+Yorum yaz
+Dosya ekle
+Değişiklikleri kaydet
+Tamamlandı olarak işaretle
+Görevi yeniden aç
+Başka panoya taşı
+Görevi çoğalt
+Görev bağlantısını kopyala
+Kartı arşivle
+Arşivden çıkar
+Görevi sil
+Görev geçmişini görüntüle
+Bildirimleri sessize al
+Kartın sırasını değiştirmek için sürükleyin.
+Sorumluyu bilgilendirmek için yorumda @ ile adını yazın.
+Aynı görevi tekrar kullanmak için kartı çoğaltın.
+Son tarih ekleyerek görevi takvimde görüntüleyebilirsiniz.
+Kartı arşivlediğinizde yorumlar ve ekler korunur.
+Görev başlığı boş bırakılamaz.
+Son tarih, başlangıç tarihinden önce olamaz.
+Bu görevi düzenleme yetkiniz yok.
+Dosya yüklenemedi. Tekrar deneyin.
+Yorum gönderilemedi. Bağlantınızı kontrol edin.
+Sorumlu olarak atamak için bir ekip üyesi seçin.
+Bu görev artık panoda bulunmuyor.
+Değişiklikler kaydedilemedi.
+Kaydetmeden çıkarsanız değişiklikleriniz kaybolur.
+Görev bağlantısı kopyalandı.
+Görev arşivlendi.

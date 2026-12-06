@@ -1,0 +1,6 @@
+Update readme.md
+
+Merhabalar,
+Kodları java formatında olduğunu belirttim, şu an sanırım kodlar renkli gözüküyor. 
+Ayrıca en alttaki kodların outputu çok uzun diye ve zaten çıktının bir çarpım tablosu olduğunu belirttiğim için outputu eklemedim, daha öncesinde de bunu belirtmiştim. 
+Başka bir yanlışım olursa severek düzeltmeye çalışırım.

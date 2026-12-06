@@ -1,0 +1,3 @@
+Rename line parameters and variables
+
+Buffer lines are just called "line", but visual lines (or where things are ambiguous) are explicitly named

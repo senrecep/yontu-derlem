@@ -1,0 +1,1 @@
+ci: yavaş testleri ayrı bir işe taşı

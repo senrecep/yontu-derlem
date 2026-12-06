@@ -1,0 +1,7 @@
+Add "secure_erase" config parameter.
+
+This patch introduces a new configuration parameter "secure_erase".
+Default is false.
+
+This parameter will be used to implement a feature for erasing
+memory securely before deleting objects.

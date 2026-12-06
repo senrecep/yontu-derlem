@@ -1,0 +1,38 @@
+Devam Et
+Kaynak dosya bulunamadı.
+Adım Adım Geç
+İzleme
+Kesme noktası geçerli konumda ayarlanamadı.
+Durdur
+Tüm Kesme Noktalarını Sil
+Değişkeni incelemek için üzerine gelin
+İçine Adım At
+Hata ayıklama oturumu başlatılamadı.
+Çağrı Yığını
+Değerlendir
+Bağlanılamayan işlem.
+Dışına Adım Çık
+Kesme Noktası Koşulu Düzenle
+Yerel Değişkenler
+Koşul:
+Durdu: sinyal alındı
+Konsola yazdır
+İfade geçersiz.
+Yeniden Başlat
+Günlük Noktası Ekle
+Değerlendirilen değer:
+İmleci geçerli satıra taşı
+Değişken okunamadı: bellek adresi geçersiz.
+Otomatik Değişkenler
+Vurgula
+Çıkış noktasına kadar çalıştır
+Kesme noktaları paneli
+İfade ekle
+Hata ayıklama izni alınamadı
+Duraklat
+İzleme listesi
+Çalışmayı duraklatmak için tıklayın
+Kesme Noktası Ekle/Kaldır
+İfade Değerlendir
+Yığın çerçevesi yok.
+Kesme Noktalarını Devre Dışı Bırak

@@ -1,0 +1,36 @@
+Yeni etkinlik
+Etkinlik adı
+Başlangıç tarihi
+Bitiş tarihi
+Başlangıç saati
+Bitiş saati
+Tüm gün
+Saat dilimi
+Takvim seç
+Konum ekle
+Çevrim içi toplantı ekle
+Toplantı bağlantısını yapıştırın.
+Katılımcı ekle
+Ad veya e-posta adresiyle arayın.
+Açıklama ekle
+Etkinlik ayrıntılarını buraya yazın.
+Tekrarlama
+Tekrarlanmaz
+Her hafta
+Özel tekrar
+Hatırlatıcı ekle
+Etkinlikten 10 dakika önce
+Görünürlük
+Yalnızca ben
+Meşgul
+Müsait
+Renk seç
+Kaydet
+Kaydet ve davet gönder
+İptal
+Etkinlik adını girin.
+Geçerli bir e-posta adresi girin.
+Bitiş, başlangıçtan önce olamaz.
+Etkinlik kaydedilemedi. Tekrar deneyin.
+Davetler gönderilemedi. Etkinlik takviminize kaydedildi.
+Kaydetmeden çıkılsın mı?

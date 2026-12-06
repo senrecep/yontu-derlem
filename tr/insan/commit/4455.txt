@@ -1,0 +1,3 @@
+App.js deki Login bölümü Login componentine taşındı
+
+Tasarımda güncellemeler

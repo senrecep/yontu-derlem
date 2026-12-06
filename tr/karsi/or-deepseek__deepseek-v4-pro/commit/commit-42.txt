@@ -1,0 +1,3 @@
+Kubernetes dağıtımına kaynak sınırları eklendi
+
+Dağıtımda yer alan konteynerlara CPU ve bellek limitleri tanımlandı.

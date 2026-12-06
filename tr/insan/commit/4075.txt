@@ -1,0 +1,1 @@
+Katılım Şekli alanı eklendi ve sıralama validasyonu düzeltildi.

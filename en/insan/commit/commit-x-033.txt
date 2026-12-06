@@ -1,0 +1,6 @@
+Update Open Invoice utils and tests.
+
+- Add tests for Open Invoice utils.
+- Update Open Invoice tests.
+- Update types to make names more consistent.
+- Update Open Invoice to hide the separate delivery address checkbox and show the delivery address fieldset then the billing address is set to hidden.

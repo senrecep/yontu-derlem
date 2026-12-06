@@ -1,0 +1,3 @@
+test(ginkgo): remove aftersuite and add defer in testMain functino
+
+The aftersuite doesn't play nicely with parallelism, and was trying to run the cleanup after each thread. This way the defer runs the cleanup post exitval.

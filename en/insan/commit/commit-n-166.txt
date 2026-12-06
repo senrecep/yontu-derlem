@@ -1,0 +1,5 @@
+Add fee and salary rows
+
+- Add conditionals for rendering each row (in the correct position within the array)
+
+- Add fee_row_value method to allow for further conditionals, i.e only display the international section if populated in the db.

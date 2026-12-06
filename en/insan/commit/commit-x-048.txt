@@ -1,0 +1,5 @@
+Decrease memory usage by using a lazy ndarray reader (#28)
+
+the current implementation (post integration of fsspec) was loading each embedding file fully in memory
+
+this adds a lazy reader for both numpy and parquet file formats, allowing to load in memory only the slice that is required (usually 1GB)

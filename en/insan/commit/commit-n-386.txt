@@ -1,0 +1,3 @@
+[YTA-1194] Add module to apply styles to partials.
+
+Partial HTML fragments from other services may be vanilla HTML with no classes upon which to apply styles. This module can house any wrapper styles to apply to this content.

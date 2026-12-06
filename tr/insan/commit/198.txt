@@ -1,0 +1,1 @@
+manpages-tr paketinin üretimi ile ilgili düzenlemeler ve bazı küçük değişiklikler

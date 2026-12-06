@@ -1,0 +1,1 @@
+CarBannerComponent'e araç fotoğrafı/fiyatı temel tasarım yapıldı.

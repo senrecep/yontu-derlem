@@ -1,0 +1,1 @@
+ADD, BAP satın alma duyurularını listeleme iş akışı, view ve test dosyaları eklendi.

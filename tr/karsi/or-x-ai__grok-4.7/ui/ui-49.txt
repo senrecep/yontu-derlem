@@ -1,0 +1,40 @@
+Aboneliği yönet
+Ödeme yöntemini güncelle
+Planı yükselt
+Planı düşür
+Aboneliği iptal et
+Aboneliği yenile
+Fatura geçmişini görüntüle
+Ödeme bilgilerini düzenle
+Kart ekle
+Varsayılan kartı değiştir
+Faturayı indir
+Makbuz gönder
+Yenileme tarihini gör
+Deneme süresini başlat
+Deneme süresini sonlandır
+Otomatik yenilemeyi kapat
+Otomatik yenilemeyi aç
+Kupon kodu uygula
+İndirimi kaldır
+Abonelik durumunu kontrol et
+Ödeme alınamadı, kart bilgilerinizi kontrol edin
+Kartınızın süresi dolmuş
+Yetersiz bakiye nedeniyle işlem reddedildi
+Bu kart bu ödeme için desteklenmiyor
+Fatura adresi eksik veya geçersiz
+Kupon kodu geçersiz veya süresi dolmuş
+Abonelik zaten iptal edilmiş
+Plan değişikliği şu anda uygulanamıyor
+Ödeme yöntemi kaydedilemedi
+Ağ hatası, lütfen yeniden deneyin
+İşlem zaman aşımına uğradı
+Bu hesapta aktif abonelik bulunamadı
+Yenileme tarihi yaklaşırken plan değiştirilemez
+İptal işlemi geri alınamaz
+Kaydedilen kartlar menüsü
+Faturalandırma döngüsü
+Sonraki ödeme tutarı
+Vergi bilgilerini güncelle
+E-posta ile fatura al
+Ödeme hatası için destekle iletişime geç

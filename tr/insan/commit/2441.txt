@@ -1,0 +1,1 @@
+öğretmen paneli, ogrenci listesi, rfid ekleme, silme, bakma

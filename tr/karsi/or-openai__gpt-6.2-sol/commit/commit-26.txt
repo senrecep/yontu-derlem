@@ -1,0 +1,3 @@
+Webhook isteklerine imza doğrulaması ekle
+
+İstekleri işlemeden önce imzalarını doğrula.

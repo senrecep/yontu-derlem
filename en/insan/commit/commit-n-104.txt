@@ -1,0 +1,3 @@
+refactor(auth0): remove no longer used directory
+
+we don't manage auth0 from this directory and the information is really out of date.

@@ -1,0 +1,6 @@
+connect.2 çevirisi eklendi.
+Çeviri için Fatih Koçer'e teşekkür ederiz.
+Closes GH-3.
+
+Tüm dosyalarda etiket değişkliği yapıldı
+(BİLDİRİM alanında screen yerine literallayout kullanılmaya başlandı.)

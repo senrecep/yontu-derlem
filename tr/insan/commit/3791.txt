@@ -1,0 +1,1 @@
+FIX, yeni_personel olusturulurken alinan NoneType hatasi duzeltildi. rfix #5359

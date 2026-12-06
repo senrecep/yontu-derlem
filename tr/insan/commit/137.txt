@@ -1,0 +1,1 @@
+contributing.md tümden değiştirildi, kapsamı arttı

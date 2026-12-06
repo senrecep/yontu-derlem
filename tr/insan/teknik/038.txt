@@ -1,0 +1,47 @@
+Python yorumlayıcısı, içinde gömülü olarak gelen ve her zaman kullanılabilen bir dizi fonksiyon ve tür barındırır. Burada alfabetik sıraya göre listelenmiştir.
+
+Bir sayının mutlak değerini döndürür. Argüman bir tam sayı, gerçel sayı veya `__abs__` 'i uygulayan bir nesne olabilir. Eğer argüman bir karmaşık sayıysa, onun büyüklüğü döndürülür.
+
+Bir `asynchronous iterable` için bir `asynchronous iterator` döndürür. `x.__aiter__()` çağrısına eşdeğerdir.
+
+Not: `iter` 'in aksine, `aiter` 'in 2 argümanlı biçimi yoktur.
+
+Eğer iterable 'ın tüm elementleri doğruysa, `True` döndürür. Şuna eşdeğerdir:
+
+Hazır olunduğunda, verilen `asynchronous iterator` 'dan sıradaki parçayı döndürür. Eğer yineleyici tükendiyse ve default değer verildiyse, default değeri döndürür.
+
+Bu, gömülü fonksiyonlardan olan `next` 'in asenkron bir varyantıdır, benzer şekilde çalışır.
+
+Bu async_iterator 'ın `object.__anext__` metodunu çağırır. Bir `awaitable` döndürür. Bunu beklemek yineleyicinin bir sonraki değerini döndürür. Eğer default değer verildiyse, yineleyici tükendiğinde o döndürülür. Aksi takdirde `StopAsyncIteration` hatası ortaya çıkar.
+
+Eğer iterable 'ın elementlerinden herhangi biri doğru ise `True` döndürür. Eğer iterable boş ise, `False` döndürür. Şuna eşittir:
+
+`repr` 'in bir nesnenin yazdırılabilir temsilini içeren bir dize döndürdüğü, ancak `repr` tarafından döndürülen dizedeki ASCII olmayan karakterlerden `\x`, ``\u` ` veya `\U` gibi kaçış karakterlerini kullanarak kaçtığı gibi, bu da Python 2'deki `repr` tarafından döndürülen değere benzeyen bir string üretir.
+
+Bir tam sayıyı, ön eki "0b" olan ikili bir dizeye dönüştürür. Sonuç geçerli bir Python ifadesidir. Eğer x bir Python `int` nesnesi değilse, tam sayı döndüren bir `__index__` metodu tanımlaması gerekir. Bazı örnekler:
+
+Eğer ön ek olarak "0b" isteniyorsa veya istenmiyorsa, aşağıdaki gibi iki şekilde de kullanabilirsiniz.
+
+Ayrıca daha fazla bilgi için `format` 'a bakabilirsiniz.
+
+`True` ya da `False` değeri döndürür. x, standart `truth testing procedure` kullanılarak boolean veri tipine dönüştürülür. x yanlışsa veya atlanırsa, bu `False` döndürür; aksi takdirde, `True` değerini döndürür. `bool` sınıfı `int` öğesinin bir alt sınıfıdır. `typesnumeric` 'a bakınız.
+
+Bu fonksiyon sizi çağrılma bölgesindeki hata ayıklayıcıya bırakır. Spesifik olarak, `sys.breakpointhook`u çağırır, `args` ve `kws` 'yi doğrudan geçer. Varsayılan olarak, `sys.breakpointhook()` hiçbir parametre beklemeden `pdb.set_trace()` fonksiyonunu çağırır. Bu durumda, bu tamamen size kolaylık sağlamak içindir, bu nedenle hata ayıklayıcıya girmek için `pdb` 'yi içe aktarmanız veya fazla kod yazmanız gerekmez. Buna rağmen, `sys.breakpointhook` başka bir fonksiyona ayarlanabilir ve `breakpoint` otomatik olarak bunu çağırır ve tercih ettiğiniz hata ayıklayıcıya girmenize izin verir.
+
+`breakpointhook` parametresi ile `denetleme olayı` `builtins.breakpoint` ortaya çıkartır.
+
+Baytlardan oluşan yeni bir dizi döndürür. `bytearray` sınıfı 0 <= x < 256 aralığındaki tam sayılardan oluşan değişebilir bir dizedir. `typesseq-mutable` 'da tarif edildiği gibi değişebilir dizeler klasik metotlarının çoğuna sahiptir. `bytes` tipinin sahip olduğu metotlar için, `bytes-methods` 'a bakınız.
+
+Opsiyonel source parametresi diziyi birkaç farklı şekilde başlatmak için kullanılabilir:
+
+Eğer bir string ise, encoding (ve istenirse, errors) parametrelerini de vermelisiniz; sonrasında `bytearray` `str.encode` kullanarak dizeyi bayta çevirecektir.
+
+Eğer bir integer ise, dizi bu boyuta göre null baytlar ile doldurulur.
+
+Eğer `arabellek arayüzü` 'ne uyan bir objeyse, bayt dizisini başlatmak için bir salt okunur arabellek kullanılır.
+
+Eğer iterable ise, 0 <= x < 256 aralığındaki dizinin başlangıç içeriği olan tam sayılardan oluşan bir yinelenebilir nesne olmalıdır.
+
+Argüman yoksa, boyutu 0 olan bir dizi oluşturulur.
+
+0 <= x < 256 aralığındaki tam sayılardan oluşan değiştirilemez bir bayt objesi döndürür. `bytes`, `bytearray` 'in değiştirilemez versiyonudur. Aynı objeyi değiştirmeyen metotlara, indeksleme ve dilimleme davranışına sahiptir.

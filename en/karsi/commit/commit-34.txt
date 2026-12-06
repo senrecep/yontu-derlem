@@ -1,0 +1,12 @@
+Bump YAML parser dependency to address security advisory
+
+The previously pinned version of the YAML parsing library is affected
+by a published security advisory. When it loads untrusted or
+attacker-controlled YAML, the old parser can be made to build arbitrary
+objects or run excessive work during parsing. Depending on how the
+parsed data is used, this can lead to remote code execution or denial
+of service through resource exhaustion.
+
+Upgrade to the patched release. It fixes the vulnerable code path and
+defaults to safe loading behavior. No application code changes are
+required. Existing configuration and data files parse the same way.

@@ -1,0 +1,32 @@
+3.0.1 (#30)
+
+* 🎉 Markdown ve common testleri tamamlandı
+
+* 🏗️ Input recorder temeli kuruldu
+
+- 📝 Dokümanlar yenilendi
+- ✨ Filesystem modulünde ufak geliştirme
+
+* 📦 Bağımlılıklar eklendi
+
+* 💦 Gereksizler kaldırıldı
+
+* 🧪 Ufak test işlemleri eklendi
+
+* 👨‍🔧 InputEvent yapısı ve hatalı alanlar düzeltildi
+
+* 🎉 Input için model yapısı testleri ile birlikte tamamlandı
+
+* 👨‍🔧 Ufak hata düzeltmesi
+
+* 👨‍💻 Event tipleri için değişken oluşturuldu
+
+* 👨‍🔧 Yaml workflow yapısı düzeltildi
+
+* 👨‍🔧 Dosya isimleri düzeltildi
+
+* 🤹✨ Markdown objeleri kaldırma metotları eklendi
+
+* 🧪👨‍🔧 Test hataları giderildi
+
+* 🧪👨‍🔧 CI Segmantation Fault hatasından dolayı testler iptal edildi

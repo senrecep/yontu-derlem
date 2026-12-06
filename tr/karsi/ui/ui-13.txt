@@ -1,0 +1,38 @@
+Yedeklemeyi Başlat
+Kaynak klasörü seçin
+Yedek nereye kaydedilsin?
+İleri
+Geri
+İptal
+Dosyalar taranıyor, lütfen bekleyin…
+Hedef diskte yeterli boş alan yok.
+Ayarlar
+Yedekleme Geçmişi
+Zamanlanmış görevler
+Sıkıştırmayı etkinleştirirseniz yedek daha az yer kaplar.
+Yedek parola ile şifrelensin
+Parolalar eşleşmiyor.
+Parola en az 8 karakter olmalıdır.
+Yalnızca değişen dosyaları yedekle
+Bu seçenek ilk yedeklemede tüm dosyaları kopyalar.
+Hedef sürücüye erişilemiyor. Bağlantıyı kontrol edip yeniden deneyin.
+Yeniden Dene
+Atla
+Bazı dosyalar başka bir uygulama tarafından kullanıldığı için kopyalanamadı.
+Yedekleme %42 tamamlandı
+Kalan süre: yaklaşık 6 dakika
+Duraklat
+Devam Et
+Yedekleme başarıyla tamamlandı.
+Yedekten Geri Yükle
+Geri yüklenecek tarihi seçin
+Var olan dosyaların üzerine yazılsın mı?
+Yedek dosyası bozuk veya eksik.
+Ağ bağlantısı kesildi. Yedekleme duraklatıldı.
+Bu klasörü okuma izniniz yok.
+Eski yedekleri otomatik olarak sil
+Kaç sürüm saklansın?
+Günlük dosyasını görüntüle
+Yedekleme yapılırken bilgisayar uyku moduna geçmez.
+Sunucu kimlik doğrulamasını reddetti. Kullanıcı adını ve parolayı kontrol edin.
+Bitir

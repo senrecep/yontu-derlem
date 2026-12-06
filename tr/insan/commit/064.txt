@@ -1,0 +1,3 @@
+Update homestead.md
+
+Yükleme ve Kurulum kısmıyla çeviriye başlandı.

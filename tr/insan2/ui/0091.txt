@@ -1,0 +1,40 @@
+{ $identity } için Kişisel OpenPGP Anahtarı Ekle
+Devam et
+Geri dön
+Bu e-posta adresi için mevcut bir kişisel anahtarınız varsa onu içe aktarmalısınız. Aksi halde şifrelenmiş e-posta arşivlerinize erişemez ve mevcut anahtarınızı kullanan kişilerden gelen şifrelenmiş e-postaları okuyamazsınız.
+Daha fazla bilgi al
+Yeni OpenPGP anahtarı oluştur
+Mevcut bir OpenPGP anahtarını içe aktar
+GnuPG aracılığıyla harici anahtarımı kullan (örn. bir akıllı karttan)
+OpenPGP Anahtarı Oluştur
+Anahtarın oluşturulması birkaç dakika sürebilir. Anahtar oluşturma devam ederken uygulamadan çıkmayın. Anahtar oluşturma sırasında internette gezinmeniz ve veya diskiniz kullanmanız "rastgelelik havuzunu" dolduracak ve süreci hızlandıracaktır. Anahtar oluşturma tamamlandığında bilgilendirileceksiniz.
+Anahtar süre sonu
+Oluşturacağınız anahtarın süresinin ne zaman dolacağını belirleyin. Gerekirse daha sonra bu tarihi değiştirerek süreyi uzatabilirsiniz.
+Anahtarın geçerlilik süresi:
+Anahtarın süresi dolmasın
+gün
+ay
+yıl
+Gelişmiş ayarlar
+OpenPGP anahtarınızın gelişmiş ayarlarını yönetin.
+Anahtar türü:
+Anahtar boyutu:
+RSA
+ECC (Elliptic Curve)
+Anahtar oluştur
+Yeni OpenPGP anahtarınız oluşturuluyor…
+OpenPGP anahtarlarınız içe aktarılıyor…
+OpenPGP anahtarları başarıyla içe aktarıldı!
+İçe aktarma işlemini tamamla
+İçe aktardığınız OpenPGP anahtarınızı e-posta şifrelemede kullanmak için bu iletişim kutusunu kapatın ve hesap ayarlarınıza gidip anahtarı seçin.
+Onayla
+Vazgeç
+İşlemi iptal et…
+Kapat
+Mevcut hesap için bir ad belirtilmedi. Lütfen hesap ayarlarında "Adınız" alanına bir değer girin.
+Süresi 100 yıldan fazla olan bir anahtar oluşturamazsınız.
+Anahtarınız en az bir gün geçerli olmalıdır.
+Anahtar üretimi devam ediyor!
+OpenPGP Temel Hizmeti başlatılamadı
+OpenPGP anahtar üretimi beklenmedik bir şekilde başarısız oldu
+OpenPGP anahtarı başarıyla oluşturuldu ama { $key } anahtarının iptali sağlanamadı

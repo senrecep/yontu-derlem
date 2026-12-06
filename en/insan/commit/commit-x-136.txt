@@ -1,0 +1,8 @@
+fix(bar): fix bar radius for zero value
+
+In a process where values dynamically change from positive
+value to zero, the transition appears wrongly if the Arc command
+removed from the exist path.
+To mitigate, maintain Arc command from path on this data flow.
+
+Fix #2642

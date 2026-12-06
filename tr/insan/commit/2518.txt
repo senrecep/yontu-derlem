@@ -1,0 +1,3 @@
+Ufak bir güncelleme!
+
+<Image> kullanımı kaldırıldı, tekrardan <img> kullanımına geçildi. Alınan hata ignore edildi!

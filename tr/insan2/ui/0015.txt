@@ -1,0 +1,40 @@
+Görüntüle
+%u Uygulama Güncellendi — Yeniden Başlatma Gerekiyor
+Lütfen uygulamayı yeniden başlatın.
+%u uygulama yeniden başlatma gerektiriyor.
+İşletim Sistemi Güncellemeleri Kullanılamaz
+Güvenlik güncellemelerini almayı sürdürmek için yükselt.
+%s dağıtımının yeni bir sürümü kurulmaya hazır
+Yazılım Yükseltmesi Var
+Yazılım Güncellemeleri Başarısız Oldu
+Önemli bir işletim sistemi güncellemesinin kurulması başarısız oldu.
+Ayrıntıları Göster
+Sistem Yükseltmesi Tamamlandı
+Yazılım Güncellemeleri Kuruldu
+Önemli işletim sistemi güncellemeleri kuruldu.
+Gözden Geçir
+Güncelleme Başarısız Oldu
+Sistem zaten güncel.
+Güncelleme iptal edildi.
+İnternet erişimine gereksinim duyuldu fakat bulunamadı. Lütfen internet erişiminiz olduğuna emin olun ve yeniden deneyin.
+Güncellemede güvenlik sorunları var. Lütfen daha çok ayrıntı için yazılım sağlayıcınızla iletişime geçin.
+Yeterince boş disk alanı yok. Lütfen biraz yer açın ve yeniden deneyin.
+Özür dileriz: güncelleme kurma başarısız. Lütfen başka bir güncellemeyi bekleyin ve yeniden deneyin. Eğer sorun devam ederse, yazılım sağlayıcınızla görüşün.
+İki gün önce
+Üç gün önce
+Dört gün önce
+Beş gün önce
+Altı gün önce
+Bir hafta önce
+İki hafta önce
+Yeni güncellemeler aranıyor…
+Güncellemeler ayarlanıyor…
+(Biraz uzun sürebilir)
+İşletim sisteminiz artık desteklenmiyor.
+Bu, güvenlik güncelleştirmeleri almayacağı anlamına gelir.
+Daha yeni bir sürüme yükseltmeniz önerilmektedir.
+Ücret Uygulanabilir
+Mobil geniş bant kullanımı sırasında güncellemeleri denetlemek sizin için ek masrafa neden olabilir.
+Yine de Denetle
+Ağ Yok
+Güncellemeleri denetlemek için İnternet erişimi gerekir.

@@ -1,0 +1,1 @@
+Interface sınıflarının ismine 'I' eklendi, fotoğraf yükleme üzerinde çalışılıyor

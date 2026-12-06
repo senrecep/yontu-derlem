@@ -1,0 +1,3 @@
+module.config
+
+firma kisa adi google search icin url'ye eklendi

@@ -1,0 +1,3 @@
+Test verisi üretim betiğini yeniden yaz
+
+Test verisi oluşturmak için kullanılan betik baştan yazıldı.

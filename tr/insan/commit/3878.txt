@@ -1,0 +1,4 @@
+Room unitime_id'leri string olarak değiştirildi
+
+unitime_id alanları integer olduğunda, id olarak çok yüksek bir sayı
+oluşturulduğunda Solr hata veriyor.

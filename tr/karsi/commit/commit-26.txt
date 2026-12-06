@@ -1,0 +1,5 @@
+Webhook isteklerine imza doğrulaması eklendi
+
+Gelen webhook isteklerinin imzası, paylaşılan gizli anahtarla
+doğrulanıyor. İmzası eksik veya geçersiz olan istekler reddediliyor.
+Böylece sahte ya da değiştirilmiş isteklerin işlenmesi engelleniyor.

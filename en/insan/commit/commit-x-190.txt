@@ -1,0 +1,5 @@
+Slightly faster searches
+
+Instead of just putting the margin into the heap, we put the minimum margin seen across all nodes in the path from the root.
+
+On my computer it takes the test time from 70s -> 62s which is a 13% improvement. Not huge but not bad for such a small fix

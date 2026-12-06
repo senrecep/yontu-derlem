@@ -1,0 +1,36 @@
+Aramayı yanıtla
+Aramayı reddet
+Aramayı sonlandır
+Mikrofonu kapat
+Mikrofonu aç
+Hoparlöre geç
+Ahizeye geç
+Ses çıkışını seç
+Bluetooth cihazları
+Aramayı beklet
+Aramaya dön
+Kişi ekle
+Tuş takımını aç
+Tuş takımını gizle
+Arama ayarları
+Bağlantı bilgileri
+Sorun bildir
+Gelen sesli arama
+Aranıyor…
+Çalıyor…
+Bağlanıyor…
+Görüşme beklemede
+Mikrofonunuz kapalı.
+Ses çıkışını değiştirmek için hoparlör simgesine dokunun.
+Görüşmeye birini eklemek için kişi listesini açın.
+Ses düzeyini cihazınızın ses tuşlarıyla ayarlayabilirsiniz.
+Karşı taraf meşgul.
+Arama yanıtlanmadı.
+Arama tamamlanamadı. Tekrar deneyin.
+Bağlantı kesildi. Yeniden bağlanılıyor…
+İnternet bağlantınız zayıf. Ses kesilebilir.
+Görüşme başlatmak için mikrofon erişimine izin verin.
+Bluetooth cihazına bağlanılamadı.
+Bu kişi şu anda arama alamıyor.
+Tekrar ara
+Kapat

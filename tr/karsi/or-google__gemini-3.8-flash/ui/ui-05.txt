@@ -1,0 +1,35 @@
+Oynat
+Duraklat
+Hata: Ses dosyası açılamadı.
+Sonraki Parça
+Karışık Çal: Açık
+Ses seviyesini ayarlamak için kaydırın
+Sıraya Ekle
+Parça biçimi desteklenmiyor.
+Çalma Listesine Kaydet
+Yinele: Tümü
+İnternet bağlantısı kesildi. Çalma durduruldu.
+Önceki Parçaya Git
+Sesi Kapat
+Tam Ekran Moduna Geç
+Arabelleğe alınıyor...
+Seçilen parça artık mevcut değil.
+Şarkı Sözlerini Göster
+Ekolayzer
+Çalma listesi boş, lütfen parça ekleyin.
+10 Saniye İleri Sar
+Ses çıkış aygıtı algılanamadı.
+Çalma Hızı
+Benzer Parçaları Başlat
+Dosya bozuk veya okunamıyor.
+Kitaplığımdan Kaldır
+İndirme işlemi başarısız oldu, lütfen tekrar deneyin.
+Tekrarı Kapat
+Çevrimdışı Mod
+Bu içerik bölgenizde kullanılamıyor.
+Kapatma Zamanlayıcısı
+10 Saniye Geri Sar
+Yetersiz depolama alanı nedeniyle parça indirilemedi.
+Ses Çıkışını Değiştir
+Parça bilgisi yüklenemiyor.
+Durdur

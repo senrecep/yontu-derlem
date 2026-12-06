@@ -1,0 +1,34 @@
+Profiller hakkında
+Bu sayfa profillerinizi yönetmenize yardımcı olur. Her profil; ayrı bir geçmiş, yer imleri, ayarlar ve eklentiler içeren ayrı birer dünyadır.
+Yeni profil oluştur
+Yeniden başlat
+Eklentileri devre dışı bırakıp yeniden başlat…
+Normal şekilde yeniden başlat…
+Başka bir Firefox kopyası profillerde değişiklik yaptı. Daha fazla değişiklik yapmadan önce Firefox tarayıcınızı yeniden başlatmalısınız.
+Değişiklikler kaydedilmedi
+Beklenmeyen bir hata nedeniyle değişiklikleriniz kaydedilemedi.
+Firefox tarayıcısını yeniden başlat
+Varsayılan profil mi?
+Kök klasör
+Yerel klasör
+Bu profil şu anda kullanıldığı için silinemez.
+Bu profil başka bir uygulama tarafından kullanılmakta olduğu için silinemez.
+Adını değiștir
+Sil
+Varsayılan profil yap
+Profili yeni tarayıcıda aç
+Varsayılan olarak ayarlanamadı
+Varsayılan Firefox profili değiştirilemedi.
+evet
+hayır
+Profilin adını değiştir
+{ $name } profilinin adını değiştir
+Geçersiz profil adı
+“{ $name }” şeklindeki profil adına izin verilmiyor.
+Profili sil
+Bir profili silerseniz o profil, kullanılabilir profiller listesinden kaldırılır ve bu eylem geri alınamaz. Dilerseniz ayarlarınızın, sertifikalarınızın ve diğer kullanıcıyla ilişkileri verilerin yer aldığı profil veri dosyalarını da silebilirsiniz. Bu seçenek “{ $dir }” klasörünü siler ve geri alınamaz. Profil veri dosyalarını silmek istiyor musunuz?
+Dosyaları sil
+Dosyaları silme
+Hata
+Bu profili silmeye çalışırken bir hata oluştu.
+Finder'da göster

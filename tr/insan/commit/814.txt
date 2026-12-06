@@ -1,0 +1,1 @@
+prettier ve medya ayarları düzenleniyor

@@ -1,0 +1,1 @@
+kazanımlar sayfasına oran seçilince MaxAmount alanı açıldı

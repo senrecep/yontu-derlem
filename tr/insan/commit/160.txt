@@ -1,0 +1,4 @@
+HTML sayfalarda görünür olmayan bazı Telif hakkı ve lisans bilgileri
+Yasal Uyarı başlığı altında seçimlik olarak görünür kılındı.
+Sayfa başlıklarındaki Yasal Uyarı'lar seçimlik olarak görünür yapıldı.
+Böylece ziyaretçilerin bu uyarılardan rahatsız olmaması sağlandı.

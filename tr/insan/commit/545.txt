@@ -1,0 +1,1 @@
+Almanca po ve error url duzeltmesi (firmalar ve kullanici modulleri)

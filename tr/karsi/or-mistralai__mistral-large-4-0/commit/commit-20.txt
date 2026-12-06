@@ -1,0 +1,3 @@
+Türkçe karakter içeren dosya adlarının indirilememe sorununu gider
+
+Dosya adındaki Türkçe karakterler (ç, ğ, ı, İ, ö, ş, ü) indirme sırasında URL/başlık kodlamasına (percent-encoding, RFC 5987) tabi tutulmadığı için bozuk çıkıyor ve tarayıcı dosyayı indiremiyor ya da hatalı kaydediyordu. Dosya adı artık indirme yanıtında doğru şekilde kodlanıyor.

@@ -1,0 +1,3 @@
+Allow to inject a context manager around TaskProcess.run
+
+The intent with this is to enable collection of logs (stdout and stderr output) per task, as opposed to having to read through the worker's logs where all the task outputs are interspersed.

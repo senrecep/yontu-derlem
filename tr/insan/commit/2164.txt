@@ -1,0 +1,1 @@
+Uygulamaya özgü ortam değişkenlerini NOKUL_ ile ön ekle

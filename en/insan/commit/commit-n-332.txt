@@ -1,0 +1,3 @@
+Update PostgreSQL in docker-compose and GHA
+
+This change updates PostgreSQL in docker-compose to 13, and pins our GitHub Actions PostgreSQL images to version 13 (until we’ve been using `postgres:latest`.

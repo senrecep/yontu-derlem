@@ -1,0 +1,4 @@
+User Guide için ekran resimleri eklendi
+	- İlgi alanları sayfası için ekran resimleri eklendi
+	- Universiteler sayfası için ekran resimleri eklendi
+	- Projeler sayfası için ekran resimleri eklendi

@@ -1,0 +1,7 @@
+Add remote SAML Logout endpoint (#5676)
+
+**Why:** This will allow partners to send back-channel SAML Logout
+requests instead of redirecting users as part of their logout flow. This
+controller action leverages the <SessionIndex> element of the SAML
+request to receive a user's agency UUID and uses the unique_session_id
+attribute to remotely log out a user from any active session.

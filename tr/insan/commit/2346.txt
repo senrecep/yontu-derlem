@@ -1,0 +1,6 @@
+Profil ve yöksis servis yapısını iyileştir
+
+- profiles, profile olarak tekrardan adlandırıldı
+- yöksis servisleri üzrinden veri çekme işlemleri yoksis_services_controller'ına alındı
+- locales dosyaları düzenlendi
+- Makale, proje, kitap ve sertifika bilgilerine sayfalama eklendi ve ajax üzerinden verilerin görüntülenmesi sağlandı

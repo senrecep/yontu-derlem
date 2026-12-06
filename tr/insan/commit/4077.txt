@@ -1,0 +1,1 @@
+repost component görüntüle butonu dinamik hale getirildi. çatı limitinde görüntüle butonu gizlendi.

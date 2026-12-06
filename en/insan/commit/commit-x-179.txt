@@ -1,0 +1,7 @@
+[FEATURE] Enhance versionInfo middleware to serve sap-ui-version.json (#420)
+
+Enhance the UI5 Server middleware 'versionInfo' to also serve
+the transitive information in the sap-ui-version.json as it
+would be generated with the UI5 Builder.
+
+JIRA: CPOUI5FOUNDATION-299

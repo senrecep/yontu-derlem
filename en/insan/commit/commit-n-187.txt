@@ -1,0 +1,4 @@
+Make duplicate matching more tolerant of casing and spacing
+
+Allowing matches between case insensitive last names
+Allowing matches between postcodes with spaces in the middle

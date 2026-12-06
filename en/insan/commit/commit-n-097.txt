@@ -1,0 +1,3 @@
+refactor(rspec): remove unused or unwanted rspec tests
+
+these are either no longer useful (following the move to eks) or are covered by a combination of kuberhealthy or Go tests.

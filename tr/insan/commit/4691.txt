@@ -1,0 +1,3 @@
+Araç kiralarını listelerken sadece araç markası yerine araç namesi gösterildi.
+
+CarAddWithForm, CarUpdateWithForm yeni eklenen HorsePower, GearType, FuelType, Name alanlarına uygun şekilde düzeltildi ve test edildi.

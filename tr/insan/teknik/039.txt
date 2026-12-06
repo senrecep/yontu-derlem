@@ -1,0 +1,37 @@
+Kayan noktalı sayılar bilgisayar donanımında taban 2 (ikili) kesirler olarak temsil edilir. Örneğin, ondalık kesir
+
+0/2 + 0/4 + 1/8 değerine sahiptir. Bu iki kesir aynı değerlere sahiptir, tek gerçek fark ilkinin 10 tabanında, ikincisinin ise 2 tabanında kesirli gösterimle yazılmış olmasıdır.
+
+Ne yazık ki, ondalık kesirlerin çoğu tam olarak ikili kesir olarak gösterilemez. Bunun bir sonucu olarak, genel olarak, girdiğiniz ondalık kayan noktalı sayılar, makinede gerçekte depolanan ikili kayan noktalı sayılar tarafından yalnızca yaklaşık olarak gösterilir.
+
+Problem ilk başta 10 tabanında daha kolay anlaşılabilir. 1/3 kesrini düşünün. Bunu 10 tabanında bir kesir olarak yaklaşık olarak hesaplayabilirsiniz:
+
+ve bunun gibi. Kaç basamak yazmak isterseniz isteyin, sonuç hiçbir zaman tam olarak 1/3 olmayacak, ancak 1/3'ün giderek daha iyi bir yaklaşımı olacaktır.
+
+Aynı şekilde, kaç tane 2 tabanı basamağı kullanmak isterseniz isteyin, 0.1 ondalık değeri tam olarak 2 tabanı kesri olarak gösterilemez. Taban 2'de 1/10 sonsuza kadar tekrar eden bir kesirdir
+
+Herhangi bir sonlu bit sayısında durduğunuzda bir yaklaşık değer elde edersiniz. Bugün çoğu makinede, kayan sayılar, pay en anlamlı bitten başlayarak ilk 53 bit kullanılarak ve payda ikinin kuvveti olarak ikili bir kesir kullanılarak yaklaştırılır. 1/10 durumunda ikili kesir, 1/10'un gerçek değerine yakın ancak tam olarak eşit olmayan `3602879701896397 / 2 ** 55` şeklindedir.
+
+Birçok kullanıcı, değerlerin görüntülenme şekli nedeniyle bu yaklaşımın farkında değildir. Python, makine tarafından depolanan ikili yaklaşımın gerçek ondalık değerine yalnızca ondalık bir yaklaşım yazdırır. Çoğu makinede, Python 0.1 için saklanan ikili yaklaşımın gerçek ondalık değerini yazdıracak olsaydı,
+
+Bu çoğu insanın kullanışlı bulacağı seviyeden çok daha fazla basamak olurdu. Dolayısıyla, Python sayıları yuvarlayarak basamak sayısını kontrol edilebilir seviyede tutar
+
+Unutmayın, yazdırılan sonuç 1/10'un tam değeri gibi görünse de, saklanan gerçek değer temsil edilebilir olan en yakın ikili kesirdir.
+
+İlginç bir şekilde, aynı en yakın yaklaşık ikili kesri paylaşan birçok farklı ondalık sayı vardır. Örneğin, `0.1` ve `0.10000000000000001` ve `0.1000000000000000055511151231257827021181583404541015625` sayılarının tümü `3602879701896397 / 2 ** 55` ile yaklaştırılır. Bu ondalık değerlerin tümü aynı yaklaşımı paylaştığından, `eval(repr(x)) == x` değişmezi korunarak bunlardan herhangi biri görüntülenebilir.
+
+Geçmişte, Python komut istemi ve yerleşik `repr` işlevi 17 anlamlı basamağa sahip olanı, `0.10000000000000001` seçerdi. Python 3.1’den itibaren, Python (çoğu sistemde) artık bunlardan en kısa olanı seçebilmekte ve basitçe `0.1`i görüntüleyebilmektedir.
+
+Bunun ikili kayan noktanın doğasında olduğunu unutmayın: bu Python'daki bir hata değildir ve kodunuzda daki bir hata da değildir. Donanımınızın kayan noktalı aritmetiğini destekleyen tüm dillerde aynı şeyi göreceksiniz (bazı diller varsayılan olarak veya tüm çıktı modlarında farkı göstermeyebilir).
+
+Daha hoş bir çıktı için, sınırlı sayıda anlamlı hane üretmek üzere dize biçimlendirmesini kullanmak isteyebilirsiniz:
+
+Bunun gerçek anlamda bir yanılsama olduğunun farkına varmak önemlidir: gerçek makine değerinin görüntüsünü yuvarlıyorsunuz.
+
+Bir yanılsama diğerini doğurabilir. Örneğin, 0,1 tam olarak 1/10 olmadığından, 0,1'in üç değerini toplamak da tam olarak 0,3 vermeyebilir:
+
+Ayrıca, 0,1 tam 1/10 değerine ve 0,3 tam 3/10 değerine daha fazla yaklaşamayacağından, `round` fonksiyonu ile ön yuvarlama yapmak yardımcı olamaz:
+
+Sayılar amaçlanan tam değerlere yaklaştırılamasa da, `round` işlevi, kesin olmayan değerlere sahip sonuçların birbiriyle karşılaştırılabilir hale gelmesi için sonradan yuvarlama yapmaya yarayabilir:
+
+İkili kayan noktalı aritmetik bunun gibi birçok sürpriz barındırır. "0.1" ile ilgili sorun aşağıda "Temsil Hatası" bölümünde ayrıntılı olarak açıklanmıştır. Diğer yaygın sürprizlerin daha kapsamlı bir açıklaması için The Perils of Floating Point bölümüne bakınız.

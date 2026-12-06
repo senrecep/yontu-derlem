@@ -1,0 +1,11 @@
+--Busines--
+ICarService'e GetRentalCars metodu eklendi. Bu method stokta olan araçları listelemek için kullanılır.
+IRentalService'e CRUD işlemleri eklendi.
+Messages'e ekstra mesajlar eklendi.
+
+--Entities--
+Rental entitysinde string olarak yanlış tanımlanan idler inte çevrildi.
+RentalCreateDto oluşturuldu.
+
+--WebAPI--
+WebApi .net core 3.1 altyapısıyla oluşturuldu. Tüm servislerin metodları api'ye eklendi ve bir kaçı test edildi.

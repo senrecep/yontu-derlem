@@ -1,0 +1,1 @@
+ADD, bap proje turu olusturma is akisi icin yeni kullanici yaratildi. is akisi izinleri eklendi. rref #5643

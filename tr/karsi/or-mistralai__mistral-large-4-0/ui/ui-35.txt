@@ -1,0 +1,39 @@
+Disk birleştirme işlemi devam ediyor, lütfen bekleyin
+Seçili bölüm silinecek ve bu işlem geri alınamaz
+Hata: Disk okunamadı (Hata kodu: 0x80070057)
+İpucu: Düzenli yedekleme disk doluluğunu önler
+Birleştir
+Böl
+Biçimlendir
+Alanı Genişlet
+Alanı Daralt
+Özellikler
+Yeniden Adlandır
+Sil
+Yeni Basit Birim
+Disk Biçimini Dönüştür
+Hata: Yeterli boş alan bulunamadı
+Uyarı: Bağlı uygulamalar kapatılacak
+İpucu: SSD'nizi haftada bir kez optimize edin
+Devam Et
+İptal
+Tamam
+Uygula
+Kapat
+Yeniden Dene
+Daha Fazla Bilgi
+Uyarı: Bu disk salt okunur durumda
+Hata: Önyükleme bölümü silinemez
+İpucu: Önemli verileri işlem öncesinde yedekleyin
+Disk Temizleme
+Sağlamlık Denetimi
+Parçaları Birleştir
+Hata: Disk kilitli, başka bir işlem tarafından kullanılıyor
+Uyarı: Elektrik kesintisi veri kaybına neden olabilir
+İpucu: Yinelenen dosyaları temizleyerek boş alan kazanın
+Şifreli Birimin Kilidini Aç
+Hata: Dosya sistemi RAW olarak algılandı
+Devam etmek istediğinizden emin misiniz
+İşlem başarıyla tamamlandı
+Uyarı: Bu işlem約 2 saat sürebilir
+İpucu: Otomatik temizlik zamanlaması ayarlayın

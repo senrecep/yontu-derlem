@@ -1,0 +1,36 @@
+Para Gönder
+Kayıtlı Alıcılar
+Yeni Alıcı Ekle
+IBAN ile Transfer
+Kolay Adres (KOLAS)
+Gönderen Hesabı Seçin
+Alıcı Adı Soyadı
+IBAN Numarası
+TR ile başlayan 26 haneli IBAN'ı giriniz
+Tutar
+0,00 TL
+İşlem Ücreti: 0,00 TL
+Açıklama (İsteğe bağlı)
+Transfer Tipini Seçin
+FAST ile 7/24 anında hesaba geçer
+İleri Tarihli Transfer
+Düzenli Ödeme Talimatı Oluştur
+Bu alıcıyı kayıtlı listeme ekle
+Devam Et
+Onayla
+Vazgeç
+Transfer Detayları
+Yetersiz bakiye, lütfen farklı bir hesap seçin
+Geçersiz IBAN formatı, lütfen kontrol edin
+Günlük FAST işlem limitini aştınız
+Girilen tutar sıfırdan büyük olmalıdır
+Alıcı adı en az iki kelimeden oluşmalıdır
+Bu alanın doldurulması zorunludur
+İşlem başarıyla gerçekleşti
+Dekontu Paylaş
+Ana Sayfaya Dön
+Yeni Transfer Yap
+Son İşlemlerden Seç
+Açıklama en fazla 100 karakter olabilir
+Mesai saatleri dışındaki EFT işlemleri ilk iş günü gerçekleşir
+İşleminiz onay bekliyor, lütfen bekleyiniz

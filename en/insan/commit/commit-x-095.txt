@@ -1,0 +1,4 @@
+Add test that basically check that scope is remembered
+
+Thanks to Oleksandr - I would have never come up with a solution this
+quick

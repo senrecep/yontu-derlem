@@ -1,0 +1,4 @@
+Introduce a new function for adding load generators.
+
+When adding a single load generator it used to be a bit cumbersome to
+use the proplist approach of add_load_generators/1.

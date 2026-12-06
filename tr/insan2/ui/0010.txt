@@ -1,0 +1,40 @@
+Eski ve yeni parolalar birbirine çok benziyor
+Yeni parola yakın zamanda zaten kullanılmış.
+Yeni parola rakam ya da özel karakterler içermeli
+Eski ve yeni parolalar birbirinin aynısı
+Parolanız önceki kimlik doğrulamasından sonra değiştirildi!
+Yeni parola yeterli sayıda farklı karakterler içermiyor
+Bilinmeyen hata
+Hesap sağlayıcınızın web adresi ile aynı olmalıdır.
+Hesap eklenemedi
+Parolalar uyuşmuyor
+Hesap kaydedilemedi
+Bu alan adıyla kimlik doğrulama yapılamaz
+Etki alanına katılma başarısız
+Oturum açma adı işe yaramadı. Lütfen yeniden deneyin.
+Oturum açma parolası işe yaramadı. Lütfen yeniden deneyin.
+Etki alanına girilemedi
+Etki alanı bulunamadı. Belki yanlış yazmışsınızdır?
+Aygıta erişiminize izin verilmedi. Sistem yöneticinizle bağlantıya geçin.
+Aygıt zaten kullanımda.
+İçsel bir hata oluştu.
+Kayıtlı parmak izleri silinsin mi?
+Parmak İzlerini Sil
+Kayıtlı parmak izlerini silerek parmak izi girişini kapatmak ister misiniz?
+“%s” aygıtı üzerinde parmak yakalama başlatılamadı
+Hiçbir parmak izi okuyucusuna erişilemedi
+Lütfen yardım için sistem yöneticinizle bağlantıya geçin.
+Parmak izi ile oturum açmayı etkinleştirmek için, parmak izlerinizden bir tanesini “%s” aygıtını kullanarak kaydetmelisiniz.
+Parmak seçiliyor
+Parmak izleri kaydediliyor
+Bu Hafta
+Geçen Hafta
+Oturum Sonlandı
+Oturum Başladı
+Lütfen farklı bir parola seçin
+Lütfen parolanızı yeniden girin.
+Parolanız değiştirilemedi
+Parolalar eşleşmiyor.
+Daha çok resim için göz at
+Resmi etkisizleştir
+Fotoğraf çek…

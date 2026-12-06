@@ -1,0 +1,2 @@
+Kullanıcı profili sayfasını partiallara ayır.
+Fixes #145

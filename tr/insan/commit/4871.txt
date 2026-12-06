@@ -1,0 +1,3 @@
+Meslekler tablosu eklendi. Tek degiskeni isim olan tablonun add, search,
+delete, update fonksiyonlari eklendi. Anasayfaya meslekler sekmesi
+eklendi.

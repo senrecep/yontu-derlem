@@ -1,0 +1,1 @@
+bak, bat dosyaları kaldırıldı, gitignore ye eklendi

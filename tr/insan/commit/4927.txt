@@ -1,0 +1,3 @@
+blank_model.slx ve init.m düzenlendi
+
+motor parametreleri değişkene atandı

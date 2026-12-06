@@ -1,0 +1,4 @@
+Dosya yükleme sınırı 10 MB'dan 50 MB'a çıkarıldı
+
+Daha büyük dosyaların yüklenebilmesi için maksimum
+dosya boyutu 50 MB olarak güncellendi.

@@ -1,0 +1,37 @@
+Yeni Etkinlik
+Etkinlik başlığı ekleyin
+Başlık boş bırakılamaz.
+Kaydet
+İptal
+Tüm gün
+Başlangıç tarihi
+Bitiş tarihi
+Bitiş saati başlangıç saatinden önce olamaz.
+Konum ekle
+Adres veya toplantı bağlantısı girin
+Katılımcı davet et
+Geçerli bir e-posta adresi girin.
+Tekrarla
+Her gün
+Her hafta
+Her ay
+Özel tekrar ayarla
+Hatırlatıcı ekle
+Etkinlikten 10 dakika önce
+Etkinlikten 1 gün önce
+Bildirim izni verilmedi. Ayarlardan izin verin.
+Renk seç
+Açıklama ekleyin
+Takvim seçin
+Bu takvimde düzenleme yetkiniz yok.
+Saat dilimi
+Saat dilimini değiştirmek için dokunun
+Seçilen saatte başka bir etkinliğiniz var.
+Yine de kaydet
+Dosya ekle
+Dosya boyutu 25 MB sınırını aşıyor.
+Taslak olarak kaydet
+Değişiklikler kaydedilmedi. Çıkmak istiyor musunuz?
+Değişiklikleri at
+Bağlantı kurulamadı. Etkinlik daha sonra eşitlenecek.
+Etkinlik oluşturuldu.

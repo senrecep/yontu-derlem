@@ -1,0 +1,36 @@
+Eklenti Yöneticisi
+Eklentilerde ara
+Tüm eklentiler
+Yüklü eklentiler
+Etkin eklentiler
+Devre dışı eklentiler
+Güncellemeler
+Eklenti yükle
+Dosyadan yükle
+Etkinleştir
+Devre dışı bırak
+Kaldır
+Şimdi güncelle
+Tümünü güncelle
+Ayrıntıları göster
+Eklenti ayarları
+İzinleri görüntüle
+Ada göre sırala
+Son güncellenene göre sırala
+Yalnızca uyumlu eklentileri göster
+Filtreleri temizle
+Listeyi yenile
+Bu eklenti için güncelleme var.
+Eklentinin hangi verilere eriştiğini görmek için izinlerini inceleyin.
+Değişikliklerin uygulanması için uygulamayı yeniden başlatın.
+Aramanızla eşleşen eklenti bulunamadı.
+Henüz hiç eklenti yüklemediniz.
+Tüm eklentiler güncel.
+Eklenti başarıyla yüklendi.
+Bu eklenti zaten yüklü.
+Eklenti yüklenemedi. Dosya biçimi desteklenmiyor.
+Bu eklenti, uygulamanın bu sürümüyle uyumlu değil.
+Güncelleme indirilemedi. İnternet bağlantınızı kontrol edin.
+Eklenti kaldırılırken bir hata oluştu.
+Bu eklentiyi kaldırmak istediğinizden emin misiniz?
+Vazgeç

@@ -1,0 +1,3 @@
+HTML etiketlerine ekstra özellik ekleme 
+
+HTML etiketlerinin ek özellikleri ilgili video baz alınarak ve  yazının sonunda belirtilen kaynaklardaki bilgilerle harmanlanarak anlatıldı.

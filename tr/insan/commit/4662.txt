@@ -1,0 +1,3 @@
+Cacheden kaynaklanan çoklu parametreli filtreleme bugu düzeltildi. GetAll methodunda fotoğrafa url eklenmemesi için gerekli bölüm silindi.
+GetAllNoTracking'e url ekleme eklendi.
+Proje test edildi.

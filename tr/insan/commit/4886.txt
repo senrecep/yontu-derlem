@@ -1,0 +1,3 @@
+kisiler.py dosyasında universite ve work (çalışılan yer) dış anahtarla
+SIRKET ve UNIVERSITY class'ına bağlandı. server.py dosyasında kişiler
+kısmı düzenlenerek dış anahtara uygun hale getirildi.

@@ -1,0 +1,35 @@
+Yazdır
+İptal
+Yazıcı Özellikleri
+Kopya Sayısı
+Harmanla
+Sayfaları sırayla basmak için harmanlama seçeneğini işaretleyin.
+Tüm Sayfalar
+Geçerli Sayfa
+Özel Sayfa Aralığı
+Aralığı virgül veya tire ile ayırarak girin (Örn: 1-5, 8, 12).
+Geçersiz sayfa numarası veya aralığı girdiniz.
+Yalnızca Tek Sayfalar
+Yalnızca Çift Sayfalar
+Çift Taraflı Yazdırma
+Uzun kenardan çevir
+Kısa kenardan çevir
+Dikey Yönlendirme
+Yatay Yönlendirme
+Kağıt Boyutu: A4
+Sayfa Başına Birden Çok Sayfa
+Baskı Önizleme
+Belgenin kağıt üzerinde nasıl görüneceğini inceleyin.
+PDF Olarak Kaydet
+Renkli Baskı
+Siyah-Beyaz (Gri Tonlama)
+Yazdırma Alanını Sayfaya Sığdır
+Üstbilgi ve altbilgileri dahil et
+Arka plan grafiklerini yazdır
+Yazıcı çevrimdışı, lütfen kablo veya ağ bağlantısını denetleyin.
+Seçilen yazıcıda kağıt tepsisi boş.
+Yazıcıda kağıt sıkışması algılandı.
+Toner seviyesi kritik derecede düşük.
+Belge yazıcıya gönderiliyor...
+Yazıcı yanıt vermiyor, bağlantı zaman aşımına uğradı.
+Yazdırma kuyruğunu temizle

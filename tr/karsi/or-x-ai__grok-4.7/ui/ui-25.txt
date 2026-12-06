@@ -1,0 +1,38 @@
+Oturum aç
+E-posta adresi
+Parola
+Beni hatırla
+Parolamı unuttum
+Hesabınız yok mu?
+Kayıt ol
+Geçersiz e-posta veya parola
+Lütfen e-posta adresinizi girin
+Parola boş bırakılamaz
+Parola sıfırlama
+Sıfırlama bağlantısı gönder
+Kayıtlı e-posta adresinizi yazın
+Gelen kutunuzu kontrol edin
+Bağlantıyı e-postanıza gönderdik
+Bağlantının süresi doldu
+Yeni bir bağlantı isteyin
+Yeni parola
+Parolayı onayla
+Parolalar eşleşmiyor
+En az 8 karakter kullanın
+Büyük ve küçük harf ekleyin
+Parola başarıyla güncellendi
+Oturum açmaya dön
+Çok fazla deneme yapıldı
+Lütfen bir süre sonra yeniden deneyin
+Hesap geçici olarak kilitlendi
+Doğrulama kodu
+Kodu yeniden gönder
+Kod hatalı veya süresi dolmuş
+Devam et
+İptal
+Geri
+Yardım
+Gizlilik politikası
+Kullanım koşulları
+Ayarlar
+Oturumu kapat

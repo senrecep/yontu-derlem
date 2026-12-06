@@ -1,0 +1,3 @@
+revert: Üretim ortamında hataya yol açan commit geri alındı
+
+Bir önceki değişiklik üretimde beklenmeyen bir hataya sebep olduğu için geri alındı. Hata incelenip çözüldükten sonra ilgili değişiklikler tekrar uygulanacaktır.

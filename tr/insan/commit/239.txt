@@ -1,0 +1,3 @@
+Hatalar giderildi.
+
+"BetterXP'ı Yeniden Başlat" özelliğindeki hatalar giderildi ve iyileştirildi.

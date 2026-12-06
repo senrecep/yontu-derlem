@@ -1,0 +1,5 @@
+Fix ERB quote style errors (#5681)
+
+**Why**: To make incremental progress toward fixing up ERBLint exclusions, so that the changes don't need to be incorporated in unrelated ticket work.
+
+Follows #5677

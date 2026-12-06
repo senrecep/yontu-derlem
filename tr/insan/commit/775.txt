@@ -1,0 +1,1 @@
+z index listesi variable.scss dosyasına taşındı

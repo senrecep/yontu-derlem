@@ -1,0 +1,35 @@
+#SAYI/0! - Sıfıra bölme hatası
+Hatayı Yoksay
+Formülü Düzenle
+Hata Denetimi
+Formülü Değerlendir
+#DEĞER! - Formülde yanlış veri türü kullanıldı
+#BAŞV! - Hücre başvurusu geçerli değil
+Döngüsel Başvuru Algılandı
+Etkileyenleri İzle
+Bağımlıları İzle
+Tüm Okları Kaldır
+#AD? - Formül tanınmayan bir işlev veya ad içeriyor
+Formül Çubuğunda Düzenle
+Hesaplama Adımlarını Göster
+Bu hücredeki formül doğrudan veya dolaylı olarak kendi değerine başvuruyor
+#YOK - Bir değer veya başvuru kullanılamıyor
+Eksik Parantezi Düzelt
+#SAYI! - Sayısal bir değer formül sınırlarının dışında
+Geçersiz Bağımsız Değişken
+Bu Hatayla İlgili Yardım Al
+#BOŞ! - Kesişmeyen iki hücre aralığı belirtildi
+Formülü Metne Dönüştür
+Hata İzleme Oklarını Göster
+Sonraki Hata
+Önceki Hata
+Formül bir döngüsel başvuru içeriyor ve doğru hesaplanamayabilir
+#TAŞMA! - Çıktı aralığı boş hücrelerle sınırlı değil
+Otomatik Düzelt
+Hesaplama Seçeneklerini Aç
+Yazım hatalarını ve tanımlı adları kontrol edin
+Formülü Geri Al
+Hata Kaynağına Git
+Dizi formülü kilitli bir hücreyle çakışıyor
+Geçersiz Hücre Başvurusu
+Ad Yöneticisinde İncele

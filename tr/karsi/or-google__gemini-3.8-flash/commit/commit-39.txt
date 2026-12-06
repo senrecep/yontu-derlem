@@ -1,0 +1,3 @@
+Kullanıcı rolleri tablosunu yeniden adlandır
+
+Kullanıcı rolleri tablosunun adı güncellendi ve değişikliği veritabanına yansıtmak için ilgili göç dosyası eklendi.

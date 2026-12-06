@@ -1,0 +1,35 @@
+Tüm dosyalar güncel
+Değişiklikler taranıyor...
+Eşitlemeyi Duraklat
+Eşitlemeyi Sürdür
+Şimdi Eşitle
+3 dosya yükleniyor (%45)
+İndirme tamamlandı
+Eşitleme duraklatıldı
+Çevrimdışı mod: Bağlantı bekleniyor
+Eşitleme çakışması algılandı
+Çakışmayı Çöz
+Bu klasörü yalnızca çevrim içi tut
+Her zaman bu cihazda sakla
+Yetersiz bulut depolama alanı
+Dosya boyutu sınırını aşıyor
+Eşitleme Sırası
+Son Eşitlenenler
+Seçici Eşitleme Ayarları
+Dosya başka bir uygulama tarafından kullanılıyor
+Ağ hatası nedeniyle eşitleme başarısız oldu
+Tümünü Yeniden Dene
+Eşitleme geçmişini görüntüle
+Yükleme hızı sınırlandırıldı
+Dosya adı geçersiz karakterler içeriyor
+Değişiklikler güvenle buluta kaydedildi
+İndirme kuyruğuna eklendi
+Bant genişliği sınırlarını ayarla
+Dosya silinmek üzere işaretlendi
+Yerel kopyayı koru
+Buluttaki sürümü kullan
+12 öğe eşitlenmeyi bekliyor
+Eşitleme işlemi kullanıcı tarafından durduruldu
+Hata ayrıntılarını göster
+Otomatik eşitlemeyi etkinleştir
+Klasör başarıyla eşitlendi

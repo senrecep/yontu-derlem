@@ -1,0 +1,1 @@
+pool, thread-safe ve işlem limitleri düzeltmeleri yapıldı

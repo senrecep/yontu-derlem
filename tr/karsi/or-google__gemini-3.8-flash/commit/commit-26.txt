@@ -1,0 +1,3 @@
+Webhook isteklerine imza doğrulaması eklendi
+
+Gelen isteklerin güvenliğini artırmak ve yetkisiz kaynaklardan yapılan çağrıları engellemek amacıyla imza kontrol mekanizması entegre edildi.

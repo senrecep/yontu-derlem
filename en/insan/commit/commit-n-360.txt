@@ -1,0 +1,5 @@
+Build docs into design-system subdirectory
+
+Currently we build the docs under docs/_site. Instead let's build them
+under docs/_site/design-system, which will simplify a couple of
+downstream consumers.

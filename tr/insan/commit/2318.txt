@@ -1,0 +1,3 @@
+Parola sıfırlama sayfasındaki email kontrolünü gözardı et
+
+Fix #916

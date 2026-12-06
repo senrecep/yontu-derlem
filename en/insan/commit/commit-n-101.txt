@@ -1,0 +1,5 @@
+build(components): remove aws-profile from terraform block
+
+Using the new aws provider forces us to use an aws-profile file. From the file below:
+
+"In other words, when you explicitly set profile in provider, the AWS provider will not use environment variables", (https://registry.terraform.io/providers/hashicorp/aws/latest/docs/guides/version-4-upgrade#changes-to-authentication). Due to the nature of our infrastructure pipelines we need to use the environment variables only - so removing this requirement for a profile means we can carry on doing so.

@@ -1,0 +1,6 @@
+Öğrenci Ekle Ekranı
+
+12/05/2022   18.38   Perşembe
+-------------------------------------------
+-Sayfa oluşturuldu.
+-Butonlar ve uyarı metinleri çalışır hale getirildi ancak ufak güncellemeler gerekmekte.

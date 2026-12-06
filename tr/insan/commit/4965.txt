@@ -1,0 +1,3 @@
+rate limiter eklendi
+
+hız değişimini belirlediğim ivme değeriyle sınırlıyorum

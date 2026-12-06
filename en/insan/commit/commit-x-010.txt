@@ -1,0 +1,4 @@
+Add Token Attributes to Token Class. [Resolves #98]
+
+Added `is_digit`, `is_punct` and `shape` attributes following ![SpaCy](https://spacy.io/api/token) counterparts.
+More attributes should follow depending on the base class.

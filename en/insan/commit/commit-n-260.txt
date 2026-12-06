@@ -1,0 +1,7 @@
+LG-5251: Add location to logging for upload submitted event (#5810)
+
+**Why**: So we can differentiate where the user will be lead as a result of the submission event.
+
+* Simplify event name string interpolation
+
+Co-authored-by: Zach Margolis <zachmargolis@users.noreply.github.com>

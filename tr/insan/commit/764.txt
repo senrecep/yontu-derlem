@@ -1,0 +1,1 @@
+sass doc elementi kaldırıldı ve yorum güncellendi

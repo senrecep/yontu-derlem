@@ -1,0 +1,6 @@
+Parola sıfırlama bağlantısı tek kullanımlık hale getirildi
+
+Sıfırlama bağlantısıyla parola değiştirildikten sonra bağlantıdaki
+token geçersiz sayılıyor. Aynı bağlantı tekrar açılırsa istek
+reddediliyor. Böylece bağlantı ele geçirilse bile parola yeniden
+sıfırlanamıyor.

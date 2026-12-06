@@ -1,0 +1,1 @@
+backoffice icmal faturalarında gelen yanlış chart düzeltildi.

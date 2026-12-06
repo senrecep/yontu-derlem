@@ -1,0 +1,9 @@
+Use http.Server.Shutdown for Go 1.8+
+
+To gracefully shutdown HTTPServer in Go 1.7, this framework
+implemented graceful shutdown function by itself.
+
+Since Go 1.8, http.Server provides Shutdown() to do the same.
+This commit uses Shutdown for Go 1.8 and later releases.
+
+Closes #12.

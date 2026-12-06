@@ -1,0 +1,1 @@
+öğrenci danışman atama iş akışı setup_metod methodundaki değişikliğe göre düzenlendi,closes GH-223,rclose #5236

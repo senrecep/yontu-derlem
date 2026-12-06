@@ -1,0 +1,1 @@
+Ders Katılım modelindeki ders fieldı şube olarak değiştirildi,Ders Katılımı modelinin kullandığı yerlerde değişikliğe göre refaktör edildi,rref #5354

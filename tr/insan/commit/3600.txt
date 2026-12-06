@@ -1,0 +1,1 @@
+ders katılımı iş akışına ve testine, ders katılımı modeline eklenen açıklama alanıyla ilgili bölümler eklendi,testin datası eklendi,rref #5354

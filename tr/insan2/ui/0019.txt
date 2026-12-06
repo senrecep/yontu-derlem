@@ -1,0 +1,40 @@
+Ekran görüntüsü bulunamadı
+Resim yüklenemedi
+Ekran görüntüsü boyutu bulunamadı
+Önbellek oluşturulamadı
+Ekran görüntüsü geçerli değil
+Ekran görüntüsü kullanılabilir değil
+Ekran Görüntüsü
+Arama sayfası
+Uygulama Bulunamadı
+%s’den donanım yazılımı güncellemeleri indirilemiyor
+%s’den güncellemeler indirilemiyor
+Güncellemeler indirilemiyor
+Güncellemeler indirilemiyor: İnternet bağlantısı gerekiyordu ancak kullanılabilir değildi
+%s’den güncellemeler indirilemiyor: yetersiz disk alanı
+Güncellemeler indirilemiyor: yetersiz disk alanı
+Güncellemeler indirilemiyor: yetkilendirme gerekiyor
+Güncellemeler indirilemiyor: yetkilendirme geçersiz
+Güncellemeler indirilemiyor: yazılım kurma izniniz yok
+Güncellemelerin listesi alınamıyor
+İndirme başarısız olduğundan %s kurulamıyor
+Kurulamıyor: İnternet bağlantısı gerekiyordu ancak kullanılabilir değildi
+Kurulamıyor: uygulama geçersiz biçime sahip
+%s kurulamıyor: yetersiz disk alanı
+%s kurulamıyor: yetkilendirme gerekiyor
+%s kurulamıyor: yetkilendirme geçersiz
+%s kurulamıyor: yazılım kurma izniniz yok
+%s kurulamıyor: AC güç gerekiyor
+%s kurulamıyor: Pil düzeyi çok düşük
+İndirme başarısız olduğundan %s güncellenemedi
+İndirme başarısız olduğundan %s üstünden güncellemeler kurulamadı
+İndirme başarısız olduğundan güncellemeler kurulamadı
+Güncellenemiyor: İnternet bağlantısı gerekiyordu ancak kullanılabilir değildi
+%s güncellenemiyor: yetersiz disk alanı
+Güncellemeler kurulamıyor: yeterli disk alanı yok
+%s güncellenemiyor: yetkilendirme gerekiyor
+Güncellemeler kurulamıyor: kimlik doğrulama gerekli
+%s güncellenemiyor: yetkilendirme geçersiz
+Güncellemeler kurulamıyor: kimlik doğrulama geçersiz
+%s güncellenemiyor: yazılım güncellemeye yetkiniz yok
+Güncellemeler kurulamıyor: yazılımı güncelleme izniniz yok

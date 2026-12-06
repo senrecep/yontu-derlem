@@ -1,0 +1,3 @@
+İlk Güncelleme
+
+BufferedOutputStream ile ilgili kod parçası yazıldı. Fotoğraf linki eklendi. Dosya kopyalama kodu açıklandı.

@@ -1,0 +1,4 @@
+🏗️ Input recorder temeli kuruldu
+
+- 📝 Dokümanlar yenilendi
+- ✨ Filesystem modulünde ufak geliştirme

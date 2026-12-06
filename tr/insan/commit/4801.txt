@@ -1,0 +1,3 @@
+Member5.rst dosyasına makaleler tablosunun raporu eklendi.
+Makaleler, işilanları ve öneriler tablosu için database görüntüleri
+eklendi.

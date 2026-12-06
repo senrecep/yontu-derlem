@@ -1,0 +1,49 @@
+`os` modülü, işletim sistemiyle etkileşim kurmak için düzinelerce fonksiyon sağlar:
+
+`from os import *` yerine `import os` stilini kullandığınızdan emin olun. Yanlış kullanım olan ilk stili tercih etmek, `os.open` 'ın çok daha farklı çalışan gömülü `open` fonksiyonunu gölgelemesine neden olur.
+
+Gömülü `dir` ve `help` fonksiyonları `os` gibi büyük modüllerle çalışma konusunda interaktif yardımcılar olarak kullanışlıdır:
+
+Günlük dosya ve dizin yönetimi görevleri için: `shutil` modülü kullanımı daha kolay olan daha yüksek düzeyli (higher level) bir arayüz sağlar:
+
+`glob` modülü , klasör joker karakter aramalarından dosya listeleri oluşturabilmek için bir fonsiyon sağlar:
+
+Ortak yardımcı programların, çoğunlukla komut satırı argümanlarını işlemeleri gerekir. Bu argümanlar `sys` modülünün argv özelliğinin içinde liste olarak saklanır. Örneğin `python demo.py one two three` dosyasını çalıştırdığınız zaman vereceği çıktı:
+
+`argparse` modülü, komut satırı argümanlarını işlemek için daha sofistike bir yöntem sağlar. Aşağıdaki program, bir veya birden fazla dosya adını ve isteğe bağlı görüntülenecek satır sayısını ayıklar:
+
+Komut satırında `python top.py --lines=5 alpha.txt beta.txt` çalıştırıldığı zaman program, `args.lines` ögesini `5` ve `args.filenames` ögesini `['alpha.txt', 'beta.txt']` olarak ayarlar.
+
+`sys` modülü ayrıca stdin, stdout ve stderr özelliklerine sahiptir. İkincisi, stdout yeniden yönlendirilmiş olsa bile bunları görünür hale getirmek için uyarılar ve hata iletileri yayımlamak için yararlıdır:
+
+Bir programı sonlandırmak için, en kısa yol olan `sys.exit()` komutunu kullanın.
+
+`re` modülü, gelişmiş string işleme için kurallı ifade araçları sağlar. Karmaşık eşleme ve manipülasyon için, kurallı ifadeler kısa ve optimize edilmiş çözümler sunar:
+
+Basit işlemlerde "string" metodu önerilir çünkü okuması ve hata ayıklaması daha kolaydır:
+
+`math` modülünün içindeki C kütüphanesi ondalıklı matematik fonksiyonlarına erişim sağlar:
+
+`random` modülü rastgele seçimler yapmak için araçlar sağlar:
+
+`statistics` modülü sayı içeren veriler için temel istatistiksel özellikleri hesaplar (ortalama, ortanca, fark, vb.):
+
+SciPy projesi sayısal hesaplamalar için daha fazla modül içerir.
+
+İnternete bağlanmak ve internet protokollerini işlemek için bazı modüller var. Bunlardan en basit ikisi; `urllib.request` URL'lerden veri çekmek, ve `smtplib` ise mail göndermek için:
+
+(İkinci örnek için bir mail sunucusunun localhost'ta çalışması gerektiğini unutmayın.)
+
+`datetime` modülü, tarihleri ve saatleri hem basit hem de karmaşık şekillerde işlemek için sınıflar sağlar. Tarih ve saat aritmetiği desteklenirken, uygulamanın odak noktası çıktı biçimlendirmesi ve düzenlemesi için verimli üye ayıklamadır. Modül ayrıca saat dilimi farkında olan nesneleri de destekler.
+
+Genel veri arşivleme ve sıkıştırma formatları şu modüller tarafından desteklenir: `zlib`, `gzip`, `bz2`, `lzma`, `zipfile` ve `tarfile`.
+
+Bazı Python kullanıcıları, aynı soruna farklı yaklaşımların göreli performansını bilmek konusunda derin bir ilgi geliştirir. Python, bu soruları hemen yanıtlayan bir ölçüm aracı sağlar.
+
+Örneğin, argümanları değiştirmek için geleneksel yaklaşım yerine dizi paketleme ve açma özelliğini kullanmak cazip olabilir. `timeit` modülü hızla sade bir performans avantajı gösterir:
+
+`timeit`in ince ayrıntı düzeyinin aksine, `profile` ve `pstats` modülleri, daha büyük kod bloklarında zaman açısından kritik bölümleri tanımlamak için araçlar sağlar.
+
+Yüksek kalitede yazılımlar geliştirmek için her fonksiyon için testler yazılmalıdır ve bu testler geliştirirken sık sık çalıştırmalıdır.
+
+`doctest` modülü, bir modülü taramak ve bir programın docstrings'ine gömülü testleri doğrulamak için bir araç sağlar. Test yapısı, sonuçlarıyla birlikte tipik bir çağrıyı docstring'e kesip yapıştırma kadar basittir. Bu, kullanıcıya bir örnek sunarak dokümantasyonu geliştirir ve doctest modülünün kodun dokümantasyona göre doğru olduğundan emin olmasını sağlar:

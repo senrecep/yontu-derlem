@@ -1,0 +1,3 @@
+Update config/locales/controllers/first_registration/prospective_students.en.yml
+
+Co-authored-by: Recai Oktaş <roktas@gmail.com>

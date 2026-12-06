@@ -1,0 +1,3 @@
+readme güncellendi
+
+readme.md ve içerikler.md düzenlendi ve içerikler platforma uygun hale getirildi.

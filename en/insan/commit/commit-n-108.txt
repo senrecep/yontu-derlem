@@ -1,0 +1,3 @@
+refactor(tests): remove duplicated code in test suite
+
+The code in this commit had copied here and to ./test/config/config.go. I feel like it makes more sense in the config package so I've removed it from the suite file.

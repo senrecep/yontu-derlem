@@ -1,0 +1,5 @@
+Aylık rapor e-postasının yanlış alıcılara gönderilmesi düzeltildi
+
+Rapor gönderim servisinde kullanılan alıcı listesi, ortam yapılandırmasındaki (environment) hata nedeniyle yanlış posta grubunu içeriyordu. Bu yüzden rapor, olması gereken üst yönetime değil, geliştirme ekibinin eski dağıtım listesine gidiyordu.
+
+Yapılandırma düzeltilerek doğru alıcı grubu tanımlandı; gönderim artık yalnızca yetkili paydaşlara yapılıyor.

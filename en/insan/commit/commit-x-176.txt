@@ -1,0 +1,5 @@
+[INTERNAL] git-chglog: Fix mutli-release-branch setup
+
+* Always sort by semver instead of date to fix changelog generation when different branches are tagged at intersecting times
+* For release notes on the current next branch, ignore any tags <=v2 to ensure that we always compare to a v3 tag
+  (sorting by semver doesn't seem to work here)

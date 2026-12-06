@@ -1,0 +1,1 @@
+hata noktaları kaldırıldı. ağa katılma durum değişkeni senkronizasyon sonrasına eklendi

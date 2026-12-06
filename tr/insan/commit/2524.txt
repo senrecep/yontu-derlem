@@ -1,0 +1,3 @@
+Çok küçük bir değişiklik.
+
+Hata veren değişken kaldırıldı.

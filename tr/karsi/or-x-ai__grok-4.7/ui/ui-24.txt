@@ -1,0 +1,39 @@
+Eşitlemeyi başlat
+Eşitlemeyi duraklat
+Eşitlemeyi sürdür
+Şimdi eşitle
+Eşitlemeyi iptal et
+Klasörü eşitlemeye ekle
+Eşitlemeden çıkar
+Çevrimiçi ol
+Çevrimdışı çalış
+Çakışmayı çöz
+Yerel sürümü tut
+Bulut sürümünü tut
+Her iki sürümü de sakla
+Eşitleme durumunu yenile
+Ayarlar
+Eşitleme klasörünü değiştir
+Bant genişliğini sınırla
+Yalnızca Wi-Fi üzerinden eşitle
+Dosya geçmişini göster
+Geri dönüşüm kutusunu aç
+Paylaşım bağlantısı oluştur
+İndirmeyi bekliyor
+Yüklemeyi bekliyor
+Eşitleniyor
+Güncel
+Eşitleme duraklatıldı
+Çevrimdışı
+Bağlantı kurulamadı
+Sunucuya ulaşılamıyor
+Oturum süresi doldu, yeniden giriş yapın
+Yetersiz depolama alanı
+Dosya kullanımda olduğu için eşitlenemedi
+İzin reddedildi
+Dosya adı çok uzun
+Ağ bağlantısı kesildi, yeniden denenecek
+Çakışma algılandı
+Kısmi eşitleme tamamlandı
+Son eşitleme başarısız oldu
+Değişiklikler buluta yükleniyor

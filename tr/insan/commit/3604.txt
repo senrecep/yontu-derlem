@@ -1,0 +1,1 @@
+add, aktif kullanicilara crud permission i eklendi.

@@ -1,0 +1,3 @@
+Kullanıcı listesine sayfalama ekle
+
+Liste görünümüne sayfalama desteği eklendi. Büyük kullanıcı listelerinde gezinme ve yükleme daha yönetilebilir hale getirildi.

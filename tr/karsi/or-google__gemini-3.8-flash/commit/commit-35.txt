@@ -1,0 +1,5 @@
+Gece çalışan yedekleme görevinin iki kez başlatılması düzeltildi
+
+Zamanlayıcı (cron) yapılandırmasındaki yinelenen tetikleyici tanımı, yedekleme işleminin her gece iki ayrı iş parçacığı tarafından mükerrer şekilde başlatılmasına neden oluyordu. 
+
+Yinelenen görev kaydı kaldırılarak sürecin her gece yalnızca bir defa çalışması sağlandı.

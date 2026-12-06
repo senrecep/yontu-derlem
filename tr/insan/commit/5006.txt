@@ -1,0 +1,3 @@
+Anasayfa ilk adım
+
+Test amaçlı bir committir.

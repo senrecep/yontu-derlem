@@ -1,0 +1,3 @@
+Aylık rapor e-postasının yanlış alıcılara gitmesini düzelt
+
+Dağıtım, güncel alıcı listesi yerine eski ve hatalı alıcı grubunu kullanıyordu; bu yüzden rapor yanlış kişilere gönderiliyordu. Alıcılar güncel listeye yönlendirildi.

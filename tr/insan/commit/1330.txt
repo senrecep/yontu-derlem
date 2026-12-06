@@ -1,0 +1,4 @@
+"table_main" üzerindeki başlık hataları giderildi.
+
+"table_main" üzerindeki başlık hataları giderildi.
+"table_news" içeriği dolduruldu.

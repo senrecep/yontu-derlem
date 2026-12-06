@@ -1,0 +1,4 @@
+404 hata sayfası multilanguage özelliği için eklendi
+
+404 hata sayfası multilanguage özelliği için eklendi, service ve
+dispatch error eventi içerisinde zend locale değişkeni set ediliyor

@@ -1,0 +1,6 @@
+feat(options): Intent to ship zIndex option
+
+New option for setting z-index value for container element,
+which was fixed to 2000 before.
+
+Ref #83

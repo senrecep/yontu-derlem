@@ -1,0 +1,43 @@
+Süreç(process) denilen kavram genel olarak; bir program çalıştığında programın belleğe yüklenme işlemine deniyor. Bizler de bu bölümde süreçler hakkında bilgi almak, işlem yapmak ve gerektiğinde müdahalede bulunmak gibi işlemleri yapabilmek adına ilgili komutları öğreneceğiz.
+
+Komut tek başına `ps` şeklinde kullanıldığında mevcut konsol üzerinden çalıştırılmış süreçleri verir.
+
+Genellikle sistemdeki tüm işlemleri görmek için `ps -aux` komut bütünü kullanıyor. Komut `aux` parametreleri ile `ps -aux` şeklinde kullanıldığında sistemde ve terminallerde çalışan tüm süreçleri ve süreç sahiplerini gösteriyor.(Çıktı çok uzun olacağından aradaki çıktıları atlayarak kısa çıktıları aşağıdaki şekilde verdim.)
+
+Ancak gerektiği zaman doğru çıktıları almak adına `ps` komutunun parametrelerine bakalım.
+
+e : Sistemde çalışan her süreç.(Çıktı çok uzun olacağından aradaki çıktıları atlayarak kısa çıktıları aşağıdaki şekilde verdim.)
+
+u : Kullanıcı adına göre süreç bilgileri verir.
+
+Parametrenin komut ile kullanımı `ps -u kullanıcı` şeklindedir.
+
+p : Süreç numarasına(PID) göre süreç bilgisi verir.
+
+Eğer aradığımız özel bir süreç varsa daha önce görmüş olduğumuz `grep` komutu yardımı ile o süreç hakkında doğrudan bilgi alabiliriz. Şöyle ki eğer ben "bash" süreci hakkında bilgi almak istiyorsam konsola `ps -aux | grep "bash"` yazmam yeterli olacaktır.
+
+Çıktıda görüldüğü gibi yalnızca ulaşmak istediğim "bash" süreci hakkında çıktı almış oldum.
+
+Süreçleri hiyerarşik bir biçimde görüntülemek istersek `pstree` komutumuzu da kullanabiliriz. Bu komut Windows işletim sisteminde de `tree` olarak kullanılabiliyor. Neyden bahsettiğimizi anlamak için hemen konsola `pstree` komutumuzu verelim.
+
+Komutumuz isminde(`pstree`) de yer aldığı gibi, süreçleri tıpkı bir ağaç gibi dallanıp budaklanarak hiyerarşik şekilde karşımıza getiriyor.
+
+Bu komut da tıpkı `ps` komutunda olduğu gibi süreçler hakkında bilgi verir ancak bu işlemi `ps` komutundan farklı olarak 3 saniyede bir yenilenecek şekilde anlık değişimleri verecek şekilde yapar. Temel kullanımı `top` şeklindedir.
+
+Eğer varsayılan olarak kullanılan 3 saniyede bir güncelleme tekrarında bir değişiklik yapmak istersek, komutumuzu `d` parametresiyle birlikte yani `top -d saniye` şeklinde yazarak istediğimiz saniye aralığında süreç bilgilerinin çıktılarının güncellenmesini sağlayabiliriz. Ben örnek olması açısından bu yenileme hızını 1 saniye olarak ayarlamak için komutumu `top -d 1` şeklinde yazıyorum. Ve ayrıca bu ekranı kapatmak istesek ise sadece q tuşuna basmamız yeterli. Gif resminde de görüldüğü gibi `top -d 1` komutu ile her saniye yenilenen süreçler bilgi tablosu q tuşuna basmamızla sonlanmış oldu.
+
+Çalışan süreçlerin belirli kriterlere göre sıralanmasını sağlayan komuttur.
+
+Süreç işlemlerinde çalışan süreç üzerinde değişiklik yapabilmemiz için ilk önce değişiklik yapacağımız süreci bulmamız gerekiyor. İşte `pgrep` komutu da bizlere lazım olan çalışan süreç numaralarını(pid) veriyor. Süreç numarası sistemde süreçlerin haberleşmesini sağlayan numaradır ve tüm süreçler için benzersiz olacak şekilde atanır. Buraya takılmadan devam edelim.
+
+Örnek göstermek adına armitage aracını çalıştırıyorum. Çalışmakta olan armitage aracının süreci üzerinden örneğimizi yapalım. Çalıştırmış olduğumuz amitage aracının süreç numaralarını(procces id(pid)) sorgulamak üzere `pgrep armitage` komutumuzu giriyoruz.
+
+Ve çıktı da görüldüğü gibi `pgrep armitage` komutu sayesinde armitage aracının süreç numaralarını(pid) görmüş olduk.
+
+Şimdi de `pgrep` komutunun birkaç işlevsel parametresini görelim.
+
+l : Süreçlerin numaraları ile beraber süreç isimlerini de görmek için kullanılır.
+
+lu : Belirtilen kullanıcıdaki, süreçlerin numaraları ile beraber süreç isimlerini de görmek için kullanılır. Burada `u` parametresi hedef kullanıcı belirtmemizi sağlar `l` parametresini zaten bir önceki kısımda açıklamıştık.
+
+İleride bu bilgiler bize lazım olacak şimdi süreçleri sonlandırma komutları ile devam edelim.

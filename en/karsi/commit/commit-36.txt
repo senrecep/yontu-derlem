@@ -1,0 +1,13 @@
+Exit with an error when the nightly backup hits a full disk
+
+When the target disk filled up during the nightly run, the write
+failure went unnoticed. The script never checked the exit status of
+the copy/archive step, so it kept going, printed its normal completion
+output, and exited 0. Cron and our monitoring saw a successful run,
+and the backups were left incomplete or missing with nothing to show
+for it.
+
+The script now checks the result of each write step and stops on the
+first failure. It prints an error to stderr that names the failed step
+and says the disk may be full, then exits non-zero. A full disk now
+shows up as a failed job and can be fixed before the next run.

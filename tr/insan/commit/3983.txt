@@ -1,0 +1,1 @@
+add, tek hekim saglik raporlarina ait gunlerin takvim yilina gore hesaplanmasi eklendi. rref #5616

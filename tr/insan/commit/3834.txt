@@ -1,0 +1,1 @@
+ADD, Hakemlik daveti iş akışı oluşturuldu. Hakem adaylarına davet gönderimi saglandi. Proje modelinde degisiklikler yapildi. rref #5661

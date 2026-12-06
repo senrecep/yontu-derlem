@@ -1,0 +1,6 @@
+Improve build and deployment concurrency handling (#284)
+
+Builds for the same branch are now serialized. Among other things this prevents
+concurrent deployments.
+
+While there, reduce the permission assigned to each of the two jobs.

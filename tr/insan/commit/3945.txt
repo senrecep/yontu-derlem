@@ -1,0 +1,1 @@
+ADD, bap_firma_yetkilisi_1 kullanıcısı, rolü ve izinleri eklendi. rref #5686

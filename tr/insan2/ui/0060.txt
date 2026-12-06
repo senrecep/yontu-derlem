@@ -1,0 +1,40 @@
+Yazıya italic özelliğini atamak için bu kutuyu işaretleyin.
+Yazı Tipi penceresindeki ilgili kategorinin yazı tipini seçmek için bu kutucuğu kullanın.
+Yazı Tipi Boyutları
+Tüm yeni formüller için varsayılan olarak değişiklikleri kaydetmek için bu butonu tıklayınız.
+Temel boyut:
+Formülün tüm öğeleri temel boyuta bağıl olarak ölçeklenirler. Temel boyutu değiştirmek için istediğiniz nokta boyutunu (pt) seçin veya girin. Başka ölçü birimlerini veya otomatik olarak noktalara dönüştürülen diğer metrikleri de kullanabilirsiniz.
+Formüldeki isimlerin ve diğer fonksiyon öğelerinin boyutunu temel boyuta bağıl olarak seçin.
+Operatörler:
+Sınırlar:
+Formüldeki operaötlerinin boyutlarını temel boyuta bağıl olarak seçin.
+Formüldeki sınır değerlerinin boyutlarını temel boyuta bağıl olarak seçin.
+Metin:
+İşlevler:
+İndeksler:
+Formüldeki metnin boyutunu temel boyuta bağıl olarak seçin.
+Formüldeki indislerin boyutunu temel boyuta bağıl olarak seçin.
+Göreceli Boyutlar
+Bu iletişim penceresini formülünüzdeki yazı tipi boyutunu belirlemek için kullanın. Bir temel boyut seçin ve formülün tüm öğeleri bu temele göre ayarlansınlar.
+Değişkenler
+Sayılar
+Metin
+Sabit genişlikli
+Değiştir
+Özel yazı tipleri ve formüller için yazı tiplerini ve öznitelikleri tanımlayabileceğiniz Yazı Tipleri iletişim penceresine erişmek için bu açılır menünün seçeneklerinden birine tıklayın.
+Tüm yeni formüllerin varsayılanı olarak değişiklikleri kaydetmek için bu butona basınız .
+Değişkenler:
+Sayılar:
+Formülünüzdeki değişkenler için yazı tipini seçebilirsiniz.
+Fonksiyonların isimleri ve özellikleri için yazı tipi seçin.
+Formülünüzdeki sayıların yazı tipini seçebilirsiniz.
+Formülünüzdeki yazı tipini buraya tanımlayın.
+Formül Yazı Tipleri
+Sabit genişlikli:
+Serif yazı tipi biçimi için kullanılacak yazı tipini belirtebilirsiniz.
+Sans yazı biçimlendirme için kullanılacak yazı tipini belirleyebilirsiniz.
+Sabit yazı biçimlendirme için kullanılacak yazı tipini belirleyebilirsiniz.
+Özel Yazı Tipleri
+Formül elemanlarına uygulanabilen yazı tiplerini tanımlar.
+Kenarlık
+İçerikler

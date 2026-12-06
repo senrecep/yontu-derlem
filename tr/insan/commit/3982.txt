@@ -1,0 +1,1 @@
+ADD, personel_isleri_1 kullanıcısının eksik izinleri eklendi.

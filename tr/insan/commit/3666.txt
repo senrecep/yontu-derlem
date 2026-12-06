@@ -1,0 +1,1 @@
+FIX, Diagramda gateway kontrolü düzeltildi. rref #5712

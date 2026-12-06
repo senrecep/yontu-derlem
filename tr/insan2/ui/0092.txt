@@ -1,0 +1,40 @@
+Uzantıyı etkisizleştir
+Sekmeler
+Ctrl+Tab, sekmeler arasında son kullanıldıkları sırayla atlasın
+Bağlantıları yeni pencere yerine yeni sekmede aç
+Birden fazla sekmeyi kapatırken onay iste
+{ $quitKey } ile çıkış yaparken onay iste
+Birden çok sekme açmanın Firefox uygulamasını yavaşlatabileceği durumlarda beni uyar
+Bir bağlantıyı, resmi veya ortamı yeni sekmede açtığımda hemen o sekmeye geç
+Sekme ön izlemelerini Windows görev çubuğunda göster
+Kapsayıcı sekmeleri etkinleştir
+Ayarlar…
+Tüm kapsayıcı sekmeler kapatılsın mı?
+Kapsayıcı Sekmeler’i şimdi devre dışı bırakırsanız { $tabCount } kapsayıcı sekme kapatılacaktır. Bu özelliği devre dışı bırakmak istediğinizden emin misiniz?
+{ $tabCount } kapsayıcı sekmeyi kapat
+Bu kapsayıcı silinsin mi?
+Bu kapsayıcıyı şimdi silerseniz { $count } kapsayıcı sekmesi kapanacaktır. Kapsayıcıyı silmek istediğinizden emin misiniz?
+Kapsayıcıyı sil
+Kapsayıcıyı silme
+Dil ve görünüm
+Web sitesi görünümü
+Bazı web siteleri renk şemalarını tercihlerinize göre uyarlar. Bu sitelerde kullanmak istediğiniz renk şemasını seçin.
+Firefox teması
+Sistem teması
+Otomatik
+Açık
+Koyu
+Web sitesi arka planları ve içeriği Firefox tema ayarlarımla eşleşsin.
+Web sitesi arka planları ve içeriği sistem ayarlarımla eşleşsin.
+Web sitesi arka planlarını ve içeriğini sistem ayarlarıma ve Firefox temama göre otomatik olarak değiştir.
+Web sitesi arka planları ve içeriğinde açık bir görünüm kullan.
+Web sitesi arka planları ve içeriğinde koyu bir görünüm kullan.
+Renk seçimleriniz web sitesi görünümünü geçersiz kılıyor. Renkleri yönet
+Firefox temalarını Uzantılar ve Temalar sayfasından yönetebilirsiniz.
+Renkler
+Firefox tarayıcınızın varsayılan metin, site arka planı ve bağlantı renklerini geçersiz kılın.
+Renkleri yönet…
+Yazı tipleri
+Varsayılan yazı tipi
+Boyut
+Gelişmiş…

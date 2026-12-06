@@ -1,0 +1,5 @@
+Update requirements of sadedegel[bert] accordingly with new dependency.
+
+  Replace transformers with sentence-transformers
+
+  Remove direct torch dependency as sentence-transformers impose it.

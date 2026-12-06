@@ -1,0 +1,4 @@
+landing pahe js inline dosyası eklendi
+
+landing pahe js inline dosyası eklendi, multi language bar için language
+servise bağlanıldı

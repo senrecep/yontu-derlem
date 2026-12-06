@@ -1,0 +1,17 @@
+Fix tax amount rounding on invoice PDF
+
+A customer reported that the tax amount on their invoice PDF did not
+match the amount they were charged. The two differed by one cent.
+
+The difference only appeared on invoices with several line items.
+The PDF renderer rounded the tax on each line item and then added up
+the rounded values. The billing service adds up the unrounded tax
+first and rounds once at the end. Small rounding differences across
+line items built up and moved the total by a cent.
+
+The PDF now uses the tax total computed by the billing service
+instead of recalculating it. This keeps the PDF consistent with the
+amount charged. A regression test covers a multi-line invoice whose
+per-line rounding gave the wrong total.
+
+Refs: [ISSUE-ID]

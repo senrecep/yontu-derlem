@@ -1,0 +1,5 @@
+Minorly refactor VerifySpAttributesConcern (#5764)
+
+Remove the `needs_completions_screen?` method in favor of just checking
+that `needs_completion_screen_reason` is not nil. Also update specs for
+the concern.

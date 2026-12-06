@@ -1,0 +1,3 @@
+Kullanılan parola sıfırlama bağlantılarını geçersiz kıl
+
+Parola sıfırlama işlemi başarıyla tamamlandıktan sonra güvenlik amacıyla ilgili bağlantının tekrar kullanılmasını önlemek için belirteç (token) tek kullanımlık hale getirildi.

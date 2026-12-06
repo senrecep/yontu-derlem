@@ -1,0 +1,1 @@
+İdentity modelinden student referansını kaldır

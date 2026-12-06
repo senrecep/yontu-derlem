@@ -1,0 +1,2 @@
+ADD hata mesavi and mesas statusu fields for BankaBorc service GH-68,
+rref #5023

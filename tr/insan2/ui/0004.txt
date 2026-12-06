@@ -1,0 +1,40 @@
+“%s” klasörüne işlem uygulanamıyor, çünkü bu klasörü okuma izniniz bulunmuyor.
+“%s” klasörü okunurken bir hata oluştu.
+“%s” dosyasına işlem uygulanamıyor, çünkü bu dosyayı okuma izniniz bulunmuyor.
+“%s” hakkında bilgi alınırken hata oluştu.
+“%s” içine kopyalama işlemi sırasında hata oluştu.
+Hedef klasöre erişim için yeterli izne sahip değilsiniz.
+Hedef hakkında bilgi alırken bir hata oluştu.
+Hedef bir klasör değil.
+Hedefte yeterli boş alan yok. Dosyaları silerek boş alan açmayı deneyin.
+Hedefe kopyalama yapabilmek için %s kadar daha boş alan gerekiyor.
+Hedef salt okunur.
+“%s” klasörü kopyalanamaz, çünkü bu klasörü hedefte oluşturma izniniz bulunmuyor.
+“%s” klasörü oluşturulurken bir hata oluştu.
+“%s” klasöründeki dosyalar kopyalanamaz, çünkü bu dosyaları görme izniniz bulunmuyor.
+Dosyaları atla
+“%s” klasörü kopyalanamaz, çünkü bu klasörü okuma izniniz bulunuyor.
+“%s” taşınırken hata oluştu.
+Hedef klasör silinemedi.
+Bir klasörü kendi üzerine taşıyamazsınız.
+Bir klasörü kendi üzerine kopyalayamazsınız.
+Hedef klasör kaynak klasörünün içerisinde.
+Dosyayı kendi üzerine taşıyamazsınız.
+Dosyayı kendi üzerine kopyalayamazsınız.
+Kaynak dosya hedef tarafından kendi üzerine yazılabilir.
+“%s” kopyalanırken hata oluştu.
+%s içerisinde aynı adda zaten var olan dosya silinemedi.
+Dosya %s içerisine kopyalanırken bir hata oluştu.
+Dosyalar Kopyalanıyor
+“%s” konumuna taşınmak üzere hazırlanıyor
+%'d dosya taşınmak için hazırlanıyor
+Dosya %s içerisine taşınırken hata oluştu.
+Dosyalar Taşınıyor
+“%s” içerisinde bağlantılar oluşturuluyor
+%'d dosyaya bağ yapılıyor
+%s bağı oluşturulurken hata.
+Simgesel bağlantılar yalnızca yerel dosyalar için desteklenir
+Hedef, simgesel bağlantıları desteklemiyor.
+%s içerisinde simgesel bağlantı oluştururken hata oluştu.
+İzinler atanıyor
+Adsız Klasör

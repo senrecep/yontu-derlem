@@ -1,0 +1,1 @@
+Formlarda değer aralıkları belirlenirken model sabitini kullan

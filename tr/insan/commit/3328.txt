@@ -1,0 +1,1 @@
+Delete javascript/javascript-temel/localstorage-bolum-sonu-egzersizi directory

@@ -1,0 +1,40 @@
+Güç ayarları
+Uyku
+Hazırda beklet
+Kapat
+Yeniden başlat
+Ekranı kapat
+Pil tasarrufunu aç
+Güç planı seç
+Dengeli
+Yüksek performans
+Güç tasarrufu
+Ekran parlaklığı
+Uyku gecikmesi
+Kapak kapatıldığında
+Güç düğmesine basıldığında
+Hiçbir şey yapma
+Kullanıcıdan sor
+Ayarları kaydet
+Değişiklikleri geri al
+Varsayılanlara dön
+Pil durumu görüntülenemiyor
+Güç kaynağı algılanamadı
+Uyku modu başlatılamadı
+Hazırda bekletme dosyası oluşturulamadı
+Bu plan silinemiyor
+Yönetici izni gerekli
+Ayarlar uygulanamadı
+Bağlı aygıt yanıt vermiyor
+Ekran zaman aşımı çok kısa
+Pil düzeyi kritik
+Şarj cihazını bağlayın
+Uyku sırasında ağ bağlantısını koru
+Hızlı başlatmayı etkinleştir
+Kapak açıkken uyan
+Klavye ile uyanmaya izin ver
+USB aygıtlarının uyandırmasına izin ver
+Güç planı başarıyla kaydedildi
+Seçili plan artık kullanılamıyor
+Parlaklık bu ekranda değiştirilemiyor
+Zamanlanmış kapatmayı iptal et

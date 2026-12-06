@@ -1,0 +1,11 @@
+Setup initial IRS attempt API tooling (#6351)
+
+This commit adds some initial tooling for the IRS attempts API. This includes:
+
+1. A tool for tracking events to be used within controllers (see the `Tracker` class)
+2. A client for managing events in Redis
+3. A service for generate JWEs representing events
+
+The Attempts API will keep events in Redis. Future changes will add an API so that the IRS can poll for events and then ACK and delete events from the store by JTI.
+
+Additional future changes will integrate the tracker into the controller and track events when during appropriate actions.

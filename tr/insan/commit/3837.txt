@@ -1,0 +1,1 @@
+ADD AbstractRole modeline ready_only fieldı eklendi rclose #5299, closes GH-235

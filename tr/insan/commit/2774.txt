@@ -1,0 +1,1 @@
+Erisim Kontrolu ve Kalıtım baslıgı altında bazı dikkat edilmesi gereken kurallar eklendi.

@@ -1,0 +1,6 @@
+Fix array args being used for exec_query
+
+An error was being thrown when the Activerecord exec_query method was
+called using an array of arrays for the bind arg. We no longer needed to
+do this, so things have been reduced down to simple arrays for all
+exec_query calls.

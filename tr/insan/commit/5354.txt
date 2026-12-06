@@ -1,0 +1,5 @@
+[feature] - [126] - [semver:minor] - Diary eklendi (#137)
+
+* [feature] - [126] - [semver:minor] - Diary eklendi
+
+* [bugfix] - [126] - [semver:patch] -hata düzeltildi

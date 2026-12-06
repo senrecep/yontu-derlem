@@ -1,0 +1,1 @@
+FIXED guncel field in Donem model for indexing

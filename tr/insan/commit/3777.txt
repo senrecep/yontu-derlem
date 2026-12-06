@@ -1,0 +1,1 @@
+ADD basvuru_form_inline_edit, izin_basvuru_kayit_bilgi_goster, izin_basvuru_goster metodları eklendi rrefs #5274

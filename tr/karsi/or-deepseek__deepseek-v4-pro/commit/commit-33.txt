@@ -1,0 +1,3 @@
+lint: kurallar sıkılaştırıldı ve uyarılar giderildi
+
+Daha sıkı lint kuralları uygulandı, mevcut kod tabanındaki tüm uyarılar düzeltildi.

@@ -1,0 +1,3 @@
+Deactivate `can_edit_current_and_next_cycles` flag in specs
+
+This will allow the tests to pass when `can_edit_current_and_next_cycles` is set to true in `Settings.yml`

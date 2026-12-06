@@ -1,0 +1,5 @@
+docs: update README install instructions for new package name
+
+Replace references to the old package name in the installation
+section so users install the correct package. Update the install
+commands and import examples to match the renamed package.

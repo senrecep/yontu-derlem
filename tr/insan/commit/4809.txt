@@ -1,0 +1,6 @@
+Grup Güncelleme(UPDATE) ve Grup Silme(DELETE) operasyonları eklendi.
+Grup detaylarının görülebildiği ve düzenlenip silinebildiği yeni bir
+.html sayfası oluşturuldu. gruplar.py dosyasında grup güncelleme ve
+silme fonksiyonları oluşturuldu ve server.py içerisinde bu fonksiyonlar
+çağırılarak gerekli işlemlerin yapılması sağlandı. İşlemlerin yapıldığı
+sql queryleri gruplar.py dosyası içerisindedir.

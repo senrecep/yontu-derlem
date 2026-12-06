@@ -1,0 +1,8 @@
+Update homepage content for field hearing today (#7227)
+
+Update homepage content for field hearing today
+
+This homepage content is hardcoded and thus this change requires a PR.
+This content change has been approved to go live ASAP.
+
+Also removes unused homepage content.

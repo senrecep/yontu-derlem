@@ -1,0 +1,1 @@
+Patron modüllerine ufak iyileştirmeler yap

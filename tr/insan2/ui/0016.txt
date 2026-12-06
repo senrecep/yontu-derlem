@@ -1,0 +1,40 @@
+Anahtar Sözcükler
+Oluşturan
+Oluşturulma
+Telif Hakkı
+Değerlendirme
+Koordinatlar
+Resim bilgisi yüklenirken hata oluştu
+Resim
+Gönder…
+Dosyayı posta ile gönder…
+Dosyaları posta ile gönder…
+Olamaz! Bir şey yanlış gitti.
+Gerekli klasör oluşturulamadı. Lütfen aşağıdaki klasörü oluşturun veya oluşturulabilmesi için izinleri değiştirin: %s
+Gerekli klasörler oluşturulamadı. Lütfen aşağıdaki klasörleri oluşturun veya oluşturulabilmeleri için izinleri değiştirin: %s
+--check diğer seçeneklerle birlikte kullanılamaz.
+--quit URI adresleriyle birlikte kullanılamaz.
+--select en az bir URL ile birlikte kullanılmalıdır.
+Yardım görüntülenirken bir hata oluştu: %s
+“%s” iç iletişim kuralıdır. Doğrudan bu konumu açma desteklenmemektedir.
+Nautilus’un hızlı iç sınamalarını gerçekleştir.
+Programın sürümünü göster.
+Belirtilen URI’larda gezinti için her zaman yeni bir pencere aç
+Nautilus’tan çık.
+Belirtilen URL adresini ana klasörde seç.
+Program konumu bulunamadı
+Olamaz! Bu yazılım çalışırken bir problem oluştu.
+“%s” kendiliğinden başlatılması istenen bir yazılım içeriyor. Çalıştırmak ister misiniz?
+Eğer bu konuma güvenmiyorsanız veya emin değilseniz, İptal’e basın.
+Çalıştır
+“%s” eşsiz yeni bir ad olmadı.
+“%s” var olan bir dosya ile çakışacak.
+Ad boş olamaz.
+Ad “/” içeremez.
+“.” geçerli bir ad değildir.
+“..” geçerli bir ad değildir.
+%d Klasörü Yeniden Adlandır
+%d Dosyayı Yeniden Adlandır
+%d Dosya ve Klasörü Yeniden Adlandır
+Özgün Ad (Yükselen)
+Özgün Ad (İnen)

@@ -1,0 +1,12 @@
+--WebAPI--
+Sisteme yeni kayıt olan bir kullanıcının Firma Adı Customers tablosuna yazılmıyordu, varsayılan bir yetki atanmıyordu, düzeltildi.
+Methodlarda, method adına göre yetkilendirme değil genel Customer ve Admin olarak yetki ataması yapıldı.
+Front-End'de bu bilgileri kullanmak için AccessToken'a claimsler eklendi.
+
+--Front-End--
+Componentler claimdeki yetkiye göre görüntüleme eklendi.
+AuthorizationGuard, claimslere göre sayfaları görüntüleme iznini konrol etmek için yazıldı.
+Authorization Interceptor'da token göndermeyle ilgili hata düzeltildi.
+LoginWithModal Comp. modal id düzeltildi, giriş yaparken bekleme süresi azaltıldı.
+Payment sayfasında, ödeme durumuna göre ödeme butonu deaktif edildi.
+Register Comp. 'e validasyon eklendi, firma adı alanı eklendi.

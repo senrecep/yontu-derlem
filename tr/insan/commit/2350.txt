@@ -1,0 +1,1 @@
+Testlerin paralel çalışmasını aktifleştir

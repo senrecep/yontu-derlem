@@ -1,0 +1,5 @@
+Add boilerplate for use in tests
+
+This gives us the minimum viable page structure into which we can insert the HTML for a component, and then initialise the JavaScript within the test – allowing us to write tests that depend on the component being initialised in a particular way.
+
+Co-authored-by: Romaric Pascal <romaric.pascal@digital.cabinet-office.gov.uk>

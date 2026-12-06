@@ -1,0 +1,5 @@
+Add support for the PayPal intent tokenize (#1311)
+
+Add support for the PayPal intent tokenize.
+
+Remove the onShippingChange event when doing a payment with intent "tokenize" (also refered as 0-auth payment) in order to get the payerID property in the PayPal SDK response.

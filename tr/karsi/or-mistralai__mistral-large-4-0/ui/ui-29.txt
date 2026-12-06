@@ -1,0 +1,50 @@
+Devam Et
+Adım İçine Gir
+Üstüne Adım
+Dışarı Adım
+Çalışmayı Duraklat
+Oturumu Durdur
+Hata Ayıklamayı Yeniden Başlat
+Kesme Noktası Ekle
+Kesme Noktasını Kaldır
+Tüm Kesme Noktalarını Devre Dışı Bırak
+Tüm Kesme Noktalarını Temizle
+Koşullu Kesme Noktası Ayarla
+Günlük Noktası Ekle
+Kesme Noktası Özellikleri
+Değişkene İzleme Ekle
+İfadeyi İzle
+Anlık Değerleri Göster
+Çağrı Yığını
+Değişkenler
+İzleme Listesi
+Kesme Noktaları Paneli
+Çıktı Konsolu
+Hata Ayıklama Konsolu
+Terminalde Çalıştır
+Değeri Kopyala
+Değeri Dışa Aktar
+Çalışmayı sürdürür
+Geçerli satırın içine girer
+Geçerli işlevin dışına çıkar
+Mevcut işlevi tamamlar ve üst katmana döner
+Çalışan işlemi askıya alır
+Hata ayıklama oturumunu tamamen sonlandırır
+Kesme noktası bu satırda doğrulanamadı
+Kaynak dosya bulunamadı; satır eşlemesi yapılamadı
+Koşullu ifade geçersiz söz dizimi içeriyor
+İzlenen ifade bu kapsamda çözümlenemedi
+Değişken değeri okunurken zaman aşımına uğrandı
+Bağlı işlem beklenmedik şekilde sonlandı
+Kesme noktasına ulaşılamadı; kod satırı derlenmemiş olabilir
+Hata ayıklama oturumu zaten çalışıyor
+Hedef işlem yanıt vermiyor, yeniden bağlanılıyor
+Port zaten kullanımda; alternatif port deneniyor
+Semboller yüklenemedi, hata ayıklama sınırlı çalışacak
+Uzantı hata ayıklayıcıyı başlatamadı
+Kesme noktası yalnızca salt okunur dosyada ayarlandı
+Değişken kapsamı bu noktada mevcut değil
+Çağrı yığını alınırken kesme noktası tetiklendi
+İzleme ifadesi sonsuz döngü riski taşıyor
+Değişiklik algılandı; yeniden derleme başlatılıyor
+Oturum sonlandırıldı, tüm alt işlemler temizlendi

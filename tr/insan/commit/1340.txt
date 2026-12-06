@@ -1,0 +1,6 @@
+"news_main" öğesini güncelleyen kod üzerinde iyileştirmeler yapıldı.
+
+"news_main" öğesini güncelleyen kod üzerinde iyileştirmeler yapıldı.
+Aynı kod betiği ("news_main") fonksiyonel olarak yeniden yazıldı.
+"table_weather" üzerindeki arkaplan yol sorunu çözüldü.
+Fonksiyon isimlerinde güncellemeler yapıldı.

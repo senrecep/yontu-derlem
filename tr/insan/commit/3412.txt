@@ -1,0 +1,1 @@
+Beğeniler için model ve repository oluşturuldu, tablo adları eklendi, genel iyileştirmeler

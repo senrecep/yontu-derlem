@@ -1,0 +1,4 @@
+404 hata sayfası için bug düzeltmesi, detaylar code içerisine yorumlanmıştır
+
+404 hata sayfası için bug düzeltmesi, detaylar code içerisine
+yorumlanmıştır

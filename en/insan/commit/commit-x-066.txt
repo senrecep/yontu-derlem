@@ -1,0 +1,4 @@
+backup: calculate disk usage accurately
+
+The actual usage should be counted by the number of allocated blocks.
+The new result should match with the result of `du` command.

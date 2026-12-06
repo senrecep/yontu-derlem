@@ -1,0 +1,5 @@
+[GBL-21180] Update the load generator's intensity on every tick
+
+When the intensity was only updated after triggering a task, a load
+generator with 0 intensity remained idle indefinitely. Now it has a
+chance to later increase its intensity and resume triggering tasks.

@@ -1,0 +1,1 @@
+Pagination tamamlandi, haberler sayfasi eklendi, breadcrumb duzeltildi.

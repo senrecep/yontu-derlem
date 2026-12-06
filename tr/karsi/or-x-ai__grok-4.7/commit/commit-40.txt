@@ -1,0 +1,3 @@
+fix: dışa aktarılan CSV dosyasında sütun sırasını değiştir
+
+Dışa aktarılan CSV’deki sütun sırası değişti. Bu dosyayı sütun konumuna göre okuyan tüketiciler etkilenebilir; ayrıştırmayı sütun adlarına göre yapın veya eşlemenizi güncelleyin.

@@ -1,0 +1,35 @@
+Cihazınıza Yükleyin
+Satın Al
+Sepete Ekle
+Ücretsiz Deneme Sürümünü Başlat
+Şimdi Güncelle
+Kaldır
+İptal Et
+Beklemede
+İndirme Başlatılsın mı?
+Tüm İzinleri Kabul Et
+Favorilere Ekle
+Favorilerden Çıkar
+Puan Ver ve Yorum Yaz
+Geliştiriciyle E-posta Yoluyla İletişime Geç
+Uygunsuz İçeriği Bildir
+Kapat
+Geri Bildirimi Gönder
+Yeniden Dene
+Bildirimleri Aç
+Açıklama
+Değerlendirmeler ve Yorumlar
+Sürüm Geçmişi
+Benzer Uygulamalar
+Bu uygulama mikrofonunuza erişmek istiyor
+İndirme işlemi arka planda devam edecek
+Depolama alanı yetersiz, lütfen biraz yer açın
+Bağlantı zaman aşımına uğradı, lütfen internet bağlantınızı kontrol edin
+Bu uygulama cihazınızla uyumlu değil
+Ödeme işlemi tamamlanamadı, kart bilgilerinizi denetleyin
+Hesabınızda yeterli bakiye bulunmuyor
+Dosya bozuk, indirme yeniden başlatılacak
+Güncelleme yüklenirken bir sorun oluştu
+Doğrulama kodu geçersiz veya süresi dolmuş
+Uygulama lisansı doğrulanamadı, yeniden oturum açın
+Beklenmedik bir hata oluştu, lütfen daha sonra tekrar deneyin

@@ -1,0 +1,9 @@
+Add variation group name to fix missing h2
+
+The carousel anti-pattern page currently fails Lighthouse accessibility testing because it lacks an h2:
+
+"Heading elements are not in a sequentially-descending order"
+
+This causes the nightly Lighthouse tests to fail, for example:
+
+https://github.com/cfpb/design-system/actions/runs/612274827

@@ -1,0 +1,1 @@
+@highcharts/map-collection yarn paketini kaldır

@@ -1,0 +1,7 @@
+Sirket tablosuna yeni özellikler eklendi
+ -Yeni sirket ekleme fonksiyonu getirildi
+ -Listede olan bir sirketi güncelleyebilirsiniz
+ -Var olan bir şirketi silebilme özelliği eklendi
+ -Tabloda şirket arayabilirsiniz.
+ -Server.py ve sirketler.py da bu özellikler ile ilgili
+gereklidüzenlemeler yapıldı

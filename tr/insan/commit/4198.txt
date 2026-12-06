@@ -1,0 +1,1 @@
+kampanya listesine maxkullanıcı sayısı eklendi.

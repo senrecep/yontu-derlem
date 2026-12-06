@@ -1,0 +1,40 @@
+Var olan hatırlatıcıyı öntanımlı olarak koru
+Var olan hatırlatıcıyı öntanımlı olarak korumak için seçeneğin önceden ayarlanması
+Gönderence sağlanan davet açıklamasını göster
+Eğer varsa gönderence sağlanan davet açıklamasını göstermek için doğru olarak belirle
+Yalnızca Gelen Kutusu için yeni iletileri bildir.
+Yalnızca Gelen Kutusu’ndaki yeni iletiler için uyarılması.
+D-Bus iletilerini etkinleştir.
+Yeni posta geldiğinde D-Bus iletisi oluşturur.
+Uyarı alanında simgeyi etkinleştir.
+Yeni iletiler ulaştığında uyarı alanında yeni posta simgesi göster.
+Simge ile birlikte beliren ileti.
+İleti ulaştığında iletinin üzerinde simge gösterilmesi.
+Yeni iletiler geldiğinde sesli uyarı vermeyi etkinleştir.
+Yeni iletiler geldiğinde herhangi bir ses çıkarılacak mı. Pasifken, “notify-sound-beep”, “notify-sound-file”, “notify-sound-play-file” ve “notify-sound-use-theme” anahtarları göz ardı edilir.
+Bip sesi çıkarılsın mı.
+Yeni iletiler geldiğinde bip sesi çıkarılsın mı.
+Çalınacak dosya adı.
+Yeni iletiler geldiğinde çalınacak ses dosyası, “notify-sound-play-file” “etkin” ise.
+Ses dosyası çalınsın mı.
+Yeni iletiler geldiğinde ses dosyası çalınmalı mı. Ses dosyasının adı “notify-sound-file” anahtarı ile verilebilir.
+Ses teması kullan
+Yeni iletiler ulaştığında, bip kipinde değilse çalınacak temalı ses dosyası.
+Şu hesaplar için bildirme
+Bildirimleri engellenecek hesapların UIDʼlerini içerir.
+E-postalar gösterilirken kullanılacak kip
+E-postaları görüntülemek için kullanılacak kip. “normal” (olağan) Evolution’ın gösterilecek en iyi bölümü seçmesini sağlar, “prefer_plain” eğer varsa metin bölümünü kullanmasını sağlar, “prefer_source” eğer varsa metin bölümünü kullanmasını sağlar, değilse HTML kaynağını gösterir ve “only_plain” Evolution’ı yalnızca düz metin göstermeye zorlar
+Saklanmış HTML çıktısı gösterilmeli mi
+Yayımlanacak Hedeflerin listesi
+Bu anahtar takvimlerin hangi listelenen hedeflere yayımlanacağını belirtir. Her değer bir hedefe yayını ifade eden XML ayarlarını belirtir.
+Alıcı için atamalar listesi ve bununla birlikte kullanılacak adres
+İleti içerisinde Şablonlar eklentisinin yerine koyacağı anahtar sözcük/değer eşlerinin listesi.
+Geliştirme uyarı penceresini geç
+Evolution geliştirme sürümlerindeki uyarı penceresinin atlanması.
+İlk ek görünümü
+Ek pencerelerinin ilk görünümleri. “0” Simge Görünümü, “1” Liste Görünümüdür.
+Başlangıç dosya seçim klasörü
+GtkFileChooser pencereleri için başlangıç klasörü.
+autoar tarafından kullanılan sıkıştırma biçimi
+Eklenen dizinler autoar ile sıkıştırılırken kullanılan sıkıştırma biçimi.
+autoar tarafından kullanılan sıkıştırma süzgeci

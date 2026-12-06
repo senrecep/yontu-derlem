@@ -1,0 +1,1 @@
+Sınav ve ders exportlarında paylaşılacak kodlar uygun class'a taşındı

@@ -1,0 +1,49 @@
+Yeni Fatura
+Faturayı Kaydet
+Kaydet ve Kapat
+İptal
+Satır Ekle
+Satırı Sil
+Kopyala
+Yazdır
+PDF Olarak İndir
+E-posta ile Gönder
+Faturayı Onayla
+Onayı Kaldır
+İade Faturası Oluştur
+Tahsilat Eşleştir
+Döviz Kuru Güncelle
+Fatura Listesi
+Taslaklar
+Arşiv
+Şablonlar
+Raporlar
+Ayarlar
+Müşteri Seç
+Vade Tarihi
+KDV Oranı
+Tevkifat Uygula
+Ara Toplam
+Genel Toplam
+Kalan Bakiye
+Para Birimi
+Fatura No
+Seri / Sıra No
+Düzenleme Tarihi
+Açıklama
+Kdv dahil tutarları göstermek için bu kutuyu işaretleyin.
+Barkod okutarak ürün eklemek için imleci bu alana getirin.
+Vade tarihi düzenleme tarihinden önce olamaz.
+Müşteri seçilmeden fatura kaydedilemez.
+Vergi kimlik numarası 10 haneli olmalıdır.
+Fatura numarası bu seri içinde zaten kullanılmış.
+En az bir fatura satırı eklemelisiniz.
+Miktar sıfırdan büyük olmalıdır.
+İskonto oranı %100'ü aşamaz.
+Döviz kuru alınamadı, bağlantınızı kontrol edip yeniden deneyin.
+Bu fatura onaylandığı için silinemez; önce onayı kaldırın.
+Kaydedilmemiş değişiklikler var. Çıkmak istediğinize emin misiniz?
+Stok yetersiz: seçilen miktar kullanılabilir stoktan fazla.
+e-Fatura gönderimi başarısız oldu, GİB yanıt kodu: 1140.
+Kayıt başka bir kullanıcı tarafından düzenleniyor.
+Toplam tutar kuruş hassasiyetinde yuvarlandı.

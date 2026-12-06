@@ -1,0 +1,6 @@
+Action bazlı layout belirlenmesi için düzenleme yapıldı
+
+Action bazlı layout belirlenmesi için düzenleme yapıldı, dispatch event
+2 ayrı modul onbootstrap fonksiyonunda yapılıyordu, 'Admin' onbootstrap
+fonksiyonundaki event dispatck kaldırıldı, 'SFDM' modülündeki
+geliştirlerek muhafaza edildi

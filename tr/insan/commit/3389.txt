@@ -1,0 +1,3 @@
+Image modeli oluşturuldu, basit dosya yükleme servisleri ve kontrolleri oluşturuldu
+
+https://github.com/spring-guides/gs-uploading-files

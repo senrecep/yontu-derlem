@@ -1,0 +1,9 @@
+Code nesnesini tam teşekküllü bir nesneye dönüştür
+
+Yapılan testlerde Redis'ten okuma/yazma yaparken verinin doğru
+serileştirmemesinden kaynaklanan bir hata oluştu (ör. string ile bir
+sayının toplanması).  Oraya buraya `to_i`, `to_s` koymaktansa Code
+nesnesini serialize ve deserialize yapacak şekilde geliştirdik.
+
+Kıssadan hisse: "primitive obsession"dan kaçarken bu işi eksiksiz
+yapalım.

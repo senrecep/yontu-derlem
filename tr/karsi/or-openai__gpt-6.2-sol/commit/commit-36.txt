@@ -1,0 +1,3 @@
+Sepette indirim kodunun iki kez uygulanmasını engelle
+
+Uygulanmış bir indirim kodunun sepete yeniden eklenmesini önle.

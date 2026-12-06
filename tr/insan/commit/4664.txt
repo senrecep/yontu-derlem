@@ -1,0 +1,10 @@
+--Api--
+Payment entity'sinde RentId, RentalId olarak refactor edildi.
+Brand Add operasyonları yazıldı, validator oluşturuldu.
+RentalDto listelenirken kiranın fiyatı da eklendi.
+
+--AngularUI--
+Api kısmında http 500 kodu hatasını yakalamk için temel hata yakalama helper'i (ErrorHelper) yazıldı.
+Brand Add işlemi için component oluşturuldu.
+Kiralar listelenirken fiyat görüntülenmesi sağlandı.
+BrandService'e Add operasyonu yazıldı.

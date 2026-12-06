@@ -1,0 +1,3 @@
+build-sass: Catch Sass compilation errors (#5915)
+
+**Why**: To avoid warnings related to deprecated promise rejection behavior, which could change in the future and break the compilation altogether.

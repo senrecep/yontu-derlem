@@ -1,0 +1,1 @@
+Login sayfasından Register sayfasına geçiş için react-navigation uygulandı

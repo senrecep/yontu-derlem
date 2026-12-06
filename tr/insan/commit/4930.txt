@@ -1,0 +1,3 @@
+Update Model_1_Initialization.m
+
+inertia değişti. PI lar ile oynaıyınca bir tık düzeliyor gibi

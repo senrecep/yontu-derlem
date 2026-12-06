@@ -1,0 +1,6 @@
+fix(resize): Remove updating container's width
+
+There's no reason update container's width value as total panel's width.
+It keeps to be 100% width to prevent styling issue.
+
+Ref #77

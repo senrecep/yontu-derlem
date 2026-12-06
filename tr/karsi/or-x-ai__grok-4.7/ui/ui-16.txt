@@ -1,0 +1,40 @@
+Yol tarifini başlat
+Navigasyonu durdur
+Rotayı yeniden hesapla
+Alternatif rotaları göster
+Varış noktasını değiştir
+Mevcut konumu kullan
+Sesli yönlendirmeyi kapat
+Trafik katmanını aç
+Gece modunu aç
+Rotayı paylaş
+Favorilere ekle
+Ev adresine git
+İş adresine git
+Son aramalar
+Kayıtlı yerler
+Çevrimdışı haritalar
+Rota tercihleri
+Ücretli yollardan kaçın
+Feribotları dahil et
+Yürüyüş rotası
+Toplu taşıma
+Varışınıza yaklaşık on iki dakika kaldı
+Önünüzde yoğun trafik var
+Hız sınırına dikkat edin
+Bir sonraki sapmada sağa dönün
+Şerit değiştirmeniz gerekiyor
+Varış noktasına ulaştınız
+Konumunuz alınamıyor
+GPS sinyali zayıf
+İnternet bağlantısı yok
+Bu adres için rota bulunamadı
+Hedef konum harita dışında
+Sesli yönlendirme kullanılamıyor
+Çevrimdışı harita indirilemedi
+Rota hesaplanırken bir sorun oluştu
+Lütfen daha net bir adres girin
+Bu bölgede yol tarifi desteklenmiyor
+Konum izni verilmedi
+Pil tasarrufu navigasyonu yavaşlatabilir
+Yakındaki otoparkları göster

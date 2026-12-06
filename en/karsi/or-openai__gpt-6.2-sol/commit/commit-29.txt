@@ -1,0 +1,3 @@
+Read database connection pool size from the environment
+
+Allow deployments to configure the pool size without changing code.

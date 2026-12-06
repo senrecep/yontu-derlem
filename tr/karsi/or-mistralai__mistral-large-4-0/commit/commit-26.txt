@@ -1,0 +1,3 @@
+feat: webhook isteklerine imza doğrulaması ekle
+
+Gelen webhook isteklerinde HMAC imza kontrolü yapılarak yalnızca doğrulanmış ve yetkili kaynaklardan gelen isteklerin işlenmesi sağlanır.

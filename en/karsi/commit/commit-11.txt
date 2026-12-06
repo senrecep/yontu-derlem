@@ -1,0 +1,6 @@
+Limit login attempts to five per minute
+
+Throttle authentication requests so that a single client can make
+at most five login attempts within a one-minute window. Further
+attempts are rejected until the window resets, which reduces the
+risk of brute-force and credential-stuffing attacks.

@@ -1,0 +1,40 @@
+%s güncellenemiyor: AC güç gerekiyor
+Güncellemeler kurulamıyor: AC güç gerekiyor
+%s güncellenemiyor: Pil düzeyi çok düşük
+Güncellemeler kurulamıyor: Pil düzeyi çok düşük
+Güncellemeler kurulamıyor
+İndirme başarısız olduğundan %s yükseltilemiyor
+%sʼe yükseltilemiyor: İnternet erişimi gerekli ancak yok
+%s’e yükseltilemiyor: yetersiz disk alanı
+%s’e yükseltilemiyor: yetkilendirme gerekiyor
+%s’e yükseltilemiyor: yetkilendirme geçersiz
+%sʼe yükseltilemiyor: yükseltme için izniniz yok
+%s’e yükseltilemiyor: AC güç gerekiyor
+%s’e yükseltilemiyor: Pil düzeyi çok düşük
+%s kaldırılamıyor: yetkilendirme gerekiyor
+%s kaldırılamıyor: yetkilendirme geçersiz
+%s kaldırılamıyor: yazılım kaldırma izniniz yok
+%s kaldırılamıyor: AC güç gerekiyor
+%s kaldırılamıyor: Pil düzeyi çok düşük
+Yetersiz disk alanı — biraz yer aç ve yeniden dene
+Üzgünüz, bir şeyler yanlış gitti
+Dosya kurulamadı: desteklenmiyor
+Dosya kurulamıyor: yetkilendirme başarısız
+Kurulamadı: desteklenmiyor
+Kurulamadı: yetkilendirme başarısız
+%s ile iletişim kurulamıyor
+Yeni eklentileri kullanmak için %s yeniden başlatılmalıdır.
+Yeni eklentileri kullanmak için bu uygulamanın yeniden başlatılması gerekiyor.
+AC güç gerekiyor
+Pil düzeyi çok düşük
+Tümünü Kaldır
+Güncelleme tanımı yok.
+Kurulu Güncellemeler
+Kaldırılanlar
+Sürüm düşürmeler
+Bu sisteme hiçbir güncelleme kurulmadı.
+Güvenlik Güncellemeleri Beklemede
+Önemli güncellemeleri şimdi kurmanız önerilir
+Yeniden Başlat ve Kur
+Yazılım Güncellemeleri Var
+Önemli işletim sistemi ve uygulama güncellemeleri kurulmaya hazır

@@ -1,0 +1,4 @@
+Javascript klasörü alanı eklendi.
+
+Javascript klasörü alanı oluşturuldu.
+İçerikler eklendi.

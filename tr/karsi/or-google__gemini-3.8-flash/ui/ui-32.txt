@@ -1,0 +1,35 @@
+Görevi Tamamla
+Yeni Alt Görev Ekle
+Görev başlığı boş bırakılamaz.
+Görevi Arşivle
+Son Teslim Tarihini Düzenle
+Bu görevi başka bir aşamaya taşımak için sürükleyin.
+Öncelik Seviyesini Belirle
+Bağlantıyı Panoya Kopyala
+Ek yüklenirken bir hata oluştu, lütfen tekrar deneyin.
+Kişi Ata
+Görevi Takibe Al
+Son teslim tarihi geçmiş bir gün olamaz.
+Değişiklikleri Kaydet
+Etiketleri Yönet
+Görev geçmişini ve etkinlik günlüğünü görüntüleyin.
+Görevi Çoğalt
+Bu görevi kalıcı olarak silmek istediğinize emin misiniz?
+Görevi Sil
+Dosya Ekle
+Dosya boyutu sınırı aşıldı (En fazla 25 MB).
+Zaman Takibini Başlat
+Bu görevi yalnızca proje yöneticileri düzenleyebilir.
+Hatırlatıcı Ayarla
+Farklı Bir Panoya Taşı
+Görev taşınırken bağlantı koptu.
+İptal Et
+Atanan kullanıcıyı kaldırmak için tıklayın.
+Alt Görevleri Gizle
+Kapak Resmi Ekle
+Açıklama kaydedilemedi, ağ bağlantınızı kontrol edin.
+Bağımlılık Ekle
+Bu görevi favorilere eklemek için tıklayın.
+Görevi Dışa Aktar
+Tüm değişiklikler geri alındı.
+Özel Alan Ekle

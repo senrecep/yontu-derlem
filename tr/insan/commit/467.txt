@@ -1,0 +1,4 @@
+url lang değişkeni ile ilgili bug düzeltildi
+
+url lang değişkeni ile ilgili bug düzeltildi, tüm zend modüllerinin
+router'lang' segmentlerinin regex'inin değiştirilmesi gerekmektedir

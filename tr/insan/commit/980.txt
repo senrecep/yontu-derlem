@@ -1,0 +1,1 @@
+özel fonksiyona access private eklendi

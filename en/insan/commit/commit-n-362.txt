@@ -1,0 +1,6 @@
+Add data viz color swatch classes (#930)
+
+We have some unique colors that are used in our data visualizations
+but haven't made their way into our official brand-colors.less stylesheet.
+To prevent empty color swatches from appearing in our data viz section of
+the website, I have manually created their CSS classes.

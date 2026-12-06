@@ -1,0 +1,1 @@
+galeri servisine id'ye göre detay alma özelliği eklendi.

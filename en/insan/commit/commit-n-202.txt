@@ -1,0 +1,3 @@
+Always display the main subject in the list first
+
+If modern languages is chosen, ensure the languages selected are above the additional subjects chosen.

@@ -1,0 +1,4 @@
+Generator klasörü alanı eklendi.
+
+-- Generator klasörü alanı eklendi.
+-- İçerikler eklendi.

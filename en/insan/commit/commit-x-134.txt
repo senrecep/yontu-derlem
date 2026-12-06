@@ -1,0 +1,7 @@
+feat(resize): Intent to ship resize.timer (#2712)
+
+Implement resize.timer option, where to give alternative option
+for controlling timer trigger delay and use requestIdleCallback()
+instead.
+
+Ref #2650

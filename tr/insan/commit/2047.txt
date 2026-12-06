@@ -1,0 +1,1 @@
+feat: arayüz üzerinden aktarım başlatılmasını sağla

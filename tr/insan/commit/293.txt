@@ -1,0 +1,5 @@
+Multilanguage sabitleri tanımlanıp service içerisinden çağırıldı
+
+Multilanguage sabitleri için class oluşturulup sabitler tanımlandı,
+tanımlanan sabitler static fonksiyonler ile ve sabit değerler olarak
+translator service içerisinde çağırıldı, testleri yapıldı.

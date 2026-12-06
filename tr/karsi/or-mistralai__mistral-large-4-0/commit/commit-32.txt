@@ -1,0 +1,3 @@
+api: eski API sürümüne kullanımdan kaldırma uyarısı ekle
+
+Eski API sürümünü çağıran istekler artık bir deprecation uyarısı alıyor. Lütfen istemcilerinizi en kısa sürede yeni API sürümüne güncelleyin.

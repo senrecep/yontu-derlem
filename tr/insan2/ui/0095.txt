@@ -1,0 +1,30 @@
+Daha fazla bilgi al
+Metin etiketleri ve adları
+Klavye
+Uyarı
+Hata
+En iyi uygulamalar
+href özniteliğine sahip area elemanlarını etiketlemek için alt özniteliğini kullanın. Daha fazla bilgi alın
+İletişim kutuları etiketlenmeli. Daha fazla bilgi alın
+Belgelerin başlığı olmalı. Daha fazla bilgi alın
+Gömülü içerikler etiketlenmeli. Daha fazla bilgi alın
+İsteğe bağlı caption'ları olan figürler etiketlenmelidir. Daha fazla bilgi alın
+fieldset elemanları etiketlenmelidir. Daha fazla bilgi alın
+fieldset elemanlarını etiketlemek için legend elemanını kullanın. Daha fazla bilgi alın
+From elemanları etiketlenmeli. Daha fazla bilgi alın
+Form elemanlarının görünür metin etiketleri olmalı. Daha fazla bilgi alın
+frame elemanları etiketlenmeli. Daha fazla bilgi alın
+mglyph elemanlarını etiketlemek için alt özniteliğini kullanın. Daha fazla bilgi alın
+Başlıklar etiketlenmeli. Daha fazla bilgi alın
+Başlıklar görünür metin içeriğine sahip olmalı. Daha fazla bilgi alın
+iframe içeriğini tanımlamak için title özniteliğini kullanın. Daha fazla bilgi alın
+Resimli içerikler etiketlenmelidir. Daha fazla bilgi alın
+Etkileşimli elemanlar etiketlenmelidir. Daha fazla bilgi alın
+optgroup elemanlarını etiketlemek için label özniteliğini kullanın. Daha fazla bilgi alın
+birden fazla araç çubuğu varsa araç çubukları etiketlenmeli. Daha fazla bilgi alın
+Odaklanabilir elemanlar etkileşimli semantiğe sahip olmalıdır. Daha fazla bilgi alın
+Sıfırdan büyük tabindex özniteliğini kullanmaktan kaçının. Daha fazla bilgi alın
+Etkileşimli elemanlar klavye ile etkinleştirilebilmelidir. Daha fazla bilgi alın
+Etkileşimli elemanlar odaklanılabilir olmalı. Daha fazla bilgi alın
+Odaklanabilir elemanın focus stili eksik olabilir. Daha fazla bilgi alın
+Tıklanabilir elemanlar odaklanılabilir olmalı ve etkileşimli semantiğe sahip olmalı. Daha fazla bilgi alın

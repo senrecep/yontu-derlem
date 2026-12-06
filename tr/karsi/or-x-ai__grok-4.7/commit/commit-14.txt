@@ -1,0 +1,3 @@
+Kullanıcı silindiğinde ona ait dosyaları da sil
+
+Kullanıcı kaydı kaldırılırken ilişkili dosyalar da temizleniyor; böylece artık sahibi olmayan dosyalar sistemde kalmıyor.

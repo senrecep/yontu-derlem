@@ -1,0 +1,49 @@
+Yeni klasör
+Kopyala
+Yapıştır
+Kes
+Sil
+Yeniden adlandır
+Özellikler
+Seçilen öğeleri kalıcı olarak silmek istiyor musunuz?
+Dosya bulunamadı
+Erişim engellendi
+Klasör boş
+Tümünü seç
+Seçimi kaldır
+Geri al
+Yinele
+Görünümü yenile
+Ayrıntılar
+Simgeler
+Liste
+Sırala
+Ada göre sırala
+Türe göre sırala
+Boyuta göre sırala
+Tarihe göre sırala
+Sıkıştır
+Ayıkla
+Kısayol oluştur
+Gönder
+Masaüstüne gönder
+Paylaş
+Yazdır
+Önizleme
+Salt okunur
+Dosya kullanımda
+Hedef klasör yazma izni vermiyor
+Aynı ada sahip bir öğe zaten var
+Üzerine yazılsın mı?
+İşlem iptal edildi
+Kopyalama tamamlandı
+Taşıma başarısız oldu
+Yol çok uzun
+Disk dolu
+Bağlantı kesildi
+Aranan öğe bulunamadı
+Filtreyi temizle
+Gizli dosyaları göster
+Bu konumu sık kullanılanlara ekle
+Son kullanılanlar
+Geri dönüşüm kutusunu boşalt

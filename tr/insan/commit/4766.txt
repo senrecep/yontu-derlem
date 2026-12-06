@@ -1,0 +1,3 @@
+TAGS ve HASTAG tabloları oluşturuldu.
+Tags tablosu ile grup etiketleri saklandı ve Hastag tablosu ile gruplar
+ve etiketler arası ilişki sağlandı.

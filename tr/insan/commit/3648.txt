@@ -1,0 +1,1 @@
+FIX, proje field'ı ilgili_proje olarak değiştirildi.

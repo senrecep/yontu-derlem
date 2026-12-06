@@ -1,0 +1,3 @@
+Remember the sidebar’s collapsed state
+
+Save whether the sidebar is collapsed and restore that state the next time it loads.

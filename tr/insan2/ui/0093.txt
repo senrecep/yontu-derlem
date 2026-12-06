@@ -1,0 +1,40 @@
+Bu izni verdiğinizde eklenti, gizli gezinti sırasında yaptıklarınızı görebilecektir. Daha fazla bilgi alın
+Gizli pencerelerde izin verilmiyor
+Gizli gezinti sırasında bu eklenti çalışmaz. Daha fazla bilgi alın
+Gizli pencerelere erişmesi gerekiyor
+Bu eklenti, gizli gezinti sırasında yaptıklarınıza erişebilir. Daha fazla bilgi alın
+İzin ver
+Gizli gezintide izin ver
+İzin verme
+Gizli gezintide etkisizleştir
+Ana sayfa
+Eklenti profili
+Bu eklentinin güncellemelerini denetle
+Bu eklentinin seçeneklerini değiştir
+Beğeni
+Şimdi yeniden başlat
+Bazı eklentiler etkisizleştirildi
+Aşağıdaki eklentiler Firefox üzerinde kullanılmak üzere doğrulanmamıştır. Yerlerine başkalarını bulabilir veya geliştiriciden eklentilerini doğrulamasını isteyebilirsiniz.
+Sizi internette daha güvende tutma çabalarımız hakkında bilgi alın.
+Eklentilerini doğrulamak için isteyen geliştiriciler rehberimizi okuyabilir.
+Bir şeyler mi eksik? Bazı yan uygulamalar artık Firefox tarafından desteklenmiyor. Daha fazla bilgi alın.
+Eski teknoloji eklentileri göster
+Eski teknoloji eklentiler
+Bu eklentiler yeni Firefox standartlarını karşılamadığı için etkisiz hale getirilmiştir. Eklentilerde yaptığımız değişiklikler hakkında bilgi alın
+Firefox gizli gezinti modunda eklentilerin çalışma şekli değişiyor. Bundan sonra Firefox tarayıcınıza ekleceğiniz eklentiler varsayılan olarak gizli pencerelerde çalışmayacak. Böylece, siz ayarlara girip özellikle izin vermedikçe eklentiler gizli gezinti sırasında yaptıklarınızı göremeyecekler. Bu değişikliği, gizli gezintinizin daha da gizli kalması için yapıyoruz. Eklenti ayarlarınızı yönetmeyi öğrenin.
+Öneriler
+Yakın zamandaki güncellemeler
+Mevcut güncellemeler
+Tüm eklentiler güvenli kipte devre dışı bırakıldı.
+Eklenti uyumluluk denetimi devre dışı. Uyumsuz eklentileriniz olabilir.
+Etkinleştir
+Eklenti uyumluluk denetimini devreye sok
+Eklenti güncelleme güvenliği denetimi devre dışı. Güncellemelerle tehlikeye düşebilirsiniz.
+Eklenti güncelleme güvenliği denetimini devreye sok
+En son güncellemelere bak
+Eklentileri kendiliğinden güncelle
+Tüm eklentileri kendiliğinden güncellenecek şekilde ayarla
+Tüm eklentileri elle güncellenecek şekilde ayarla
+Eklentiler güncelleniyor
+Eklentileriniz güncellendi.
+Eklenti güncellemeleriniz indirildi.

@@ -1,0 +1,3 @@
+Kullanıcı listesine sayfalama eklendi
+
+Kullanıcı listesi verilerinin sayfa numarası ve sayfa boyutu ile parçalı olarak getirilmesi sağlandı. Büyük veri setlerinde performans iyileştirildi.

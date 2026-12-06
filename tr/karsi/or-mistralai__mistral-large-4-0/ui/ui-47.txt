@@ -1,0 +1,38 @@
+Yeni yazı tipi yükle
+Dosyadan ekle...
+Klasörden içe aktar...
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Çıkış
+Yazı tipi listesi
+Önizleme
+Filtrele...
+Ara...
+Tümünü seç
+Seçimi temizle
+Etkinleştir
+Devre dışı bırak
+Kaldır
+Özellikler
+Yedek oluştur
+Yedeği geri yükle
+Ayarlar
+Tercihler
+Sırala: ada göre
+Sırala: eklenme tarihine göre
+Karanlık görünüm
+Açık görünüm
+Araç çubuğunu göster
+Durum çubuğunu göster
+İpucu: bir yazı tipine çift tıklayarak önizlemeyi açabilirsiniz
+İpucu: Ctrl+F ile hızlı arama yapabilirsiniz
+Yükleme tamamlandı: 12 yazı tipi sisteme eklendi
+Hata: dosya okunamadı, lütfen izinleri kontrol edin
+Hata: bu geçerli bir yazı tipi dosyası değil
+Uyarı: seçili yazı tipleri kalıcı olarak silinecek, devam edilsin mi?
+Hata: diskte yeterli alan yok
+Bilgi: 3 güncelleme indirilebilir
+Örnek metni buraya yazın...

@@ -1,0 +1,3 @@
+Update README.md
+
+Videonun özeti ve konu anlatımı eklendi

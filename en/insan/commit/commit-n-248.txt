@@ -1,0 +1,3 @@
+Strip the fragment from URIs (#5899)
+
+**Why**: So that apps that use hash routing will have their redirect URIs properly reduced.

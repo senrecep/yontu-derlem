@@ -1,0 +1,38 @@
+Yeni soru ekle
+Soru metni boş bırakılamaz
+Sürükleyerek soruların sırasını değiştirin
+Anketi yayınla
+Yanıtları dışa aktar
+En az iki seçenek eklemelisiniz
+Şablon olarak kaydet
+Bu soruyu yalnızca belirli yanıtlarda göstermek için koşul ekleyin
+Soruyu çoğalt
+Geçersiz e-posta biçimi
+Taslağı kaydet
+Soru bankasından seç
+Önizleme modunda yanıtlar kaydedilmez
+Bölüm ekle
+Değişiklikler kaydedilemedi, bağlantınızı kontrol edin
+Zorunlu alan yap
+Bağlantıyı kopyala
+Seçenekleri karıştır
+Bu seçenek metni zaten kullanılıyor
+Koşullu yönlendirme tanımla
+Kısa metin yanıtlarında en fazla 200 karakter önerilir
+Kaydet ve önizle
+Yükleme başarısız: dosya boyutu 5 MB sınırını aşıyor
+Soru ayarları
+Anketi arşivle
+Zorunlu soruların yanıtlanması gerekir
+Sayfa sonu ekle
+Teşekkür sayfası
+Oturum süreniz doldu, lütfen yeniden giriş yapın
+Seçilen tarih aralığı geçersiz
+Yanıt toplama ayarları
+Değişiklikleri geri al
+En fazla 50 soru ekleyebilirsiniz
+Temalandırma
+Bu şablon silinemez
+Yanıt sınırını kaldır
+Desteklenmeyen dosya türü
+Yayınlarken bir hata oluştu, yeniden deneyin

@@ -1,0 +1,5 @@
+Önbellek süresi 5 dakikadan 1 saate çıkarıldı
+
+Önbellekteki verilerin geçerlilik süresi 5 dakikadan 1 saate uzatıldı.
+Böylece aynı veriler için arka uca giden istek sayısı ve yanıt
+süreleri azalacak.

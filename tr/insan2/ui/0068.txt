@@ -1,0 +1,40 @@
+Sorgu çalıştırılırken bir hata meydana geldi.
+Sorgu çalıştırılamadı. En azından bir tabloya ihtiyaç duyulmaktadır.
+Sürücü 'COUNT' işlevini desteklememektedir.
+Bu ifade türü bu veritabanı sürücüsü tarafından desteklenmemektedir.
+Bilinmeyen bir hata oluştu.
+Geçerli satır yeniden yüklenirken bir hata meydana geldi.
+Geçerli satır getirilirken bir hata meydana geldi.
+Sorgu çalıştırılamadı. 'IS NULL' sadece sütun ismiyle birlikte kullanılabilir.
+Geçersiz imleç taşıması meydana geldi.
+Lütfen '$position$' satırını uygulamadan önce satırları güncelleyin ya da yeni satırlar ekleyin.
+Varolan bir veritabanı bağlantısı yok.
+Giriş iş kuyruğu belirlenmemiş.
+'$name$' isminde bir öge yok.
+Geçersiz yer imi değeri
+Ayrıcalık kabul edilmedi: Sadece tablodaki ayrıcalıklar kabul edilebilir.
+Ayrıcalık iptal edilmedi: Sadece tablodaki ayrıcalıklar iptal edilebilir.
+İşlev sırası hatası.
+Geçersiz tanım indeksi.
+Sürücü '$functionname$' işlevini desteklememektedir.
+Sürücü '$featurename$' işlevselliğini desteklememektedir. Yürütülemez.
+TypeInfoSettings için formül yanlıştır!
+Bağlantı adresi geçersiz.
+Sorgu çalıştırılamadı. Çok karmaşık.
+Sorgu çalıştırılamadı. İşleç çok karmaşık.
+Sorgu çalıştırılamadı. 'LIKE'ı bu tip sütunları ile kullanamazsınız.
+Sorgu çalıştırılamadı. 'LIKE' sadece bir dizi değişkeni ile kullanılabilir.
+Sorgu çalıştırılamadı. 'NOT LIKE' ifadesi çok karmaşık.
+Sorgu çalıştırılamadı. 'LIKE' ifadesi ortasında özel sembol bulunmaktadir.
+Sorgu çalıştırılamadı. 'LIKE' ifadesi çok fazla özel sembol içermektedir.
+Sütun ismi '$columnname$' geçersizdir.
+İfade geçersiz sütun seçimi içermektedir.
+'$position$' konumundaki sütun güncelleştirilmesi yapılamadı.
+Tür dönüştürülemedi.
+Sütun eklenemedi: geçersiz sütun tanımlaması.
+Grup oluşturulamadı: geçersiz nesne tanımlaması.
+İndeks oluşturulamadı: geçersiz nesne tanımlaması.
+Anahtar oluşturulamadı: geçersiz nesne tanımlaması.
+Tablo oluşturulamadı: geçersiz nesne tanımlaması.
+Kullanıcı oluşturulamadı: geçersiz nesne tanımlaması.
+Görünüm oluşturulamadı: geçersiz nesne tanımlaması.

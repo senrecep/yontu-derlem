@@ -1,0 +1,10 @@
+Unpin setuptools
+
+setuptools was pinned in #3596 to avoid an issue building python
+packages from source when using the CloudFoundry Python buildpack.
+
+This has been resolved in the latest buildpack release v1.7.58
+
+https://github.com/cloudfoundry/python-buildpack/releases/tag/v1.7.58
+
+Signed-off-by: Richard Baker <richard.baker@digital.cabinet-office.gov.uk>

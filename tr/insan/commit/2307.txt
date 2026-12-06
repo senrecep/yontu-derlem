@@ -1,0 +1,1 @@
+User ve Identity modeline yardımcı metodlar ekle

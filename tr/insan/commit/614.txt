@@ -1,0 +1,3 @@
+admin makina işlem sayfasında label değişikliği
+
+admin makina işlem sayfasında label değişikliği

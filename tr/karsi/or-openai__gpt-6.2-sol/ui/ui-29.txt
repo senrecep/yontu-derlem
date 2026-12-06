@@ -1,0 +1,37 @@
+Hata ayıklamayı başlat
+Çalışan işleme bağlan…
+Duraklat
+Devam et
+Adım atla
+Adım içine gir
+Adım dışına çık
+Hata ayıklamayı yeniden başlat
+Hata ayıklamayı durdur
+Kesme noktası ekle
+Koşullu kesme noktası ekle…
+Kesme noktası koşulunu düzenle…
+Tüm kesme noktalarını devre dışı bırak
+Tüm kesme noktalarını kaldır
+Kesme noktası eklemek için satır numarasının soluna tıklayın.
+Bu satıra kesme noktası eklenemiyor.
+Kesme noktası henüz doğrulanmadı.
+Çağrı yığını
+Yerel değişkenler
+İzlenen ifadeler
+İzlenecek ifade ekle…
+Değeri değiştir…
+Değeri kopyala
+İş parçacıkları
+Hata ayıklama konsolu
+Konsolu temizle
+İfadeyi değerlendirmek için Enter tuşuna basın.
+İfade değerlendirilemedi: {hata}
+Değişkenleri incelemek için yürütmeyi duraklatın.
+Çağrı yığınında bir çerçeve seçerek o kapsamdaki değişkenleri görüntüleyin.
+Yürütme bu satırda duraklatıldı.
+Etkin hata ayıklama oturumu yok.
+Başlatma yapılandırması bulunamadı.
+Hata ayıklayıcı başlatılamadı: {hata}
+İşleme bağlanılamadı: {işlem}
+Hata ayıklayıcıyla bağlantı kesildi.
+İşlem {kod} çıkış koduyla sona erdi.

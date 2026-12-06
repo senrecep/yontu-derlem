@@ -1,0 +1,3 @@
+Add feature tests for course confirmation page
+
+- Test that the correct new forms get surfaced when funding type changes in the course creation flow.

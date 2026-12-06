@@ -1,0 +1,40 @@
+Yazdır
+İptal
+Ayarlar
+Önizleme
+Yazıcı kuyruğu
+Yazıcı ekle
+Bağlantı kurulamadı
+Kağıt bitti
+Kartuşü kontrol edin
+Siyah mürekkep azalıyor
+Renkli mürekkep kritik seviyede
+Tarayıcı hazır değil
+Tarama klasörü seçilmedi
+Çözünürlük: 300 DPI
+Renk modu: Otomatik
+Çift taraflı yazdırma
+Kenarlıksız baskı
+Sayfa boyutu: A4
+Kopya sayısı
+Yazdırılıyor... %45
+Hazırlanıyor
+Bağlantı deneniyor
+Sürücü güncelleniyor
+Hata: Yazıcı yanıt vermiyor
+Hata kodu: 0x0000001A
+Kağıt sıkışması algılandı
+Kartuş tanınmadı
+Ağ yazıcısı bulunamadı
+Yazıcı portu meşgul
+Sürücü bu sürümle uyumlu olmayabilir
+Görünümü yenile
+Son işlem tamamlanamadı
+Yazıcı kapalı veya uyku kipinde
+Yeni bellenim mevcut
+Lütfen bekleyin
+İşlem iptal edildi
+Belge kuyruğa eklendi
+Çıktı tepsisi dolu
+Bakım gerekli: Yazıcı kafasını temizleyin
+Ağ üzerinden yazdır

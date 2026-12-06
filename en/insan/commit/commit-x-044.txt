@@ -1,0 +1,4 @@
+tests: update test repo URL
+
+The repo has been moved to the CleverCloud organisation.
+Also, clone over HTTPS instead of SSH as it requires an SSH key

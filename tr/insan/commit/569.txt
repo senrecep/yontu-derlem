@@ -1,0 +1,3 @@
+Yeni servisler service Manager konfig dosyasına eklendi
+
+Yazılan servisler Service Manager Konfig dosyasına eklenmiştir

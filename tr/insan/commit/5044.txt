@@ -1,0 +1,7 @@
+Tasarımsal Düzenlemeler
+
+- Bazı İkonlar Değiştirildi.
+- Giriş Ekranı Tasarımı Düzenlendi.
+- "Anasayfa" Ekranına Açıklayıcı Labellar Eklendi.
+- "Öğrenci Ekle" Sayfasına İnteraktif Detay Eklendi.
+- Artık Kodlar Temizlendi.

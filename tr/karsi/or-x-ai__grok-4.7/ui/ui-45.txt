@@ -1,0 +1,40 @@
+Klavye Düzeni
+Düzen Ekle
+Düzeni Kaldır
+Varsayılan Yap
+Uygula
+Tamam
+İptal
+Önizle
+Sıfırla
+Giriş Dilini Değiştir
+Klavye Düzenini Seç
+Yüklü Düzenler
+Kullanılabilir Düzenler
+Dil Ekle
+Dili Kaldır
+Ara
+Düzen bulunamadı
+Seçili düzen kaldırılamıyor
+En az bir klavye düzeni kalmalıdır
+Bu düzen zaten ekli
+Değişiklikler kaydedilemedi
+Ayarlar uygulandı
+Kısayol çakışması algılandı
+Geçersiz kısayol
+Yukarı Taşı
+Aşağı Taşı
+Etiketleri Göster
+Görev Çubuğunda Göster
+Oturum Açılışında Hatırla
+Yazarken Düzeni Otomatik Değiştir
+Önizleme alanına yazarak düzeni deneyin
+Seçili dili varsayılan giriş dili yapar
+Kaldırmak için önce başka bir düzen seçin
+Bu kısayol başka bir eylem tarafından kullanılıyor
+Düzen dosyası okunamadı
+İşlem için izin gerekli
+Değişikliklerin etkili olması için yeniden oturum açın
+Gelişmiş Seçenekler
+Kısayol Ata
+Tüm Düzenleri Göster

@@ -1,0 +1,3 @@
+SanalFabrika Module.php dosyasi onBootstrap() bosaltildi.
+
+Overwrite ettigi icin kaldirildi

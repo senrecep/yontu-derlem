@@ -1,0 +1,15 @@
+Rename user roles table and add migration
+
+The user roles table has been renamed, and a migration is included to
+apply the change to existing databases.
+
+BREAKING CHANGE: Anything that reads from or writes to the user roles
+table by its old name will fail after this migration runs. This includes
+raw SQL queries, views, stored procedures, triggers, reporting tools,
+ETL jobs and external services. Update all of these references to the
+new table name before you deploy.
+
+Run the migration as part of the deployment. Make sure that no service
+still using the old table name is running when the migration is applied.
+If you roll back the migration, you must also revert any code that was
+updated to use the new name.

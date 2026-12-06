@@ -1,0 +1,3 @@
+multiple keys can be found in the jwks
+
+It is important to assume the /api/openid_connect/certs endpoint could contain multiple JWKs when rotating application signing keys.

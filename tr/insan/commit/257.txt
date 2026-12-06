@@ -1,0 +1,3 @@
+Sayfa erişim resource sahip ögelerde güncelleme kaldırıldı
+
+Sayfa erişim resource sahip ögelerde güncelleme kaldırıldı

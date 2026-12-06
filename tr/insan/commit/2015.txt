@@ -1,0 +1,10 @@
+Kullanıcı profillerine mernis butonları ekle
+
+users_controller için 2 metod eklendi:
+* save_address_from_mernis
+* save_identity_from_mernis
+view tarafında ilgili butonlar eklendi.
+locales çalışması yapıldı.
+redirect_with metodu güncellendi.
+
+References: #144

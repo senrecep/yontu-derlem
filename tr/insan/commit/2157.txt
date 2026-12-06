@@ -1,0 +1,1 @@
+RolePermission modeline privileges alanı ekle

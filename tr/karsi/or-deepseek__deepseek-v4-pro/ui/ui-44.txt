@@ -1,0 +1,35 @@
+Erişilebilirlik Ayarları
+Görüntü Tercihleri
+İşitme Yardımcıları
+Motor Seçenekleri
+Yazı Tipi Boyutunu Değiştir
+Kalın Metni Aç
+Yüksek Kontrast
+Renk Filtresini Etkinleştir
+Ekran Okuyucuyu Başlat
+Canlı Alt Yazıyı Göster
+İşitme Cihazını Yönet
+Mono Ses Kullan
+Tuş Tekrarını Ayarla
+Fare İmleci Hızını Ayarla
+Titreşim Geri Bildirimi
+Kaydet
+İptal
+Sıfırla
+Uygula
+Geri Al
+Ayarları Dışa Aktar
+Profil Ekle
+Profil Sil
+Daha Fazla Göster
+Değişiklikleri kaydetmek istediğinize emin misiniz?
+Bu ayar şu anda kullanılamıyor.
+Lütfen bir değer girin.
+Erişilebilirlik servisi durduruldu.
+Yeterli depolama alanı yok.
+Cihaz yeniden başlatılana kadar ayarlar uygulanmayacak.
+Metin boyutunu artırmak için düğmeye basın.
+Kısayol eklemek için buraya sürükleyin.
+Ayarları hızlıca değiştirmek için ana ekrana ekleyin.
+Profil başarıyla yüklendi.
+Seçili öğeyi silmek için sola kaydırın.

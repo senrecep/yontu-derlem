@@ -1,0 +1,4 @@
+Add a runbook for manually running terraform
+
+This runbook contains the steps required to manually plan/apply
+the terraform code for a namespace on the live-1 cluster.

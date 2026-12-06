@@ -1,0 +1,3 @@
+yedek parca sayfalarında refresh butonuna panel_slideup eklendi.
+
+backoffice faaliyet servis seçimi refres butonu eksikti eklendi.

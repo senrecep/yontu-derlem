@@ -1,0 +1,3 @@
+iconsFonts alanı düzenlendi.
+
+iconsFonts alanı parçalanarak icons ve fonts olarak yeniden düzenlendi.

@@ -1,0 +1,4 @@
+Update content on Monthly Statistics page
+
+I've tried to make things as non cycle dependent as possible to prevent
+future maintenance.

@@ -1,0 +1,1 @@
+[bugfix] - [82] - [semver:patch] - Yazım hataları düzeltildi

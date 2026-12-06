@@ -1,0 +1,6 @@
+Add alarm_cluster_status_is_yellow input to live es
+
+This alarm triggers almost every evening during maintenance windows. The nodes aren't unhealthy and there is nothing for an engineer to do. By adding this delay we can ignore this when we don't need to know.
+
+Here are the inputs specified:
+https://registry.terraform.io/modules/dubiety/elasticsearch-cloudwatch-sns-alarms/aws/latest#inputs

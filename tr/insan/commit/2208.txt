@@ -1,0 +1,1 @@
+before_initialize aşamasında app/lib/nokul içerisini require et

@@ -1,0 +1,5 @@
+Add helper function to include request ID in logs.
+
+To track actions caused by a request, logs should include
+the request ID.  FieldsFromContext helps it by preparing
+logging fields that contain request ID from a given context.

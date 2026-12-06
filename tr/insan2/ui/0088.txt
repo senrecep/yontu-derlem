@@ -1,0 +1,40 @@
+Bu ayrıcalığı kalıcı olarak kaydet
+Geçerli parola girişi hatalı.
+Dosyanın çözülmesi başarısız. Ya PKCS #12 biçiminde değil ve bozuldu ya da girdiğiniz şifre hatalı.
+PKCS #12 dosyasının yenilenmesi bilinmeyen sebeplerden dolayı başarısız oldu.
+Bilinmeyen nedenlerden dolayı PKCS #12 yedekleme dosyası oluşturulamadı.
+PKCS #12 işlemi bilinmeyen sebeplerden dolayı başarısız oldu.
+Akıllı kart gibi bir donanım güvenlik aygıtından sertifika yedeklemek mümkün değildir.
+Sertifika ve özel anahtar zaten güvenlik aygıtında mevcut.
+Yedekleme için dosya adı
+PKSC12 Dosyaları
+İçe aktarılacak sertifika dosyası
+Sertifika dosyaları
+İçe aktarım için CA sertifikalarını içeren dosyayı seçin
+İçe aktarım için birisinin e-posta sertifikasını içeren dosyayı seçin
+"{ $certName }" sertifikası bir Sertifika Makamını temsil ediyor.
+Sertifikalarınızı silin
+Bu sertifikaları silmek istediğinizden emin misiniz?
+Kendi sertifikalarınızdan birini silerseniz artık kendinizi tanıtmak için onu kullanamazsınız.
+Sunucu sertifikası ayrıcalığını sil
+Bu sunucu ayrıcalığını silmek istediğinizden emin misiniz?
+Bir sunucu ayrıcalığını silerseniz, o sunucu için olağan güvenlik kontrollerini geri yüklemiş ve sunucunun geçerli bir sertifika kullanmasını zorunlu tutmuş olursunuz.
+CA sertifikalarını sil veya güvenme
+Bu CA sertifikalarını silmeyi istediniz. Dahili sertifikalar için tüm güvenler kaldırılacaktır ki bu da aynı etkiye sahiptir. Silmek veya güvenmemek istediğinizden emin misiniz?
+Bir sertifika makamının (CA) sertifikasını silerseniz veya ona güvenmezseniz, bu uygulama artık o CA tarafından yayımlanan hiçbir sertifikaya güvenmeyecektir.
+E-posta sertifikalarını sil
+Bu kişilerin e-posta sertifikalarını silmek istediğinizden emin misiniz?
+Bir şahsın e-posta sertifikasını silerseniz, artık o kişiye şifrelenmiş e-posta gönderemezsiniz.
+Sertifika seri numarası: { $serialNumber }
+İstemci sertifikası gönderme
+(Depolanmamış)
+(Kullanılamaz)
+Kalıcı
+Geçici
+Firefox uygulamasının siteyi tanımlama şeklini geçersiz kılmak üzeresiniz.
+Bu site kendini geçersiz bilgilerle tanımlamaya çalışıyor.
+Yanlış site
+Sertifika başka bir siteye ait. Bu, sitenin başka birisi tarafından taklit edilmeye çalışıldığı anlamına gelebilir.
+Güncelliğini yitirmiş bilgi
+Sertifika şu anda geçerli değil. Çalınmış veya kaybedilmiş olabilir ve birisi tarafından bu siteyi taklit etmek için kullanılabilir.
+Bilinmeyen kimlik

@@ -1,0 +1,33 @@
+Ağırlık:
+Kesir Çizgisi
+Üst sınır:
+Alt sınır:
+Limitler
+Taşma boyutu (sol/sağ):
+Taşma boyutu:
+Sütun aralığı:
+Matris
+Birincil yükseklik:
+En az aralama:
+Sol:
+Sağ:
+Üst:
+Alt:
+Simgeleri Düzenle
+Eski sembol kümesi:
+Bu liste kutusu mevcut sembol kümesinin ismini içerir. Eğer isterseniz başka bir sembol kümesi seçebilirsiniz.
+Eski simge:
+Mevcut sembolün isimini seçin.
+Sağ önizleme penceresinde görüntülenen sembolü mevcut sembol kümesine eklemek için bu düğmeye tıklayın.
+Bu düğmeye tıklayarak sol önizleme penceresinde görüntülenen (eski isim Eski sembol liste kutusunda görüntülenir) sembolün ismini Sembol liste kutusuna girdiğiniz isimle değiştirebilirsiniz.
+Mevcut sembol kümesinin sol önizleme penceresinde görüntülenen sembolünü silmek için tıklayın.
+Sembol:
+Yazı tipi:
+Biçem:
+Alt küme:
+Mevcut yazı tipinin ismini görüntüler ve yeni bir yazı tipi seçmenize imkan verir.
+Yazı tipi liste kutusunda simge olmayan bir yazı tipi seçtiyseniz yeni ya da düzenlenmiş simgenizi yerleştirmek için bir Unicode alt küme seçebilirsiniz. Herhangi bir alt küme seçildiğinde mevcut simge kümesinin bu alt kümesine ait tüm simgeler yukarıdaki simgeler listesinde görüntülenir.
+Mevcut sembol kümesindeki sembollerin isimlerini listeler. Listeden bir isim seçin veya yeni eklenen sembol için bir isim girin.
+Sembol kümesi liste kutusu mevcut tüm sembollerin isimlerini barındırır.Bir sembol kümesini düzenleyebilir veya yeni birini oluşturabilirsiniz.
+Mevcut harf büyüklüğü görüntülenir. Harf büyüklüğünü listeden birini seçerek değiştirebilirsiniz.
+Bu iletişim penceresini kullanarak bir sembol kümesi ekleyebilir, düzenleyebilir veya sembol gösterimini değiştirebilirsiniz.

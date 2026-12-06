@@ -1,0 +1,1 @@
+Kimlik aktiflik durumu için active alanı ekle

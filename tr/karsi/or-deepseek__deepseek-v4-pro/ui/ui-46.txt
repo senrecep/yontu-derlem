@@ -1,0 +1,35 @@
+Güvenlik duvarını etkinleştir
+Lütfen geçerli bir IP adresi girin
+Yeni kural ekle
+Kuralı düzenle
+Silme işlemi geri alınamaz, emin misiniz?
+Ayarları kaydet
+Bağlantı noktası 1-65535 arasında olmalıdır
+Profil adı
+Kaynak IP adresi
+Kuralı sil
+Güvenlik duvarı durumunu değiştirir
+Eylem: İzin ver
+Bu kural zaten mevcut
+Günlük kaydı tut
+Gelişmiş ayarlar
+Kaydedilmemiş değişiklikler var, çıkmak istediğinize emin misiniz?
+Tümünü etkinleştir
+Dosya bulunamadı
+İçe aktar
+Protokol seçin
+Geçersiz dosya biçimi
+Yardım
+Hakkında
+Kural etkinleştirildi
+Hedef IP adresi
+Bağlantı noktası aralığı
+En az bir kural tanımlanmalıdır
+Profil ekle
+Varsayılana sıfırla
+Yeni bir kural eklemek için tıklayın
+Kural listesi
+Etkin
+Devre dışı
+Değişiklikleri uygula
+Erişim engellendi

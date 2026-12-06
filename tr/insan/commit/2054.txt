@@ -1,0 +1,1 @@
+Rubocop yapılandırmasında bazı dosyaları exclude et

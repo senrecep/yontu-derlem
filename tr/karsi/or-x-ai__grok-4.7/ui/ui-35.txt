@@ -1,0 +1,36 @@
+Diski Biçimlendir
+Bölümü Sil
+Birimi Bağla
+Birimi Ayır
+Sağlık Durumunu Denetle
+Hataları Onar
+Yedekle ve Geri Yükle
+Salt Okunur Olarak Bağla
+Yazma Korumasını Kaldır
+Bölümü Yeniden Boyutlandır
+Diski Tara
+Kötü Sektörleri İşaretle
+Önbelleği Temizle
+Güvenli Çıkar
+Bu işlem seçili bölümdeki tüm verileri kalıcı olarak siler.
+Biçimlendirme geri alınamaz. Devam etmeden önce yedek alın.
+Disk kullanımda. Açık dosyaları kapatıp yeniden deneyin.
+Seçili birime yazma izniniz yok.
+Bölüm tablosu okunamadı. Disk bozuk olabilir.
+Yetersiz boş alan. İşlem tamamlanamadı.
+Disk aniden çıkarıldı. Veri kaybı oluşmuş olabilir.
+Onarım sırasında birim bağlantısı kesilecek.
+SMART uyarısı: disk arızalanmak üzere olabilir.
+Bu birim sistem tarafından kullanılıyor ve ayrılamaz.
+Hedef disk kaynak diskten küçük.
+Dosya sistemi desteklenmiyor.
+İşlem yönetici ayrıcalığı gerektirir.
+Yazma korumalı diskte değişiklik yapılamaz.
+Bölüm sınırı hizalı değil. Performans düşebilir.
+Geri yükleme mevcut verilerin üzerine yazar.
+Bağlantı zaman aşımına uğradı. Disk yanıt vermiyor.
+Kötü sektör bulundu. Dosyalarınızı hemen yedekleyin.
+Şifreli birimin kilidini açmak için parola gerekir.
+Anlık görüntü oluşturulamadı.
+Seçili işlem tüm diskteki bölüm düzenini değiştirir.
+İptal edilirse disk tutarsız durumda kalabilir.

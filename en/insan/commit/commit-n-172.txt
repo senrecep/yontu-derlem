@@ -1,0 +1,4 @@
+Rails 7 with upgrade tool outputs
+
+This commit contains the Rails 7 Gem updates, and the results of the
+`rails app:upgrade` tool.

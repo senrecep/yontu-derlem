@@ -1,0 +1,23 @@
+Bir hata oluştuğunda, yorumlayıcı bir hata iletisi ve yığın izlemesi yazdırır. Etkileşimli modda, daha sonra birincil istemi döndürür; bir dosyadan veri giriş gercekleştiğinde, yığın izlemeyi yazdırdıktan sonra sıfır olmayan bir çıkış koduyla çıkar. (`try` deyimindeki `except` yan tümcesi tarafından işlenen özel durumlar bu bağlamda hata değildir.) Bazı hatalar koşulsuz olarak ölümcüldür ve sıfır olmayan bir çıkış koduyla çıkışa neden olur; bu, iç tutarsızlıklar ve belleğin tükendiğine ilişkin bazı durumlar için geçerlidir. Tüm hata iletileri standart hata akışına yazılır; yürütülen komutlardan normal çıktı standart çıktıya yazılır.
+
+Yarıda kesme karakterinin (genellikle `Control-C` veya `Delete`) birincil veya ikincil istemine yazılması girişi iptal eder ve birincil istemi döndürür. Bir komut yürütülürken bir yarıda kesme karakteri yazmak:exc:'KeyboardInterrupt' özel durumuna neden olur ve bu özel durum :keyword:'try' deyimi tarafından işlenebilir.
+
+BSD türü Unix sistemlerinde Python komut dosyaları, :: satırı koyarak kabuk komut dosyaları gibi doğrudan yürütülebilir hale getirilebilir:
+
+(yorumlayıcının kullanıcının `PATH`) komut dosyasının başında olduğunu ve dosyaya yürütülebilir bir mod verdiğini varsayarsak. `#!` dosyanın ilk iki karakteri olmalıdır. Bazı platformlarda, bu ilk satırın Windows (`'\r\n'`) satır sonuyla değil, Unix stili bir satır sonuyla (`\n'`) bitmesi gerekir. Python'da yorum başlatmak için karma veya pound karakteri olan `'#'` kullanıldığını unutmayın.
+
+Komut dosyasına `chmod` komutu kullanılarak yürütülebilir mod veya izin verilebilir.
+
+Windows sistemlerinde, "yürütülebilir mod" kavramı yoktur. Python yükleyicisi otomatik olarak `.py` dosyalarını `python.exe` ile ilişkilendirir, böylece python dosyasına çift tıklama komut dosyası olarak çalıştırılır. Uzantı `.pyw` 'de olabilir, bu durumda normalde görünen konsol penceresi bastırılır.
+
+Python'u etkileşimli olarak kullandığınızda, yorumlayıcı her başlatıldığında bazı standart komutların yürütülmesi genellikle kullanışlıdır. Bunu, başlatma komutlarınızı içeren bir dosyanın adına `PYTHONSTARTUP` adlı bir ortam değişkeni ayarlayarak yapabilirsiniz. Bu, Unix kabuklarının `.profile` özelliğine benzer.
+
+Bu dosya Python komutları bir komut dosyasından okuduğunda değil, yalnızca etkileşimli oturumlarda okunur. Python komutları bir komut dosyasından okuduğunda, `/dev/tty` komutların açık kaynağı olarak verildiğinde değil (aksi takdirde etkileşimli bir oturum gibi davranır). Etkileşimli komutların yürütüldüğü aynı ad alanında yürütülür, böylece tanımladığı veya aldığı nesneler etkileşimli oturumda nitelik olmadan kullanılabilir. Bu dosyadaki `sys.ps1` ve `sys.ps2` istemlerini de değiştirebilirsiniz.
+
+Geçerli dizinden ek bir başlangıç dosyası okumak istiyorsanız, bunu genel başlangıç dosyasında `if os.path.isfile('.pythonrc.py'): exec(open('.pythonrc.py').read()` gibi bir kod kullanarak programlayabilirsiniz. Başlangıç dosyasını bir komut dosyasında kullanmak istiyorsanız, bunu komut dosyasında açıkça yapmalısınız:
+
+Python özelleştirmenize izin vermek için iki kanca sağlar: `sitecustomize` ve `usercustomize`. Nasıl çalıştığını görmek için önce kullanıcı sitesi paketleri dizininizin konumunu bulmanız gerekir. Python'ı başlatın ve şu kodu çalıştırın:
+
+Artık bu dizinde `usercustomize.py` adlı bir dosya oluşturabilir ve içine istediğiniz her şeyi koyabilirsiniz. Otomatik içe aktarmayı devre dışı bırakmak için `-s` seçeneğiyle başlatılmadıkça Python'un her çağrısını etkiler.
+
+`sitecustomize` aynı şekilde çalışır, ancak genellikle genel site paketleri dizinindeki bilgisayarın yöneticisi tarafından oluşturulur ve `usercustomize` 'dan önce alınır. Daha fazla ayrıntı için `site` modülünün belgelerine bakın.

@@ -1,0 +1,3 @@
+Highcharts js dosyaları locale alındı
+
+Highcharts js dosyaları locale alındı

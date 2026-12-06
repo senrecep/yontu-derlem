@@ -1,0 +1,1 @@
+pages klasörü ve page.html eklendi

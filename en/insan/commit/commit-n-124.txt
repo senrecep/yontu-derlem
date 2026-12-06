@@ -1,0 +1,6 @@
+Fix: Removing link to deleted runbook
+
+Removing the Link to the 'create a cluster' runbook which has been
+removed, also adding the pre-requisites and environment variables
+section from the deleted file as this as what the deleted link was
+pointing to

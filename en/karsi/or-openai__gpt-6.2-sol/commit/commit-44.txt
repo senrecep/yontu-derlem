@@ -1,0 +1,3 @@
+Load fonts from the package
+
+Remove the bundled font files from the repository and load them from the package instead.

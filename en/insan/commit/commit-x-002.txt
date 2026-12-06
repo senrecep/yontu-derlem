@@ -1,0 +1,5 @@
+Change transformer model loading verbosity level from warning to error.
+
+- Loading of any arbitrary transformer model has high verbosity with warnings.
+- The library does not have any feature to shut off verbosity.
+- Changing the verbosity level from WARNING to ERROR was a workaround to shut off warnings.

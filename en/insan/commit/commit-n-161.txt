@@ -1,0 +1,4 @@
+Simplify delete review app AZURE_STORAGE_CONNECTION_STRING
+
+Sometimes the job fails as the variable is empty. We don't actually need
+to set an environment variable here so this may improve reliability.

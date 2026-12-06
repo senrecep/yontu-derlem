@@ -1,0 +1,3 @@
+Update I18n to use '.' separated plural suffix
+
+This'll let us use Objects to pass pluralised translations rather than one key per plural type

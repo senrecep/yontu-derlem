@@ -1,0 +1,7 @@
+Do not apply Service template to the headless Service
+
+The headless Service should not be configurable.
+Fixes #249
+
+Also, the Service reconciler is improved not to overwrite
+dual-stack related fields.

@@ -1,0 +1,40 @@
+'%1' dizini oluşturulamadı. Sabit diskinizde yeteri kadar boş yer olmayabilir.
+Metin belgesi oluşturulamadı. Lütfen 'PRODUCTNAME Writer' modülünün kurulu olup olmadığını kontrol edin.
+Hesap tablosu oluşturulamadı. Lütfen 'PRODUCTNAME Calc' modülünün kurulu olup olmadığını kontrol edin.
+Sunum oluşturulamadı. Lütfen 'PRODUCTNAME Impress' modülünün kurulu olup olmadığını kontrol edin.
+Çizim oluşturulamadı. Lütfen 'PRODUCTNAME Draw' modülünün kurulu olup olmadığını kontrol edin.
+Formül oluşturulamadı. Lütfen 'PRODUCTNAME Math' modülünün kurulu olup olmadığını kontrol edin.
+Dosya gereksinimleri bulunamıyor. Lütfen %PRODUCTNAME Kur'u başlatın ve 'Tamir' bölümünü seçin.
+Evet
+Tümüne Evet
+Hayır
+İptal
+Bitir
+Yardım
+Adımlar
+Kapat
+Tamam
+Bu dosya mevcut. Üzerine yazmak ister misiniz?
+Sihirbaz çalışamadı, çünkü önemli dosyalar bulunamadı. Yolları varsayılan değerlere döndürmek için 'Araçlar - Seçenekler - %PRODUCTNAME - Yollar' altında 'Varsayılan'ı tıklayın. Sonra sihirbazı tekrar çalıştırın.
+Mektup Sihirbazı
+Etiket9
+İş mektubu
+Resmi kişisel mektup
+Kişisel mektup
+Önceden yazdırılmış ögelerle antetli kağıt kullan
+İade adresi
+Alt bilgi ile birlikte
+Zarf penceresindeki iade adresi
+Mektup İmzaları
+Konu satırı
+Selamlama
+Sonek işaretleri
+Tamamlayıcı bitiş
+Alt bilgi
+İade adresi için kullanıcı verisini kullan
+Yeni gönderici adresi:
+Alıcı adresi için yer tutucu kullan
+Mesaj birleştirme için adres veritabanını kullan
+Sadece ikinci ve sonraki sayfalara ekle
+Sayfa numarası ile birlikte
+Mektup Şablonu

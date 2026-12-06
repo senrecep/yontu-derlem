@@ -1,0 +1,7 @@
+Add site_url config option to fix CMS preview paths
+
+Netlify CMS provides a convenient "View Preview" link but it's currently
+broken because it omits the `/design-system` part of the URL. Setting a
+`site_url` option should fix it.
+
+https://www.netlifycms.org/docs/deploy-preview-links/#using-deploy-preview-links

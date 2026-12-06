@@ -1,0 +1,3 @@
+Bağlantı havuzu boyutunu ortam değişkeninden oku
+
+Veritabanı bağlantı havuzunun boyutu artık ortam değişkeniyle yapılandırılabiliyor.

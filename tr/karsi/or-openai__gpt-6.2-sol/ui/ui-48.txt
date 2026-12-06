@@ -1,0 +1,36 @@
+Uygulama Hakkında
+Lisans Bilgileri
+Sürüm: {version}
+Kapat
+Yardım
+Sürüm Notları
+Sürüm numarasını panoya kopyalamak için tıklayın.
+Sürüm bilgisi yüklenemedi.
+Güncellemeleri Denetle
+Uygulamanın Web Sitesi
+Web sitesi varsayılan tarayıcınızda açılır.
+Bağlantı açılamadı.
+Lisansı Görüntüle
+Lisans Anahtarını Gir
+Lisansı Etkinleştir
+Lisans anahtarınızı tireleriyle birlikte girin.
+Lisans anahtarı geçersiz.
+Lisans doğrulanamadı. İnternet bağlantınızı kontrol edin.
+Lisans Durumu: Etkin
+Geçerlilik Tarihi: {date}
+Lisansınızın süresi doldu.
+Lisansı Yenile
+Lisansı Bu Cihazdan Kaldır
+Lisansı kaldırmak hesabınızı silmez.
+Açık Kaynak Lisansları
+Üçüncü Taraf Bildirimleri
+Lisans Metnini Kopyala
+Lisans metni panoya kopyalanamadı.
+Lisans Dosyasını Aç
+Lisans dosyası okunamadı.
+Sistem Bilgilerini Kopyala
+Destek ekibine başvururken sistem bilgilerinizi paylaşabilirsiniz.
+Destek ile İletişime Geç
+Gizlilik Politikası
+Kullanım Koşulları
+Geri

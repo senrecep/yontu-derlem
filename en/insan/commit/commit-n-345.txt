@@ -1,0 +1,6 @@
+Set hero headings as p elements only in rendered snippets
+
+We use paragraph elements with an h1 class on the DS website to prevent
+lighthouse from reporting heading order errors. But we  want developers to
+use h1 elements when adding heroes to cf.gov so we only use the p elements
+in the rendered code snippet section.

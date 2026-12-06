@@ -1,0 +1,1 @@
+Paneldeki tüm veriler dil dosyasından getirildi.

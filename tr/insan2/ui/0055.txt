@@ -1,0 +1,40 @@
+Bir sunum belgesi veya çizim için yazdırma seçeneklerini belirler.
+HTML Dışa Aktar
+Seçimlerinize göre yeni belgeler yaratır ve bu belgeleri kaydeder.
+Yeni tasarım
+Sihirbazın devam eden sayfalarında yeni bir tasarım yaratır.
+Mevcut tasarım
+Sihirbazın daha sonraki adımları için, başlangıç noktası olarak tasarım listesinden var olan bir tasarımı yükler.
+Var olan bütün tasarımları görüntüler.
+Varolan bir tasarımı seçin veya yeni bir tane oluşturun
+Seçilen Tasarımı Sil
+Seçilmiş tasarımı tasarım listesinden siler.
+Tasarımı Ata
+Draw veya Impress belgelerini HTML biçiminde yayınlama ayarlarını belirler.
+ASP seçeneğini seçtiğiniz zaman, Web yayını dışa aktarma ASP sayfaları üretir. HTML sunumunun sadece ASP destekleyen bir web sunucu ile mümkün olabileceğini not edelim.
+Web yayını dışa aktarmada HTML sayfaları ve PERL scriptleri kullanılır.
+Dinleyiciler için adres:
+URL gösteriminde adres (Mutlak veya bağıl) belirlenir, izleyici tarafından sunumu izlemek için girmesi gereken İnternet edresidir.
+Sunum için adres:
+URL gösteriminde adres (Mutlak veya bağıl) belirlenir, yaratılmış olan HTML sunumunun kaydedildiği web sunucusunun adresidir.
+Perl kodları için adres:
+Genel amaçlı Perl scriptleri için URL gösteriminde adres (Mutlak veya bağıl) belirlenir.
+Web Yayını
+Belgede belirtilene göre
+Slayt geçişleri sunumda her slayt için ayarladığınız zamanlamaya değerlerine bağlı olur. Eğer bir elle slayt geçişi ayarlamışsanız, HTML sunumu yeni slayt sayfasına klavyedeki herhangi bir tuş vuruşuyla geçer.
+Otomatik
+Sayfa geçişleri belirlenmiş bir zaman dolduktan sonra otomatik olarak gerçekleşir ve sunum içeriklerinden bağımsız olur
+Slayt görüntüleme zamanı:
+Her bir slayt için görüntüleme zamanı belirlenir.
+Sonsuz
+HTML sunumu son slayt görüntülendikten sonra otomatik olarak tekrar başlar.
+Slayt İlerlemesi
+Başlık sayfası oluştur
+Belgeniz için başlık sayfası oluşturulur.
+Notları göster
+Notlarınızın da görüntüleneceğini belirler.
+Bir web yayını dışa aktarmada, otomatik scriptler ASP veya PERL desteğiyle üretilir.
+Varsayılan türde HTML sunusunu büfe (kiosk) dışa aktarımıyla yaratır, bu tip sunularda slaytlar belli bir süre bekledikten sonra otomatik olarak ilerler.
+Tek belge HTML
+Standart çerçeveli HTML
+Çerçeveli olan standart HTML sayfaları yaratır. Dışa aktarılan sayfa ana çerçeveye yerleştirilir, ve soldaki çerçevede ise içindekiler tablosu şeklinde tasarlanmış köprüler formu bulundurur.

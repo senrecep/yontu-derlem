@@ -1,0 +1,4 @@
+Delete orphaned namespace instructions
+
+This instructions is no longer valid as the delete-namespace script is moved from the https://github.com/ministryofjustice/cloud-platform-environments-checker 
+ repo. To remove orphaned namespaces, follow the instructions here: https://runbooks.cloud-platform.service.justice.gov.uk/manually-delete-namespace-resources.html#manually-delete-namespace-resources

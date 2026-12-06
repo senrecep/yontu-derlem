@@ -1,0 +1,1 @@
+Rename yazim-kurallari.md to readme.md

@@ -1,0 +1,7 @@
+feat: added new sort types
+
+Added Create Date(New To Old) and Create Date(Old To New)
+Added Update Date(New To Old) and Update Date(Old To New)
+Refactored RafCollectionViewController
+
+Refs: #52812

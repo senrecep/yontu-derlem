@@ -1,0 +1,40 @@
+Görünüm oluşturulamadı: nesne komutu yok.
+Bağlantı oluşturulamadı. Veri taşıyıcı yüklenmemiş olabilir.
+İndeks silinemedi. Dosya sistemine erişilirken bilinmeyen bir hata meydana geldi.
+Dizin oluşturulamadı. Dizin başına sadece bir sütuna izin verilir.
+İndeks oluşturulamadı. Değerler benzersiz değil.
+İndeks oluşturulamadı. Bilinmeyen bir hata göründü.
+Dizin oluşturulamadı. '$filename$' diğer bir dizin tarafından kullanılmaktadır.
+Dizin oluşturulamadı. Seçilen sütun çok büyük.
+'$name$' ismi SQL isim standartlarıyla uyuşmamaktadır.
+'$columnname$' sütunu için geçersiz sütun türü.
+'$columnname$' sütunu için geçersiz duyarlılık biçimi.
+'$columnname$' sütunu için gereken duyarlılık olması gerekenden daha azdır.
+'$columnname$' sütunu için geçersiz sütun ismi uzunluğu.
+'$columnname$' sütunu içinde aynı iki değerden bulundu.
+'$columnname$' sütunu değiştirilemedi. Belki dosya sistemi yazma korumalı olabilir.
+'$columnname$' sütunu güncellenemedi. Sütun için geçersiz değer bulunmaktadır.
+'$columnname$' sütunu eklenemedi. Belki dosya sistemi yazma korumalı olabilir.
+Sütun '$position$' konumundan kaldırılamadı. Belki dosya sistemi yazma korumalı olabilir.
+'$tablename$' tablosu kaldırılamadı. Belki dosya sistemi yazma korumalı olabilir.
+Tablo değiştirilemiyor.
+'$filename$' dosyası geçersiz (ya da tanınmayan) bir dBase dosyasıdır.
+Evolution adres defteri açılamıyor.
+Yalnızca tablo sütunları ile sıralama yapabilir.
+Sorgu çalıştırılamadı. Yapı çok karmaşık. Yalnızca "COUNT(*)" desteklenmektedir.
+Sorgu çalıştırılamadı. 'BETWEEN' değişkenleri doğru değil.
+Sorgu çalıştırılamadı. İşlev desteklenmiyor.
+Tablo değiştirilemedi. Salt-okunur durumda.
+Satır silinemedi. "Aktif olmayan kayıtları göster" seçeneğini tanımlayın.
+Satır silinemedi. Daha önceden silinmiş.
+Sorgu çalıştırılamadı. Bir tablodan daha fazla tablo içermektedir.
+Sorgu çalıştırılamadı. Geçersiz tablo içermektedir.
+Sorgu çalıştırılamadı. Geçersiz sütun içermektedir.
+Varolan paremetre değerleri ile count ile alınan parametre değerleri uyuşmaktadır.
+'$URL$' adresi geçersizdir. Bir bağlantı oluşturulamadı.
+Sürücü sınıfı '$classname$' yüklenemedi.
+Yüklü bir Java bulunamadı. Lütfen kurulumunuzu kontrol edin.
+Sorgu sonucunda geçerli bir sonuç kümesi geri dönmedi.
+Güncelleme ifadesi hiçbir satıra etki etmedi.
+Ek sürücü sınıfı yolu '$classpath$' 'dır.
+'$position$' konumundaki parametrenin türü bilinmemektedir.

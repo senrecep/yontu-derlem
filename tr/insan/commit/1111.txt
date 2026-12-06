@@ -1,0 +1,1 @@
+blok oluşturma işleminde sonraki blok işlemine geçme kontrolü eklendi

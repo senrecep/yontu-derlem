@@ -1,0 +1,1 @@
+managerdirector modül authenticate açıldı

@@ -1,0 +1,5 @@
+feat: eski API sürümü için kullanımdan kaldırma uyarısı ekle
+
+Eski API sürümüne yapılan isteklerde yanıt başlığı ve log kaydı
+üzerinden kullanımdan kaldırma uyarısı döndürülür. Uyarı mesajında
+desteğin sona ereceği sürüm ve yeni API'ye geçiş bilgisi yer alır.

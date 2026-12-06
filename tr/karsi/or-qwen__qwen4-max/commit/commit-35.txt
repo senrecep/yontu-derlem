@@ -1,0 +1,11 @@
+fix: gece yedekleme görevinin iki kez başlamasını düzelt
+
+Yapılandırma her yeniden yüklendiğinde zamanlayıcıya yeni bir
+yedekleme tetikleyicisi ekleniyor, ancak önceki tetikleyici iptal
+edilmiyordu. Bu yüzden gece 02:00'de aynı görev iki kez başlıyor,
+iki yedekleme süreci aynı arşiv dosyasına yazarak kilitleme
+hatalarına ve bozuk yedeklere neden oluyordu.
+
+Görev kaydı artık görev kimliğine göre yapılıyor: kayıt öncesinde
+var olan tetikleyici kaldırılıyor, böylece her yeniden yüklemede
+yalnızca tek bir tetikleyici kalıyor.

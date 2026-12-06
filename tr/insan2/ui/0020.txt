@@ -1,0 +1,40 @@
+Sil
+Tümünü Sil
+Tümünü yer değiştir
+Birleştir
+Tümünü Birleştir
+Yine de Kopyala
+%s için başka bir bağ
+(kopya)
+(başka kopya)
+. kopya)
+“%s” dosyasını çöpten kalıcı olarak silmek istediğinize emin misiniz?
+%'d seçili ögeyi kalıcı olarak çöpten silmek istediğinizden emin misiniz?
+Eğer bir ögeyi silerseniz, o kalıcı olarak kaybolur.
+Çöpteki tüm ögeler boşaltılsın mı?
+Çöpteki tüm ögeler kalıcı olarak silinecek.
+Çöpü Boşalt
+“%s” ögesini kalıcı olarak silmek istediğinize emin misiniz?
+%'d seçili ögeyi kalıcı olarak silmek istediğinizden emin misiniz?
+Silinirken hata oluştu.
+“%s” klasörü silinirken bir hata oluştu.
+“%s” klasörünü silmek için yeterli yetkiniz yok.
+“%s” dosyası silinirken bir hata oluştu.
+“%s” dosyasını silmek için yeterli yetkiniz yok.
+%'d dosya çöpe atılıyor
+%'d dosya çöpe atıldı
+“%s” çöpe taşınamaz. Bu dosyayı hemen silmek ister misiniz?
+Bu uzak konum ögelerin çöpe yollanmasını desteklemiyor.
+Dosyalar Çöpe Atılıyor
+Dosyalar Siliniyor
+Ayırmadan önce çöpü boşaltmak istiyor musunuz?
+Bu birimde boş alan kazanmak için çöp boşaltılmak zorunda. Birimdeki tüm çöpe atılmış ögeler kalıcı olarak kaybolacak.
+Çöpü Boşaltma
+%'d dosya çöpe atılmak için hazırlanıyor
+%'d dosya sıkıştırılmaya hazırlanıyor
+Kopyalarken hata oluştu.
+Taşınırken hata oluştu.
+Dosyalar çöpe taşınırken hata.
+Dosyalar sıkıştırılırken hata.
+“%s” klasöründeki dosyalara işlem uygulanamıyor, çünkü bu dosyaları görme izniniz bulunmuyor.
+“%s” klasöründeki dosyalar hakkında bilgi alınırken bir hata oluştu.

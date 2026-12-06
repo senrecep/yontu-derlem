@@ -1,0 +1,8 @@
+added a new event 'progress' (#2498)
+
+* added a new event 'progress'
+
+This event can be fired by the task itself while running. The purpose is
+for the task to report progress, metadata or any generic info so that
+event handler listening for this can keep track of the progress of
+running task.

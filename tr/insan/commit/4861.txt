@@ -1,0 +1,3 @@
+User için ekran görüntüleri eklendi.
+Bu ekran görüntüleri makaleler, iş ilanları ve öneriler sayfalarından
+oluşuyor.

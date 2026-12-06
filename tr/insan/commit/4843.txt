@@ -1,0 +1,4 @@
+Member4 için Hobiler tablo bilgileri eklendi
+
+ - Hobiler tablosu kodlama aşaması anlatıldı
+ - Hobiler tablosu database screen shoot eklendi

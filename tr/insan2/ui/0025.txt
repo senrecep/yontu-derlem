@@ -1,0 +1,40 @@
+Sertifikalar sekmesini göster
+Düzenleyicide Sertifikalar sekmesinin gösterilip gösterilmeyeceği
+Bağlantı konumlarının nereye açılacağı
+Hâlihazırda desteklenen değerler “openstreetmap” ve “google”; bilinmeyen ayarlıysa, “openstreetmap” kullanılır
+Kişiseli, İş bilgisinden önce ön izle
+Bağlantı ön izlemede Kişisel bilgiyi İş bilgisinden önce göster
+Posta iletilerini Unikodʼa çevirir
+İleti metnini farklı karakter kümelerinden gelen spam/ham imlerini tekleştirmek için Unicode UTF-8ʼe çevirir.
+Bogofilter çalıştırmak için komutun tam yolu
+Bogofilter komutunun tam yolu. Ayarlanmazsa, derleme zamanı yolu kullanılır, genellikle /usr/bin/bogofilter. Komut başka bağımsız değişkenler içermemelidir.
+Anımsatıcı sesi için dizin kaydet
+Anımsatıcı ses dosyaları kaydetmek için dizin
+Doğum günü ve yıl dönümü hatırlatıcı değeri
+Doğum günü ve ya yıldönümü için birim sayısı
+Doğum günü ve yıl dönümü hatırlatıcı birimleri
+Doğum günü veya yıldönümü için birimler; “minutes” (dakika), “hours” (saat), ya da “days” (gün)
+Ay görünümünde hafta sonlarını sıkıştır
+Ay görünümünde haftasonlarının sıkıştırılması, Cumartesiʼyi ve Pazarʼı bir hafta günü boşluğunda alana koyar
+Ögeleri silmeden önce onay iste
+Randevu ya da görev silinirken onay için sorulması
+Temizlerken onay sor
+Randevular ve görevler temizlenirken onay için sorulması
+Ay görünümündeki dikey bölmenin konumu
+Dikey bölmenin konumu, takvim listeleri ve tarih gezgini takvimi arasında
+Çalışma gününün sona erdiği saat
+Çalışma gününün bittiği saat, 24 saat biçiminde, 0ʼdan 23ʼe dek
+Çalışma gününün sona erdiği dakika
+Çalışma gününün sona erdiği dakika, 0ʼdan 59ʼa dek.
+Çalışma gününün başladığı saat
+Çalışma gününün başladığı saat, 24 saat biçiminde, 0ʼdan 23ʼe dek.
+Çalışma gününün başladığı dakika
+Çalışma gününün başladığı dakika, 0ʼdan 59ʼa dek.
+Pazartesi için çalışma gününün başladığı saat
+İş gününün başladığı saat, yirmidört saatlik SSDD biçiminde, 0000 ile 2359 arasında ya da day-start-hour ve day-start-minute değerlerini kullanmak için -1
+Pazartesi için çalışma gününün sona erdiği saat
+HHMM, 0000ʼdan 2359ʼa yirmi dört saat biçiminde iş gününün bittiği saat, veya gün bitim saati ve gün bitim dakikasını kullanmak için -1
+Salı için çalışma gününün başladığı saat
+HHMM, 0000ʼdan 2359ʼa yirmi dört saat biçiminde iş gününün bittiği saat, veya gün başlangıç saati ve gün başlangıç dakikasını kullanmak için -1
+Salı için çalışma gününün sona erdiği saat
+Çarşamba için çalışma gününün başladığı saat

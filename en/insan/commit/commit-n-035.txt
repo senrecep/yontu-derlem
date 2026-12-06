@@ -1,0 +1,5 @@
+Add helper to reduce boilerplate
+
+Introduce a `renderAndInitialise` helper to help render components within the `test/boilerplate` page and initialise it with arbitrary arguments in the browser.
+
+Co-authored-by: Oliver Byford <oliver.byford@digital.cabinet-office.gov.uk>

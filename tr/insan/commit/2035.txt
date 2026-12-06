@@ -1,0 +1,47 @@
+Birim kod uzunluğunu ve öğrenci numaralandırma şemasını değiştir
+
+Öğrenci numaralarında kullanılan 3 uzunluklu eğitim programı birim kodları
+gelecekte yeterli gelmeyecek, çünkü (son gelen YÖKSİS değişiklikleriyle
+birlikte) sınırlarda geziniyoruz.  Birim kod uzunluğunu 4 haneye çıkardık.
+Buna bağlı olarak öğrenci numaraları 9 haneye çıkıyordu.  Sıra no için
+ayırdığımız 3 haneyi de 4'e çıkararak öğrenci numarasının uzunluğunu 10 hane
+yaptık.  Bu sayede bir yandan birim kod uzunluğunu artırarak niyetlendiğimiz
+"güvenli gelecek" yolunu tamama erdirdik (bir yıl içinde daha fazla öğrenci
+numaralandırılabiliyor), diğer yandan öğrenci numaralarını çift hanede tutmuş
+olduk (bonus).
+
+Yeni öğrenci numaraları kısa olarak şu biçimde oluyor (bir de uzun form var):
+
+        |-- Birim Kodu        --|--  Yıl  --|         Sıra        --|
+              4 hane                2 hane           4 hane
+
+        +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+        |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  | 10  |
+        |     |     |     |     |     |     |     |     |     |     |
+        +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+
+Numaralandırma spesifikasyon dokümanları bu değişikliklere uygun olarak
+güncellendi.
+
+- Artık örgün eğitimde lisans/ön lisans için 3000, lisans üstü için 2000,
+  Uzaktan Eğitim için en az 1000 civarı programı temsil edebileceğiz.
+
+- Örgün veya Uzaktan Eğitimde kısa numara biçimi olarak bir yıl içinde programa
+  10 bin öğrenci (4 hane) kaydolabilir.  Uzaktan Eğitim'de uzun numara biçimi
+  kullanıldığında bu sayı 1 milyona (6 hane) çıkabiliyor.  Özetle hem örgün hem
+  de Uzaktan Eğitim için geleceği de ölçekleyen birleşik ve tek bir
+  numaralandırma yapmış oluyoruz.
+
+Artan uzunluktan dolayı numaraların hatırlanması ve bir başkasına aktarılması
+noktasında ortaya çıkabilecek sorunları azaltmak amacıyla ilave bazı önlemler
+aldık:
+
+- Birim kodlarında sıfırlar en fazla 2 kez tekrar edebilir.  Ör. 0001
+  kullanmıyoruz, 0011 olabilir (0010 da olmaz aşağıda açıklandı).
+
+- Birim kodları 0 ile sonlanamaz.  Uzun numara biçiminde (yıl kullanılmıyor,
+  doğrudan sıra numarası başlıyor) birim kodundan hemen sonra gelecek tekrarlı
+  sıfırları daha da arttırmamak için böyle yaptık.
+
+Bu iki kısıtlama numara havuzunu biraz daraltıyor ama yeterince geniş bir havuz
+olduğundan ihmal edilebilir.

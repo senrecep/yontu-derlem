@@ -1,0 +1,4 @@
+FIX: Typo in runbook
+
+the auth0 url within the authernticating section has a typo. Updating
+this url to the correct address by removing the apps from this url

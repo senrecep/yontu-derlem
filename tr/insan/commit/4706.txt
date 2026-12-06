@@ -1,0 +1,12 @@
+Detaylı ve merkezi filtreye geçiş sağlandı..
+
+--WebAPI--
+AutoFilterer adlı library projeye entegre edildi.
+EfCarDal'a AutoFilterer ile filtreleme eklendi.
+EF'nin oluşturduğu sql kodları output penceresinden görüntülemek için DbContext'e ayar verildi.
+CarFilterDtoya ekstra olarak FuelTypeName, GearTypeName propertyleri ekelndi ve FilterBase'den abstract edildi.
+
+--FrontEnd--
+Gereksiz routeler açıklama satırına çevrildi // silinecek.
+Sadece Marka veya Renk ile araç listeleme sayfasıları merkezi filtreleme sistemine geçirildi.
+CarListByParameters merkezi filtrelemeye geçirildi.

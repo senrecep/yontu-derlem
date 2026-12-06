@@ -1,0 +1,4 @@
+Ignore UnsupportedOperationException when getting attribute from an mbean
+
+Cassandra 4 still report the org:apache:cassandra:net:messagingservice:backpressureperhost mbean but as an Unsupported one
+Same for java 11 and greater which report mutliple MBean as unsupported ones

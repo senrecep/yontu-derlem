@@ -1,0 +1,3 @@
+Arama fonksiyonunda aranan kelime trimlendi ve küçük harfe çevirildi
+
+Arama fonksiyonunda aranan kelime trimlendi ve küçük harfe çevirildi

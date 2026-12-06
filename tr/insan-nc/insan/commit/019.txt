@@ -1,0 +1,6 @@
+MATLAB lisans bilgileri guncellemesi.
+
+TRUBA'da MATLAB kullanimi icin kullanicilarin kisisel "Paralel Server Lisansi" olmasi
+gerekli. Ayrica RequireOnlinceLicensing=true secenegi secilmeli.
+
+Bunun yaninda kucuk duzenlemeler yapildi.

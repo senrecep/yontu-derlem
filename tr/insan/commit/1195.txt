@@ -1,0 +1,1 @@
+doğru validator olup olmadığı kontrol ediliyor

@@ -1,0 +1,3 @@
+Test verisi üreten betik yeniden yazıldı
+
+Kod daha modüler hale getirildi ve gereksiz kısımlar temizlendi.

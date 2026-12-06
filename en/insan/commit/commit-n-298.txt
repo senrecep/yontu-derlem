@@ -1,0 +1,4 @@
+Improve FIG print button styles
+
+Cleans up the spacing around the FIG's proprietary print link and adds an
+icon next to it.

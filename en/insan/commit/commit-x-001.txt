@@ -1,0 +1,5 @@
+Reworked DirectoryService and fixes two circular dependencies.
+
+The dependencies were between:
+* DirectoryService and TabService -> Fixed by initializing the openFileConsumer from TabService
+* WebviewService and DocumentService -> Resolved by commenting out code for the "Markdown to AsciiDoc" converter menu entry, This must be re-enabled later in a proper way

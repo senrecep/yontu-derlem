@@ -1,0 +1,5 @@
+chore(deps): bağımlılıkları güncelle
+
+Bağımlılıklar güncel sürümlere çekildi; bir kütüphanenin ana sürümü
+yükseltildi. Ana sürüm geçişi kırıcı değişiklikler içerebileceğinden
+ilgili kullanım noktalarının ve testlerin gözden geçirilmesi gerekir.

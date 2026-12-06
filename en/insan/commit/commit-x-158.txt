@@ -1,0 +1,6 @@
+Consistently prefer "Refaster rule" over "Refaster template" (#286)
+
+As the former term references a class containing one or more `@BeforeTemplate`
+methods, one or more `@Placeholder` methods and an optional `@AfterTemplate`, 
+while the latter term more narrowly references a single `@BeforeTemplate` or 
+`@AfterTemplate` method.

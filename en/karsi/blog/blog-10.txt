@@ -1,0 +1,13 @@
+I'd been going to the local JavaScript meetup for almost two years before I finally put my hand up to speak. Every month I'd sit in the third row, eat a slice of slightly cold pizza, and think, "I could do that." Then someone asked for volunteers, and apparently my arm had opinions of its own.
+
+My talk was about the time I rewrote our team's build script and accidentally made it slower. Not exactly a triumphant topic, but it was honest, and I figured people might enjoy watching me suffer a little.
+
+The week before, I rehearsed in my kitchen so many times that my cat started leaving the room when I opened the laptop. I trimmed slides, added jokes, removed jokes, then put half of them back.
+
+On the night, my hands were shaking so badly I could barely plug in the HDMI adapter. Of course, it didn't work on the first try. Somebody in the front row lent me theirs without saying a word, and honestly, that small kindness calmed me down more than any breathing exercise.
+
+Once I started talking, something weird happened: I kind of enjoyed it. People laughed at the right moments (and one wrong moment, but let's not dwell on that). A few asked questions afterward, and one person told me they'd made the exact same mistake last year.
+
+Was it perfect? Not even close. I talked too fast and skipped a slide entirely. But I walked home feeling ten feet tall.
+
+If you've been sitting in the third row thinking "I could do that," you probably can. Bring your own adapter, though.

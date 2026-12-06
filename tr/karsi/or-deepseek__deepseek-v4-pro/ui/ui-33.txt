@@ -1,0 +1,35 @@
+Çeviriyi kopyala
+Ayarlar
+İnternet bağlantısı yok. Lütfen bağlantınızı kontrol edin.
+Sesli Giriş
+Kaynak dili seçin
+Favoriler
+Çeviri başarısız oldu. Lütfen tekrar deneyin.
+Metin Çevirisi
+Hedef dili seçin
+Metni buraya yazın
+Çıkış Yap
+Bu dil henüz desteklenmiyor.
+Dil Paketini İndir
+Mikrofon izni gerekli
+Çevir
+Geçmiş
+Çeviriyi dinle
+Kamerayla Çevir
+Lütfen bir metin girin.
+Hakkında
+Çevrimdışı Mod
+Metni temizle
+Bilinmeyen bir hata oluştu.
+Dilleri Değiştir
+Yardım
+Ses algılanamadı. Lütfen tekrar deneyin.
+Hesabım
+Depolama alanı yetersiz. Lütfen yer açın.
+Orijinal metni göster
+Favorilere eklendi
+Hata raporu gönder
+Gizlilik politikası
+Çeviri geçmişi boş
+Ayarlar menüsüne git
+Kullanım koşulları

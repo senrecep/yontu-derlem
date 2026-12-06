@@ -1,0 +1,1 @@
+info sayfasında ki hover olunca büyüme sıkıntısı çözüldü

@@ -1,0 +1,8 @@
+Bring request tracking ID as a context value.
+
+The motivation behind is that we want to track actions caused by
+incoming requests.  For such purpose, request-scoped context matches
+the best.
+
+This commit introduces a new function WithRequestID that adds
+a context value to bring the request ID.

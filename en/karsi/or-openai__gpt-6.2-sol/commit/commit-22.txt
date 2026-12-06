@@ -1,0 +1,3 @@
+Raise the default request timeout from 5 to 30 seconds
+
+Give slower requests more time to complete before timing out.

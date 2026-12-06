@@ -1,0 +1,5 @@
+Retry getaddrinfo with AF_INET in IPv6 disabled env.
+
+Some implementation of getaddrinfo may return IPv6 address
+although the kernel has disabled IPv6.  This commit retries
+getaddrinfo to look up IPv4 address in such cases.

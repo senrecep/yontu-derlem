@@ -1,0 +1,3 @@
+TabNavigator eklendi, logo son renk değişimine göre güncellendi
+
+Tasarımda ufak düzenlemeler

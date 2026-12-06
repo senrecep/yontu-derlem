@@ -1,0 +1,3 @@
+Giriş tasarımına güncelleme, ayarlar sayfası oluşturuldu
+
+Genel iyileştirmeler

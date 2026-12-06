@@ -1,0 +1,40 @@
+Veri içeren hücrelerin aralığı.
+Veritabanı alanı
+Arama ölçütleri için veritabanı alanını (sütun) belirler.
+Arama ölçütleri
+Arama ölçütlerini içeren hücre aralığını tanımlar.
+Veri aralığında olan içeriğin arama ölçütlerine uyan ve boş olmayan hücreleri sayar.
+Veri aralığında arama ölçütlerine uyan hücrelerin ortalamasını verir.
+Veri aralığında olup içeriği arama ölçütlerine uyan hücrenin içeriğini verir.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin azami değerini verir.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin asgari değerini verir.
+Veri alanında olup içerikleri arama ölçütlerine uyan tüm hücreleri çarpar.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin standart sapmasını hesaplar.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin popülasyonu ile ilgili standart sapmayı belirler.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücreleri toplar.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin varyansını belirler.
+Veri aralığında olup içerikleri arama ölçütlerine uyan tüm hücrelerin popülasyonu ile ilgili varyansı belirler.
+Belirtilen tarih için bir iç sayı üretir.
+1583 ile 9956 ya da 0 ile 99 (yapılan ayara göre 19xx ya da 20xx) arası bir tamsayı.
+Ay
+Ay için 1 ile 12 arasında bir tamsayı.
+Gün
+Gün için 1 ile 31 arasında bir tamsayı.
+Muhtemel bir tarih biçimindeki bir metinden iç sayı üretir.
+%PRODUCTNAME tarih biçimindeki tarih bilgisi veren tırnak işaretleri içindeki metin.
+Tarih değerine göre, ayın sürekli tarihini tam sayı (1 - 31) olarak belirtir.
+Tarihin iç sayısı.
+360 günlü yıl hesaplamasında iki tarih arasındaki gün farkını hesaplar.
+Tarih 1
+Gün farkı hesabı için başlangıç tarihi.
+Tarih 2
+Gün farkı hesabı için son tarih.
+Tür
+Farklılıkları oluşturmak için kullanılan methot: Tip=0 ABD methodu (NASD), Tip=1 Avrupa methodunu belirtir.
+Haftasonu ve tatilleri göstermek için argümanlar kullanarak iki tarih arasındaki iş günü sayısını döndürür.
+Başlangıç tarihi
+Hesaplama için başlangıç tarihi.
+Bitiş tarihi
+Hesaplama için bitiş tarihi.
+Tarih listesi
+Bir veya daha fazla günün tatil olarak kabul edilmesi için isteğe bağlı alan.

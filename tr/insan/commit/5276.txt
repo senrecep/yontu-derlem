@@ -1,0 +1,1 @@
+[feature]-[69]-[semver:minor]-cherry-pick komutu hakkında bilgi verildi. (#70)

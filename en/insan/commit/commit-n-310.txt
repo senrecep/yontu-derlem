@@ -1,0 +1,7 @@
+Dynamically toggle FIG mobile nav functionality
+
+Instead of only checking the user's viewport width on page load, listen
+for a media query change event and enable the FIG's mobile navigation
+functionality when appropriate.
+
+https://github.local/CFPB/1071-data-collection/issues/190

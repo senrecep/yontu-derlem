@@ -1,0 +1,2 @@
+FIX: kasa ve gerceklesen satin alma fiyati satin alma ilanindan
+butce kalemlerine tasindi

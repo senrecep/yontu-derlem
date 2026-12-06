@@ -1,0 +1,40 @@
+Makro
+Seçilen madde için bir isim girin.
+Görme engelli bireyler için seçilen nesnenin temel ayrıntılarının kısa bir açıklamasını girin. Bu metin, yardımcı teknolojilerin kullanımına açıktır. Görüntüler için bu metin, uygun bir etiketle HTML ve PDF formatına aktarılır.
+Alternatif Metin:
+Bu nesneyi görmeyen kullanıcılar için kısa bir tanımlama yapınız.
+Tanımlama:
+Eğer içerik "Alternatif Metin" kısmında kısaca açıklanamayacak kadar karmaşık ise daha uzun bir açıklama giriniz.
+Özellikle nesne çok karmaşıksa veya kısa "Alternatif Metin" ile yeterince açıklanamayacak kadar çok ayrıntı içeriyorsa, nesnenin daha uzun bir tanımını girin. Bu metin, yardımcı teknolojilerin kullanımına açıktır. Görüntüler için bu metin, uygun bir etiketle HTML ve PDF formatına aktarılır.
+Erişilebilirlik
+İçerikler
+Seçilen maddenin içeriğinin değişmesini önler.
+Seçilen maddenin mevcut belgedeki konumunu kilitler.
+Seçilen maddenin boyutunu sabitler.
+Dikey hizalama:
+Çerçeve içeriğinin dikey hizalamasını belirler. Asıl olarak metin içeriğini hedefler ama tablolar ve çerçeveler, grafikler veya çizimler gibi diğer sabitlenmiş metin alanlarını (karakter veya paragraf olarak sabitlenmiş) da etkiler.
+İçerik Hizalama
+Salt-okunur belgelerde düzenlenebilir
+Salt-okunur (yazma-korumalı) bir belgedeki bir çerçeveyi düzenlemenize izin verir.
+Yazdır
+Belgeyi yazdırdığınızda seçilen maddeyi ekler.
+Bir çerçevedeki tercih edilen metin akış yönünü belirler. Sayfa için varsayılan metin akışını kullanmak için, listeden Üst nesne ayarlarını kullanı seçiniz.
+Bu çerçeveyi geçerli çerçeveden önce bağla.
+Önceki bağlantı:
+Geçerli çerçeveden önce gelen çerçeveyi bağlantılı bir sırayla görüntüler. Önceki bağlantıyı eklemek veya değiştirmek için listeden bir çerçeve seçin. Çerçeveleri bağlıyorsanız, geçerli çerçeve ve hedef çerçeve boş olmalıdır.
+Bu çerçeveyi geçerli çerçeveden sonra bağla.
+Sonraki bağlantı:
+Geçerli çerçeveden sonra gelen çerçeveyi bağlantılı bir sırayla görüntüler. Sonraki bağlantıyı eklemek veya değiştirmek için listeden bir çerçeve seçin. Çerçeveleri bağlıyorsanız, hedef çerçeve boş olmalıdır.
+Sıra
+Bağlantılı çerçeveler için sırayı belirt.
+Seçilen nesne, grafik veya çerçeve için özellikleri belirtir.
+Genişlik (en az)
+Seçili nesne için istediğiniz genişliği girin.
+Şuna göreli:
+Seçilen nesnenin genişliğini sayfa metin alanı genişliğinin yüzdesi olarak hesaplar.
+%100 genişiliğin ne olduğuna karar verir: ya metin alanı (kenar boşlukları hariç) ya da tüm sayfa (kenar boşlukları dahil).
+Otomatik Boyut
+Bir çerçevenin genişliğini ya da yüksekliğini çerçevenin içeriği ile eşleşecek şekilde otomatik olarak ayarlar. Eğer isterseniz, çerçeve içinn en küçük genişlik ye da en küçük yükseklik değeri belirtebilirsiniz.
+Yükseklik (en az)
+Seçili nesne için istediğiniz yüksekliği girin.
+Seçilen nesnenin yüksekliğini sayfa metin alanı yüksekliğinin yüzdesi olarak hesaplar.

@@ -1,0 +1,4 @@
+Solver exportu için olası değişiklikler belgelendi
+
+Ders ve sınav planlamaları exportlarında, çözümleri iyileştirmek için
+yapılabilecek değişiklikler belgelendi.

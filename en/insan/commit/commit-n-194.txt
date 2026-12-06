@@ -1,0 +1,5 @@
+Fix flakey spec for applications by demog, domicile & degree export API
+
+Spec is flakey due to using E&D trait in application form factory. This 
+can result in a random population of the data with nil or [] which means 
+that the export data is not generated

@@ -1,0 +1,3 @@
+Başarısız işler artık üç kez yeniden deneniyor
+
+Başarısız olan işlemler için yeniden deneme sayısı 3 olarak güncellendi.

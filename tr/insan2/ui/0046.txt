@@ -1,0 +1,40 @@
+Eş girişleri birleştir
+Benzer girdi dizin girdilerini belgedeki geçtiği yeri gösteren sayfa numaraları olan tekil girdiler ile değiştirir. Örneğin, "10 Göster, 43 Göster", "10, 43 Göster" olarak birleştirilir.
+Aynı girdileri f. veya ff ile birleştirin.
+İlk sayfa numarasını ve "f" veya "ff"listeleyen tek bir girişle doğrudan aşağıdaki sayfa(lar) üzerinde oluşan aynı dizin girdilerini değiştirir. Örneğin, "Görünüm 10, Görünüm 11" girişleri "Görünüm 10f" ve "Görünüm 10, Görünüm 11, Görünüm 12" girişleri "Görünüm 10ff"olarak birleştirilir. Gerçek görünüm yerel ayara bağlıdır, ancak Sırala - Dil ile geçersiz kılınabilir.
+- ile birleştir
+Ardışık sayfalardaki benzer dizin girdilerini tekil girdilerler ve girdinin oluştuğu sayfa aralıkları ile değiştirir. Örneğin, "Görünüm 10, Görünüm 11, Görünüm 12" "Görünüm 10-12" olarak birleştirilir.
+Büyük küçük haf duyarlı
+Aynı dizin girişlerinde büyük ve küçük harfleri ayırt eder. Asya dilleri için özel işlem uygulanır.
+Girişleri otomatik olarak büyük harfle başlat
+Dizin girdisinin ilk harfini otomatik olarak büyütür.
+Anahtarlar ayrı girdi olarak
+Dizin anahtarlarını ayrı bir dizin girdisi olarak ekler.
+Uyumluluk dosyası
+Dizin girdilerini bir uyumluluk dosyası - dizinde kullanılacak kelimelerin bir listesi, kullanarak otomatik olarak işaretler.
+Bir uyumluluk dosyası oluşturun, seçin ya da düzenleyin.
+Dizin giridilerini sıralamak için dil kurallarını seçin.
+Anahtar türü:
+Sayıları değerlerine göre, 1, 2, 12 gibi, sıralamak için sayısalı seçin. Sayıları karakter kodlarına göre, 1, 12, 2 gibi, sıralamak için, alfanümeriği seçin.
+Seviyeler
+Biçimini değiştirdiğiniz dizin seviyesini seçin.
+Seçili seviyenin biçimlendirmesini "Varsayılan" paragraf biçemi olarak sıfırlar.
+Seçili paragraf biçemini değiştirebileceğiniz Paragraf Biçem iletişim penceresini açar.
+Seçili paragraf biçemini seçili dizin seviyesi ile biçimlendirir.
+Atama
+Dil Seçimi
+Çeviri için hedef dili seçin
+Taşırken Yardım Çizgileri
+Çerçeveler hareket ettirildiğinde çerçeve etrafında anlık çizgileri görüntüler. Çizgisel değerler kullanarak nesnenin tam yerini göstermek için Hareket Esnasında Yardım Çizgileri seçeneğini seçebilirsiniz.
+Kılavuzlar
+Ekrandaki nesneleri ve resimleri görüntüleyip görüntülenmediğini belirtir.
+Belgenizdeki tabloları görüntüler.
+Çizimler ve denetimler
+Belgenizde bulunan çizimleri ve kontrolleri gösterir.
+Açıklamaları gösterir. Metni düzenlemek için bir açıklamaya tıklayın. Gezgin içerisindeki içerik menüsünü açıklamaya konumlanmak ve silmek için kullanın. Açıklama içerik menüsünü o açıklamayı silmek, tüm açıklamaları silmek veya o yazarın tüm açıklamalarını silmek için kullanın.
+Çözülmüş açıklamalar
+Koşullu Metin veya Gizli Metin Alanı kullanarak gizlenmiş metni gösterir.
+Gizli parağraflar
+Eğer Gizli Paragraf alanı kullanılarak eklenmiş metniniz varsa gizli paragrafın gösterilip gösterilmeyeceğini belirler.
+Ekran Alanları
+Kenar boşluğunda izlenen silinenler

@@ -1,0 +1,1 @@
+giriş çıkış rotaları entegre ve kontroller

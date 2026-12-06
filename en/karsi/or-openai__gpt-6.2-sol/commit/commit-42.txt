@@ -1,0 +1,3 @@
+Fix numeric sorting for prices in the admin table
+
+Sort prices by numeric value instead of as text so that 2 appears before 10 in ascending order.

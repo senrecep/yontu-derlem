@@ -1,0 +1,35 @@
+Kasa Kilitlendi
+Ana parolanızı girin
+Kilidi Aç
+Yüz Tanıma ile Aç
+Parmak İzi Doğrulanamadı
+Hatalı ana parola, lütfen tekrar deneyin
+İpucunu Göster
+Parolayı Göster
+Parolayı Gizle
+Kasadan Çıkış Yap
+Otomatik Kilit Süresi
+Kalan deneme hakkı: 3
+Çok fazla başarısız deneme yapıldı; kasa 5 dakika süreyle kilitlendi
+Uyarı: Bu parola bilinen bir veri sızıntısında tespit edildi
+Parolayı Şimdi Güncelle
+Bu Uyarıyı Yoksay
+Güvenlik Raporunu İncele
+Zayıf Ana Parola Uyarısı
+Panoya kopyalanan parola 30 saniye içinde silinecektir
+Acil Durum Erişimi
+Sıfırlama Anahtarını Kullan
+Ana parolanızı unutursanız verileriniz kurtarılamaz
+Oturumunuz zaman aşımına uğradı
+Biyometrik Girişi Etkinleştir
+Kilit Açma İsteği Reddedildi
+Güvenli Olmayan Ağ Tespit Edildi
+Eşitleme Başarısız Oldu
+Çevrimdışı Kasa Modu
+Yeniden Dene
+İptal
+Yinelenen Parola Uyarısı
+Bu parolayı birden fazla hesapta kullanıyorsunuz
+Kasayı Şimdi Kilitle
+İki Adımlı Doğrulama Kodunu Girin
+Kurtarma Anahtarı ile Sıfırla

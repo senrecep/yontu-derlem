@@ -1,0 +1,39 @@
+Ekran Görüntüsü Al
+Tüm ekranı yakala
+Seçili alanı yakala
+Etkin pencereyi yakala
+Gecikmeli çekim için süreyi ayarlayın
+Görüntü panoya kopyalandı
+Kaydet
+Farklı Kaydet…
+İptal
+Dosya kaydedilemedi: Hedef klasöre yazma izniniz yok.
+Fare imlecini görüntüye dahil et
+Yakalamak istediğiniz alanı sürükleyerek seçin
+Ekran görüntüsü alınamadı. Lütfen tekrar deneyin.
+Biçim: PNG
+Biçim: JPEG
+Görüntü kalitesi
+Açıklama ekle
+Ok çiz
+Metin ekle
+Bulanıklaştır
+Vurgula
+Geri Al
+Yinele
+Seçimden çıkmak için Esc tuşuna basın
+Kayıt klasörü bulunamadı. Lütfen yeni bir konum seçin.
+Paylaş
+Düzenleyicide aç
+Ayarlar
+Kısayol tuşu zaten başka bir işlem tarafından kullanılıyor.
+Çekimden sonra önizlemeyi göster
+Dosya adı biçimi
+Disk alanı yetersiz. Görüntü kaydedilemedi.
+Pencere gölgesini dahil et
+Kaydırarak uzun ekran görüntüsü al
+Panoya erişim reddedildi.
+Varsayılanlara Sıfırla
+Çekim sesi çal
+Seçilen pencere artık mevcut değil.
+Kapat

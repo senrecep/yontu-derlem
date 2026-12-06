@@ -1,0 +1,38 @@
+Oynat
+Duraklat
+Önceki parçaya dön
+Sonraki parçaya geç
+Ses seviyesini ayarla
+Sessize al
+Sesi aç
+Tekrarla
+Tekrarı kapat
+Karıştır
+Karıştırmayı kapat
+Çalma listesini göster
+Şimdi çalıyor
+Sıradaki parça
+Geçmiş
+Şarkı sözlerini aç
+Ekolayzer
+Çalma hızı
+Uyku zamanlayıcısı
+Zamanlayıcıyı ayarla
+Dosya aç
+Klasör aç
+Çevrimiçi akış ekle
+Ayarlar
+Yardım
+Hakkında
+Çıkış
+Oynatma duraklatıldı
+Devam etmek için dokunun
+Bağlantı hatası: internet bağlantınızı kontrol edin
+Dosya bulunamadı
+Desteklenmeyen dosya biçimi
+Ses dosyası bozuk görünüyor
+Akış kesildi, yeniden deneniyor
+Çalma listesi yüklenemedi
+Önbelleğe yazılırken hata oluştu
+Lisans doğrulanamadı
+Şarkı atlandı: hak sınırına ulaşıldı

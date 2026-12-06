@@ -1,0 +1,43 @@
+Yeni Bağlantı
+Bağlan
+Bağlantıyı Test Et
+Vazgeç
+Kaydet ve Kapat
+Kayıtlı Bağlantılar
+Bağlantıyı Düzenle
+Bağlantıyı Kaldır
+Bağlantıyı Çoğalt
+Son Kullanılan Bağlantılar
+Gelişmiş Ayarlar…
+SSH Tüneli Kullan
+SSL/TLS Ayarları
+Sürücü Seç
+Sunucu adı veya IP adresi
+Bağlantı noktası (varsayılan: 5432)
+Veritabanı adı
+Kullanıcı adı
+Parola
+Parolayı bu bilgisayarda sakla
+Salt okunur olarak aç
+Oturum açıldığında otomatik bağlan
+Bağlantı dizesini panoya kopyala
+Bağlantı Ayarlarını İçe Aktar…
+Bağlantı Ayarlarını Dışa Aktar…
+Tüm Bağlantıları Kes
+Yeniden Bağlan
+Sunucu sürümünü denetlemek için bağlantıyı sınayın; sınama sırasında kaydedilmemiş değişiklikler korunur.
+Bu alan boş bırakılırsa sürücüdeki varsayılan bağlantı noktası kullanılır.
+Parola, işletim sisteminin anahtarlığında şifrelenerek saklanır; ortak bilgisayarlarda bu seçeneği etkinleştirmeyin.
+Uzak sunucuya erişilemiyorsa güvenlik duvarı ve ağ yönlendirme kurallarını denetleyin.
+Bağlantı kurulamadı: sunucu yanıt vermedi ve istek zaman aşımına uğradı.
+Kimlik doğrulama başarısız. Kullanıcı adı veya parola hatalı.
+Belirtilen veritabanı bulunamadı. Adı denetleyip yeniden deneyin.
+Bağlantı noktası 1 ile 65535 arasında bir sayı olmalıdır.
+SSL sertifikası doğrulanamadı. Sertifika zinciri eksik veya süresi dolmuş.
+Sürücü yüklenemedi: gerekli kitaplık dosyaları eksik.
+Bu ada sahip bir bağlantı zaten var. Lütfen başka bir ad girin.
+Eşzamanlı bağlantı sınırı aşıldı. Etkin oturumlardan birini kapatın.
+Bağlantı başarılı. Sunucu sürümü: {0}
+Bağlantı beklenmedik biçimde kesildi. Yeniden bağlanılsın mı?
+"{0}" bağlantısını kaldırmak istediğinizden emin misiniz? Bu işlem geri alınamaz.
+Kaydedilmemiş değişiklikler var. Kapatmadan önce kaydetmek ister misiniz?

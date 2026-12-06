@@ -1,0 +1,4 @@
+Remove unused redirects plugin
+
+We're not using this plugin right now, so removing it until such time as
+we want or need to support redirects this way.

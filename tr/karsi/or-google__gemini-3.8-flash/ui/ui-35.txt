@@ -1,0 +1,35 @@
+Bu işlem seçilen birimdeki tüm verileri kalıcı olarak silecektir.
+Biçimlendir
+Yeni Basit Birim...
+Sürücü Harfi ve Yolu Değiştir...
+Birimi Küçült
+Hata: G/Ç aygıt hatası nedeniyle istek yürütülemedi.
+Disk yazmaya karşı korumalı, lütfen korumayı kaldırıp tekrar deneyin.
+Diski Başlat
+Birimi Genişlet
+GPT Diske Dönüştür
+MBR Diske Dönüştür
+BitLocker şifrelemesi etkinken bu bölüm yeniden boyutlandırılamaz.
+Çevrimdışı Yap
+Çevrimiçi Yap
+Uyarı: Sistem bölümünü silmek işletim sisteminin başlatılamamasına neden olabilir.
+İptal
+Hızlı Biçimlendir
+Dosya sistemi bozuk veya okunamıyor.
+Özellikler
+Birimi Sil
+Bozuk sektörler taranıyor, lütfen bekleyin...
+Hata: Belirtilen sürücü harfi başka bir aygıt tarafından kullanılıyor.
+Güvenle Kaldır
+Sürücüyü İncele ve Onar
+Yalnızca bitişiğinde ayrılmamış alan bulunan birimler genişletilebilir.
+Disk üzerinde işlem yapmak için yeterli boş alan bulunamadı.
+Değişiklikleri Uygula
+Sanal Sabit Disk Ekle (VHD)...
+Kritik Uyarı: Disk SMART durumu arıza gösteriyor, verilerinizi derhal yedekleyin.
+Disk başlatılamadı: Yönetici ayrıcalıkları gerekiyor.
+Ayrılmamış alanda yeni bir bölüm oluşturmak için sağ tıklayın.
+Sürücüyü Çıkar
+Erişim engellendi: Disk şu anda başka bir işlem tarafından kilitlenmiş.
+Tüm Birimleri Tara
+Varsayılan Ayarlara Sıfırla

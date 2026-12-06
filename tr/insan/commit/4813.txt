@@ -1,0 +1,3 @@
+Sirket arama fonksiyonundaki hata giderildi.
+
+ -Yazım yanlışları düzeltildi.

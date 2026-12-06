@@ -1,0 +1,37 @@
+Gönder
+İptal
+Devam
+Alıcı Adı
+IBAN
+Tutar
+Açıklama (opsiyonel)
+Hızlı Transfer
+EFT
+Havale
+Kayıtlı Alıcılar
+Son Transferler
+Alıcı ekle
+IBAN giriniz
+Tutar giriniz
+Lütfen geçerli bir IBAN girin
+Yetersiz bakiye
+Günlük transfer limiti aşıldı
+İşlem başarıyla gerçekleşti
+İşlem başarısız
+Onay kodu
+SMS ile doğrulama
+Kodu tekrar gönder
+Transfer detayları
+Bu işlemi onaylıyor musunuz?
+Gönderen hesap
+İşlem ücreti
+Toplam
+En az 10 TL gönderebilirsiniz
+Lütfen alıcı adı girin
+Hesap seçiniz
+Alıcı bilgileri eksik
+Lütfen bekleyin...
+Tekrar deneyin
+IBAN doğrulama hatası
+Transfer iptal edildi
+Anasayfa

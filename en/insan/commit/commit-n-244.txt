@@ -1,0 +1,6 @@
+Adopt design system overlay backdrop styles for modal (#5928)
+
+**Why**:
+
+- For consistency of backdrop overlay styling
+- As an incremental step toward replacing ad hoc modal implementation with equivalent design system component

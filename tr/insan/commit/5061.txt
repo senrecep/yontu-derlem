@@ -1,0 +1,4 @@
+Form Geneli Tasarım Düzenleme ve Fonksiyon Ekleme
+
+-Tasarımlarda düzenleme yapıldı (Yoğunlukla Kitap Ekle ve Kitap Düzenle)
+-Pencerelere tut/sürükle fonksiyonu eklendi.

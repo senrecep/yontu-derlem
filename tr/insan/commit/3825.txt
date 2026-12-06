@@ -1,0 +1,1 @@
+ADD, firma, current user'ın bap_firma_set'inden bulundu. rref #5686

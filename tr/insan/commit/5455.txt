@@ -1,0 +1,3 @@
+initialise update
+
+Script kurulurken ayarlanan otomatik ayarlar eklendi.

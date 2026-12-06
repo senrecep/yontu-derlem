@@ -1,0 +1,3 @@
+perf(tests): add defensive environment variable lookup
+
+this will prevent the test from running if the aws credentials have not been given

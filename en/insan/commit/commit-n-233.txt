@@ -1,0 +1,3 @@
+Removing test
+
+- As the new publish nav has been on in production for a while now, this test will need to be removed. There is no need to try and maintain it.

@@ -1,0 +1,3 @@
+Update upgrade.md
+
+Çoğul ekinden kaynaklanan anlatım bozukluğu giderildi.

@@ -1,0 +1,5 @@
+Remove example apps from dev docs (#101)
+
+We are no longer maintaining these repos, and they have all been archived. We'll now be recommending partners find OIDC or SAML compliant libraries or tools for their tech stacks.
+
+Co-authored-by: Jonathan Hooper <jon9820@gmail.com>

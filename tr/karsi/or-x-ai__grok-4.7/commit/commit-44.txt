@@ -1,0 +1,3 @@
+parola sıfırlama bağlantısını tek kullanımlık yap
+
+Bağlantı bir kez kullanıldığında geçersiz olsun; aynı bağlantıyla yeniden parola sıfırlanamasın.

@@ -1,0 +1,38 @@
+Arıyor…
+Bağlanıyor…
+Çalıyor
+Görüşme sona erdi
+Sessize al
+Sesi aç
+Hoparlör
+Kulaklık
+Beklemeye al
+Görüşmeye devam et
+Aramayı sonlandır
+Tuş takımını göster
+Tuş takımını gizle
+Kişi ekle
+Aramayı aktar
+Görüşmeyi kaydet
+Kaydı durdur
+Bluetooth cihazı seç
+Ses çıkışını değiştir
+Arama ayrıntıları
+Kişiyi engelle
+Not ekle
+Kalite sorunu bildir
+Mikrofonu açmak için dokunun
+Sessizdesiniz; karşı taraf sizi duyamıyor
+Arka plan gürültüsü azaltılıyor
+Daha net ses için Wi-Fi ağına bağlanın
+Görüşmeyi küçültmek için aşağı kaydırın
+Bağlantı zayıf, ses kalitesi düşebilir
+Arama bağlanamadı. Lütfen tekrar deneyin.
+Mikrofon izni verilmedi
+Bu numaraya şu anda ulaşılamıyor
+İnternet bağlantısı koptu, yeniden bağlanılıyor…
+Kişi meşgul
+Ses cihazı bulunamadı
+Görüşme kaydı başlatılamadı
+Arama süresi sınırına ulaşıldı
+Geçersiz telefon numarası

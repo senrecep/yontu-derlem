@@ -1,0 +1,4 @@
+LG-4325 confirm the data formats for all IAL2 attributes
+
+WHY:
+Confirm the data formats for all IAL2 attributes so that developers can identify any need for data transformation.

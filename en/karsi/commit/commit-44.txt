@@ -1,0 +1,5 @@
+Remove bundled font files and load them from the package
+
+Drop the font files committed to the repository and load the fonts
+from the package dependency instead. This shrinks the repository and
+keeps the fonts in sync with upstream releases.

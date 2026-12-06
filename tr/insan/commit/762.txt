@@ -1,0 +1,1 @@
+sayfa üstü doc ve prettier

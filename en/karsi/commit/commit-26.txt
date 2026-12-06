@@ -1,0 +1,6 @@
+Return 404 instead of 500 for unknown user ID
+
+Looking up a user ID that doesn't exist used to throw an unhandled
+error, so the API answered with 500 Internal Server Error. The API now
+treats a missing user as a not-found case and returns 404 Not Found.
+Clients can now tell a bad ID apart from a real server failure.

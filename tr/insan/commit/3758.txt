@@ -1,0 +1,1 @@
+ADD closes GH-234,rclose #5290. Kadro silme onay ekranı testi yapılmıştır.

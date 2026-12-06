@@ -1,0 +1,1 @@
+özel placeholder'lara access private eklendi

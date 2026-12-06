@@ -1,0 +1,4 @@
+Add cronitor for run-scheduled-jobs
+
+This will ensure it will be run every 15 minutes and if it doesn't
+then we will get an alert.

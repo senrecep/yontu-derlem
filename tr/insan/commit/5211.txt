@@ -1,0 +1,3 @@
+Update README.md
+
+[bugfix] - [0] - [semver:minor] - Discord bağlantısı güncellendi

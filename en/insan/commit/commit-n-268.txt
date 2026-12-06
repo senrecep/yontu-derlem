@@ -1,0 +1,5 @@
+Render the logout response on remote logout (#5745)
+
+**Why**: Previously we were rendering a template with JS to make a post request to the ACS url. This does not make sense in a back channel logout request. Since the request is server to server there is no javascript to make the post request.
+
+In this case, the IdP should render the logout request, and then make a best effort back channel post request to the ACS url.

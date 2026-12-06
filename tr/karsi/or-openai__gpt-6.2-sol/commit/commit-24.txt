@@ -1,0 +1,5 @@
+Fatura PDF'inde vergi tutarının yuvarlanmasını düzelt
+
+PDF'de gösterilen vergi tutarı faturadaki vergi tutarıyla
+karşılaştırıldığında, yuvarlama nedeniyle iki tutarın uyuşmadığı
+görüldü.

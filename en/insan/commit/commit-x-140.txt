@@ -1,0 +1,4 @@
+fix: successive prev(), then next() in Panel
+
+- Before: it will return non-virtual panel
+- Now: it will return virtual panel if it should, or non-virtual panel if next() position is same with existing panel

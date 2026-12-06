@@ -1,0 +1,1 @@
+Kayıt olan kullanıcıları ve yüklenen fotoğrafları databaseye ekleme özelliği

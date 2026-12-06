@@ -1,0 +1,25 @@
+Regular Expressions (regex veya regexp), herhangi bir metinden bilgi çıkarma ve arama amacıyla kullanılan karakter dizisi modelleridir.
+
+Temel olarak karakter dizilerinde belirli bir arama modelinin (yani belirli bir ASCII veya unicode karakter dizisi) bir veya daha fazla eşleşmesini arayarak eşleşmeleri metinde bulmak için kullanılır. Bu ifadeler ile bulunan sonuçlar geçerli metni silmek veya manüple etmek amacıyla kullanılır.
+
+Başlıca regex’in uygulama alanları arasında verileri ayrıştırma/değiştirme, verileri diğer biçimlere çevirme yer alırken; ayrıca web kazıma ,veri temizlemeye kadar uzanan bir kullanım alanı vardır.
+
+En ilginç özelliklerinden biri söz dizimini öğrendikten sonra aslında bu aracı (neredeyse) tüm programlama dillerinde (JavaScript, Java, VB, C#, C/C++, Python, Perl, Ruby) kullanabilmenizdir. , Delphi, R, Tcl ve diğerleri) kullanabilirsiniz. Farklı regex kütüphaneleri tarafından çoğunlukla aynı ifadeler desteklenir. Ancak bazı ufak tefek kullanım ve kütüphane farklılıkları bulunmaktadır.
+
+Karakter sınıfları — \d \w \s ve .
+
+\d, \w ve \s ayrıca sırasıyla \D, \W ve \S ile olumsuz karşılıklarını içerir. Örneğin, -\d rakam olan tek karakterle eşleşirken, \D rakam olmayan tek karakterle eşleşir.
+
+Bu operatör, dizilerden bilgi çıkarmamız gerektiğinde çok kullanışlıdır. Bir programlama dili ile bu şekil veri dizilerini çıkarırken birkaç karakter grubu ile yakalanan herhangi bir çoklu oluşum, klasik bir dizi şeklinde gösterilecektir: gruplama sayesinde karşılaştırmaların sonucunda bir indeks kullanarak onların değerlerine eşleştirebiliriz.
+
+Gruplara bir isim koymayı seçersek ((?…) kullanarak) grup değerlerini, anahtarların her grubun adı olacağı bir sözlük gibi, eşleşme sonucunu kullanarak alabiliriz.
+
+Niceleyiciler ( * + {}) greedy (açgözlü) operatörlerdir, bu nedenle sağlanan metin aracılığıyla eşleşmeyi olabildiğince genişletirler.
+
+\b, $ ve ^’ye benzer, bir tarafın bir kelime karakteri olduğu (\w gibi) ve diğer tarafın bir kelime karakteri olmadığı (örneğin, dizenin başlangıcı olabilir) konumları eşleştirir veya bir boşluk karakteri eşler.
+
+Olumsuzlaması ise \B’dir. Bu da, \b’nin eşleşmediği tüm konumlarla eşleşir ve kelime karakterleriyle tamamen çevrelenmiş bir arama modeli bulmak istiyorsak olabilir.
+
+İleriye ve Arkaya Bakma — (?=) ve (?<=)
+
+Sonuç olarak bu alanlarda sıkça kullanıldığı için regex’i öğrenmek önem arz etmektedir. Bazen pek çok gereksiz işleme girerek yapabileceğimiz işlemlerin içinden regex sayesinde kolaylıkla çıkabiliriz. Ve işlem gücünden tasarruf edebiliriz.

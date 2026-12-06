@@ -1,0 +1,7 @@
+Remove yellow border from warning page layouts (#5941)
+
+**Why**:
+
+- For consistency across warning page layouts, where revised designs (notably IAL2) do not use this layout element
+- For LG-3879, remove instances of BassCSS grid classes
+- Improve markup semantices (avoid `br`, use `p` in place of `div` for content).

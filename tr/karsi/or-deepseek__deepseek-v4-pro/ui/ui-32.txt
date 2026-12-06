@@ -1,0 +1,39 @@
+Görevi düzenle
+Sil
+Bu görevi silmek istediğinize emin misiniz?
+Görev başarıyla oluşturuldu
+Atanan kişiyi güncelle
+Son tarih seç
+Öncelik belirle
+Etiket ekle
+Yorum yaz
+Dosya yükle
+Dosya boyutu 10 MB'ı aşamaz
+Bu alan zorunlu
+Görev adı en az 3 karakter olmalı
+Yetkisiz işlem
+Beklenmedik bir hata oluştu
+Değişiklikler kaydedilemedi
+Görevi taşı
+Kopyala
+Arşivle
+Abone ol
+İzleme listesine ekle
+Alt görev ekle
+Bağlantılı görev ekle
+Görev detayları
+Geçmişi görüntüle
+Paylaşım bağlantısını kopyala
+Panoya taşındı
+Görev silinemez çünkü alt görevleri var
+Süre tahmini girin
+Gerçekleşen süreyi gir
+Tamamlandı olarak işaretle
+Yeniden aç
+Eylem geri alındı
+Kartı sürükleyerek sıralamayı değiş
+Filtrele
+Sırala
+Tümünü genişlet
+Tümünü daralt
+Daha fazla seçenek

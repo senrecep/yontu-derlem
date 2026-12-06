@@ -1,0 +1,4 @@
+🚀 Yeni versiyon
+
+- 📋 Changelog oluşturma yenilendi
+- 👨‍🔧 Hata düzeltmeleri

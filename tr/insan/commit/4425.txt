@@ -1,0 +1,1 @@
+Class kullanmayı bırakıp function kullanmaya geçildi, tasarım fotoğrafları eklendi

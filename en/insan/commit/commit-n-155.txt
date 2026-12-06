@@ -1,0 +1,4 @@
+Add a runbook for manually deleting AWS resources
+
+This describes the procedure for manually running
+terraform destroy in a namespace

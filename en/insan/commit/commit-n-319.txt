@@ -1,0 +1,4 @@
+Allow global search button to adapt to translations (#7256)
+
+Let the button grow horizontally for longer translations of "search"
+and let the text input stretch vertically to always match the button

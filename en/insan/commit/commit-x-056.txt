@@ -1,0 +1,4 @@
+Add "bind_ip" config option.
+
+This new option takes a space-separated list of IP addresses.
+If given, yrmcds will bind and listen on the IP addresses.

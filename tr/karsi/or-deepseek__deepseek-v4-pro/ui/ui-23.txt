@@ -1,0 +1,40 @@
+Paylaş
+Kopyala
+Paylaşım Seçenekleri
+Bağlantıyı Kopyala
+E-posta Olarak Gönder
+PDF Olarak Dışa Aktar
+Yazdır
+Hızlı Paylaşım
+Bağlantı Oluştur
+QR Kod ile Paylaş
+İptal
+Tamam
+Vazgeç
+Not metni panoya kopyalandı
+Bağlantı başarıyla oluşturuldu
+Paylaşım bağlantısı kopyalandı
+Notu paylaşmak için bir yöntem seçin
+Alıcıları seçin
+Herkese açık bağlantı oluştur
+Sadece görüntüleyebilir
+Düzenleme izni ver
+Yoruma izin ver
+Bağlantı şifresi ekle
+Şifresiz paylaş
+Görüntü olarak kaydet
+Farklı uygulama ile paylaş
+Paylaşım ayarları
+Bağlantı süresi seçin
+Bir gün sonra sonlansın
+Paylaşım bağlantısı silindi
+Erişim izni gerekli
+Depolama izni verilmedi
+Dosya boyutu sınırı aşıldı
+E-posta uygulaması yapılandırılmamış
+Ağ bağlantısı koptu
+Paylaşım gerçekleştirilemedi, tekrar deneyin
+Bağlantının süresi doldu
+Dışa aktarma başarısız oldu
+Alıcı bilgileri eksik veya hatalı
+Not birlikte düzenleme için paylaşıldı

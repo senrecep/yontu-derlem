@@ -1,0 +1,1 @@
+Fix, demo kullanicilarina ait crud izinleri duzenlendi. rref #5600

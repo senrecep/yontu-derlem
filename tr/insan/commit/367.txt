@@ -1,0 +1,4 @@
+pk parametresi tekrar eklendi
+
+pk parametresi tekrar eklendi, proxy üzerinde hata veriyordu proxy
+üzerine exception eklenecek

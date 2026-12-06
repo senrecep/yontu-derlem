@@ -1,0 +1,1 @@
+bilgi, uyari ve hata iletileri icin "msgbox" prototipi eklendi.

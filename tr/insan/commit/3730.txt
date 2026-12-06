@@ -1,0 +1,1 @@
+izin başvuru iş akışındaki sicil no alanı read only durumuna getirildi

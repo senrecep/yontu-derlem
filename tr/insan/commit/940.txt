@@ -1,0 +1,1 @@
+prettier edildi ve renkler düzenlendi

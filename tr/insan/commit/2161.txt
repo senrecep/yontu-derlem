@@ -1,0 +1,1 @@
+Yazar sayısına göre makaleler grafiği için column_chart kullan

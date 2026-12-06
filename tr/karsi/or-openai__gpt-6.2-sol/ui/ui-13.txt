@@ -1,0 +1,36 @@
+Yeni yedekleme oluştur
+Yedeklemeler
+Yedeklenecek dosya ve klasörleri seçin.
+Klasör ekle
+Seçili öğeleri kaldır
+Yedekleme konumunu seçin.
+Harici sürücü bağlanana kadar devam edemezsiniz.
+Konumu değiştir
+Yedekleme hedefinde yeterli boş alan yok.
+Kullanılabilir alanı göster
+Yedekleme zamanlaması
+Şimdi yedekle
+Yedeklemeyi her gün aynı saatte çalıştırabilirsiniz.
+Ayarları kaydet
+Dosya okunamadı. Erişim izinlerini kontrol edin.
+Yedekleme hazırlanıyor…
+Duraklat
+Devam et
+Ağ bağlantısı kesildi. Bağlantınızı kontrol edip yeniden deneyin.
+Yeniden dene
+Yedekleme tamamlandı.
+Yedekleme geçmişi
+Son başarılı yedeklemeyi görüntüle
+Yedekleme ayrıntılarını aç
+Yedeğin bütünlüğünü doğrula
+Yedek doğrulanamadı. Dosya eksik veya bozuk olabilir.
+Dosyaları geri yükle
+Geri yüklenecek öğeleri seçin.
+Özgün konuma geri yükle
+Farklı bir konuma geri yükle
+Bu konumda aynı adlı bir dosya var.
+Her iki dosyayı da sakla
+Mevcut dosyanın üzerine yaz
+Geri yükleme tamamlanana kadar sürücüyü çıkarmayın.
+Geri yükleme tamamlandı.
+Hata günlüğünü aç

@@ -1,0 +1,3 @@
+Dosya yükleme sınırını 50 MB’a çıkar
+
+Daha büyük dosyaların yüklenebilmesi için sınırı 10 MB’tan 50 MB’a yükselt.

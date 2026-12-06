@@ -1,0 +1,35 @@
+Erişilebilirlik
+Ekran Okuyucusu
+Yüksek Karşıtlık Modu
+Metin Boyutu ve Ekran Ölçekleme
+Renk Körlüğü Filtreleri
+Hareketi Azalt
+Altyazılar ve Sesli Betimleme
+İşitme Cihazı Uyumluluğu
+Tek Dokunuşla Gezinme
+Otomatik Medya Oynatmayı Durdur
+İşaretçi Boyutu ve Rengi
+Ayarları Sıfırla
+Değişiklikleri Uygula
+Varsayılan Ayarlara Dön
+Önizlemeyi Göster
+Özel Profili Kaydet
+Flaş Uyarıları
+Mono Ses Çıkışı
+Klavye Kısayolları
+Ses Tanıma ve Çevresel Uyarılar
+Metin boyutunu kaydırıcıyı kullanarak ayarlayabilirsiniz.
+Bu seçenek sistem genelindeki geçiş animasyonlarını en aza indirir.
+Ekran okuyucu dilini değiştirmek için buraya dokunun.
+Renk filtreleri ekran öğelerini ayırt etmeyi kolaylaştırır.
+Çift dokunma algılama hızını tercihinize göre belirleyin.
+Canlı altyazılar yalnızca desteklenen dillerde ve ortamlarda çalışır.
+Ses dengesini ayarlamak için kaydırıcıyı sağa veya sola sürükleyin.
+Bu özellik arka planda çalıştığında pil tüketimi artabilir.
+Erişilebilirlik kısayolu başarıyla etkinleştirildi.
+Ekran okuyucu başlatılamadı, lütfen cihazı yeniden başlatın.
+İstenen ses paketi indirilemedi, bağlantınızı kontrol edin.
+Değişiklikler kaydedilemedi, lütfen tekrar deneyin.
+Seçilen renk profili bu ekranda desteklenmiyor.
+Geçersiz metin boyutu değeri girdiniz.
+Seçilen kontrast oranı minimum okunabilirlik standardını karşılamıyor.

@@ -1,0 +1,1 @@
+sayfa sonundaki metin bir değişkene atandı

@@ -1,0 +1,3 @@
+✨ Dosya linkleri formatı seçmeli hale getirildi
+
+Artık github veya normal link şeklinde yapılandırabilirsiniz

@@ -1,0 +1,32 @@
+Fix a bug where duplicate healthy endpoints are set to `HealthCheckedEndpointGroup` (#4221)
+
+Motivation:
+
+I got a report from @eisig that `EndpointSelectionStrategy.rampingUp()`
+did not work with `HealthCheckedEndpointGroup`.
+Slack thread: https://line-armeria.slack.com/archives/C1NGPBUH2/p1650438670771329?thread_ts=1650324855.491319&cid=C1NGPBUH2
+
+The bug will be reproducible by the following steps:
+- If new `Endpoint`s are added to a `DynamicEndpointGroup` which
+  `HealthCheckEndointGroup` delegates to, a new context group is added to
+  `contextGroupChain`.
+https://github.com/line/armeria/blob/1ec5a6828c6b8245dec738519b6f543a7878e349/core/src/main/java/com/linecorp/armeria/client/endpoint/healthcheck/HealthCheckedEndpointGroup.java#L160
+- The old context chain will be moved when the first check of the new context
+  group has been completed.
+https://github.com/line/armeria/blob/1ec5a6828c6b8245dec738519b6f543a7878e349/core/src/main/java/com/linecorp/armeria/client/endpoint/healthcheck/HealthCheckedEndpointGroup.java#L164-L173
+- While two contexts are alive, `allHealthyEndpoints()` returns all
+  healthy endpoints in both the old one and the new one.
+- Consequently, `WeightRampingUpStrategy` sees duplicate endpoints and it
+  tries to merge the weight of duplicate endpoints. As all weights of
+  `Endpoint`s has changed, ramping up will start over.
+
+Modifications:
+
+- Deduplicate healthy endpoints when collecting from `contextGroupChain`
+  - The healthy endpoints in old context groups will be ignored if they
+    already exist in the new/latest context group.
+
+Result:
+
+A ramping up `EndpointSelectionStrategy` now correctly works with
+`HealthCheckedEndpointGroup`.

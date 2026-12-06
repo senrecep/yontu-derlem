@@ -1,0 +1,1 @@
+fix: code review, yanlis tr karakterler, staticmethod / classmethod cevrildi

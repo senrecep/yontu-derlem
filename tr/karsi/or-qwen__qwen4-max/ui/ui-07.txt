@@ -1,0 +1,38 @@
+Etkinlik oluştur
+Kaydet
+Vazgeç
+Bitiş saati başlangıç saatinden önce olamaz.
+Etkinlik adı
+Katılımcı ekle
+Tüm gün
+Taslak olarak kaydet
+Bu saat aralığında başka bir etkinliğiniz var.
+Tekrarla
+Her hafta, pazartesi
+Konum ekle
+Uygunluk durumunu görmek için katılımcıların takvimlerini karşılaştırın.
+Bildirim ekle
+15 dakika önce
+Etkinlik adı boş bırakılamaz.
+Takvim seç
+Çevrim içi toplantı bağlantısı oluştur
+Bağlantıyı kopyala
+Açıklama (isteğe bağlı)
+Geçerli bir e-posta adresi girin.
+Saat dilimi
+Daha fazla seçenek
+Bu etkinliği yalnızca davetliler görebilir.
+Toplantı odası bul
+Seçtiğiniz tarihte uygun oda bulunamadı.
+Katılımcılara bildirim gönder
+Değişiklikleri kaydetmeden çıkmak istiyor musunuz?
+Renk etiketi
+Yinele
+Takvim yüklenemedi. Yeniden dene.
+Konumu haritada göster
+Davetiyeler gönderilsin mi?
+Gizlilik
+Bağlantı kurulamadı. Değişiklikleriniz cihazınıza kaydedildi.
+Etkinliği sil
+En fazla 100 katılımcı ekleyebilirsiniz.
+Etkinlik oluşturuldu

@@ -1,0 +1,36 @@
+Yükle
+Güncelle
+Kaldır
+İstek Listesine Ekle
+İnceleme Yaz
+Paylaş
+Geliştiricinin Diğer Uygulamaları
+Sürüm Geçmişini Görüntüle
+Sistem Gereksinimleri
+Gizlilik Politikası
+Uygunsuz İçerik Bildir
+Bu uygulama cihazınızla uyumlu.
+İndirme boyutu: 145 MB
+Otomatik güncellemeleri etkinleştir
+Doğrulanmış Güvenli Uygulama
+Uygulama içi satın alımlar içerir
+Aile Paylaşımı için uygun
+İndirme başlatılıyor...
+Kurulum tamamlandı.
+İndirme duraklatıldı. Devam etmek için dokunun.
+Yetersiz depolama alanı: Lütfen cihazınızda yer açın.
+İndirme işlemi başarısız oldu. Ağ bağlantınızı kontrol edin.
+Cihazınız bu uygulamanın gereksinimlerini karşılamıyor.
+Sunucu ile bağlantı kurulamadı. Lütfen tekrar deneyin.
+Satın alma işlemi tamamlanamadı.
+Beklenmeyen bir hata oluştu.
+Benzer Uygulamaları Keşfet
+Yenilikler
+İzinleri Yönet
+Tüm Yorumları Gör
+Ön Sipariş Ver
+Beta Programına Katıl
+Beta sürüm kontenjanı doldu.
+Lisans Sözleşmesini Oku
+İndirmeyi İptal Et
+Geri Bildirim Gönder

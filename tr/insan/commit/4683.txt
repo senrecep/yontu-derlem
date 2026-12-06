@@ -1,0 +1,6 @@
+Araç resmi yükleme eklendi.
+HomePage için carbanner comp. eklendi.
+CarImageUpdateDto'da kullanılmayan ImagePath propertysi silindi.
+Araç fotoğraflarını kayıt etmek için CarImageAddWithForm componenti yazıldı.
+Araç fotoğraflarını silmk için CarImageUpdateWithForm eklendi.
+Araç düzenlemek için CarUpdatePage eklendi ve hem araç düzenleme, hem fotoğraf ekleyip silme bu sayfaya entegre edildi.

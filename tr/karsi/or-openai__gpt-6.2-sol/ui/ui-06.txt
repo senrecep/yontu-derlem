@@ -1,0 +1,37 @@
+Güncellemeleri denetle
+Yeni bir güncelleme var.
+Şimdi güncelle
+Daha sonra hatırlat
+Güncelleme indiriliyor…
+İndirmeyi duraklat
+İndirmeyi sürdür
+İndirme tamamlandı.
+Güncelleme ayarları
+Otomatik güncellemeler
+Güncelleme geçmişi
+Sürüm notlarını görüntüle
+En son sürümü kullanıyorsunuz.
+Son denetim: bugün
+Güncelleme sunucusuna bağlanılamadı.
+İnternet bağlantınızı kontrol edip yeniden deneyin.
+Yeniden dene
+Yalnızca Wi-Fi üzerinden indir
+İndirme için yeterli depolama alanı yok.
+Yer açıp yeniden deneyin.
+Kurulum hazırlanıyor…
+Güncelleme doğrulanamadı.
+Güncellemeyi yeniden indir
+Şimdi yükle
+Yüklemeyi zamanla
+Yükleme için bir saat seçin.
+Güncelleme yükleniyor…
+Yükleme sırasında cihazınızı kapatmayın.
+Yükleme tamamlandı.
+Güncellemeyi tamamlamak için cihazınızı yeniden başlatın.
+Şimdi yeniden başlat
+Yeniden başlatmayı ertele
+Yeniden başlatmadan önce açık dosyalarınızı kaydedin.
+Yükleme tamamlanamadı.
+Önceki sürüme dön
+Ayrıntıları göster
+Kapat

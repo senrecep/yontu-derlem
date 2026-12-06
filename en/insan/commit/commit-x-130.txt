@@ -1,0 +1,7 @@
+fix(typescript): update entry point in tsconfig
+
+- Update entry point from tsconfig
+  https://stackoverflow.com/a/57730727/4427557
+- Update to remove ambiguity using 'type' reserved keyword on named binding import
+
+Fix #2855

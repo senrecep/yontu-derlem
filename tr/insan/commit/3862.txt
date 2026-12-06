@@ -1,0 +1,1 @@
+ADD, AkademikFaaliyetTuru datası oluşturuldu. #rref 5579

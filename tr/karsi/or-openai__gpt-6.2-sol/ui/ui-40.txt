@@ -1,0 +1,36 @@
+Yazımı denetle
+Öneriyi uygula
+Tümünü değiştir
+Bir kez yoksay
+Tümünü yoksay
+Sözlüğe ekle
+Sonraki hataya geç
+Önceki hataya dön
+Değişikliği geri al
+Önerileri göster
+Yazım denetimini kapat
+Denetim dilini seç
+Kişisel sözlüğü düzenle
+Yazarken denetle
+Yazım hatalarının altını çiz
+Büyük harfli sözcükleri yoksay
+Sayı içeren sözcükleri yoksay
+Yalnızca seçili metni denetle
+Bir öneriye tıklayarak sözcüğü değiştirin.
+Altı çizili sözcüğe sağ tıklayarak önerileri açın.
+Doğru yazıldığından eminseniz sözcüğü sözlüğe ekleyin.
+Denetime imlecin bulunduğu yerden devam edin.
+Metnin başına dönüp denetime devam edilsin mi?
+Bu sözcük için öneri bulunamadı.
+Bu sözcük zaten sözlükte var.
+Seçili metinde yazım hatası bulunamadı.
+Yazım denetimi tamamlandı.
+Denetlenecek metin bulunamadı.
+Yazım denetimi başlatılamadı.
+Seçilen dil için sözlük bulunamadı.
+Sözcük sözlüğe eklenemedi.
+Öneriler yüklenemedi.
+Değişiklikler kaydedilemedi.
+Yeniden dene
+Denetimi durdur
+Kapat

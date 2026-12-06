@@ -1,0 +1,3 @@
+Update README.md
+
+Sorular eklendi ve yazı readme.md dosyası altına taşındı.

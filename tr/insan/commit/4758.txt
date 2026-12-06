@@ -1,0 +1,3 @@
+Dış anahtar tanımlanan yerlere seçenek konuldu. Yeni kişieklenirken ya
+da var olan kişi güncellenirken üniversite ve şirket kısmı seçeneklerde
+görünecek.

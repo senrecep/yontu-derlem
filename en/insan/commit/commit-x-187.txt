@@ -1,0 +1,3 @@
+Support non-list types
+
+By converting to a list type, it's now possible to insert numpy arrays etc. This would previously lead to a segfault.

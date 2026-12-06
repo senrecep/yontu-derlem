@@ -1,0 +1,37 @@
+Paylaş
+Bağlantıyı kopyala
+Herkese açık bağlantı oluştur
+Bu notu bağlantıya sahip herkes görüntüleyebilir.
+E-posta ile davet gönder
+Bağlantı oluşturulamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.
+Salt görüntüleme
+Düzenleyebilir
+Yorum yapabilir
+Erişim düzeyi, davet ettiğiniz kişilerin not üzerinde ne yapabileceğini belirler.
+Paylaşılan kişiler
+Erişimi kaldır
+Geçerli bir e-posta adresi girin.
+Bağlantı panoya kopyalandı
+Panoya kopyalanamadı. Tarayıcı izinlerini kontrol edin.
+QR kodunu göster
+Notu PDF olarak dışa aktar
+Paylaşım bağlantısının süresi doldu. Yeni bir bağlantı oluşturabilirsiniz.
+Bağlantıya parola ekle
+Parola en az 6 karakter olmalıdır.
+Bu not zaten bu kişiyle paylaşılmış.
+Paylaşımı durdur
+Paylaşımı durdurursanız mevcut bağlantı çalışmaz ve davetli kişiler erişimini kaybeder.
+Bağlantının geçerlilik süresi
+7 gün
+30 gün
+Süresiz
+Bu notu paylaşma izniniz yok. Notun sahibiyle iletişime geçin.
+Davet gönderildi
+Bazı davetler gönderilemedi. Ayrıntıları görmek için dokunun.
+Notu çalışma alanına taşı
+Bir notu en fazla 50 kişiyle paylaşabilirsiniz. Sınıra ulaştınız.
+Değişiklikleri kaydet
+İptal
+Not çevrimdışıyken paylaşılamaz. Bağlantı kurulduğunda otomatik olarak gönderilecek.
+Bağlantıyı sıfırla
+Sıfırladığınızda eski bağlantıyı kullanan herkes erişimini kaybeder. Bu işlem geri alınamaz.

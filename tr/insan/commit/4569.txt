@@ -1,0 +1,3 @@
+🏹 GitHub'a otomatik pushlama özelliği eklendi
+
+Artık `-p` komutu ile güncellenen modüller github'a aktarılmakta

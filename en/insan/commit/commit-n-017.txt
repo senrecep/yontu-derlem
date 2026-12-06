@@ -1,0 +1,3 @@
+Move custom fallback text test
+
+This is testing the output of the Nunjucks macro rather than the JavaScript, so there's no need to use Puppeteer and it makes sense for it to live in `template.test.js`.

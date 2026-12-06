@@ -1,0 +1,3 @@
+Update YAML parser to address security advisory
+
+The previous version could expose applications to a known vulnerability when parsing untrusted YAML. Upgrade to a patched version to mitigate that risk.

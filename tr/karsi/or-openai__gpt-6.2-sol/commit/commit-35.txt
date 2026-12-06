@@ -1,0 +1,5 @@
+Gece yedekleme görevinin iki kez başlatılmasını düzelt
+
+Görev zamanlayıcıya iki kez kaydedildiği için her gece iki kez
+tetikleniyordu. Yinelenen kaydı kaldırarak görevin gecede yalnızca
+bir kez çalışmasını sağla.

@@ -1,0 +1,1 @@
+number tipinde ki inputlar için okları gizleme

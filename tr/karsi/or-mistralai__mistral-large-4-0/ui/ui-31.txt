@@ -1,0 +1,40 @@
+Alarmlar
+Zamanlayıcı
+Yeni alarm ekle
+Alarmı düzenle
+Kaydet
+İptal
+Sil
+Tekrarla
+Pazartesi
+Salı
+Çarşamba
+Perşembe
+Cuma
+Cumartesi
+Pazar
+Hafta içi
+Hafta sonu
+Her gün
+Alarm sesi
+Ses düzeyi
+Titreşim
+Artarak zil sesi
+Uyku modu
+Erteleme süresi
+Alarm etiketi
+Etiket girin
+Başlat
+Duraklat
+Sürdür
+Sıfırla
++1 dakika
++5 dakika
+Süre doldu
+Alarm çalıyor
+Ertele
+Kapat
+Alarmı kapatmak için kaydırın
+Lütfen geçerli bir saat girin
+Süre 24 saati geçemez
+Alarm kaydedilemedi, yeniden deneyin

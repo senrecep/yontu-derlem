@@ -1,0 +1,9 @@
+Cumartesi sabahı sekizde, elimde soğumuş bir kahveyle salona girdiğimde aslında ne yaptığımı pek bilmiyordum. İlk hackathon'umdu ve takımımdaki üç kişiyi o gün tanıyacaktım. Konu "şehirde sürdürülebilir ulaşım"dı; kulağa hoş geliyordu ama nereden başlayacağımızı kimse bilmiyordu.
+
+İlk iki saati beyaz tahtaya fikir yazıp silmekle geçirdik. Sonunda bisiklet paylaşım istasyonlarının doluluğunu tahmin eden basit bir uygulamada karar kıldık. Ben arayüzü üstlendim, Elif veriyle uğraştı, Can ve Mert sunucuyu kurdu.
+
+Gece ikide her şey bozuldu. API yanıt vermiyor, harita yüklenmiyor, ben de ekrana boş boş bakıyordum. Tam pes etmek üzereyken Mert bir yazım hatası buldu: tek bir eksik harf yüzünden üç saat kaybetmiştik. Hep birlikte öyle bir güldük ki yan masadakiler dönüp baktı.
+
+Sabaha karşı uygulama nihayet çalıştı. Sunumda ellerim titriyordu, demo bir kez donunca kalbim duracaktı. Birincilik almadık ama jüriden biri yanımıza gelip fikri gerçekten sevdiğini söyledi.
+
+Eve döndüğümde yirmi dört saattir uyumamıştım ve tuhaf bir şekilde hiç yorgun hissetmiyordum. O hafta sonundan aklımda kalan kod değil; yabancı olarak başlayıp arkadaş olarak ayrıldığımız üç insan. Bir sonrakine şimdiden kayıt oldum.

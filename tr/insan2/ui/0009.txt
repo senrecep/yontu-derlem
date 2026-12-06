@@ -1,0 +1,40 @@
+Yapılacaklar çubuğunun ayrıca tamamlanan görevleri gösterip göstermeyeceği
+Yapılacaklar çubuğunun tamamlanmış görevleri de gösterip göstermemesi gerektiğini saklar.
+Yapılacaklar çubuğunun Tamamlanma tarihi olmayan görevleri de gösterip göstermeyeceği
+Yapılacaklar çubuğunun Tamamlanma tarihi olmayan görevleri de gösterip göstermemesi gerektiğini saklar.
+Yapılacaklar çubuğunda kaç gün gösterileceği
+Aralığın dışındaki değerler sınıra indirgenir.
+Başlangıç sihirbazını göster
+Yapılandırılmış posta hesabı olmadığında başlangıç sihirbazının gösterilip gösterilmeyeceği.
+İleti siliminin ardından önceki iletiye gidilip gidilmeyeceği
+Eğer doğru olarak belirlenirse seçilen silindiğinde önceki iletiye gider, yanlış olarak belirlenirse sonraki iletiye gider.
+İletiler sütununda Konuyu Göndericinin üstünde göster
+İletiler sütununda Konunun Göndericiden (Kimden/Kime) yukarıda gösterilip gösterilmeyeceği, genellikle Dikey/Geniş ileti listesi görünümünde gösterilir
+Düzenleyicideki uzun satırları görsel olarak sar
+Yatay kaydırmayı önlemek için uzun metin satırlarının görsel olarak sarılıp sarılmayacağı
+Alternatif yanıt biçemi
+Kullanılacak düzenleyici kipi.
+İmleçi alternatif yanıtların en altına yerleştir
+Bu, Alternatif Yanıt kullanılırken imlecin iletinin başında mı yoksa sonunda mı gösterileceğini saptar.
+İmzayı iletinin üstüne koy
+Bu, Alternatif Yanıt kullanılırken imzanın iletinin üstüne mi yoksa altına mı konacağını saptar.
+Alternatif Yanıt kullanırken seçilen şablonu uygula
+Alternatif Yanıt için son seçilen şablonun klasör URI’si
+Alternatif Yanıt için son seçilen şablon ileti UIDʼi
+Alternatif Yanıt için şablon uygulanırken özgün ileti konusunun korunup korunmayacağı
+mailto: URIʼsindeki “body”nin Önbiçimlenmiş paragraf biçimi olarak belirlenmesi. Eğer “false” ise Olağan paragraf biçimi kullanılacak.
+Seçili ileti silindiğinde veya Gereksiz olarak imlendiğinde ileti tarama penceresini kapat.
+“İletiyi Klasöre Taşı/Kopyala” ve “Klasöre Git” seçicilerinde arşiv klasörlerini kapat.
+İletiler şifrelenirken alıcı S/MIME sertifikalarına veya PGP anahtarlarına nerede bakılacağı.
+“off” (kapalı) değeri sertifika göz atımını tümüyle devre dışı bırakır; “autocompleted” (kendiliğinden tamamlanmış) değeri yalnızca kendiliğinden tamamlanmış bağlantılar için sertifika sağlar; “books” (defterler) değeri kendiliğinden tamamlanmış bağlantılardan sertifikaları kullanır ve defterlerde kendiliğinden tamamlama için imlenmişleri arar.
+Gönder/Alʼın aynı zamanda iletileri çevrim dışı için indirip indirmeyeceği.
+Eğer etkinse, her Gönder/Al yapıldığında ayrıca çevrim dışı kullanım için iletiler eşzamanlanacaktır. Bu seçenek öntanımlı olarak devre dışıdır.
+Teslim bildirim parçalarının satır içinde gösterilmesi.
+Etkinse, ileti/teslim-durumu ve ileti/tanzim-bildirim parçaları kendiliğinden satır içinde gösterilir.
+HTML postalarda sağlanan renklerin kurulup kurulmaması.
+Etkinleştirilirse, HTML iletilerdeki renkler kurulmayacak, bunun yerine masaüstü tema renklerinin kullanımı zorlanacak.
+Klasöre Kopyala/Taşı çağrılırken, klasörlerin genişletme durumlarının korunması.
+Eğer etkinse, Klasöre Kopyala/Taşı iletişim penceresi klasörlerin genişletme durumunu koruyacak; değilse, tüm klasörler genişletilecek.
+Ekler yazdırılsın mı.
+Etkinse ve oluyorsa, ek içeriği iletiyle birlikte yazdırılır.
+Gösterilecek metin ekleri için boyut sınırı

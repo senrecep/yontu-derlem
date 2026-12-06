@@ -1,0 +1,3 @@
+Fotoğrafların devamına scroll atılamaması sorunu çözüldü.
+
+Henüz hiç bir şeyi beğenmedin gibi bir mesaj eklendi.

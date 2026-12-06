@@ -1,0 +1,1 @@
+Dosya ismi uzun olmasından çıkan hata fix

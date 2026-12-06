@@ -1,0 +1,3 @@
+bind sayfası eklendi.
+Fatih Koçer'e çeviri için teşekkür ederiz.
+Closes GH-2.

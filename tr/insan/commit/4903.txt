@@ -1,0 +1,1 @@
+CKEditor ve Slider Modülü eklendi

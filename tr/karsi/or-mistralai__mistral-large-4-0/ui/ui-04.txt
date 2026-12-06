@@ -1,0 +1,37 @@
+Yazdır
+İptal
+Önizleme
+Sayfa kurulumu
+Tercihler
+Yazıcı
+Yazıcı seç...
+Sayfa aralığı
+Tümü
+Geçerli sayfa
+Sayfalar:
+Kopya sayısı:
+Çift taraflı yazdır
+Yatay
+Dikey
+Renk modu
+Siyah beyaz
+Renkli
+Kalite
+Taslak
+Normal
+Fotoğraf
+Kağıt boyutu
+A4
+Kenar boşlukları
+Dar
+Geniş
+Sayfaya sığdır
+Gerçek boyut
+Sayfa başına 2 sayfa
+Yazıcı bulunamadı. Ağ bağlantınızı kontrol edin.
+Seçilen yazıcı şu anda çevrimdışı görünüyor.
+Kağıt tepsisi boş. Lütfen kağıt yerleştirin.
+Geçersiz sayfa aralığı: başlangıç sayfası, bitiş sayfasından büyük olamaz.
+Yazdırma işlemi iptal edildi.
+Belge yazıcıya gönderildi.
+İpucu: Çift taraflı yazdırarak kağıt tasarrufu yapabilirsiniz.

@@ -1,0 +1,6 @@
+--WebAPI--
+Log4Net projeye dahil edildi ancak kullanılmadı.
+
+AccessToken'a User eklendi.
+LoginComponentlerde AccessToken'dan gelen User datası local storagede saklandı.
+Yeni kiralama işleminde müşteri seçme ekranı silindi, giriş yapılan kullanıcı otomatik seçilir hale getirildi.

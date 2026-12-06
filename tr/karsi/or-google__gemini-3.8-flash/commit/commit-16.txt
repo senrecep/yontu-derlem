@@ -1,0 +1,3 @@
+perf(docker): Dockerfile optimize edilerek imaj boyutu yarıya indirildi
+
+Gereksiz bağımlılıklar temizlendi ve katman yapısı düzenlendi. Yapılan optimizasyonlar sonucunda nihai Docker imaj boyutu yaklaşık %50 oranında küçültüldü.

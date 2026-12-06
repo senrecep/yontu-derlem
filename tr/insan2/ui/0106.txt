@@ -1,0 +1,35 @@
+Şifrelenmiş görüşme başlat
+Şifrelenmiş görüşmeyi yenile
+Kişinin kimliğini doğrula
+Kişinin kimliğini yeniden doğrula
+İptal
+Kişinin kimliği doğrulanırken bir hata oluştu.
+Kişinin kimliğinin doğrulanması başarıyla tamamlandı.
+Karşı taraf kimliğinizi başarıyla doğruladı. Siz de kendi sorunuzu sorarak karşı tarafın kimliğini doğrulamak isteyebilirsiniz.
+Kişinin kimliği doğrulanamadı.
+Kişinin doğrulamayı tamamlaması bekleniyor…
+Doğrula
+OTR parmak izi ekle
+{ $name } adlı kişiyle şifrelenmiş görüşme başlatılıyor.
+{ $name } adlı kişiyle şifrelenmiş görüşme yenileniyor.
+{ $name } adlı kişiyle şifrelenmiş görüşme sona erdi.
+{ $name } adlı kişinin kimliği henüz doğrulanmadı. Sıradan gizli dinleme mümkün değildir ama biraz çaba sarf eden biri dinliyor olabilir. Bu kişinin kimliğini doğrulayarak gizli dinlemeyi önleyebilirsiniz.
+{ $name } tanınmayan bir bilgisayardan sizinle iletişim kuruyor. Sıradan gizli dinleme mümkün değildir ama biraz çaba sarf eden biri dinliyor olabilir. Bu kişinin kimliğini doğrulayarak gizli dinlemeyi önleyebilirsiniz.
+Bu görüşme gizli değil.
+{ $name } kişisinin kimliği henüz doğrulanmadığından geçerli ileti dizisi şifrelenmiş ancak gizli değil.
+Bazı kişilerin kimliği henüz doğrulanmadığından geçerli ileti dizisi şifrelenmiş ancak gizli değil.
+{ $name } kişisinin kimliği doğrulandı. Geçerli görüşme artık şifrelenmiş ve gizlidir.
+Bu görüşme şifrelenmiştir ve gizlidir.
+{ $name } sizinle şifrelenmiş görüşmeyi sonlandırdı. Siz de aynısını yapmalısınız.
+Güvensiz
+Doğrulanmamış
+Özel
+Tamamlandı
+{ $name } kimliğinizin doğrulanmasını istedi.
+{ $name } kişisinin kimliğini doğruladınız.
+{ $name } kişisinin kimliği doğrulanmadı.
+Hata
+Uçtan Uca Şifreleme
+Doğrulanamıyor
+Doğrulama isteği gönderildi
+OTR özel anahtarı üretilemedi: { $error }

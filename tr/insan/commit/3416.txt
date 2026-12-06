@@ -1,0 +1,3 @@
+Beğeniler sayfası oluşturuldu, sayfalar üzerinde geçebilme sağlandı
+
+Genel iyileştirmeler

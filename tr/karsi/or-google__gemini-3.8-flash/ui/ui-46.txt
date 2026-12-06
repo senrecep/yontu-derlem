@@ -1,0 +1,35 @@
+Güvenlik Duvarını Etkinleştir
+Gelen Bağlantı Kuralları
+Giden Bağlantı Kuralları
+Yeni Kural Ekle
+Değişiklikleri Kaydet
+Varsayılan Ayarlara Sıfırla
+İzin Verilen Uygulamalar
+Gelişmiş Paket Filtreleme
+Hata: Geçersiz IP adresi veya alt ağ maskesi girildi.
+Uyarı: Bu portu açmak sisteminizi dış tehditlere karşı savunmasız bırakabilir.
+Port numarası 1 ile 65535 arasında bir değer olmalıdır.
+Ağ Trafiği Günlüğü
+Yapılandırmayı İçe Aktar
+Yapılandırmayı Dışa Aktar
+Kuralı Düzenle
+Bu güvenlik kuralını silmek istediğinizden emin misiniz?
+Yalnızca Güvenli Bağlantılara (HTTPS) İzin Ver
+Kural adı alanı boş bırakılamaz.
+Tanımlanmamış tüm gelen trafiği otomatik engelle
+İstisna Ekle
+İpucu: Birden fazla IP adresini virgülle ayırarak listeleyebilirsiniz.
+Olay Günlüğünü Temizle
+Hata: Belirtilen yürütülebilir dosya yolu bulunamadı.
+Kural önceliğini yukarı taşı
+Kural önceliğini aşağı taşı
+Port Yönlendirme ve NAT Ayarları
+Durum: Güvenlik duvarı devrede ve ağı koruyor.
+Hata: Güvenlik duvarı hizmeti başlatılamadı, yönetici yetkisi gerekiyor.
+Gelen ICMP (Ping) İsteklerini Yoksay
+Bağlantı Zaman Aşımı Süresi (sn)
+Aynı ada ve porta sahip başka bir kural zaten mevcut.
+Ağ Profili: Ortak Ağ
+Yapılandırma dosyası başarıyla kaydedildi.
+Tüm Etkin Oturumları Sonlandır
+DDoS Saldırı Korumasını Etkinleştir

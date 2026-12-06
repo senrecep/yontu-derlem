@@ -1,0 +1,9 @@
+Safeguard ErrorSummary instantiation without an element
+
+This complements the guard within our `initAll` function. It'll protect
+users code when:
+- they would manually initialise an `ErrorSummary`
+- but sometimes not pass an element (because there is none collected
+  by a `document.querySelector`, for example).
+That'll avoid the JavaScript execution stopping because of the missing element
+and their code will carry on running as it does now.

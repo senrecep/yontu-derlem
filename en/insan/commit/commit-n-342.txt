@@ -1,0 +1,3 @@
+Remove empty link from typography page
+
+It looks like an empty link was inadvertently added to the typography page in PR 1341.

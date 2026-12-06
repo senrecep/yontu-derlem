@@ -1,0 +1,36 @@
+Yazıcı hazır
+Yazdırılıyor…
+Belge yazdırma kuyruğuna eklendi.
+Yazdırmayı Duraklat
+Yazdırmayı Sürdür
+Yazdırmayı İptal Et
+Yazdırma Kuyruğunu Aç
+Yazdırma Tercihleri
+Varsayılan Yazıcı Olarak Ayarla
+Test Sayfası Yazdır
+Yazıcı çevrimdışı.
+Yazıcıya bağlanılıyor…
+Bağlantı kesildi. USB kablosunu veya ağ bağlantısını kontrol edin.
+Yeniden Dene
+Yazıcı kapağı açık. Devam etmek için kapağı kapatın.
+Tepsi 1 boş. Kâğıt yükleyin.
+Arka kapakta kâğıt sıkıştı.
+Sıkışan Kâğıdı Çıkarma Kılavuzu
+Seçilen kâğıt boyutu tepsideki kâğıtla eşleşmiyor.
+Kâğıt Kaynağını Seç
+Otomatik Tepsi Seçimi
+Çift Taraflı Yazdır
+Siyah Beyaz Yazdır
+Toner azalıyor.
+Siyah mürekkep kartuşu boş.
+Kartuş algılanmadı. Kartuşu çıkarıp yeniden takın.
+Mürekkep Düzeylerini Göster
+Yazıcı kafasını temizlerken yazıcıyı kapatmayın.
+Önizlemeyi Aç
+Kâğıt tasarrufu için bir yaprağa birden çok sayfa yazdırabilirsiniz.
+Yazıcı sürücüsü yüklenemedi.
+Sürücüyü Güncelle
+Yazdırma işi tamamlandı.
+Yazdırma işi iptal edildi.
+Ayarları Varsayılana Döndür
+Değişiklikleri Uygula

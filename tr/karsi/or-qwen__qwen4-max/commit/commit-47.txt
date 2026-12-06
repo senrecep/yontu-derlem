@@ -1,0 +1,11 @@
+fix: aylık rapor e-postasının yanlış alıcılara gitmesini düzelt
+
+Alıcı listesi, kullanıcıların aylık rapor abonelik durumu dikkate
+alınmadan yalnızca role göre sorgulanıyordu. Bu nedenle aboneliğini
+kapatmış kullanıcılar ve raporla ilgisi olmayan roller de her ay
+e-posta alıyordu.
+
+Sorguya abonelik bayrağı filtresi eklendi ve alıcı listesi hesap
+bazında sınırlandırıldı; böylece bir hesabın listesi diğer hesaba
+taşınmıyor. Yanlış alıcı seçimini yakalayan bir regresyon testi de
+eklendi.

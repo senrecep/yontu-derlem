@@ -1,0 +1,1 @@
+Markdown için html etiketleri temizlendi.

@@ -1,0 +1,41 @@
+Siparişi Tamamla
+Ödemeye Geç
+Sepete Dön
+Kayıtlı Kartlarım
+Yeni Kart Ekle
+Fatura Bilgileri
+Teslimat Adresi
+Adres Defterim
+Kupon Kodu Gir
+Kuponu Uygula
+Havale/EFT ile Öde
+Kapıda Ödeme
+Kredi Kartı ile Öde
+3D Secure ile Doğrula
+Sözleşmeyi Okudum, Onaylıyorum
+Taksit Seçenekleri
+Sipariş Özeti
+Kargo Seçenekleri
+Hızlı Teslimat
+Mağazadan Teslim Al
+Kaydet ve Devam Et
+Vazgeç
+Kart numarası geçersiz, lütfen kontrol edin.
+Son kullanma tarihi geçmiş bir kart girdiniz.
+CVV kodu üç haneli olmalıdır.
+Bu kupon kodunun süresi dolmuş.
+Kupon kodu bu sepette geçerli değil.
+Zorunlu alan boş bırakılamaz.
+T.C. kimlik numarası 11 haneli olmalıdır.
+Geçerli bir e-posta adresi girin.
+Telefon numarası 10 haneli olmalı, başında 0 olmadan yazın.
+Ödeme sırasında bir hata oluştu, tutar kartınızdan çekilmedi.
+Bankanız işlemi onaylamadı, lütfen bankanızla iletişime geçin.
+Seçtiğiniz ürün stokta kalmadı.
+Bu adres teslimat bölgemizin dışında.
+Oturum süreniz doldu, sayfayı yenileyip tekrar deneyin.
+Kart bilgileriniz sunucularımızda saklanmaz.
+Taksit seçenekleri bankanıza göre değişiklik gösterebilir.
+Kargo tutarı sepetinize göre otomatik hesaplanır.
+Aynı fatura adresini kullanmak için kutucuğu işaretleyin.
+Siparişiniz oluşturuldu, yönlendiriliyorsunuz…

@@ -1,0 +1,4 @@
+Tidy up class name
+
+Rename from external-markup--xsmall to external-markup.
+There is no base class for --xsmall to be a modifier.

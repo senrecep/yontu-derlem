@@ -1,0 +1,3 @@
+Ödeme sayfasına ücret görüntülenmesi eklendi.
+ICarService'e dakika hassasiyetli ödeme hesaplama methodu eklendi.
+Payment entity'sine MoneyPaid propertysi eklendi.

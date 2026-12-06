@@ -1,0 +1,40 @@
+$(ARG1) de yürütülen operasyon yürütülen durduruldu.
+$(ARG1) dosyasına erişim sağlanamadı.
+Hedef zaten mevcut.
+Parola ile korunan basic kütüphanesi içerik modüllerinin kaydedilmesi ve dışa aktarılması. $(ARG1) çok büyük olanlar ikili (binary) biçimde saklanır. Eğer siz dilerseniz kullanıcılar kütüphane erişimine sahip değildirler. Makroyu çalıştırabilmeleri için bu modülleri daha küçük modüllere bölerek çalıştırmalarını sağlayabilirsiniz. Bu kütüphaneyi kaydetmek/dışa aktarmak için devam etmek istiyor musunuz?
+$(ARG1) gelen bilgide kontrol toplama hatası var.
+$(ARG1)daki veri okunamıyor.
+$(ARG1) arama işlemi yapılamamaktadır
+$(ARG1) üzerinde anlatım işlemi gerçekleştirilemedi.
+Veri için $(ARG1) yazılamıyor.
+İşlem imkansız: $(ARG1) geçerli dizin.
+$(ARG1) 'a erişilirken genel girdi/çıktı hatası oluştu.
+$(ARG1) değerine geçersiz bir yoldan erişim yapıldı.
+$(ARG1) geçersiz karakter içeriyor.
+Aygıt (sürücü) $(ARG1) geçersiz.
+$(ARG1) alanından alınan verinin geçersiz bir uzunluğu var.
+Operasyon $(ARG1) geçersiz bir parametre ile başladı
+Bu işlem gerçekleştirilemedi çünkü $(ARG1) içinde * (wildcards) işaretleri var.
+$(ARG1) 'a erişilirken hata oluştu.
+$(ARG1) içinde hatalı karakterler var
+$(ARG1) ismi birden çok karakterden oluşuyor.
+Veri yolu $(ARG1) mevcut değil.
+İşlem $(ARG1) bu işletim sisteminde desteklenmiyor.
+$(ARG1) bir dizin değil.
+$(ARG1) bir dosya değil.
+$(ARG1) aygıtın da boş alan yok.
+Çok fazla dosya açık olduğu için $(ARG1) üzerinde işlem gerçekleştirilemedi.
+Kullanılabilir bellek kalmadığı için $(ARG1) üzerindeki işlem gerçekleştirilemedi.
+$(ARG1) 'daki işleme devam edilemiyor çünkü çok fazla veri beklemede.
+$(ARG1) kendi içine kopyalanamıyor.
+Bilinmeyen giriş/ulaşılırken çıktıda hata $(ARG1).
+$(ARG1) yazmaya karşı korumalı.
+$(ARG1) doğru bir biçimde değil.
+$(ARG1) sürümü doğru değil.
+$(ARG1) sürücüsü mevcut değil.
+Klasör $(ARG1) mevcut değil.
+Yüklü java versiyonu desteklenmiyor.
+Yüklü java versinu $(ARG1) desteklenmiyor.
+Kurulu olan Java versiyonu desteklenmiyor, en az $(ARG1) versiyonuna sahip olmanız gerekiyor.
+Ortaklık ile ilişkilendirirlen veri bozulmuş
+$(ARG1) ile ilişkilendirilen veri bozulmuş.

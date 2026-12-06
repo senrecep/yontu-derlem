@@ -1,0 +1,1 @@
+Rename dizin-islemleri.md to readme.md

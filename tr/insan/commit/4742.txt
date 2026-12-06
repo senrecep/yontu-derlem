@@ -1,0 +1,3 @@
+Personel Yönetim Formu Kodları Oluşturuldu.
+
+Personel Yönetimi Formu kodları oluşturuldu. Stok Takibi Formunda güncellemeler yapıldı. Yönetici ve Personel Giriş Panellerinde güncellemeler yapıldı.

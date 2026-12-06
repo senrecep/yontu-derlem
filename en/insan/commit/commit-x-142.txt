@@ -1,0 +1,3 @@
+fix: snap target panel position is not applied
+
+- This reverts property "loopCount" on Panel, as it's completely useless for now.

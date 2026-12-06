@@ -1,0 +1,1 @@
+Açılan ders ekleme formunda aktif dönem derslerini listele

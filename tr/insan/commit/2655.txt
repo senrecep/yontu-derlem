@@ -1,0 +1,1 @@
+If/Else blokları tek satır kullanımı anlatıldı ve yazı içerisinde düzenleme yapıldı.

@@ -1,0 +1,1 @@
+Personeller için izinleri ve kontroller yapısını düzenle

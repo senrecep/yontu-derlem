@@ -1,0 +1,3 @@
+Update readme.md
+
+Mevcut yazılar üzerinde değişiklik yapmadım, sadece kendi sözlerimle eklemeler yaptım. Çok fazla örnek yazmadım bunun yerine kodların nasıl çalıştığına dair açıklama yaptım ve örnek verilen kodlar üzerine kod ekledim. Örnekler az ise tekrardan ekleme yapabilirim.

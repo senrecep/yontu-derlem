@@ -1,0 +1,3 @@
+Only add users to the cycle you are in
+
+Now that we have added the cycle switcher to support, it feels wrong to add the user to both cycles in one go

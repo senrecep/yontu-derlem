@@ -1,0 +1,1 @@
+ADD, Is Paketi ve Butce Planı modellerine proje bağı eklendi. rref #5654

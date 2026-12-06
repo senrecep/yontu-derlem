@@ -1,0 +1,27 @@
+Linux dediğimiz zaman pek çoğumuzda farklı farklı duygular uyanmakta. Kimisi tek dönemlik bir ders için kurduğu ve baş belası bir şey olarak tanımlar Linux’u kimisi ise sadece tanrısal güçlere sahip kişilerin kullanabileceği “bir işletim sistemi” olarak görür. Aslında her kulak aşinası kişi gibi ben de 2012'de binbir farklı gazla girdim. Tabi o apayrı bir hikaye. Ama şimdi iyisi ile kötüsü ile Linux’u anlatıp ardından da birkaç pratik öneri vereceğim. Hazırsanız başlayalım.
+
+Linux bir Unix türevi çekirdek projesidir. Uzun hikayesini bulabilirsiniz diye uzatmayacağım. 1992'den beri Linus Torvalds önderliğinde gelişmektedir. Ve aktif olarak geliştirilen 8 Unix türevi kernelden birisidir (diğerler popüler kerneller ise FreeBSD, Darwin, Minix, Solaris, plan9, Gnu Hurd, Spartan olarak sayılabilir.)
+
+Linux’u diğerlerinden özgün ve popüler yapan şeylerden en önemlisi ise Linux Dağıtımlarıdır.
+
+Linux çekirdeği üzerinde kurulu olan çeşitli kabuk ortamları, daemonlar, servisler ve yazılımlardan oluşan ve gerçek manada işletim sistemi diyeceğimiz yapılara Linux Dağıtımı demekteyiz. Linux çekirdeği bütün bu süreçlerin sürdürülmesi, donanımların yönetimi ve kontrolü için kullanılırken son kullanıcı tamamı ile bu alt olayları görmeden (kendisi istemedikçe) bilgisayarında işler yaparak yaşamına devam edebilmesi için konfigüre edilmiş paketler bütünü Linux dağıtımı anlamına gelmektedir.
+
+Açık kaynak felsefesinin sağladığı bazı güzellik ve özgürlükler sayesinde Linux üzerine kurulu pek çok dağıtım geliştirilmiştir. Bu dağıtımlar temel olarak paket yönetim sistemlerine göre ayrılırken kullanıcılar dağıtımları seçerken öncelikle paket yönetim sisteminden ziyade dağıtımın, oluşturulma amacına ve kullanıcı kitlesine bakarak uygun seçim yapmaya çalışırlar (en azından yurtdışında böyle)
+
+İçerdiği paketlere bağlı olarak bir dağıtım sunucu oluşturmak amaçlı, genel amaçlı, güvenlik ve test amaçlı, herhangi bir amaca hizmet edecek şekilde düzenlenmiş ve dağıtılıyor olabilir. Ayrıca son 5 senede yükselen kubernetes sayesinde mikrosunucu/mikroservis yapıları için uygun, kolayca şekillendirilebilir, küçük boyutlu sistemlere gereksinim duyulması da Linux dağıtımlarının daha da yaygınlaştırılmasında öncü olmuştur.
+
+Öncelikli olarak yeni başlayan birisi kesinlikle ama kesinlikle özel amaçla yapılmış bir dağıtım seçmemelidir. Daha çok genel amaçlı olan dağıtımlardan birisine kafa atarak başlamasında yarar var.
+
+Herhangi bir dağıtımı sanalda veya gerçek aygıt üzerinde kullanıp kullanmamak sizin tercihiniz. Ancak Virtualbox veya VmWare gibi bir sanallaştırma aygıtı üzerinde de kullanmadan önce disk yönetimi nedir, disk alanları nedir diye bir araştırmanız da kesinlikle ama kesinlikle gerekmekte. O yüzden başta biraz bunlara bakmanızda yarar var.
+
+Eğer ki bir siber güvenlik eğitimi bile alıyor olsanız, her şeyden önce işlerin nasıl gittiğini öğrenmek için bence bir süre basit bir dağıtımda vakit geçirmeli ve ardından Kali veya ParrotSec gibi özel amaçlı bir dağıtıma geçmelisiniz. Ha bunu yapmam ben burnumun dikine giderim diyorsanız tecrübe ile sabittir, değil Linux öğrenmeniz, aldığınız siber güvenlik eğitimi bile size işkence gelecektir. Temelleri atmadan kat çıkmaya çalışırsanız o kat başınıza çöker.
+
+Bir diğer husus ise Hangi paket yöneticisi ne abi? Hangisini seçeceğim? Buradasıklıkla kullanılan rpm ve deb paket tipleri var. Temelde sizin hangi paket yöneticisi olduğundan çok en düzgün şekilde bunları kullanan bir dağıtım belirlemeniz lazım. Şimdi lafı daha da uzatmadan bazı örnek dağıtımlar vereyim:
+
+Oldukça optimize ve sağlam desteğe sahip bir linux dağıtımıdır.Hatta pek çok dağıtımın direk babasıdır. (Gerçek manada)
+
+Ubuntu tabanlı bir distro (suyunun suyu). Nvidia ekran kartlı bilgisayarlarla aşırı uyumlu çalışması ile meşurdur kendisi.
+
+Biraz da başka bir paket yönetim sistemini içeren distro verelim. Fedora rpm paket yöneticisini içeren genel amaçlı bir dağıtım.Debian’dan kullanıcı deneyimi olarak pek bir farkını göremedim. Ancak daha sık güncelleniyor ve kendi paketleri, konfigürasyonları, ıvırı zıvırı var.
+
+Bir zamanların Almanlarının yerli ve milli işletim sistemi. Fedora ile aynı paket yöneticisini kullansa da kendine ait paketleri ve optimizasyonları ile bence Fedoradan daha kullanışlı bir dağıtım. Ayrıca yast2 yönetici yazılımı da bir hayli kullanımı kolaylaştırmakta.

@@ -1,0 +1,4 @@
+Controller bulunamadığında '404' saygası yerine boş sayfa görüntüleniyordu bug fizx ile ilgili test ve değişiklik kodu
+
+Controller bulunamadığında '404' saygası yerine boş sayfa
+görüntüleniyordu bug fizx ile ilgili test ve değişiklik kodu

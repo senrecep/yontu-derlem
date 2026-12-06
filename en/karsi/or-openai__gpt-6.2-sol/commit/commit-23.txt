@@ -1,0 +1,3 @@
+Quote CSV fields that contain commas
+
+Wrap these fields in double quotes so embedded commas aren’t treated as column separators.

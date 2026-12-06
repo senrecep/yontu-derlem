@@ -1,0 +1,5 @@
+Attach users to both cycles
+
+Update the UserAssociationsService to handle adding users to two cycles when rollover is active.
+
+This was a bug that prevented users from getting the correct access when granting access using the UserAssociationService

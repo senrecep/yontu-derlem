@@ -1,0 +1,2 @@
+workflow view'ları düzenlendi
+class isimleri ve doğru path'ler eklendi

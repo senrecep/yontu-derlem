@@ -1,0 +1,7 @@
+Increase size of FIG headings, move FIG stylesheet
+
+Increases the size of all FIG headings to improve the usability of long
+pages and renames/relocates the app's stylesheet to emphasize that it is
+specific to the FIG.
+
+https://github.local/CFPB/1071-data-collection/issues/120

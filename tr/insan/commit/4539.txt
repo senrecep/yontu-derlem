@@ -1,0 +1,4 @@
+🚀 Yeni yapı tam anlamıyla kuruldu
+
+- 🧹 Eski yapıdakiler kaldırıldı
+- 💫 Eski'den yeniye otomatik düzeltme yapılmakta

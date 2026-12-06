@@ -1,0 +1,3 @@
+Prevent duplicate discount code application in the cart
+
+Apply each discount code only once so re-entering it doesn't reduce the cart total again.

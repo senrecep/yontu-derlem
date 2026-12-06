@@ -1,0 +1,10 @@
+Fully populate letter branding pools
+
+Previous migrations partially populated the letter branding pools by
+- adding NHS branding to the pool for NHS organisations
+- adding the default brand for each service to the pool
+
+This migration adds every letter branding being used by a service to the
+pool for that service's organisation. We'll need to manually check the
+letter branding pool contents after this to remove any brands we don't
+think should be there.

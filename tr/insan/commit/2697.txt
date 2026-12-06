@@ -1,0 +1,3 @@
+bootstrap içerikler.md güncellendi
+
+İçerikler platformda paylaşıma uygun hale getirildi.

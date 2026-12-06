@@ -1,0 +1,3 @@
+readme güncellendi.
+
+readme.md progress excel'i ile senkronize hale getirildi.

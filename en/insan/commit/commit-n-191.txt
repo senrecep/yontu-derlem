@@ -1,0 +1,4 @@
+Fetch paas credentials from keyvault instead of Github secrets
+
+It's more secure and easier to maintain
+Renamed environment variables as uppercase for consistency

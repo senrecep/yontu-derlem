@@ -1,0 +1,5 @@
+Sınav programı çözümlerini okuma eklendi
+
+CPSolver tarafından çözülen sınav programlarının okunması için gerekli
+olan model eklenerek, sınav programı çözüm exportlarında gerekli olan
+değişiklikler yapıldı.

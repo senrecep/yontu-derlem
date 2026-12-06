@@ -1,0 +1,1 @@
+Mailer default url'i NOKUL_HOST değişkeninden oku

@@ -1,0 +1,3 @@
+Application ve sanalfabrika modüllerinde konfig değişiklikleri yapıldı
+
+Application ve sanalfabrika modüllerinde konfig değişiklikleri yapıldı

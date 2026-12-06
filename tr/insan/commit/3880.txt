@@ -1,0 +1,1 @@
+FIX, Raporlama eklentisinde görünecek personel alanlarının sırası düzeltildi. rref #5436

@@ -1,0 +1,36 @@
+Yol tarifi al
+Başlangıç noktası
+Varış noktası
+Konumumu kullan
+Başlangıç ve varış noktalarını değiştir
+Durak ekle
+Sürüş
+Yürüyüş
+Toplu taşıma
+Bisiklet
+Rota seçenekleri
+Alternatif rotaları göster
+Ücretli yollardan kaçın
+Otoyollardan kaçın
+Feribotlardan kaçın
+Kalkış saatini seç
+Varış saatini seç
+Navigasyonu başlat
+Rotayı önizle
+Rotayı paylaş
+Sesli yönlendirmeyi kapat
+Sesli yönlendirmeyi aç
+Haritayı konumuma ortala
+Yolculuğu bitir
+Rotanın ayrıntılarını görmek için haritadaki çizgiye dokunun.
+Durakların sırasını değiştirmek için onları sürükleyin.
+Başlangıç noktası olarak bir adres ya da mevcut konumunuzu seçin.
+Tahmini varış saati trafiğe göre değişebilir.
+Rota yeniden hesaplanıyor…
+Daha hızlı bir rota bulundu.
+Varış noktanıza ulaştınız.
+Konumunuz belirlenemedi.
+Konum iznini ayarlardan açın.
+Bu iki nokta arasında rota bulunamadı.
+Seçilen saatte toplu taşıma seferi bulunamadı.
+İnternet bağlantınızı kontrol edip tekrar deneyin.

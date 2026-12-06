@@ -1,0 +1,38 @@
+Geçiş Efekti
+Geçiş Süresi
+Tüm Slaytlara Uygula
+Her Slayta Farklı Geçiş Ata
+Önizlemeyi Başlat
+Geçiş Seçenekleri
+Süreyi Sıfırla
+Varsayılan Geçişe Dön
+Geçişi Kaldır
+Yavaş
+Orta
+Hızlı
+Özel Süre
+Slayt İlerlemesi
+Fare Tıklamasıyla
+Otomatik İlerle
+Bu efekti önizlemek için boş bir slayt seçin
+Geçiş süresi sıfırdan büyük olmalıdır
+Seçili efekt bu slayt boyutuyla uyumlu değil
+Önizleme başlatılamadı, slayt sayısı yetersiz
+Değişiklikleri kaydetmeden çıkmak istediğinize emin misiniz?
+Tüm slaytlara uygulanan geçiş kaldırılamaz
+Geçiş efekti kitaplığı yüklenemedi
+Ayarlar yalnızca seçili slaytlar için güncellendi
+Seçilen efekt geçerli sürümde desteklenmiyor
+Geçiş sesi
+Ses düzeyi
+Zamanlamayı elle ayarla
+Gelişmiş efekt ayarları
+Efekt listesini yenile
+Özel efekt yükle
+Geçişi kopyala
+Geçişi yapıştır
+Geri al
+Yinele
+Tüm geçişleri temizle
+Bu işlem tüm özel geçişleri silecek, devam edilsin mi?
+Geçiş zamanlaması slayt süresini aşıyor

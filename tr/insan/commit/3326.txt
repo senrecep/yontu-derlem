@@ -1,0 +1,1 @@
+Delete php/hata-yonetimi directory

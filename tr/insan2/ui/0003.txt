@@ -1,0 +1,40 @@
+GNOME Yazılımlar
+GNOME için uygulama yöneticisi
+Yazılımlar, yeni uygulamalar ve sistem uzantılarını bulup kurmanızı ve kurulu uygulamaları kaldırmanızı sağlar.
+GNOME Yazılımlar; seçkin ve gözde uygulamaları, her uygulama için anlaşılır açıklama ve çoklu ekran görüntüleriyle beğeninize sunar. Uygulamalar, kategori listesinde gezinerek veya arama yoluyla bulunabilir. Ayrıca çevrim dışı bir güncellemeyi kullanarak sisteminizi güncellemenize olanak tanır.
+Genel bakış bölmesi
+Ayrıntılar bölmesi
+Kurulan bölmesi
+Güncellemeler bölmesi
+Güncelleme ayrıntıları
+GNOME Projesi
+Appstream dosyasını sistem konumuna kur
+Appstream dosyası sistem konumuna kuruluyor
+Uyumlu projeler listesi
+Bu; GNOME, KDE ve XFCE gibi, göstermemiz gereken uyumlu projelerin listesidir.
+GNOME Yazılımlar’da güncellemelerin ve yükseltmelerin yönetilmesi
+Eğer devre dışıysa, GNOME Yazılımlar güncellemeler bölmesini gizleyecek ve herhangi bir kendiliğinden güncelleme eylemi gerçekleştirmeyecek veya yükseltmeler için harekete geçilmeyecek.
+Güncellemeleri kendiliğinden indir ve kur
+Eğer etkinse, GNOME Yazılımlar güncellemeleri arka planda kendiliğinden indirir, ayrıca yeniden başlatma gerektirmeyenleri kurar.
+Yazılım arka planda güncellendiğinde kullanıcıyı bilgilendir
+Eğer etkinse; GNOME Yazılımlar, kullanıcı uzaktayken güncelleme gerçekleşirse kullanıcıyı bilgilendirir.
+Ölçülü bağlantıda kendiliğinden yenilemenin olup olmadığı
+Eğer etkinse, GNOME Yazılımlar ölçülü bağlantı kullanılsa bile arka planda kendini yenileyecek (kullanıcı için ücrete neden olsa da sonunda bazı üst verileri indirecek, güncellemeleri denetleyecek vb.)
+GNOME Yazılımlar’ın ilk kez çalıştırılışı olup olmadığı
+Uygulamaların yanında yıldızlı puanlamaları göster
+Uygulamaları uzak depo için öntanımlı dala göre süz
+Özgür olmayan uygulamalar kurulmadan önce bir uyarı penceresi gösterir
+Özgür olmayan uygulamalar kurulduğunda, bir uyarı penceresi gösterilebilir. Bu, o iletişim penceresinin baskılanıp baskılanmayacağını denetler.
+Gözde uygulamalar listesi
+Sistem tarafından tanımlananları geçersiz kılan, kullanılacak uygulamalar listesi.
+Son güncelleme denetiminin zaman damgası
+Son yükseltme bildirimi zaman damgası
+Güncellemeden sonra temizlenmiş ilk güvenlik güncellemesinin zaman damgası
+Son güncelleme zaman damgası
+Sistemin çevrim içi olduğu ve herhangi bir güncelleme aldığı son zaman damgası
+Kaynak ekran görüntüsünü doğrulamak için saniye türünden yaş hala geçerlidir
+Daha büyük sayılar seçmek uzak sunucuya giden tur sayısını azaltır ama ekran görüntülerindeki güncellemeleri kullanıcının görmesi daha uzun sürebilir. Değeri 0 seçmek eğer görüntü zaten önbellekteyse sunucunun hiçbir zaman denetlenmeyeceği anlamına gelir.
+Uygulama incelemeleri için kullanılacak sunucu
+İncelemeler için gereken en düşük karma puanı
+Bu sayıdan daha az karması olan incelemeler gösterilmeyecek.
+Üçüncü taraf olarak düşünülmemesi gereken resmi depolar listesi

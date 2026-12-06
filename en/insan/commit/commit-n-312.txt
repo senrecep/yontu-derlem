@@ -1,0 +1,4 @@
+Improve info unit group template logic
+
+Checking for info unit group content to be "defined" is problematic
+because None is a valid data type and returns true.

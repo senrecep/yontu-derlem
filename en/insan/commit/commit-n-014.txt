@@ -1,0 +1,3 @@
+Rename Accordion options for I18n messages
+
+Change the suffix to Text rather than HTML ahead of injecting content via textContent

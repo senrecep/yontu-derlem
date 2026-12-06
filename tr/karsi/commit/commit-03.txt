@@ -1,0 +1,10 @@
+Eski ödeme modülü kaldırıldı, yeni sağlayıcıya geçildi
+
+Eski ödeme modülü artık bakımı yapılmayan bir altyapıya bağlıydı ve
+güncel güvenlik gereksinimlerini karşılamıyordu. Ayrıca yeni ödeme
+yöntemlerini desteklemediği için genişletilmesi giderek zorlaşıyordu.
+
+Bu nedenle modül tamamen kaldırıldı ve ödeme işlemleri yeni sağlayıcı
+üzerinden yürütülecek şekilde güncellendi. Böylece daha güvenilir,
+sürdürülebilir ve kolay genişletilebilir bir ödeme altyapısı elde
+edildi.

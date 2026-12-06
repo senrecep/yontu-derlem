@@ -1,0 +1,3 @@
+Tighten lint rules and fix new warnings
+
+Resolve the warnings flagged by the stricter rules so lint checks pass.

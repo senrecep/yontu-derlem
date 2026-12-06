@@ -1,0 +1,2 @@
+Employee Edit-Save birlestirildi
+CORS allow origin kisitlamasi gevsetildi DUZELTILDI

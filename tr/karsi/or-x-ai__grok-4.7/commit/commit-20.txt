@@ -1,0 +1,5 @@
+Türkçe karakter içeren dosya adlarının indirilememesini düzelt
+
+İndirme yanıtında dosya adı Content-Disposition başlığında
+UTF-8 olarak kodlanmadığı için ç, ğ, ı, ö, ş, ü gibi karakterler
+bozuluyor ve istemci dosyayı indiremiyordu.

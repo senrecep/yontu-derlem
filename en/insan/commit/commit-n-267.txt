@@ -1,0 +1,5 @@
+Only sign out and redirect user if OIDC logout request was valid (#5758)
+
+**Why**: So that user does not get signed out for invalid requests
+
+This change is primarily to help make the code more self-documenting. Functionally it will not have any impact.

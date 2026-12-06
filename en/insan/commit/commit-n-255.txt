@@ -1,0 +1,3 @@
+Refactor the CSP allow list tooling to better reduce CSP and preserve schemes (#5842)
+
+**Why**: So we do not have repetitive and unnecessary URLs in our form action directive. This change also improves handling of mobile app schemes and preserves the schemes to ensure https is enforced on destinations unless the scheme is explicitly http.

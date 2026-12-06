@@ -1,0 +1,3 @@
+Update Readme.md
+
+Daha kolay anlaşılması için basit bir görsel ekledim

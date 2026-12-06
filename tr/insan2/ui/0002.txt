@@ -1,0 +1,40 @@
+Daha çok resim için göz at…
+Bu tür bir etki alanına otomatik olarak girilemiyor
+Böyle bir etki alanı veya alan (realm) yok
+Yanlış parola, lütfen yeniden deneyin
+Hesabınız
+Kullanıcı silinemedi
+Uzaktan yönetilen kullanıcı iptal edilemedi
+Kendi hesabınızı silemezsiniz.
+%s halen sisteme giriş yapmış durumda
+Giriş yapmış bir kullanıcıyı silmek sistemi tutarsız bir duruma sokabilir.
+%s’in dosyalarını saklamak ister misiniz?
+Kullanıcı silerken ev klasörünü, postalarını ve geçici dosyalarını bırakmak mümkün.
+Dosyaları Sil
+Dosyaları Tut
+Uzaktan yönetilen %s kullanıcısının hesabını iptal etmek istediğinizden emin misiniz?
+Sil
+Hesap devre dışı
+Bir sonraki girişte ayarlanacak
+Oturum açık
+Hesap hizmetiyle bağlantı kurulamadı
+Lütfen AccountService’in kurulu ve etkin olduğundan emin olun.
+Değişiklik yapmak için, önce * simgesine tıklayın
+Kullanıcı hesabı oluştur
+Kullanıcı hesabı oluşturmak için, önce * simgesine tıklayın
+Seçilen kullanıcı hesabını sil
+Seçilen kullanıcı hesabını silmek için, önce * simgesine tıklayın
+Üzgünüm, bu kullanıcı adı uygun değil. Lütfen başka bir tane deneyin.
+Kullanıcı adı fazlasıyla uzun.
+Kullanıcı adı “-” ile başlayamaz.
+Kullanıcı adı yalnızca a’dan z’ye küçük ya da büyük harfler, rakamlar ve şu karakterlerin herhangi birinden oluşmalıdır: . - _
+Başlangıç klasörünüzün adlandırılmasında kullanılacaktır ve sonradan değiştirilemez.
+Düğmeleri Eşleştir
+Düğmeleri işlevlerle eşleştir
+Bir kısayolu düzenlemek için, “Tuş Vuruşu Gönder” eylemini seçin, klavye kısayol düğmesine basın ve yeni tuşlara basılı tutun ya da temizlemek için Backspace tuşuna basın.
+Tabletinizi kalibre etmek için lütfen hedef işaretçilerine ekranda göründükçe dokunun.
+Yanlış tıklama saptandı, yeniden başlatılıyor…
+Uygulama tanımlı
+Tuş Vuruşu Gönder
+Monitörü Değiştir
+Ekran Yardımını Görüntüle

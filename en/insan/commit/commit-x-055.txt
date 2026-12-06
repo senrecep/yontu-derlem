@@ -1,0 +1,10 @@
+Fix and improve initialization Kerberos environment
+
+- modify password for bob as linux system user on krb5-service in order
+  to not mix with password of kerberos user principal bob@EXAMPLE.COM
+- Add file log for kadmin to avoid WARNING when kadmin session begins
+- Add option -pw for add_principal command instead of waiting for
+  password ask
+- Add -norandkey for ktadd command in order to not erase previous
+  passwork and increment kvno
+- Add trace to see Kerberos password and keytab authentication

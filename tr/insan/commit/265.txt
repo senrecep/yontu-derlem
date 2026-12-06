@@ -1,0 +1,3 @@
+Yeni modüller ini konfigürasyon değişikliği
+
+Yeni modüller 'Admin' ve 'Login modülleri için eklemelr yapılmıştır

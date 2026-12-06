@@ -1,0 +1,36 @@
+Klavye düzeni ayarları
+Düzen ekle
+Düzeni kaldır
+Varsayılan olarak ayarla
+Değişiklikleri uygula
+İptal
+Klavye düzenlerini göster
+Türkçe Q
+Türkçe F
+İngilizce (ABD)
+Düzenlerde ara
+Klavye önizlemesi
+Tuşları dene
+Bir tuşa basarak hangi karakteri yazdığını görün.
+Shift tuşunu basılı tutarak üst karakterleri görüntüleyin.
+Klavye düzeni yüklenemedi.
+Aramanızla eşleşen düzen bulunamadı.
+Giriş dili
+Düzen değiştirme kısayolu
+Kısayolu değiştir
+Kullanmak istediğiniz tuş bileşimine basın.
+Bu kısayol zaten kullanılıyor.
+Kısayolu temizle
+Düzenler arasında geçiş yap
+Etkin düzeni görev çubuğunda göster
+Her uygulama için ayrı bir düzen kullan
+Birincil düzeni listenin en üstüne taşıyın.
+Yukarı taşı
+Aşağı taşı
+Son klavye düzeni kaldırılamaz.
+Bu düzen zaten ekli.
+Varsayılan ayarlara dön
+Kaydedilmemiş değişiklikler var.
+Değişiklikler kaydedilemedi. Yeniden deneyin.
+Kaydet ve kapat
+Değişiklikleri kaydetmeden kapat

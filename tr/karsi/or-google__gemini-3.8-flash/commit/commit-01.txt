@@ -1,0 +1,1 @@
+Giriş formuna boş parola doğrulaması eklenerek sunucu hatası giderildi

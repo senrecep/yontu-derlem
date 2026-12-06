@@ -1,0 +1,40 @@
+Formül Denetleme
+Hata: Sıfıra bölme
+Hesaplama adımlarını izlemek için tıklayın
+Geçersiz başvuru!
+Ad Yöneticisi
+Hata ayıklama moduna geç
+Formülde kullanılan bir ad bulunamadı.
+#DEĞER!
+Döngüsel başvuru tespit edildi.
+Hata denetim kuralları...
+Bağımlıları göster
+İpucu: Formül çubuğunu düzenlemek için çift tıklayın.
+#BAŞV!
+Hata içeren hücreleri bul
+Otomatik hesaplama
+Formül adımlarını değerlendir
+Beklenmeyen bir hata oluştu.
+#SAYI/0!
+Etkileyenleri göster
+Hücre başvurusu geçerli değil.
+Formül yardımı
+İşlev Ekle
+Formül sözdizimi hatası
+Hata ayıklama araç çubuğu
+#AD?
+Taşma hatası: Hedef aralık dolu.
+Tüm hataları yoksay
+Formül metnini göster
+Hesaplama Seçenekleri
+El ile hesaplama
+Formüldeki hataları düzeltmek için önerileri gör.
+#YOK
+Başvuru türü geçersiz.
+Okları kaldır
+Formül denetim bölmesi
+Hata: Dizi formülü bekleniyor.
+Sayı çok büyük veya çok küçük.
+Formül sonucu hatalı, lütfen kontrol edin.
+Hata izleme penceresi
+Hücre biçimlendirmesi hatayı gizleyebilir.

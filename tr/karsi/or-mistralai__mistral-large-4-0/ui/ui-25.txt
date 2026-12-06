@@ -1,0 +1,38 @@
+Giriş Yap
+E-posta adresiniz
+Şifreniz
+Beni hatırla
+Şifremi unuttum
+Henüz hesabınız yok mu? Kayıt olun
+Google ile devam et
+Apple ile devam et
+Giriş yapılıyor...
+Ana sayfa
+Ayarlar
+Çıkış yap
+E-posta veya şifre hatalı
+Bu alan boş bırakılamaz
+Geçerli bir e-posta adresi girin
+Şifre en az 8 karakter olmalı
+Şifre en az bir büyük harf içermeli
+Şifre en az bir rakam içermeli
+Girilen şifreler birbiriyle eşleşmiyor
+Oturumunuzun süresi doldu, lütfen tekrar giriş yapın
+Çok fazla başarısız deneme; lütfen 15 dakika bekleyin
+Bağlantı sorunu, internet bağlantınızı kontrol edin
+Şifremi sıfırla
+Sıfırlama bağlantısı gönder
+Sıfırlama bağlantısı e-postanıza gönderildi
+Gelen kutunuzu ve spam klasörünüzü kontrol edin
+Bu bağlantı 30 dakika sonra geçersiz olacak
+Bu bağlantı zaten kullanılmış
+Bağlantının süresi dolmuş, yeni bir bağlantı isteyin
+Yeni şifre
+Yeni şifreyi tekrar girin
+Şifreniz başarıyla güncellendi
+Artık yeni şifrenizle giriş yapabilirsiniz
+Eski şifreniz artık geçerli değil
+Yeni şifre, geçmişte kullandığınız bir şifre olamaz
+SMS ile gelen 6 haneli doğrulama kodunu girin
+Kodu almadınız mı? Tekrar gönder
+Girdiğiniz kod hatalı

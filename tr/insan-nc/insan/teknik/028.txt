@@ -1,0 +1,35 @@
+Enerji minimizasyonu (EM), geometri ve solvent uyumu açısından iyi bir başlangıç yapısına sahip olmamızı sağlamıştır. Gerçek moleküler dinamik simülasyonlara başlamak için, proteinin etrafındaki çözücü ve iyon dengesi sağlanmalıdır. Bu noktada kontrolsüz dinamikler denenirse sistem başarısız olabilir. Bunun nedeni çözücünün genellikle kendi içinde optimize edilmiş olmasına karşın çözelti ile optimize edilmemiş olmasıdır. Simülasyonun istenilen sıcaklığa getirilmesi ve çözünen madde (protein) ile ilgili doğru yönelimin oluşturulması gerekir. Kinetik enerjilere göre doğru sıcaklığa ulaştıktan sonra uygun yoğunluğa ulaşılana kadar sisteme basınç uygulanır.
+
+Pdb2gmx’in önceki basamaklarda oluşturduğu `posre.itp` dosyası bu aşamada kullanılacaktır. `posre.itp` nin amacı, proteinin ağır atomlarına (hidrojen dışındaki atomlar) konum sınırlayıcı bir kuvvet uygulamaktır. Önemli bir enerji probleminin üstesinden gelindikten sonra harekete izin verilir. Konum sınırlamalarının faydası proteindeki yapısal değişikliklerin ilave değişkeni olmaksızın solventi, protein etrafında dengelemeye olanak sağlamalarıdır. Konum sınırlamalarının temeli (sınırlama potansiyelinin sıfır olduğu koordinatlar), `grompp` un `-r` seçeneğine iletken bir koordinat dosyası aracılığıyla sağlanır.
+
+Dengeleme genellikle iki aşamada gerçekleşir. İlk aşama NVT topluluğu (sabit parçacık sayısı, hacim ve sıcaklık) altında yürütülür. Bu topluluğa `izotermal-izokorik` ya da `kanonik` de denir. Böyle bir prosedürün zaman çerçevesi sistemin içeriğine bağlıdır ancak NVT’de sistemin sıcaklığı, istenen değerde bir platoya ulaşmalıdır. Sıcaklık henüz sabitlenmediyse ek süre gerekecektir. Genelde 100-200 ps yeterlidir, bu örnek için 100 ps NVT dengelemesi yapılacaktır. Bu işlem kullandığınız cihaza bağlı olarak zaman alabilir (16 çekirdekte paralel olarak çalıştırılırsa 1 saatten az sürebilir) [http://www.mdtutorials.com/gmx/lysozyme/01_pdb2gmx.html (Erişim tarihi: 15.07.2021)].
+
+`mdp` dosyasını oluşturmak için öncelikle şu linkteki metni kopyalayın:
+
+Terminalde `nano nvt.mdp` yazarak bir mdp dosyası oluşturun, `CTRL+v` ile yapıştırın ve `y` ile kaydedin. nvt.mdp dosyası oluşturuldu.
+
+EM adımında yaptığımız gibi grommp ve mdrun kullanacağız.
+
+Kullanılan parametrelerin tam açıklamaları GROMACS el kitabında bulunabilir. mdp dosyasındaki birkaç parametre şu şekildedir:
+
+gen_vel = yes: Hızlanmayı başlatır. Farklı rastgele tohumların (gen_seed) kullanılması farklı başlangıç hızları verir ve bu nedenle aynı başlangıç yapısından farklı simülasyonlar yürütülebilir.
+
+Sistem sıcaklığını seçmek ve çıkmak için `16 0` yazınız.
+
+Grafikten sistem sıcaklığının hızlı bir şekilde hedef sıcaklık olan 300 K’e ulaştığı ve denge süresince sabit kaldığı görülmektedir.
+
+Yapılan NVT dengelemesi, sistem sıcaklığının dengelenmesini sağlamıştır. Veri toplamadan önce, sistemin basıncı ve dolayısıyla yoğunluğu stabilize edilmelidir. Basınç dengelemesi sabit bir NPT (parçacık sayısı, basınç, sıcaklık) topluluğu etkisi altında gerçekleştirilir. Topluluğa `izotermal-izobarik` topluluk da denir ve deneysel koşullara çok benzer.
+
+Linkteki metni kopyalayınız ve terminalde `nano npt.mdp` yazarak bir mdp dosyası oluşturunuz, ve `CTRL+v` ile yapıştırınız ve `y` ile kaydediniz.
+
+Bu dosya NVT dengelemesinde kullanılan dosyaya benzerdir. Bazı farklılıklar ise;
+
+continuation = yes: NVT dengeleme aşamasından simülasyona devam ediliyor.
+
+gen_vel = no: Hızlar yörüngeden okunmaktadır (aşağıdaki gibi).
+
+NVT dengelemesinde yaptığımız gibi `grompp` ve `mdrun` kullanılacaktır. NVT dengelemesinden kontrol noktası dosyasını dahil etmek için ‘-t’nin eklendiği unutulmamalıdır. Bu dosya simülasyona devam etmek için gereken tüm durum değişkenlerini içermektedir. NVT sırasında üretilen hızları korumak için bu dosya eklenmelidir. Koordinat dosyası (-c), NVT simülasyonunun son çıktısıdır.
+
+Sistemin basıncını seçmek ve çıkmak için `18 0` yazın. Grafiği görmek içinse `xmgrace pressure.xvg` yazın.
+
+Basınç değerinin 100 ps dengeleme süresince geniş ölçüde dalgalandığı grafikten görülmektedir ancak bu beklenmedik bir durum değildir. Bu verilerin hareketli ortalaması kırmızı çizgiyle görülmektedir. Dengeleme süresince basıncın ortalama değeri `7.5 ± 160.5 bar` dır. Referans basıncı 1 bar olduğundan bu sonuç kabul edilebilir mi? Basınç, büyük ortalama kare kök dalgalanmasından (160.5 bar) da anlaşılacağı gibi, bir MD simülasyonu boyunca geniş ölçüde dalgalanan bir miktardır. Yani istatistiksel olarak konuşursak, elde edilen ortalama (7.5 ± 160.5 bar) ile hedef/referans değeri (1 bar) birbirine oldukça yakındır.

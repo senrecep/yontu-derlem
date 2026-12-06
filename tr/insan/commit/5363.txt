@@ -1,0 +1,3 @@
+[feature]-[341]-[semver:minor]-Diary güncellendi.
+
+#341

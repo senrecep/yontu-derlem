@@ -1,0 +1,3 @@
+Use component name for variable
+
+The element with the `[data-module="govuk-header"]` should be the header itself, not the toggle button within it, so use a variable name that accurately reflects what it represents.

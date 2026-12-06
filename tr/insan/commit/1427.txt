@@ -1,0 +1,5 @@
+view layout bug fix
+
+view layout bug fix, aynı action ismi ve layout template olduğu zaman
+son yüklenen modülün layout u alınıyordu, bu nedenle çakışan isimli
+dosyalar ve config dosyası edğiştirildi

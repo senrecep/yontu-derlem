@@ -1,0 +1,3 @@
+Show a warning when the login password is empty
+
+Warn the user instead of returning a server error when they submit the login form without a password.

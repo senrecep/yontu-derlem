@@ -1,0 +1,7 @@
+docs(readme): update nightly dependency url
+
+As of the github disabling on support of 'git://' protocol,
+update nightly dependency url
+
+https://github.blog/2021-09-01-improving-git-protocol-security-github/#no-more-unauthenticated-git
+https://docs.npmjs.com/cli/v8/configuring-npm/package-json#github-urls

@@ -1,0 +1,1 @@
+TabNavigator ikonları koda eklendi, upload > uploads olarak değiştirildi

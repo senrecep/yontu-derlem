@@ -1,0 +1,3 @@
+Rename curriculum directory
+
+Sistem genelinde curriculum dizini course_management olarak yeniden adlandırıldı

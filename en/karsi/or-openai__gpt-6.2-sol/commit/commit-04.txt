@@ -1,0 +1,3 @@
+Fix date field shifting by one day
+
+The date field was treated as a timestamp, so converting it between time zones could cross midnight and change the calendar date. Preserve the date without applying a time zone conversion.

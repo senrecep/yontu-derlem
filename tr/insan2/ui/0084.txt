@@ -1,0 +1,40 @@
+SSL kusurlu bir karşılama kaydı aldı.
+SSL kusurlu bir uygulama veri kaydı aldı.
+SSL beklenmeyen bir karşılama isteği iletisi aldı.
+SSL beklenmeyen bir istemci karşılama iletisi aldı.
+SSL beklenmeyen bir sunucu karşılama iletisi aldı.
+SSL beklenmeyen bir sertifika karşılama iletisi aldı.
+SSL beklenmeyen bir sunucu anahtar değişimi karşılama iletisi aldı.
+SSL beklenmeyen bir sertifika isteği karşılama iletisi aldı.
+SSL, beklenmeyen bir Server Hello Done el sıkışma iletisi aldı.
+SSL beklenmeyen bir sertifika doğrulaması karşılaşama iletisi aldı.
+SSL beklenmeyen bir bitiş karşılama iletisi aldı.
+SSL beklenmeyen bir şifreleme değişim kaydı aldı.
+SSL beklenmeyen bir uyarı kaydı aldı.
+SSL beklenmeyen bir karşılama kaydı aldı.
+SSL beklenmeyen bir uygulama veri kaydı aldı.
+SSL bilinmeyen bir içerik türüyle ilgili kayıt aldı.
+SSL bilinmeyen bir türde karşılama iletisi aldı.
+SSL bilinmeyen tanım taşıyan bir uyarı kaydı aldı.
+SSL eşi bu bağlantıyı kesti.
+SSL eşi aldığı karşılama iletisini beklemiyordu.
+SSL eşi aldığı SSL kaydını açmayı başaramadı.
+SSL eşi kabul edilebilir sayıda güvenlik değişkeniyle karşılıklı görüşmeyi sağlayamadı.
+SSL eşi kabul edilemez içerik yüzünden karşılama iletisini geri çevirdi.
+SSL eşi aldığı türdeki sertifikaları desteklemiyor.
+SSL eşi aldığı sertifikada belirlenemeyen bir sorun yaşadı.
+SSL rastlantısal numara üretecinde bir sorun yaşadı.
+Sertifikanızın doğruluğunu kanıtlayacak veri, sayısal olarak imzalanamadı.
+SSL karşı tarafın sertifikasından genel anahtarı çıkaramadı.
+SSL sunucusu anahtar değiştirme karşılaması sırasında belirtilmemiş bir hatayla karşılaştı.
+SSL istemcisi anahtar değiştirme karşılaması sırasında belirtilmemiş bir hatayla karşılaştı.
+Seçili şifreleme takımındaki toplu veri şifreleme çözüm yolu başarısız oldu.
+Seçili şifreleme takımındaki toplu veri şifre çözme çözüm yolu başarısız oldu.
+Temeli oluşturan yuvaya şifreli veri yazmaya çalışma girişimi başarısız oldu.
+MD5 derleme işlevi çalışmadı.
+SHA-1 derleme işlevi çalışmadı.
+MAC hesaplaması başarısız oldu.
+Simetrik anahtar içeriği üretimi başarısız oldu.
+İstemci anahtar değişim iletisindeki simetrik anahtar çözülemedi.
+SSL sunucusu yerel düzeydeki genel anahtarla dışa aktarılan şifreleme takımını kullanmayı denedi.
+PKCS11 kodu, bir IV'yi bir değişkene çeviremedi.

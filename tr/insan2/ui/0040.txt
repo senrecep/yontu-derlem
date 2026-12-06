@@ -1,0 +1,40 @@
+Grafikte sürüklediğiniz yere eliptik bir etkin nokta çizer. Daha sonra etkin nokta için Adres ve Metin girebilir ve ardından URL'nin açılmasını istediğiniz Çerçeveyi seçebilirsiniz.
+Grafikte çokgen bir etkin nokta çizer. Bu simgeye tıklayın, grafikte sürükleme yapın ve ardından çokgenin bir kenarını tanımlamak için tıklayın. Sonraki kenarın sonunu yerleştirmek istediğiniz yere gidin ve ardından tıklayın. Çokgenin bütün kenarlarını çizene kadar tekrarlayın. Bitirdiğinizde, çokgeni kapatmak için çift tıklayın. Daha sonra etkin nokta için Adres ve Metin girebilir ve ardından URL'nin açılmasını istediğiniz Çerçeveyi seçebilirsiniz.
+Serbest Çokgen
+Serbest biçimli bir çokgeni temel alan bir etkin nokta çizer. Bu simgeye tıklayın ve etkin noktayı çizmek istediğiniz yere gidin. Serbest biçimli bir çizgi sürükleyin ve şekli kapatmak için bırakın. Daha sonra etkin nokta için Adres ve Metin girebilir ve ardından URL'nin açılmasını istediğiniz Çerçeveyi seçebilirsiniz.
+Seçilmiş olan sıcak nokta alanının şeklini yer tutucu noktalarının düzenlenmesi yoluyla değiştirmenize olanak sağlar.
+Seçilmiş sıcak nokta şeklinin bağımsız yer tutucu noktalarını taşımanıza olanak sağlar.
+Sıcak nokta alanı kenarına tıkladığınız konumda bir yer tutucu ekler.
+Seçilmiş yer tutucuyu siler.
+Etkin
+Seçilmiş sıcak nokta alanındaki köprüyü etkinleştirir veya devre dışı bırakır.
+Makro...
+Bir tarayıcıda seçilmiş sıcak nokta alanına tıkladığınız zaman çalıştırılacak makroyu atamanıza olanak sağlar.
+Seçilmiş sıcak nokta için özellikleri belirlemenize imkan tanır.
+Çerçeve:
+Fare işaretçisi bir tarayıcıdaki etkin nokta üzerinde durduğunda görüntülemek istediğiniz metni girin. Bu metin yardımcı teknolojiler tarafından da kullanılacak.
+Alternatif Metin:
+Resmi göremeyen kişiler için resim haritasının temel özelliklerinin kısa bir tanımını girin.
+Seçili etkin noktaya tıkladığınızda açmak istediğiniz dosyanın URL'sini girin.
+Sıcak noktalara tıklayıp düzenleyebilmeniz için görüntü haritasını gösterir.
+Bir grafik veya bir grup grafik üzerinde etkin noktalar adı verilen belirli alanlara URL eklemenize imkan sağlar. Bir görüntü haritası, bir veya daha fazla etkin noktadan oluşan bir gruptur.
+Tanımlama...
+En Öne Getir
+Öne Getir
+Arkaya Gönder
+En Arkaya Gönder
+Tümünü Seç
+Parlak
+Soluk
+Bağlantılı Grafiği Onayla
+%FILENAME dosyası belgenizin içerisine kaydedilmedi, sadece bağ olarak atıfta bulunuldu.
+Dosyaların yerini değiştirirseniz veya silerseniz bu tehlikeli olabilir. Grafiği belge içerisine dahil etmeyi ister misiniz?
+Bağlantıyı Koru
+Gömülü Grafik
+Bir grafiğe bağlantı kurarken sor
+Oynat:
+Atla:
+Ses düzeyi:
+Formlar için Ad Boşluğu
+Listeye yeni alanlar ekler.
+Seçili isim uzayını düzenler.

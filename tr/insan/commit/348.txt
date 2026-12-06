@@ -1,0 +1,3 @@
+Admin Arayüz şablonu için gereken js,css ve imaj dosyaları eklendi
+
+Admin Arayüz şablonu için gereken js,css ve imaj dosyaları eklendi

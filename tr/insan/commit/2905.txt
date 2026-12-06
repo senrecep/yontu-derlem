@@ -1,0 +1,3 @@
+localStorage farklı türde veri eklemek
+
+localStorage farklı türde veri eklemek ile ilgili sorular eklendi.

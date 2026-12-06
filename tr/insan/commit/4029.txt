@@ -1,0 +1,1 @@
+çatı limiti ve hedef tanımı kopyala route'ları düzeltildi.

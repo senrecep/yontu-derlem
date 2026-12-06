@@ -1,0 +1,4 @@
+Change the way to shrink MySQLCluster CRD
+
+The old way caused a trobule with Argo CD.
+Also, this commit prepares for v0.9.1.

@@ -1,0 +1,1 @@
+Rename dosya-dahil-etme.md to readme.md

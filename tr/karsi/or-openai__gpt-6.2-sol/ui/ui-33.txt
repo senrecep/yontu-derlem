@@ -1,0 +1,37 @@
+Çevir
+Kaynak dil
+Hedef dil
+Dili otomatik algıla
+Dillerin yerini değiştir
+Çevirmek istediğiniz metni yazın veya yapıştırın.
+Metni temizle
+Çeviriyi kopyala
+Çeviri panoya kopyalandı.
+Sesli oku
+Okumayı durdur
+Konuşarak çevir
+Konuşmaya başlamak için mikrofona dokunun.
+Mikrofon erişimi kapalı. Ayarlardan izin verebilirsiniz.
+Kamerayla çevir
+Metni kamera çerçevesine alın.
+Görselde okunabilir metin bulunamadı.
+Fotoğraf seç
+Dosya yükle
+Bu dosya biçimi desteklenmiyor.
+Çeviri geçmişi
+Kayıtlı çeviriler
+Çeviriyi kaydet
+Kayıtlı çevirilerden kaldır
+Geçmişte ara
+Henüz kayıtlı çeviriniz yok.
+Bu çeviriyi geçmişten silmek istiyor musunuz?
+Sil
+Vazgeç
+Çevrimdışı diller
+Dil paketini indir
+İndirme tamamlanamadı. Yeniden deneyin.
+İnternet bağlantınızı kontrol edin.
+Çeviri hazırlanıyor…
+Çeviri tamamlanamadı. Lütfen tekrar deneyin.
+Ayarlar
+Yardım ve geri bildirim

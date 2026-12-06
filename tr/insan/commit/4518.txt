@@ -1,0 +1,4 @@
+🚀 Yeni versiyon 2.2
+
+- 📑 `-s` komutu ile son komut argümanları saklama özelliği eklendi
+- ✨ Kodda verimlilik sağlandı

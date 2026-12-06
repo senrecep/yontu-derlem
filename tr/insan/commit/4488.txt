@@ -1,0 +1,3 @@
+👨‍🔧 Hatalı None değerleri düzeltildi (#12)
+
+* 👨‍🔧 Hatalı None değerleri düzeltildi

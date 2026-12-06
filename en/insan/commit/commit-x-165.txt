@@ -1,0 +1,5 @@
+[INTERNAL] Invalid JSON: Fix unit tests for Node 19
+
+Node 19 has a new error message for invalid JSON. Instead of
+"Unexpected token o in JSON at position 1" it now reads
+"Unexpected token 'o', "no json" is not valid JSON"

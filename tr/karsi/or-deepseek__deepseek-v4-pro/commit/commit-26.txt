@@ -1,0 +1,3 @@
+Webhook isteklerine imza doğrulaması eklendi
+
+Gelen webhook isteklerinin geçerliliğini ve bütünlüğünü doğrulamak için imza kontrolü eklendi.

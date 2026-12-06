@@ -1,0 +1,39 @@
+Kasayı Aç
+Ana parolanızı girin
+Parola yanlış, lütfen tekrar deneyin
+Parmak İzi ile Aç
+Kasa kilitlendi
+Oturumunuz hareketsizlik nedeniyle sonlandırıldı
+Ana Parolamı Unuttum
+Caps Lock açık
+Çok fazla hatalı deneme yapıldı, 5 dakika sonra tekrar deneyin
+Şimdi Kilitle
+Ayarlar
+Kasayı Kilitle
+Biyometrik doğrulama başarısız oldu
+Parolayı Göster
+Parolayı Gizle
+Bu parola bir veri ihlalinde görüldü
+Parolayı Değiştir
+Zayıf parola: en az 12 karakter kullanın
+Kurtarma Anahtarını Kullan
+Kurtarma anahtarı geçersiz
+İptal
+Devam Et
+Kasa dosyası bozuk ya da okunamıyor
+Yedekten Geri Yükle
+Panoya kopyalandı, 30 saniye sonra temizlenecek
+Otomatik kilitleme süresi
+Hiçbir zaman
+1 dakika sonra
+Bu cihaz tanınmıyor, kimliğinizi doğrulayın
+Doğrulama kodunu girin
+Kod süresi doldu, yeni bir kod isteyin
+Kodu Yeniden Gönder
+Sunucuya bağlanılamadı, çevrimdışı modda çalışılıyor
+Yeniden Dene
+Eşitleme çakışması algılandı
+İki parola aynı değil
+Uygulamadan Çık
+Bu işlem geri alınamaz, emin misiniz?
+Kasayı Sil

@@ -1,0 +1,1 @@
+NTP senkronizasyon düzeltmesi güncellendi

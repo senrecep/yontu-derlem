@@ -1,0 +1,3 @@
+Kme çalışanı auth kontrol servisleri service manager'a eklendi
+
+Kme çalışanı auth kontrol servisleri service manager'a eklendi

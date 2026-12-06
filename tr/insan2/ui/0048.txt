@@ -1,0 +1,40 @@
+Sayfa içeriğini yakınlaştırmadan gösteren bir PDF dosyası oluşturmak için tıklayın. Eğer okuyucu yazılımınız varsayılan olarak bir yakınlaştırma etkenine sahipse, sayfa o yakınlaştırma etkeni ile gösterilir.
+Pencereye uydur
+Okuyucu penceresinin içini tamamen dolduracak şekilde yakınlaştırılan bir PDF dosyası oluşturmak için seçin.
+Genişliği sığdır
+Okuyucu penceresi genişliğini tamamen dolduracak şekilde yakınlaştırılan bir PDF dosyası oluşturmak için seçin.
+Görünürlüğe uydur
+Okuyucu penceresi genişliğine yakınlaştırılıp sığdırılan sayfadaki metin ve grafikleri gösteren PDF dosyası üretmek için seçin.
+Yakınlaşma oranı:
+Okuyucu PDF dosyasını açtığında kullanılacak yakınlaştırma katsayısını seçin.
+Büyütme
+Sayfaları okuyucu yazılımının düzen ayarlarına göre gösteren bir PDF dosyası oluşturmak için seçin.
+Tek sayfa
+Her seferinde bir sayfa gösteren bir PDF dosyası oluşturmak için seçin.
+Sürekli
+Sayfaları sürekli bir dikey sütunda gösteren bir PDF dosyası oluşturmak için seçin.
+Sürekli tarama
+Sayfaları sürekli bir sütunda yan yana gösteren bir PDF dosyası oluşturmak için seçin. İkiden fazla sayfa için ilk sayfa sağda görüntülenir.
+İlk sayfa solda
+Sayfaları sürekli bir sütunda yan yana gösteren bir PDF dosyası oluşturmak için seçin. İkiden fazla sayfa için ilk sayfa solda görüntülenir. Seçenekler iletişim kutusunda Dil ayarları - Diller'de karmaşık metin düzeni desteğini etkinleştirmelisiniz.
+Sayfa Düzeni
+XML Süzgecini Test Et: %s
+Dışa aktarılacak XSLT
+Belgeyi dönüştür
+Gözat...
+XML dışa aktarma süzgecini uygulamak istediğiniz dosyayı konumlandırın. Dönüştürülmüş dosyanın XML kodu dönüştürmeden sonra varsayılan XML düzenleyicinizde açılır.
+Mevcut Belge
+XML filtre kıstasına uyan en önde açılmış dosya filtreyi test etmek için kullanılacaktır. Mevcut XML dışa aktarım filtresi dosyayı dönütürür ve sonuç XML kodu XML Filtre çıktısı penceresi içerisinde gösterilir.
+Dönüştürme sekmesinde girdiğiniz XSLT süzgecinin dosya adını görüntüler.
+XSLT süzgecini test etmek için kullanmak istediğiniz belgenin adını gösterir.
+İçe aktırılacak XSLT
+Bir dosya seçim iletişim penceresi açar. Seçili dosya mevcut XML içeri aktarım filtresi kullanılarak açılır.
+Güncel Dosya
+Bu iletişim penceresi ile en son açılmış belgeyi tekrar açar.
+İçe aktarılacak şablon
+Kaynağı görüntüle
+İçe aktarmadan sonra varsayılan XML düzenleyicinizde seçilen belgenin XML kaynağını açar.
+Dosyayı dönüştür
+Dönüştürme sekme sayfası üzerine girdiğiniz taslağın dosya adını gösterir.
+İçe aktar
+Seçili XML süzgeci tarafından kullanılan XSLT çalışma sayfasını test eder.

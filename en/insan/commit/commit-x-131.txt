@@ -1,0 +1,5 @@
+fix(gauge): Fix size mismatch w/o gauge multi label text is hidden
+
+Fix gauge's size to be same when label text is hidden
+
+Fix #2799

@@ -1,0 +1,1 @@
+REMOVED: unitime a ait artik kullanilmayan jar dosyalari kaldirildi. unitime cp solveri ayri bir servis gibi kullandigimiz icin  burada sadece ilgili serivisin deploy edilmesi icin gerekli dosyalari biraktik. containerlarda git kullandigimiz icin deploy sureleri de kisalmis oluyor.

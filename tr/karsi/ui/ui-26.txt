@@ -1,0 +1,37 @@
+Geçiş Ekle
+Geçişi Kaldır
+Tüm Slaytlara Uygula
+Geçiş Süresi
+Önizle
+Solma
+İtme
+Silme
+Bölme
+Yakınlaştır
+Kıvrılma
+Döndür
+Rastgele Geçiş
+Efekt Seçenekleri
+Fare tıklatıldığında ilerle
+Şu süreden sonra ilerle
+Geçiş sesi
+Ses yok
+Sonraki sese kadar döngü
+Geçişler
+Geçiş efektlerini görmek için slaytı önizleyin.
+Geçiş süresini saniye cinsinden girin.
+Birden fazla slayt seçerek aynı geçişi hepsine uygulayabilirsiniz.
+Otomatik ilerleme süresi, geçiş süresinden kısa olamaz.
+Geçiş süresi 0,01 ile 59,00 saniye arasında olmalıdır.
+Seçilen geçiş bu slayt türünde kullanılamıyor.
+Ses dosyası yüklenemedi. Dosya biçimi desteklenmiyor olabilir.
+Geçiş uygulanamadı. Lütfen tekrar deneyin.
+Önizleme başlatılamadı: Grafik sürücüsü bu efekti desteklemiyor.
+Geçiş ayarları kaydedilmedi.
+Sağdan
+Soldan
+Yukarıdan
+Aşağıdan
+Geçişi Kopyala
+Geçişi Yapıştır
+Varsayılana Sıfırla

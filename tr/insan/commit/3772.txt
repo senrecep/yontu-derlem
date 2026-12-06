@@ -1,0 +1,1 @@
+ADD, Rapor datası metod iskeleti oluşturuldu. rref #5595

@@ -1,0 +1,12 @@
+Generate reproducible build output (#243)
+
+By deriving `project.build.outputTimestamp` from the timestamp of the 
+most recent commit, the timestamp embedded in generated JARs no longer
+depends on the exact time at which the artifacts are built. As such
+repeated executions of `mvn clean install` yield byte-for-byte identical
+results.
+
+This change requires replacing `buildnumber-maven-plugin` with
+`git-commit-id-maven-plugin`.
+
+See https://maven.apache.org/guides/mini/guide-reproducible-builds.html

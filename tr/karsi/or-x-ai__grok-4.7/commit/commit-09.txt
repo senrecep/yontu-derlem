@@ -1,0 +1,3 @@
+Arama kutusuna yazarken istekleri geciktir
+
+Her tuş vuruşunda istek gönderiliyordu; gereksiz istekleri azaltmak için gecikme eklendi.

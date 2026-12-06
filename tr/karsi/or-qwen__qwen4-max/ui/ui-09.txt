@@ -1,0 +1,41 @@
+Kırp
+Görüntüyü döndürmek için köşe tutamacını sürükleyin
+Farklı Kaydet…
+Katman kilitli olduğu için düzenlenemiyor
+Fırça Sertliği
+Seçimi Temizle
+Bu işlem geri alınamaz, devam edilsin mi?
+Yakınlaştır
+Katmanı Çoğalt
+Dosya açılamadı, biçim desteklenmiyor
+Otomatik Düzelt
+Parlaklık ve kontrastı ayarlar
+Dışa Aktar
+Yetersiz bellek, işlem durduruldu
+Kırmızı Göz Düzeltme
+Tuvali Görünüme Sığdır
+Fırça boyutunu köşeli parantez tuşlarıyla değiştirin
+Keskinleştir
+Seçili katman boş, önce bir alan seçin
+Geri Al
+Yinele
+Değişiklikler kaydedilmedi, yine de kapatılsın mı?
+Bulanıklaştır
+Gürültüyü Azalt
+Renk Dengesi
+Ton Eğrisi
+Katmanları Birleştir
+Şeffaflığı Kilitle
+Maskeyi Devre Dışı Bırak
+Ön ayar bulunamadı, varsayılan değerler yüklendi
+Yazı tipi yüklenemedi, yerine varsayılan kullanılıyor
+Damga Aracı
+Örneklemek için Alt tuşuna basılı tutarak tıklayın
+Kaydetme başarısız oldu, disk alanını denetleyin
+Histogramı Göster
+Izgarayı Göster
+Kılavuz Çizgilerini Temizle
+Tam Ekran
+Son kullanılan araca döner
+Seçim kenarını yumuşatmak için değer girin
+Katman sayısı sınırına ulaşıldı

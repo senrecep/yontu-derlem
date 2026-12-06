@@ -1,0 +1,1 @@
+display, caption & sub kalktı font scale eklendi

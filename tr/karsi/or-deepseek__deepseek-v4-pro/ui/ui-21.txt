@@ -1,0 +1,44 @@
+Yazdır
+İptal
+Uygula
+Tamam
+Yardım
+Özellikler
+Tercihler
+Varsayılanlara Dön
+Gelişmiş Ayarlar
+Test Sayfası Yazdır
+Bakım
+Mürekkep Seviyesi
+Kafayı Temizle
+Hizalama Yap
+Sürücüyü Güncelle
+Yazıcı Ekle
+Kaldır
+Duraklat
+Devam Et
+Tümünü İptal Et
+Yazdırma Kuyruğu
+Çevrimiçi
+Çevrimdışı
+Paylaşım
+Varsayılan Yazıcı Olarak Ayarla
+Yazdırma Tercihleri
+Sürücüyü Kaldır
+Yazdırmayı başlatır
+Geçerli ayarları kaydeder
+Pencereyi kapatır
+Gelişmiş seçenekleri gösterir
+Kağıt sıkışması oluştu
+Mürekkep seviyesi düşük
+Toner azaldı
+Yazıcı kapalı veya çevrimdışı
+Beklenmeyen bir hata oluştu
+Yazdırma işi başarısız oldu
+Bellek yetersiz
+Kağıt yok
+Kapak açık
+USB bağlantısı algılanmadı
+Yazıcı yanıt vermiyor
+Mürekkep kartuşu tanınmadı
+Ağ bağlantısı kesildi

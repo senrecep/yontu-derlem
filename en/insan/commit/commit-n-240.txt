@@ -1,0 +1,3 @@
+Add feature flag as a condition
+
+This is to prevent the border from rendering incorrectly before the `new_publish_navigation` feature flag is activated

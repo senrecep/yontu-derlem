@@ -1,0 +1,3 @@
+✨ Debuglar sadeleştirildi
+
+👮‍♂️ Sadece dosya değişikliği duurmunda yazma  eklendi

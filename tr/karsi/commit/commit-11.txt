@@ -1,0 +1,11 @@
+Sipariş tablosuna rapor sorgusu için indeks ekle
+
+Rapor sorgusu sipariş tablosunda tam tablo taraması yapıyordu.
+Sorgunun filtrelediği ve sıraladığı kolonlara indeks eklendi.
+
+Ölçülen fark (<ortam>, ~<N> satır):
+- Önce: <X> ms
+- Sonra: <Y> ms (~<X/Y> kat hızlı)
+
+EXPLAIN çıktısında tam tablo taraması yerine artık indeks
+taraması görünüyor.

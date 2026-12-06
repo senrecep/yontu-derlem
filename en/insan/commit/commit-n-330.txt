@@ -1,0 +1,11 @@
+Update FIG TOC to use native Intersection Observer API
+
+FIG pages have a table of contents in the sidebar that uses a "scrollspy"
+pattern--the section being currently viewed is highlighted in the TOC.
+
+Instead of manually keeping track of DOM node locations, it's cleaner and
+more performant to use an intersection observer to update the TOC whenever
+a section intersects the upper portion of the viewport.
+
+See https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+See https://github.local/CFPB/1071-data-collection/issues/163

@@ -1,0 +1,38 @@
+Oturum aç
+Şifremi unuttum
+Beni hatırla
+E-posta adresi
+Parola
+Göster
+Gizle
+Devam et
+Sıfırlama bağlantısı gönder
+Bağlantıyı yeniden gönder
+Yeni parola belirle
+Parolayı onayla
+Kaydet ve oturum aç
+Hesabım
+Güvenlik ayarları
+Oturumu kapat
+Yardım merkezi
+Dil seçenekleri
+İki adımlı doğrulama
+Parolanızı görmek için simgeye dokunun
+Büyük harf kilidi açık
+Bu bağlantı 15 dakika boyunca geçerlidir
+Doğrulama kodunu 6 haneli olarak girin
+E-posta adresi veya parola hatalı. Lütfen tekrar deneyin.
+Bu alan boş bırakılamaz.
+Geçerli bir e-posta adresi girin.
+Parola en az 8 karakter olmalıdır.
+Parolalar eşleşmiyor.
+Yeni parolanız önceki parolanızla aynı olamaz.
+Çok fazla başarısız deneme yaptınız. 5 dakika sonra tekrar deneyin.
+Sıfırlama bağlantısının süresi dolmuş. Yeni bir bağlantı isteyin.
+Bu e-posta adresiyle kayıtlı bir hesap bulunamadı.
+Hesabınız askıya alınmış. Destek ekibiyle iletişime geçin.
+Sunucuya ulaşılamıyor. İnternet bağlantınızı kontrol edin.
+Sıfırlama bağlantısı gönderildi, gelen kutunuzu kontrol edin.
+Kod hatalı veya süresi dolmuş.
+Oturumunuz sona erdi. Lütfen yeniden oturum açın.
+Parolanız güncellendi.

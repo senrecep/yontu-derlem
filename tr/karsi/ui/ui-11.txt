@@ -1,0 +1,36 @@
+Bağlan
+Bağlantıyı Kes
+Wi-Fi
+Ethernet
+Uçak Modu
+Kaydet
+İptal
+Uygula
+Ağı Unut
+Gelişmiş Ayarlar
+Ağ ayrıntılarını göster
+Yeni ağ ekle
+Gizli ağa bağlan
+Otomatik olarak bağlan
+Proxy ayarları
+DNS sunucusu
+IP adresi atama: Otomatik (DHCP)
+IP adresi atama: Elle
+Ölçülü bağlantı olarak ayarla
+Ağ sorun gidericisini çalıştır
+Ağ bağdaştırıcısını sıfırla
+Kullanılabilir ağları yenile
+Mobil etkin nokta
+VPN bağlantısı ekle
+Ölçülü bağlantılarda bazı uygulamalar daha az veri kullanabilir.
+Ağ adı (SSID) büyük/küçük harfe duyarlıdır.
+Rastgele donanım adresi kullanmak gizliliğinizi korumaya yardımcı olur.
+Güvenlik anahtarını cihazınızın arkasındaki etikette bulabilirsiniz.
+Bu ağa bağlanılamıyor.
+Girdiğiniz parola yanlış. Lütfen tekrar deneyin.
+IP adresi alınamadı. Yönlendiricinizi yeniden başlatmayı deneyin.
+DNS sunucusu yanıt vermiyor.
+Geçersiz IP adresi biçimi.
+Ağ bağdaştırıcısı bulunamadı.
+Bağlantı zaman aşımına uğradı.
+Proxy sunucusuna ulaşılamıyor.

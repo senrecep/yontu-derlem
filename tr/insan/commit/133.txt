@@ -1,0 +1,1 @@
+pagination ve group by üzerine not eklendi.

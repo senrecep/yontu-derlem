@@ -1,0 +1,3 @@
+Swap toEqual for toBe.
+
+toEqual runs deep equality checking, however as we're only comparing strings, we don't need this ability.

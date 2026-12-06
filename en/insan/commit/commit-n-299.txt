@@ -1,0 +1,4 @@
+Enforce unique page category slugs (#7371)
+
+This commit adds a new Python test that fails if there are duplicate
+page category slugs in the hardcoded list in ref.py.

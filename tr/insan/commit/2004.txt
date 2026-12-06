@@ -1,0 +1,1 @@
+Görevlendirme yoksa column görünmesin

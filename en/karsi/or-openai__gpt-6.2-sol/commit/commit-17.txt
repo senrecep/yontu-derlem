@@ -1,0 +1,3 @@
+Move slow tests to a separate CI job
+
+Keep the main CI job focused on fast tests while preserving coverage by running slow tests independently.

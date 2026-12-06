@@ -1,0 +1,1 @@
+Modelleri JSON serialize ederken gösterilecek field lar belirlendi, genel iyileştirmeler

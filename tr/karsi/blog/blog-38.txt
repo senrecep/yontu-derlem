@@ -1,0 +1,9 @@
+Her şey bir sabah, mutfağın ışığını kapatmayı unutup işe gittiğimi fark etmemle başladı. Akşam eve döndüğümde yanan lambaya bakarken kendime şunu sordum: Bunu neden hâlâ elle yapıyorum?
+
+O hafta sonu çekmecede tozlanan eski bir Raspberry Pi'yi çıkardım ve Home Assistant kurdum. İlk denemede tabii ki hiçbir şey çalışmadı. Ağ ayarlarıyla boğuşurken gecenin ikisini ettim, bir ara her şeyi bırakmayı bile düşündüm. Ama o ilk lamba telefonumdan yandığında hissettiğim sevinci anlatamam; çocuk gibi odada zıpladım.
+
+Sonrası çorap söküğü gibi geldi. Önce birkaç ucuz Zigbee sensörü aldım. Şimdi banyonun nemi artınca fan kendiliğinden çalışıyor, gün batarken salonun ışıkları yavaşça açılıyor, ben evden çıkınca kombi kendini kısıyor. Elektrik faturasında küçük ama gurur verici bir düşüş bile oldu.
+
+Tabii her şey pürüzsüz değil. Bir keresinde yazdığım hatalı bir otomasyon yüzünden gece üçte bütün ışıklar yandı. Ev arkadaşım bunu hâlâ yüzüme vuruyor.
+
+Yine de en sevdiğim kısım, evin bana göre şekillenmesi. Hazır bir sistem almak yerine her parçayı kendim kurmak, bir şeyi gerçekten anlamanın en keyifli yolu oldu. Şimdi sırada perdeler var.

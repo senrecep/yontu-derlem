@@ -1,0 +1,3 @@
+Compare email addresses case-insensitively at signup
+
+Treat email addresses that differ only in capitalization as the same address.

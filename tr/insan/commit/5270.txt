@@ -1,0 +1,1 @@
+[feature]-[504]-[semver:minor]-Frontend Sunumu eklendi.

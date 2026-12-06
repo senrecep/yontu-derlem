@@ -1,0 +1,35 @@
+Dosya Aç...
+Farklı Kaydet
+Belgeyi Yazdır
+Sayfaya Sığdır
+Genişliğe Uydur
+İki Sayfa Görünümü
+Saat Yönünde Döndür
+Metni Vurgula
+Yapışkan Not Ekle
+Dijital İmza Ekle
+Yer İmlerini Göster
+Sayfa Küçük Resimleri
+Belgede Ara...
+Tam Ekran Modu
+Gece Moduna Geç
+Önceki Sayfa
+Sonraki Sayfa
+Yakınlaştırma Düzeyi
+Serbest Çizim Aracı
+Metin Seçim Aracı
+El Aracı ile Kaydır
+Belge Özellikleri
+Parola Koruması Ekle
+Dosya açılamadı: Desteklenmeyen veya bozuk dosya biçimi.
+Hatalı parola, lütfen tekrar deneyin.
+Yazıcı bağlantısı kurulamadı.
+Değişiklikler kaydedilemedi, disk alanı yetersiz olabilir.
+Bu belge düzenlemeye karşı korumalıdır.
+Sayfayı gerçek boyutunda göster
+Dışa Aktar: Görüntü Olarak (PNG, JPEG)
+Form alanlarını temizle
+Son kullanılan belgeleri temizle
+Metni panoya kopyala
+Belge başarıyla kaydedildi.
+Ek Açıklamalar Paneli

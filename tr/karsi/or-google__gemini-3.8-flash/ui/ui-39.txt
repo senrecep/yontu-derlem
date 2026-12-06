@@ -1,0 +1,35 @@
+Tam Ekran Yakala
+Alanı Seç ve Yakala
+Etkin Pencereyi Kaydet
+Kaydırmalı Ekran Görüntüsü
+Gecikmeli Çekim (3 sn)
+Fare İmlecini Dahil Et
+Panoya Kopyala
+Farklı Kaydet...
+Hassas Bilgileri Bulanıklaştır
+Ok ve Şekil Ekle
+Metin Ekle
+Geri Al
+Yeniden Yap
+Kırp ve Boyutlandır
+Gölge Efektini Etkinleştir
+Büyüteci Göster
+Otomatik Kaydetme Klasörünü Değiştir
+Varsayılan Format: PNG
+Yakalamayı İptal Et
+Görseldeki Metni Tara (OCR)
+Doğrudan Yazdır
+Buluta Yükle ve Bağlantıyı Al
+Kısayol Tuşlarını Özelleştir
+Yakalama modundan çıkmak için Esc tuşuna basın.
+Hassas seçim yapmak için Shift tuşunu basılı tutun.
+Yakalanan görsel panoya kopyalandı.
+Görsel diske başarıyla kaydedildi.
+Ekran görüntüsü kaydedilemedi: Erişim engellendi.
+Seçilen alan çok küçük, lütfen daha geniş bir alan belirleyin.
+Pano erişim izni reddedildi.
+Kaydırmalı çekim başarısız oldu, sayfa yanıt vermiyor.
+Yetersiz disk alanı: İşlem tamamlanamadı.
+Desteklenmeyen dosya biçimi seçildi.
+Hedef pencere bulunamadı veya simge durumuna küçültüldü.
+Metin tanıma başarısız oldu: Okunabilir içerik algılanamadı.

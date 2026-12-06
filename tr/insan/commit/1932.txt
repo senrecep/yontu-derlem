@@ -1,0 +1,4 @@
+Update main.qml
+
+güncellendi
+ ........... veriler

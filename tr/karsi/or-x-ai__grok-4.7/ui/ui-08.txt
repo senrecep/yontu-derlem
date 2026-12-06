@@ -1,0 +1,46 @@
+Kasa kilitli
+Kilidi aç
+Ana parolayı girin
+Kilidi şimdi aç
+Şimdi kilitle
+Otomatik kilidi aç
+Kilit süresini seç
+Kasa kilitlendi
+Oturum zaman aşımına uğradı
+Ana parola hatalı
+Çok fazla başarısız deneme
+Kısa süre sonra yeniden deneyin
+Kilit ekranına dön
+Uyarıyı kapat
+Güvenlik uyarısı
+Bu işlem geri alınamaz
+Devam etmeden önce onaylayın
+Yine de devam et
+İptal
+Vazgeç
+Panodaki parola silinecek
+Pano temizlendi
+Parola panoya kopyalandı
+Kopyalamadan önce kilidi açın
+Zayıf parola uyarısı
+Bu parola daha önce sızdırılmış
+Benzersiz bir parola kullanın
+Ana parolayı değiştir
+Kurtarma anahtarını göster
+Kurtarma anahtarı eşleşmiyor
+Biyometrik kilit kullanılamıyor
+Parmak iziyle aç
+Yüz tanıma başarısız
+Kilit açıkken uygulamadan çıkma
+Ekran görüntüsü engellendi
+Dışa aktarmadan önce kilidi doğrula
+Yedek dosyası şifrelenmemiş
+Dışa aktarmayı iptal et
+Kasa bütünlüğü doğrulanamadı
+Kilidi sıfırla
+Tüm oturumları kapat
+Bu cihazı unut
+Güvenilmeyen ağ uyarısı
+Çevrimdışı kilit modu
+Son kilit zamanını göster
+Uyarıları bir daha gösterme

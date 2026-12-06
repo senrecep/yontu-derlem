@@ -1,0 +1,1 @@
+Sirket ve Universite sayfasindaki database hatasi giderildi.

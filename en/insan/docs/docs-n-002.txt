@@ -1,0 +1,163 @@
+[//]: make it possible to put a class on a ul tag
+{::options parse_block_html="true" /}
+
+[Planning]({{site.baseurl}}/research/plan) research helps you identify the team’s goals, methods, etc. for its research. Doing research involves engaging with previously agreed upon knowledge, participants, and data.
+This article covers tasks agreed to and implied during research planning such as:
+
+- Reviewing what’s already known
+- Designing your research sessions
+- Running a pilot
+- Corresponding with participants
+- Facilitating research sessions
+- Debriefing
+
+## Reviewing what’s already known
+
+Reviewing what’s already known helps your team draw connections and contribute new, original thought. The most fundamental technique for identifying what's already known (such as relevant business, technology, user, and content considerations) is in-depth interviews with stakeholders. It’s also generally helpful to review the current product or service, including its existing content or training materials.
+
+A knowledge inventory session helps capture what your team, including your agency partners, already knows about your research questions. To facilitate this session, you might bring the team together and ask everyone to independently make a mind map of what they know relative to the team’s research questions. Alternatively, you might ask the team to collaboratively create things like a swimlane diagram or a [journey map](https://methods.18f.gov/decide/journey-mapping/).
+
+Finally, ask your agency partners for any trusted sources, or proprietary information they’ve collected about your area of focus. You might also review:
+
+{:.list-item--margin-bottom-extra}
+- **Academic and statistical research** — Specialized academic search engines can help you find peer-reviewed publications and articles on your area of focus
+- **Internal benchmarking** — If your research applies to existing programs, internal benchmarking can help you better understand which metrics matter to stakeholders
+- **External benchmarking** — Identify any non-profits, journalists, etc. talking about or benchmarking programs related to your area of focus
+
+
+## Designing your research sessions
+
+Research sessions enable you to directly engage people in facilitated conversations about your area of focus. The design of your research sessions will need to account for participant context and encourage the broader team’s involvement.
+
+### Describe participant context
+
+Before designing your sessions, consider the context(s) of your [target groups]({{site.baseurl}}/research/plan/#participants-and-recruiting). You may be able to rely on your team, including your agency partners, or you may need to ask participants themselves during recruitment. Consider especially:
+
+- Location(s) and norms
+- Roles in and (expected) understanding of existing business processes
+- Past participation in government-led outreach or educational efforts
+
+For example, if your participants normally work in a [sensitive compartmentalized information facility (SCIF)](https://csrc.nist.gov/glossary/term/Sensitive_Compartmented_Information_Facility) it’s logistically easier to not require the use of screen sharing technology.
+
+### Choose location(s) and times
+
+Choose session location(s) and times that are most convenient for your participants. You can run research sessions in person (in labs, meeting rooms, public spaces, etc.) or remotely. Whatever location you choose, make sure it’s accessible so you don’t exclude participants with disabilities.
+
+When choosing session times for lab-based and remote research:
+
+- Plan for no more than five one-hour sessions a day
+- Allow at least 15 minutes between sessions
+- Allow time for people to eat lunch
+
+For on-site research at your participants’ work or home:
+
+- Plan for no more than four one-hour sessions a day
+- Allow at least 30 minutes between sessions, plus traveling time between them
+- Allow yourself a break for lunch
+
+### Clarify team roles
+Design your sessions to encourage as much team involvement as possible without being disruptive.
+
+For sessions where you’ll interact with participants one-at-a-time, such as in-depth interviews and usability tests, clarify which team members will moderate, take notes, and observe:
+
+{:.list-item--margin-bottom-extra}
+- **Moderators** facilitate the session. Don’t let just anyone moderate; be honest about whether or not moderation will be difficult for someone. For example, the product owner may find it difficult to moderate without introducing [interviewer bias]({{site.baseurl}}/research/bias/#interviewer-bias)
+- **Notetakers** document, usually word-for-word, what happens during the session. If you’re fortunate enough to have multiple notetakers, you might ask each notetaker to make notes about specific aspects of the session. For example, one notetaker might capture verbatim notes of what the participant says while another might capture what the participant does while interacting with a prototype.
+- **Observers** pay attention during the session, and ask questions when given time by the moderator
+
+Make time to meet with any team members who were not involved with designing the sessions but will help with research in order to explain the objectives of the research and review the structure of the sessions, session materials, etc. This helps observers contribute to the comfort level of the session and to correctly interpret interactions between moderators and participants. Consider passing along this one-pager about [assisting in research](https://github.com/18F/ux-guide/blob/master/_pages/resources/assisting-in-research.md) to people who are brand new to research.
+
+### Preparing a workshop
+
+When conducting small group activities, prepare an agenda and confirm access to any materials you will need, such as sticky notes, printed facilitation aids, etc.
+
+Time moves fast in workshops, so be clear about what you want to accomplish and what you are willing to cut. Make sure to include time for tech checks and have a backup plan. The U.K. Government Digital Service (GDS) has some great additional tips for conducting [research in small group workshops](https://www.gov.uk/service-manual/user-research/research-small-group-workshops).
+
+### Preparing a wireframe or prototype
+
+Identify in your [research plan]({{site.baseurl}}/research/plan) if your sessions will require the creation or use of [wireframes](https://methods.18f.gov/make/wireframing/) or [prototypes]({{site.baseurl}}/design/build-a-prototype). This helps manage the team’s expectations, and gives the people creating those artifacts time to prepare them.
+
+In evaluative research such as [usability testing](https://methods.18f.gov/validate/usability-testing/), prototypes often suggest how users might complete specific tasks. In this case:
+
+{:.list-item--margin-bottom-extra}
+1. **Clarify the tasks your sessions will investigate.** Tasks are often included in artifacts such as personas or user stories. If your team doesn’t yet have those artifacts, ask them to identify “the most essential things that people need to do” relative to your research area of focus. Then pick the top two or three tasks the prototype will need to depict.
+2. **Prepare a scenario for each task.** Scenarios help your team create a more believable prototype; they also help moderators prepare research participants during the sessions themselves. If applicable, incorporate your scenarios into the guide you’ll use to moderate the session.
+[Example usability test guide.](https://github.com/18F/ux-guide/blob/master/_pages/resources/usability-test-guide.md) ([18F/GSA access only version.](https://docs.google.com/document/d/1VimyVSt7qK3iKc2uZkobLWM0zuJuvO03vFk_R_EjhOU/)).
+3. **Discuss with your team how and when you’ll share the prototype** (for example, sharing a link to an online prototype or sending a document).
+
+Prototypes create dependencies in your research. When doing research involving prototypes, you will need to:
+
+{:.list-item--margin-bottom-extra}
+- Confirm that the prototype works from the research venue (see [“doing a practice session”](#doing-a-practice-session))
+- Ensure your participants can access the prototype. Ask potential participants to confirm their firewall restrictions, screen resolutions, and browser preference in advance of the session (see [“corresponding with participants”](#corresponding-with-participants))
+
+### Preparing an interview guide
+
+An interview guide keeps sessions consistent, allows multiple people to moderate, and serves as an example for future research efforts.
+
+Most 18F interview guides include these sections:
+
+{:.list-item--margin-bottom-extra}
+- Introductory preamble covers:
+    - You are not testing them, and that there are no wrong answers
+    - Explain whether their participation qualifies them for [compensation]({{site.baseurl}}/research/plan/#compensating-research-participants) (and if so discuss how/when they will receive it)
+    - They are in control of their participation: they can tell you if they'd prefer not to answer a question, they can take a break any time, and they can decide at any point that they no longer want to participate. If they have been offered compensation, explain that they will receive compensation even if they don't answer a question or end their participation early.
+- Consent for note-taking or recording explains:
+    - How you’ll use the notes, who will have access to the notes, and for how long the notes will be kept
+    - Whether you’ll attribute any quotes, and if so, how (by name or by role, for example)
+    - Confirm that participants have read or signed a consent form; get verbal consent to proceed. (At GSA, verbal consent is sufficient.)
+- Priority questions
+- Potential follow-up questions
+- Concluding thanks, questions, and opportunities to follow up
+- Ask who else you should meet with (if appropriate)
+
+For starting points, see this [example interview guide](https://methods.18f.gov/interview-script/) ([18F/GSA access only version](https://docs.google.com/document/d/1kju19eC5vjqAd6bZCprniLixr1_u1b4Qfs1zVwTn6UA/edit#)).
+
+When interviewing stakeholders, ask about their work as it relates to your research area of focus. Ask about business processes in which they play a role, the information and tools they use, the things they produce or make, and the decisions they’re responsible for. Ask about the people they work with on a regular basis and any challenges they face.
+
+
+## Doing a practice session
+
+Practicing your session can help ensure everyone is on the same page and provide valuable feedback on:
+
+- The timing of the session
+- The order of the activities
+- The phrasing of your questions
+- The composition of your wireframes or prototypes (if applicable)
+
+A practice session also allows you to confirm team members’ roles and test whether or not your documentation setup will provide the information you need for analysis. Be sure to send team members links to relevant documents (for example, notetaking docs for the note takers and a view-only version of the interview guide for observers) before the pilot.
+
+It’s best to conduct a practice session a few days before your sessions with participants begin, because you will very likely find things you want to change.
+
+
+## Corresponding with participants
+
+Once you’ve designed your sessions, meet with your team to discuss and decide how participants will learn about, sign up for, and contribute to those sessions.
+
+### Inviting participation
+
+**Screening** is the activity of identifying or locating people who fit your target groups, while **recruiting** is the activity of establishing an agreement with the people you’ve screened about their participation in the research. Together, screening and recruiting invite people to participate in your research and collect their informed consent.
+
+To invite people to participate, you will need to advertise your sessions in places where you are most likely to reach your desired participants. To do this:
+
+1. Identify where potential participants are likely to be
+2. Go to those places and get people interested in the research
+3. Identify interested people and determine if they meet your recruitment criteria
+
+Make a list of places where participants are likely to be, both on- and offline. Consider:
+
+- Relevant community organizations
+- Government-run events
+- Government buildings ([Doing pop-up research in GSA buildings, 18F/GSA access only](https://docs.google.com/document/d/1ph3fP2rGr0FeXSeueRD4YmIJYF3f-3yIoI-uDz6iwsI/edit#heading=h.ssdnqe2zdwhz))
+- Personal and professional networks, social media, mailing lists, etc.
+- The new or existing website
+
+Next, go to those locations and get people interested in the research. This often involves the creation of an intercept (“research call-to-action”). For example, if you’re doing pop-up research in a GSA building, you might print your intercept on a poster; if you’re doing remote research, you might [place a pop-up directly on the website itself](https://18f.gsa.gov/2017/11/08/four-lessons-we-learned-while-building-our-own-design-research-recruiting-tool/).
+
+Note that while it can be tempting to include additional form fields on your intercept to help with screening, this can introduce a delay due to The Paperwork Reduction Act of 1995 (PRA). See [Legal]({{site.baseurl}}/research/legal) for more information. All you really need to collect from people is their contact information, which isn’t subject to PRA (per [this memo](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/inforeg/SocialMediaGuidance_04072010.pdf)) if it’s collected on its own. A tweet-length intercept might read:
+
+    “Help us improve the design of OPM.gov! Sign up to participate in a remote feedback session by emailing participate-18F@gsa.gov. Learn more about how we’ll protect your information at https://www.gsa.gov/reference/gsa-privacy-program/Privacy-act-statement-for-design-research”
+
+You can find out more about what makes a good tweet-length intercept [here in our Legal article]({{site.baseurl}}/research/legal/#intercepts).
+
+The third and final step is identifying interested people and determine if they meet your recruitment criteria. Once you’ve got a list of interested people and their contact information, you can easily screen them by having brief, unstructured conversations with them. Once you’ve determined that someone is qualified to participate in the session, you’ll need to get their informed consent.

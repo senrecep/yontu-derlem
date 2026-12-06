@@ -1,0 +1,1 @@
+import edilen fonksiyonların isim güncellemesi ve prettier edildi

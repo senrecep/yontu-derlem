@@ -1,0 +1,1 @@
+users_controller testini geç: should_get_show eksik çeviriyi düzelt

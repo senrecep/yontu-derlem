@@ -1,0 +1,1 @@
+feat: hata sayfasında destek ekibinin e-posta adresi gösterildi

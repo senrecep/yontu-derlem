@@ -1,0 +1,1 @@
+kadro işlemleri iş akış testinin setup_method methodundaki değişikliğe göre düzenlenmesi,closes GH-220,rclose #5232

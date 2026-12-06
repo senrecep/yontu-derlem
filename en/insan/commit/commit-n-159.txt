@@ -1,0 +1,4 @@
+Remove 'additional optional cleanup' step
+
+Nobody seems to know what this means, and noone
+ever does it, so I'm removing it.

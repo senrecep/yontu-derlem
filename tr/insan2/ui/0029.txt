@@ -1,0 +1,40 @@
+Perşembe çalışma günüdür
+Cuma çalışma günüdür
+Cumartesi bir iş günüdür
+Pazar bir iş günüdür
+Olay, not ve görevleri öntanımlı olarak gizli oluştur
+Olayları gölgeli değil düz çiz.
+Hafta Görünümündeki günlerin, yukarıdan aşağı yerine soldan sağa sırala sıralanıp sıralanmayacağı.
+Olay özetine Gün, Çalışma Haftası, Hafta veya Ay görünümünde tıklandığında doğrudan düzenlemeye izin ver.
+Dakika cinsinden, kullanıcı tanımlı anımsatma süreleri
+Bileşen düzenleyicideki açıklama için markdown düzenleyicinin kullanılması.
+Yıl Görünümünde gün adlarını göster
+Yıl Görünümünde ön izleme bölmesini göster
+“true” seçilmişse ön izleme bölmesini Yıl Görünümünde göster
+Yıl görünümündeki yatay bölmenin konumu
+Yatay bölmenin, yıl takvimi ve yıl görünümünde seçilen gün için olaylar listesi arasındaki konumu, piksel olarak
+Yıl Görünümü için yerleşim biçemi
+Yerleşim biçemi ön izleme bölmesinin nerede konumlanacağını belirler. “0” (Yatay Görünüm) ön izleme bölmesini takvimin altına yerleştirir. “1” (Dikey Görünüm) ön izleme bölmesini takvimin yanına yerleştirir
+Yıl görünümü yatay ön izleme konumu
+Dikey olay ön izlemesinin yıl görünümündeki konumu, piksel olarak
+Yıl görünümü dikey ön izleme konumu
+Yatay olay ön izlemesinin yıl görünümündeki konumu, piksel olarak
+Olayı dakika olarak kısalt
+Yeni olay saatinin kaç dakika kısaltılacağı. Olayın bitişinin veya başlangıcının değişmesi "shorten-time-end" ayarıyla belirlenir.
+Olay bitiş saatinin kısaltılması
+Bitiş veya başlangıç saatini değiştirmek için "shorten-time" çift seçeneği
+'Bugün' günü için arka plan rengi
+Geçerli gövdeden türetilen sarı rengi kullanmak için boş bırakın, yoksa `#RRGGBB` biçimindeki rengi kullanın.
+(Kullanılmıyor) Haftanın ilk günü, Pazarʼdan (0) Cumartesiʼye (6) dek
+Bu anahtar 3.10 sürümünde terk edilmiştir ve artık kullanılmamalıdır. Yerine “week-start-day-name” kullanın.
+(Kullanımı önerilmiyor) İş günleri
+Çalışma saatlerinin başlangıçları ve bitişlerinin belirtilmesi gereken günler. (Bu anahtar 3.10 sürümü itibariyle kaldırıldı ve artık kullanılmamalıdır. “work-day-monday”, “work-day-tuesday”, vs. anahtarlarını kullanın.)
+Önceki Evolution sürümü
+Evolutionʼun kullanılan son sürümü, “major.minor.micro” biçiminde. Veri ve ayarların eski sürümden yeniye geçişi yapılırken kullanılır.
+Kapatılmış eklentilerin listesi
+Evolutionʼdaki kapatılmış eklentilerin listesi
+Pencerenin X koordinatı
+Pencerenin Y koordinatı
+Piksel türünden pencere genişliği
+Piksel türünden pencere yüksekliği
+Pencere tam ekran olduğunda

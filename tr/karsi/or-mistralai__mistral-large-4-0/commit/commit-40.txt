@@ -1,0 +1,3 @@
+CSV dışa aktarımında sütun sırası değiştirildi
+
+Dışa aktarılan CSV dosyalarındaki sütun dizilimi güncellendi. Önceden sabit sütun konumu (indeks) ile çalışan betikler, raporlar ve entegrasyonlar bu değişiklikten etkilenebilir. Lütfen CSV dosyalarını okurken sütun başlıklarını (header) baz alın.

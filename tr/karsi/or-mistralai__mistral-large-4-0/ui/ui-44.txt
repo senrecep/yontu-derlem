@@ -1,0 +1,35 @@
+Erişilebilirlik
+Ekran okuyucu desteği
+Yüksek kontrast modu
+Metni büyüt
+Klavye ile gezinme
+Odak çerçevesini vurgula
+Animasyonları azalt
+Otomatik oynatmayı durdur
+Altyazıları her zaman göster
+Renk körlüğü filtreleri
+Gri tonlama
+Koyu tema
+Açık tema
+Sistem temasını kullan
+Yazı tipini değiştir
+Satır aralığını artır
+Kelime aralığını artır
+İmleç boyutunu büyüt
+Tıklama süresini uzat
+Hareket hassasiyetini azalt
+Yanıp sönen içerikleri engelle
+Sesli bildirimleri ekranda göster
+Ayarları kaydet
+Varsayılanlara dön
+Değişiklikleri geri al
+Profil oluştur
+Profili dışa aktar
+Profili içe aktar
+Bu ayar ne anlama geliyor?
+Yardım merkezini aç
+Geri bildirim gönder
+Ayarlar kaydedilemedi, lütfen tekrar deneyin.
+Bu özellik şu anda kullanılamıyor.
+Değişiklikler otomatik olarak kaydedildi.
+En az bir seçenek seçmelisiniz.

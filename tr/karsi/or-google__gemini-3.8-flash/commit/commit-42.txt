@@ -1,0 +1,3 @@
+Kubernetes dağıtımına kaynak sınırları eklendi
+
+Pod'ların kontrolsüz kaynak tüketmesini ve olası OOM hatalarını önlemek amacıyla CPU ve bellek için istek (requests) ve sınır (limits) değerleri tanımlandı.

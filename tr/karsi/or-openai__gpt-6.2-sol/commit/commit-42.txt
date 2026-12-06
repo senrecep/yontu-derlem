@@ -1,0 +1,3 @@
+Kubernetes dağıtımına kaynak sınırları ekle
+
+Konteynerlerin CPU ve bellek kullanımını sınırlamak için dağıtım yapılandırmasını güncelle.

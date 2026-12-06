@@ -1,0 +1,1 @@
+Recaptcha token alma işlemi daha okunur hale getirildi

@@ -1,0 +1,6 @@
+Move slow tests to a separate CI job
+
+Run the slow test suite in its own CI job so the main test job
+finishes faster and gives quicker feedback on pull requests. The
+slow tests still run on every pipeline, but in parallel with the
+fast tests.

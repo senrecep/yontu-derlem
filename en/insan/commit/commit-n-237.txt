@@ -1,0 +1,5 @@
+Change all methods in `support_pages.rb`
+
+to be prefixed with `support` and update relevent specs.
+
+- Rename test file to include `spec`

@@ -1,0 +1,1 @@
+öğrenci silinince entries silinmesi

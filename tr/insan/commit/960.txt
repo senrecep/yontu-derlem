@@ -1,0 +1,1 @@
+değer variable ile değiştirildi

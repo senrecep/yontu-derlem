@@ -1,0 +1,1 @@
+CHANGE rref #5275, kadro derece hesabında değişiklik

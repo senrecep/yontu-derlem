@@ -1,0 +1,3 @@
+Add links to ignore
+
+There will be some links that need to be ignored. This commit creates an ignore-links file in the root of the repository that contains URL's to ignore.

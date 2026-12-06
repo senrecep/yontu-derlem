@@ -1,0 +1,35 @@
+Gizlilik ve güvenlik
+Çerezler ve site verileri
+İzleme koruması
+Güvenli Tarama
+Site izinleri
+Kamera ve mikrofon
+Konum
+Bildirimler
+Pop-up'lar ve yönlendirmeler
+Reklamlar
+Engellenen siteler
+Çerezleri yönet
+Tüm site verilerini temizle
+Tarama verilerini temizle
+Kaydet
+Vazgeç
+Sıfırla
+Engelle
+İzin ver
+Yalnızca bu kez izin ver
+Kalıcı olarak izin ver
+Daha fazla bilgi
+İzleme koruması bu sitede devre dışı bırakıldı
+Bu sayfa 3 izleyiciyi engelledi
+Bu site çerez kullanıyor
+Bağlantınız bu siteye tam olarak güvenli değil
+Bu ayar şu anda kullanılamıyor
+Değişiklikler kaydedilemedi, bağlantınızı kontrol edip tekrar deneyin
+Bu izin zaten engellenmiş durumda
+Yöneticiniz bu ayarı kilitledi
+Sitelerin izleme isteği göndermesini engelle
+"Do Not Track" isteği gönder
+Üçüncü taraf çerezlerini engelle
+Tarayıcı kapandığında çerezleri otomatik sil
+Tüm sekmelerdeki oturumları kapat

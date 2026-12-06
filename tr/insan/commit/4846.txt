@@ -1,0 +1,2 @@
+Kisiler sayfasinda checkbox hatasi duzeltildi.
+Checkbox elemani icerisinde sirketlerin gorunmemesi hatasi duzeltildi.

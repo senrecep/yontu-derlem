@@ -1,0 +1,35 @@
+Yazdırılıyor...
+Hazır
+Yazdır
+İptal Et
+Kağıt sıkışması tespit edildi. Lütfen arka kapağı açıp sıkışan kağıdı çıkarın.
+Yazdırma Tercihleri
+Mürekkep seviyeleri kritik düzeyde düşük.
+Sınama Sayfası Yazdır
+Yazıcı Çevrimdışı
+Çift taraflı yazdırma (dupleks) özelliğini açar veya kapatır.
+Ön kapak açık. Yazdırmaya devam etmek için kapağı kapatın.
+Tüm Belgeleri İptal Et
+Yazıcı yanıt vermiyor. Kablo veya ağ bağlantısını denetleyin.
+Püskürtme Ucu Denetimi
+Duraklat
+Yazdırmaya Devam Et
+Gelişmiş Renk Yönetimi
+Tepside kağıt bitti. Lütfen Kağıt Tepsisi 1'e ortam yükleyin.
+Yazıcı kafası hizalama sihirbazını başlatır.
+Varsayılan Yazıcı Olarak Ayarla
+Isınıyor, lütfen bekleyin...
+Uyumsuz mürekkep kartuşu algılandı.
+Taslak Modu (Hızlı / Mürekkep Tasarrufu)
+Bu seçenek, baskı hızını artırır ancak baskı çözünürlüğünü düşürür.
+Yazdırma işlemi kullanıcı tarafından duraklatıldı.
+Özel Sayfa Boyutları
+Atık mürekkep emici pedi neredeyse dolu. Yetkili servisle iletişime geçin.
+Yeniden Dene
+Yazıcı bağlantı noktasında desteklenmeyen kağıt boyutu algılandı.
+Yazıcı Özellikleri
+Belge başarıyla yazdırıldı.
+Ağ Bağlantı Durumunu Sına
+Yazıcı belleği yetersiz. Veri akışı kesintiye uğradı.
+Tahmini Mürekkep Düzeyleri
+Derin Kafa Temizleme

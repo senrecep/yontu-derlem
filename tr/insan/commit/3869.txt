@@ -1,0 +1,1 @@
+ADD class açklaması eklendi rrefs #5220, GH-215

@@ -1,0 +1,1 @@
+Kampanya hedef tanımı onay ekranına gönderme popupları oluşturuldu.

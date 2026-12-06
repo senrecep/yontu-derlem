@@ -1,0 +1,3 @@
+standartlara uygun yazılmayan service ismi konfig içinde değiştirildi
+
+standartlara uygun yazılmayan service ismi konfig içinde değiştirildi

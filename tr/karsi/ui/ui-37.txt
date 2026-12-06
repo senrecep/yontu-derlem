@@ -1,0 +1,41 @@
+Para Gönder
+Alıcı Seç
+Kayıtlı Alıcılar
+Yeni Alıcı Ekle
+IBAN numarasını girin
+IBAN geçersiz, lütfen kontrol edip tekrar deneyin
+Alıcı Adı Soyadı
+Girdiğiniz ad, IBAN sahibiyle eşleşmiyor
+Tutar
+Bakiyeniz bu işlem için yetersiz
+Gönderen Hesap
+Hesap değiştirmek için dokunun
+Açıklama (isteğe bağlı)
+Açıklama en fazla 140 karakter olabilir
+Ödeme Türü
+Kira Ödemesi
+Eğitim Ödemesi
+Diğer
+Gönderim Zamanı
+Hemen Gönder
+İleri Tarihli Gönder
+Düzenli Ödeme Talimatı Oluştur
+Seçtiğiniz tarih geçmişte olamaz
+FAST ile 7/24 anında gönderin
+Günlük transfer limitinizi aştınız
+Limitleri Görüntüle
+Devam Et
+İşlem Özeti
+İşlem ücreti: 0,00 TL
+Bilgileri kontrol ettikten sonra onaylayın
+Onayla ve Gönder
+Telefonunuza gönderilen doğrulama kodunu girin
+Doğrulama kodu hatalı, kalan deneme hakkınız: 2
+Kodu Tekrar Gönder
+Oturumunuzun süresi doldu, lütfen yeniden giriş yapın
+Bağlantı hatası oluştu, işleminiz gerçekleştirilemedi
+Transferiniz başarıyla gerçekleşti
+Dekontu Paylaş
+Alıcıyı Kaydet
+Ana Sayfaya Dön
+İptal

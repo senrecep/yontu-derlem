@@ -1,0 +1,3 @@
+Update app/services/ldap/entity.rb
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

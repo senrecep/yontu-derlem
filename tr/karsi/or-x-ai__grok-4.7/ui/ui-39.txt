@@ -1,0 +1,39 @@
+Ekran Görüntüsü Al
+Seçili Bölgeyi Yakala
+Tam Ekran
+Aktif Pencere
+Gecikmeli Çekim
+Kaydet
+Kopyala
+Panoya Kopyala
+Paylaş
+Düzenle
+Kırp
+Yeniden Boyutlandır
+Not Ekle
+Ok Çiz
+Bulanıklaştır
+Vurgula
+Geri Al
+Yinele
+Ayarlar
+Kısayollar
+Çıkış
+Dosya kaydedilemedi.
+Seçim alanı çok küçük.
+Ekran yakalama izni gerekli.
+Pano erişimi reddedildi.
+Geçersiz dosya biçimi.
+Disk alanı yetersiz.
+Yakalama iptal edildi.
+Görüntü bulunamadı.
+Bağlantı zaman aşımına uğradı.
+Lütfen bir bölge seçin.
+Dosya adı boş bırakılamaz.
+Bu biçim desteklenmiyor.
+Yakalama sırasında bir hata oluştu.
+Kayıt klasörü seçin.
+Görüntüyü sürükleyerek taşıyın.
+Yakalamadan önce bekleme süresini ayarlayın.
+İmleci görüntüye dahil et.
+Son yakalamayı aç.

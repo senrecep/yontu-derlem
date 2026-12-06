@@ -1,0 +1,1 @@
+footerdaki versiyon bilgisi cvmfs kilavuzunun eklenmesinin ardindan guncellendi

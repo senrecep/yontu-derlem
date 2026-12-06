@@ -1,0 +1,5 @@
+Change description and add "bad" path that we expect to fail
+
+To ensure we have a "good" and "bad" path for testing I've added a
+context that I expect to fail. If it doesn't fail then the test will
+fail.

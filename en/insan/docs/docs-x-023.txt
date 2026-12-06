@@ -1,0 +1,30 @@
+# edison-microservice
+
+Collection of independent libraries on top of Spring Boot to provide a faster setup of jvm microservices.
+
+> "I never did anything by accident, nor did any of my inventions come by accident; they came by work." - Thomas Edison
+
+## Status
+
+[![Build](https://github.com/otto-de/edison-microservice/workflows/Build/badge.svg?branch=master)](https://github.com/otto-de/edison-microservice/actions?query=workflow%3ABuild)
+[![codecov](https://codecov.io/gh/otto-de/edison-microservice/branch/master/graph/badge.svg)](https://codecov.io/gh/otto-de/edison-microservice)
+[![Known Vulnerabilities](https://snyk.io/test/github/otto-de/edison-microservice/badge.svg)](https://snyk.io/test/github/otto-de/edison-microservice)
+[![Maven Central](https://img.shields.io/maven-central/v/de.otto.edison/edison-core?label=maven-central)](https://search.maven.org/search?q=g:de.otto%20a:edison-core%20v:RELEASE%20p:jar)
+[![license](https://img.shields.io/github/license/otto-de/edison-microservice.svg)](./LICENSE)
+
+Have a look at the [release notes](CHANGELOG.md) for details about updates and changes.
+
+## About
+
+This project contains a number of independent libraries on top of Spring Boot to provide a faster setup of jvm microservices.
+The libraries are used in different projects at OTTO.
+It's purpose is to provide a common implementation for cross-cutting requirements like:
+
+* Health checks that are used to tell the load balancer or mesos platform whether or not a service is healthy.
+* A [status page/document](https://github.com/otto-de/edison-microservice/tree/master/edison-core) that is used to give information about the current state of the service. Status information also include details about sub-components, background jobs like imports, and so on.
+* A simple job handling library that is used to run asynchronous background jobs, which for example can be used to run data imports from other systems.
+* An optional MongoDB-based implementation of a JobRepository
+* Support for MongoDB-based repositories in case you do not like Spring Data
+* Support for feature toggles based on [Togglz](https://www.togglz.org/)
+
+... plus all the features of [Spring Boot](http://projects.spring.io/spring-boot/).

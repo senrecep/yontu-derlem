@@ -1,0 +1,35 @@
+Gizlilik ve Güvenlik
+Tarama verilerini temizle
+Çerezleri ve site verilerini sil
+Önbelleğe alınmış resimleri ve dosyaları kaldır
+Temizle
+İptal
+Üçüncü taraf çerezlerini engelle
+İzleme koruması
+Katı
+Dengeli
+Özel
+Siteler sizi izlemeye çalıştığında bu ayar onları engeller.
+İzlememe isteği gönder
+Konum erişimi
+Kamera ve mikrofon izinleri
+Bildirimlere izin ver
+Her zaman sor
+Engellenen siteler
+İzin verilen siteleri yönet
+Site ekle
+Geçersiz web adresi. Lütfen geçerli bir adres girin.
+Bu site zaten listede.
+Kayıtlı parolaları göster
+Parolaları görüntülemek için cihaz parolanızı girin.
+Parolalar dışa aktarılamadı. Lütfen daha sonra tekrar deneyin.
+Güvenli DNS kullan
+DNS sağlayıcısına bağlanılamadı.
+Tarayıcıyı kapatınca geçmişi otomatik sil
+Gizli pencerede açılan sekmeler kapatıldığında tüm veriler silinir.
+Ayarlar kaydedilemedi. Bir hata oluştu.
+Değişiklikler kaydedildi
+Varsayılanlara sıfırla
+Tüm gizlilik ayarlarını sıfırlamak istediğinizden emin misiniz?
+Yalnızca HTTPS modunu etkinleştir
+Bu site güvenli bir bağlantı desteklemiyor.

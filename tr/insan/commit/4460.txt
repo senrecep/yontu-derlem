@@ -1,0 +1,3 @@
+components/stacks klasörü components/screens olarak değiştirildi
+
+style bilgileri ortak bir dosyadan alınacak şekilde düzenlendi (styles/style.js)

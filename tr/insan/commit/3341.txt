@@ -1,0 +1,3 @@
+Update README.md
+
+Obje nedir, nasıl oluşturulur? Temel obje oluşturma yöntemleri.

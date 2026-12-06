@@ -1,0 +1,1 @@
+Yükleniyor diyaloğuna kapanma ve iptal özellikleri eklendi, firebase klasörü düzenlendi

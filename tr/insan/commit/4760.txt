@@ -1,0 +1,3 @@
+Mailler tablosu olusturuldu. Mailler tablosu icin gerekli html sayfalari
+hazirlandi ve anasayfaya mailler sekmesi eklendi. Guncelleme, silme,
+yeni ekleme ve arama fonksiyonlari mailler tablosu icin eklendi.

@@ -1,0 +1,11 @@
+Gece yedekleme görevinin iki kez başlamasını engelle
+
+Yedekleme görevi, uygulamanın her örneğinde ayrı ayrı zamanlanıyordu.
+Birden fazla örnek çalıştığında her biri kendi zamanlayıcısıyla görevi
+aynı saatte tetikliyor, bu yüzden yedekleme iki kez başlıyordu. Bu durum
+gereksiz yük oluşturuyor ve aynı yedek dosyasına aynı anda yazılmasına
+yol açabiliyordu.
+
+Görev artık başlamadan önce paylaşılan bir kilit alıyor. Kilidi alamayan
+örnek görevi atlıyor; böylece yedekleme her gece yalnızca bir kez
+çalışıyor.

@@ -1,0 +1,3 @@
+GG-492: Add matching two inputs form hint helper module.
+
+Modify form hint helper module to allow two fields to be specified whose values must be equal and not empty in order to show the success tick.

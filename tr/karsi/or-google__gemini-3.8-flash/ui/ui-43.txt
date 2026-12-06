@@ -1,0 +1,35 @@
+Sessize al
+Sesi aç
+Hoparlör
+Tuş takımı
+Aramayı sonlandır
+Katılımcı ekle
+Aramayı beklet
+Devam et
+Görüntülü aramaya geç
+Bluetooth cihazı seç
+Görüşmeyi kaydet
+Kaydı durdur
+Gürültü engelleme
+Ses çıkış kaynağı
+Arama ayrıntıları
+Aranıyor...
+Çalıyor...
+Bağlantı kuruluyor...
+Yeniden bağlanıyor...
+Arama beklemeye alındı
+Mikrofonunuz kapalı, açmak için dokunun
+Ses çıkışını değiştirmek için basılı tutun
+Tuş takımını kapatmak için aşağı kaydırın
+Zayıf bağlantı ses kalitesini etkileyebilir
+Konuşmak için basılı tutun
+Bağlantı koptu
+Kullanıcı meşgul
+Arama yanıtlanmadı
+Görüşme zaman aşımına uğradı
+Mikrofon izni verilmedi
+İnternet bağlantısı yok
+Ses aygıtı algılanamadı
+Arama başarısız, lütfen tekrar deneyin
+Karşı taraf aramayı sonlandırdı
+Sunucu ile bağlantı kesildi

@@ -1,0 +1,5 @@
+Update the docs covering testing IAL2 testing (#134)
+
+**Why**: To add more detailed information about testing the IAL2 flow.
+
+Co-authored-by: Julia Elman <julia.elman@gsa.gov>

@@ -1,0 +1,3 @@
+index.html olusturuldu
+
+index.html dosyasına header etiketi içerisine a et,keti olusturulmuş nav, section içerisine img ve p etiketleri içerisinde olusturulmuş 1.article ve ul ile olusturlmuş ikinci article olusturuldu. Daha sonra footer içerisine a etiketi olusturuldu

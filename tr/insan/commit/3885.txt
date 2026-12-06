@@ -1,0 +1,3 @@
+odfpy kutuphanesi projeye eklendi.
+reporter is akisi odt indirme adimi eklendi
+cikti / indir adimi ayrildi.

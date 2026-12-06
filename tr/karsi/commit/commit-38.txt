@@ -1,0 +1,1 @@
+Sağlık denetimi uç noktasına veritabanı bağlantı kontrolü eklendi

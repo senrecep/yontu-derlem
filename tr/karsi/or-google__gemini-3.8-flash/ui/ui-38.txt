@@ -1,0 +1,35 @@
+Etkinleştir
+Devre dışı bırak
+Eklentiyi Kaldır
+Şimdi Güncelle
+Tümünü Güncelle
+Yeni Eklenti Yükle
+Ayrıntıları Görüntüle
+Yapılandır
+Sürüm Notları
+Geliştirici Sayfasına Git
+Otomatik Güncellemeleri Etkinleştir
+Bu eklenti mevcut sistem sürümünüzle uyumlu değil.
+Değişikliklerin geçerli olması için yeniden başlatma gerekiyor.
+Eklenti başarıyla kaldırıldı.
+Doğrulanmamış eklenti: Güvenlik riski içerebilir.
+Eklenti dosyası bozuk veya geçersiz bir biçimde.
+Bağımlılık hatası: Gerekli çekirdek bileşen bulunamadı.
+Güncellemeler Denetleniyor...
+Sunucu bağlantısı zaman aşımına uğradı.
+Depoyu Yenile
+Lisans Anahtarını Girin
+Geçersiz lisans anahtarı.
+Varsayılan Ayarlara Sıfırla
+Bu eklentiyi silmek istediğinizden emin misiniz?
+Eklenti arka planda bellek sınırını aştı.
+Sorun Bildir
+Önceki Sürüme Geri Dön
+Eklenti geçici olarak devre dışı bırakıldı.
+İndirme başarısız oldu: Yetersiz disk alanı.
+Eklenti dizinine erişim engellendi.
+İzinleri Yönet
+Eklenti listesi güncellendi.
+Dosyadan Yükle (.zip)
+Kritik hata nedeniyle eklenti durduruldu.
+Eklenti başarıyla güncellendi.

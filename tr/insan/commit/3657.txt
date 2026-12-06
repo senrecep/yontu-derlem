@@ -1,0 +1,4 @@
+Ders-sınav hesaplama servislerine açıklama eklendi
+
+Ders ve sınav hesaplama servislerine verilmesi gereken parametreler, ve
+bu servislerin vereceği sonuçlar hakkında açıklamalar eklendi.

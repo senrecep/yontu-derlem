@@ -1,0 +1,3 @@
+Avatar kısmı düzenlendi
+
+Artık avatar methodu 4 taneye indirildi.

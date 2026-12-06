@@ -1,0 +1,46 @@
+Ayarları kaydet
+İptal
+Uygula
+Varsayılanlara dön
+Hesap ekle
+Hesabı kaldır
+Sunucu ayarları
+Gelen kutusu
+Giden kutusu
+İmza
+Görünüm
+Bildirimler
+Gizlilik
+Gelişmiş
+Bağlantıyı sına
+Parolayı değiştir
+Otomatik denetle
+İmzayı düzenle
+Yazı tipi seç
+Tema
+Koyu tema
+Açık tema
+Okunmamış iletileri vurgula
+Bildirim sesi
+Önizlemeyi göster
+İleti silindiğinde onay iste
+Taslakları otomatik kaydet
+Sunucu adresini girin
+Bağlantı noktası geçersiz
+Kimlik doğrulama başarısız
+Ağ zaman aşımına uğradı
+Ayarlar kaydedilemedi
+Bu hesap zaten var
+E-posta adresi hatalı
+SSL kullan
+STARTTLS kullan
+Parolayı göster
+Parolayı gizle
+Klasörleri eşitle
+Gönderilenleri sunucuda tut
+Spam klasörünü kullan
+İmza eksik
+Değişiklikler kaydedilmedi
+Pencereyi kapat
+Yardım
+Hakkında

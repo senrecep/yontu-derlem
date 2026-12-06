@@ -1,0 +1,39 @@
+Güç ve Performans
+Güç Ayarları
+Bilgisayarı uyku moduna al
+Ekranı kapat
+Hiçbir şey yapma
+Kapat
+Yeniden başlat
+Oturumu kapat
+Kilit ekranına git
+Bekleme süresi
+Ekranı şu süreden sonra kapat
+Ekran parlaklığını otomatik ayarla
+Pil tasarrufu modunu etkinleştir
+Pil seviyesi bu değerin altına düşünce
+Kritik pil seviyesi
+Kapalı
+Açık
+Otomatik
+Kaydet
+Vazgeç
+Uygula
+Varsayılanlara dön
+Pil durumu okunamadı. Lütfen pili kontrol edip yeniden deneyin.
+Güç kaynağına bağlanılamadı. Adaptörü ve kabloyu kontrol edin.
+Bu seçenek pil çıkarıldığında kullanılamaz. Devam etmek için pili takın.
+Uyku moduna geçerken parolayı sor
+Hızlı başlatmayı etkinleştir (önerilir)
+Bu seçenek daha hızlı açılış sağlar ancak tam kapanmayı engeller.
+Güç düğmesine basıldığında
+Dizüstü bilgisayarı kapat
+Ekranı karart
+Bekleme sırasında ekranı karartmayı devre dışı bırak
+Pil tasarrufu zamanlaması
+Her zaman
+Yalnızca pildeyken
+Asla
+Düşük pil uyarısı
+Sesli uyarıyı etkinleştir
+Bildirim göster

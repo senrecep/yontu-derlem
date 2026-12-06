@@ -1,0 +1,3 @@
+Başarısız işleri üç kez yeniden dene
+
+Bir iş başarısız olduğunda ilk denemenin ardından üç yeniden deneme yapılır.

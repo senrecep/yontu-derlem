@@ -1,0 +1,3 @@
+Updated readme.md
+
+sabit değişkenler konusuna bilgiler ve sorular eklendi.

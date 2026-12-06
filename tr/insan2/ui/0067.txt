@@ -1,0 +1,40 @@
+Açılır kutu veya liste alanının içeriği algılanamadı.
+Resim Ekle
+değiştirildi
+Denetim yüklenirken hata oluştu. Bu yüzden eski değerler ile değiştirildi.
+Veritabanından veri okunurken hata oluştu
+Bağlantı hatası
+Veri yüklenemedi.
+Veri içeriği güncellenemedi
+Yeni kayıt girilirken hata oluştu
+Geçerli kayıt güncellenirken bir hata oluştu
+Geçerli kayıt silinirken bir hata oluştu
+Belirtilen kayıtlar silinirken hata oluştu
+Nesne BOŞ olamaz.
+Dosyadan Resim ekle...
+Resmi Kaldır
+Verilen akım geçersiz.
+Sorgu ifadesinde sözdizim hatası
+Bu bağlayıcı ile desteklenen değer tipleri, bu kontrol ile veri değiştirme için kullanılamıyor.
+Kayıt
+Bu kontrol, onaylayıcı olarak işlev gören, bir dış değere bağlanıyor. Yeni bir onaylayıcı oluşturmadan önce değer bağlantısını iptal etmelisiniz.
+Geçerli form içeriği değiştirildi. Değişiklikleri kaydetmek ister misiniz?
+Sıralama ölçütü ayar hatası
+Süzgeç ölçütü ayar hatası
+Bu işlevin çalışması için parametreye ihtiyaç duyuluyor.
+Bu işlev çalıştırılamıyor, fakat sadece sorgu durumu için.
+Bilinmeyen işlev.
+Lütfen bağlayıcı deyimi giriniz.
+Bu bağlayıcı deyimi geçersizdir.
+Geçersiz değer.
+Bir değer gerekiyor.
+Değer '$2' tipinde değil.
+Değer $2 sayısına eşit veya bu sayıdan küçük olmalıdır.
+Değer $2 sayısından küçük olmalıdır.
+Değer $2 sayısına eşit veya bu sayıdan büyük olmalıdır.
+Değer $2 sayısından büyük olmalıdır.
+En fazla $2 basamağa izin var.
+En fazla kesirli $2 basamağa izin var.
+Dizi $2 karakter uzunluğunda olmalıdır.
+Dizi en az $2 karakter uzunluğunda olmalıdır.
+Dizi en çok $2 karakter uzunluğunda olabilir.

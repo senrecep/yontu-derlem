@@ -1,0 +1,3 @@
+refactor: add package exports entry
+
+This commit adds the exports entry in each package.json, exposing the public parts of each package and hiding the private ones.

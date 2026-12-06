@@ -1,0 +1,3 @@
+company apprentice kullanıcısı için login redirect kodu eklendi
+
+company apprentice kullanıcısı için login redirect kodu eklendi

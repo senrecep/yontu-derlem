@@ -1,0 +1,39 @@
+Ara
+Ahizeyi aç
+Numara yazın
+Son aramalar
+Ses kaydı başlat
+Mikrofonu kapat
+Hoparlör açık
+Görüşme bekletiliyor
+Kişi ekle
+Kişi rehberi boş
+Şebeke bulunamadı
+Hücresel veri kapalı
+Uçak modunu kapatın
+Mikrofon izni gerekli
+Numarayı doğrulayın
+Aranan kişiye ulaşılamıyor
+Kullanıcı meşgul
+Görüşme başlatılamadı
+Beklenmeyen bir hata oluştu
+Aramayı sonlandır
+Sessiz mod etkin
+Kulaklık bağlandı
+Bluetooth cihazına geç
+Klavyeyi göster
+Kodu tuşlayın
+Konferansa ikinci kişiyi ekle
+Yakınınızdaki kişiler taranıyor
+Bir sesli mesaj bırakın
+Operatörden yanıt bekleniyor
+Çağrı yönlendirme etkin
+Şu an telsiz modundasınız
+Numara kopyalandı
+Favori kişiyi buraya sürükle
+Arama geçmişi temizlendi
+Yurt dışı aramaları için başa 00 ekleyin
+Ekran paylaşımını başlat
+Görüntülü aramaya dön
+Bilinmeyen numaralar sessize alındı
+Şifreli bağlantı kuruluyor

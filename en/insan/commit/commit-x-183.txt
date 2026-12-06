@@ -1,0 +1,5 @@
+Fix distance inconsistency for angular distance
+
+Now normalizing distance for get_distance meaning the return values will be changing!
+
+Also fixed a typo in tests: Equals -> Equal

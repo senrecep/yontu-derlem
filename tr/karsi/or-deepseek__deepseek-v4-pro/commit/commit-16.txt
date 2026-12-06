@@ -1,0 +1,3 @@
+Dockerfile küçültüldü, imaj boyutu yarıya indirildi
+
+Dockerfile optimize edilerek imaj boyutu yarı yarıya azaltıldı.

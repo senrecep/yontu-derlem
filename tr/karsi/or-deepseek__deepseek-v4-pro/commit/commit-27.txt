@@ -1,0 +1,3 @@
+Oturum açma denemelerini dakikada beşle sınırlandır
+
+Başarısız oturum açma denemelerinin art arda yapılmasını engellemek amacıyla dakikada en fazla beş deneme yapılabilecek şekilde sınırlama getirildi.

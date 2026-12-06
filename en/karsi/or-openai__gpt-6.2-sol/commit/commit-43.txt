@@ -1,0 +1,3 @@
+Report line numbers for configuration syntax errors
+
+Include the line number in the configuration loader’s syntax error messages so users can find the problem quickly.

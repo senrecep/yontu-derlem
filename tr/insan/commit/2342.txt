@@ -1,0 +1,1 @@
+fix: ilk kayıt sayfasında ufak düzeltmeler yap

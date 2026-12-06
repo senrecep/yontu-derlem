@@ -1,0 +1,1 @@
+Firebase de database kullanmak yerine firestore ye geçildi

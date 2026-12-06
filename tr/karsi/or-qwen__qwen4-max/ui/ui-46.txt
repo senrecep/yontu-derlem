@@ -1,0 +1,43 @@
+Kaydet
+Gelen bağlantıları engelle
+Bu kural, listedeki diğer kurallardan önce uygulanır.
+Port numarası 1 ile 65535 arasında olmalıdır.
+Yeni Kural Ekle
+Uygulama Kuralları
+Güvenlik duvarını kapatmak cihazınızı dış tehditlere açık hâle getirir.
+İptal
+Günlüğü Görüntüle
+Geçersiz IP adresi. Örnek biçim: 192.168.1.10
+Kuralı Yukarı Taşı
+Giden Bağlantılar
+Değişiklikleri uygulamak için yönetici izni gereklidir.
+Varsayılanlara Dön
+Kurallar yukarıdan aşağıya doğru sırayla değerlendirilir.
+Aynı ada sahip bir kural zaten var. Lütfen başka bir ad girin.
+Dışa Aktar
+Gizli Mod
+Güvenlik duvarı hizmeti çalışmıyor. Hizmeti başlatıp yeniden deneyin.
+Kuralı Düzenle
+Port Yönlendirme
+Etkinleştirildiğinde, listede yer almayan tüm gelen bağlantılar engellenir.
+İçe Aktar
+Kural adı boş bırakılamaz.
+Ortak Ağ Profili
+Seçilen dosya okunamadı. Dosya bozuk olabilir.
+Güvenlik Duvarını Etkinleştir
+Bildirim Ayarları
+Silinen kurallar geri alınamaz.
+Kuralı Sil
+Yönlendirilmiş Bağlantılar
+Yapılandırma dosyası bu sürümle uyumlu değil.
+Uygula
+Bir uygulamanın ağ erişimini programa göre sınırlar.
+Bağlantı zaman aşımına uğradı. Ayarlar kaydedilemedi.
+Gelişmiş Seçenekler
+Değişiklikler kaydedilmedi. Çıkmak istediğinizden emin misiniz?
+Kuralı Kopyala
+Günlük kaydı devre dışı olduğundan bağlantı geçmişi görüntülenemiyor.
+Özel Ağ Profili
+Bu uygulama için zaten bir kural tanımlı. Mevcut kuralı düzenlemek ister misiniz?
+Yeniden Dene
+En az bir profil etkin olmalıdır.

@@ -1,0 +1,1 @@
+RestClient Net::HTTPError hatalarını yönet

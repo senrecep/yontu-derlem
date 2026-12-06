@@ -1,0 +1,1 @@
+cvmfs dosya sisteminin cvmfsexec komutu ile kumede kullanimi hakkinda dokumantasyon eklendi.

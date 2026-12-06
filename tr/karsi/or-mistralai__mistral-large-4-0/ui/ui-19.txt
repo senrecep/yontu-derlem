@@ -1,0 +1,37 @@
+#BÖL/0! – Sıfıra bölme girişimi algılandı
+#DEĞER! – Beklenmeyen veri türü
+#BAŞV! – Geçersiz hücre başvurusu
+#AD? – Tanınmayan işlev adı
+#SAYI! – Geçersiz sayısal değer
+#YOKSAY – Aranan değer bulunamadı
+#BOŞ! – Boş hücre kesişimi
+#SPILL! – Dökülme alanı engellenmiş
+#HESAPLA! – Hücre hesaplanamadı
+Bu hücre döngüsel bir başvuru içeriyor
+Formül bu hücrenin kendi değerine başvuruyor
+Formül 8.192 karakteri aşıyor, kısaltın
+Formül çok karmaşık, bellek yetersiz
+Hata: Bağımlı hücre bulunamadı
+Formül denetimi tamamlandı: sorun bulunamadı
+Formül denetimi tamamlandı: 3 olası sorun bulundu
+Formülü düzelt
+Hatayı yok say
+Yeniden hesapla
+Şimdi dene
+Daha sonra
+Vazgeç
+Kapat
+Yardım
+Formülü değerlendir
+Önceki hataya git
+Sonraki hataya git
+Formül çubuğuna git
+Bağımlılıkları izle
+Bağımlıları izle
+Formüller > Hata Denetimi...
+Formüller > Hataları İzle
+Formüller > Adım Adım Değerlendir
+Gözden Geçir > Formül Denetimi
+İpucu: İşlev adlarını tamamlamak için yazarken Ctrl+Boşluk kullanın
+İpucu: #BAŞV! genellikle silinen bir hücreye yapılan başvurudan kaynaklanır
+İpucu: Formül bölümlerini tek tek test etmek için Formülü Değerlendir'i açın

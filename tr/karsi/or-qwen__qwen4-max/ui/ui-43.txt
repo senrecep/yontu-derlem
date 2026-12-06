@@ -1,0 +1,38 @@
+Ara
+Bağlanıyor…
+Mikrofonu kapat
+Ağ bağlantısı yok. Bağlantınızı denetleyip yeniden deneyin.
+Yanıtla
+Son arananlar
+Yanıtlamak için yukarı kaydırın
+Hoparlör
+Aradığınız numaraya şu anda ulaşılamıyor. Lütfen daha sonra yeniden deneyin.
+Reddet
+Tuş takımı
+Mikrofon izni verilmedi. Ayarlar'dan mikrofon erişimine izin verin.
+Görüşmeyi beklet
+Kişi ekle
+Bağlantı zayıf, ses kesintileri olabilir.
+Sessize al
+Arama geçmişi
+Numarayı veya adı yazın
+Aramayı sonlandır
+Geçersiz numara. Ülke kodunu da girerek yeniden deneyin.
+Ses cihazını seç
+Favorilere ekle
+Yeni arama
+Uluslararası aramalarda ülke kodunu ekleyin.
+Aramayı aktar
+Karşı taraf görüşmeyi sonlandırdı.
+Numarayı kopyala
+Kaydı başlat
+Kayıt başlatılamadı. Cihazda yeterli boş alan yok.
+Engelle ve bildir
+Uçak modu açık. Arama yapmak için uçak modunu kapatın.
+Yeniden bağlanılıyor…
+Şifreleme anahtarı doğrulanamadı. Görüşme güvenli olmayabilir.
+Bu numarayı engellemek istediğinizden emin misiniz?
+Sesli posta bırak
+Kontörünüz yetersiz. Bakiye yükledikten sonra yeniden deneyin.
+Cevapsız aramalar
+Görüşme sırasında uygulamayı kapatmayın.

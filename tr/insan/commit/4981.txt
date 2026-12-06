@@ -1,0 +1,1 @@
+rpm devre dışı bırakıldı, pi katsayıları değişti

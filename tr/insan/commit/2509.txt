@@ -1,0 +1,3 @@
+Küçük dokunuşlar :)
+
+H2 ve P taglarının şeffaflıkları değiştirildi.

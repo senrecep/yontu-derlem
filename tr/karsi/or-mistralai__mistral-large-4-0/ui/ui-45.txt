@@ -1,0 +1,38 @@
+Klavye Düzeni Ayarları
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Düzen Ekle...
+Düzeni Kaldır
+Yukarı Taşı
+Aşağı Taşı
+Varsayılan Yap
+Özellikler...
+Düzen ara...
+Kullanılabilir klavye düzenleri
+Yüklü düzenler
+Dil
+Düzen adı
+Otomatik olarak algıla ve ekle
+Başlangıçta bu düzeni kullan
+Değişiklikleri geri al
+Varsayılanlara dön
+Uygula
+Tamam
+İptal
+Kapat
+Seçili düzeni varsayılan klavye düzeni yapar
+Listede bir yukarı taşır
+Listede bir aşağı taşır
+Seçili düzenin teknik bilgilerini gösterir
+Bu düzen zaten yüklü.
+Düzen dosyası okunamadı.
+Geçersiz klavye düzeni dosyası.
+Değişiklikler kaydedilirken bir hata oluştu.
+Bu işlem için yönetici izni gereklidir.
+Seçili klavye düzeni bulunamadı.
+Kaydedilmemiş değişiklikleriniz var. Yine de çıkmak istiyor musunuz?
+Değişikliklerin geçerli olması için oturumunuzu kapatıp yeniden açmanız gerekir.
+12 düzen yüklü

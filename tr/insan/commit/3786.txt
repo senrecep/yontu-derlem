@@ -1,0 +1,1 @@
+add, saglik raporu olusturulken 1 yil icerisinde ki saglik raporu sureleri hesaplanmasi eklendi. rapor cesitleri yapisi duzeltildi. rref #5567

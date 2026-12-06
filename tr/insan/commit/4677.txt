@@ -1,0 +1,8 @@
+ICarImageService'e GetAllByCarId eklendi.
+GetAll methoduna HttpRequest parametresi eklendi.
+
+Core katmanına BusinessRules eklendi.
+
+CarImagesController'a getlistbycarid methodu eklendi.
+
+uploads klasörü static file olarak eklendi.

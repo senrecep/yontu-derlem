@@ -1,0 +1,3 @@
+addIdentity eklendi.
+mongo db configure edildi
+signalr yapılandırıldı

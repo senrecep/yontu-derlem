@@ -1,0 +1,5 @@
+Gece yedekleme görevinin iki kez başlamasını önle
+
+Görev hem cron kaydı hem de systemd zamanlayıcısı üzerinden
+tanımlandığı için her gece iki kez tetikleniyordu. Yinelenen
+zamanlayıcı kaldırıldı; yedekleme artık tek sefer çalışıyor.

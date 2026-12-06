@@ -1,0 +1,9 @@
+Add cookie key rotator intializer
+
+In switching the security key generation to SHA256, we want to ensure
+that older SHA1 based cookies are not immediately invalidated, as this
+will effectively log everyone out when the new default is set. The
+rotator will maintain compatibility with the older SHA1 keys until we
+remove it.
+
+https://guides.rubyonrails.org/v7.0/upgrading_ruby_on_rails.html#key-generator-digest-class-changing-to-use-sha256

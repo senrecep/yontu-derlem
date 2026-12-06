@@ -1,0 +1,6 @@
+Compare email addresses case-insensitively on sign-up
+
+Normalize email addresses to lowercase before checking for existing
+accounts during registration. Before this change, "User@Example.com"
+and "user@example.com" were treated as different addresses, so one
+person could create more than one account with the same email.

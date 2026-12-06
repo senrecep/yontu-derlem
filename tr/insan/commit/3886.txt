@@ -1,0 +1,1 @@
+fix bap koordinasyon birimi demo kullanicisi icin belge indirme eksik izinleri role eklendi

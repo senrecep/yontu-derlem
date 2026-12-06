@@ -1,0 +1,3 @@
+son : blank model.slx ve init dosyası
+
+blank model şu an iq_feedbacki doğru veriyor fakat vphmax ve PI kontrolcüsünün sebep olduğu bi hatadan dolayı 0.8-0.9. saniyelerde vd ve  vq saçmalıyor. bunun sonucu olarak da id-iq ve iabc de etklieniyor. Çözümü aranıyor.

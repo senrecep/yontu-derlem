@@ -1,0 +1,1 @@
+Çatı limiti ve hedef tanımı onay ekranlarının onay ve ret butonları düzenlendi.

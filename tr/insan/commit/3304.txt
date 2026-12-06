@@ -1,0 +1,1 @@
+Delete jr-oyungelistirme/1-dizi-tanımlama-erişim-ve-döngülerle-kullanım directory

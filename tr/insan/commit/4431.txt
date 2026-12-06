@@ -1,0 +1,1 @@
+components/screens -> components/stacks | components/tabs olarak ikiye bölündü

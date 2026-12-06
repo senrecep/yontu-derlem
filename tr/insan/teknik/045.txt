@@ -1,0 +1,23 @@
+Ek olarak, bu sayfa birkaç başka önemli bilgi sağlar.
+
+Ata(Ancestor) : Kökün soyundan gelen ve doğrudan mevcut olayla ilgili olan olaylar
+
+Bu Olay(This Event) : Görüntülenmekte olan mevcut olayı temsil eden düğüm
+
+Torunları(Descendants) : Bu etkinliğin çocukları tarafından oluşturulan gelecek nesiller etkinlikleri
+
+Etiketler , hem dizine alınmış hem de aranabilir anahtar/değer dizisi çiftleridir. Örneğin, bir etiket size etkinlikle ilişkili tarayıcı, cihaz veya kullanıcı gibi bilgiler sağlar. Etiketler, bireysel olay için SDK tarafından gönderilen tanılama bilgileridir.
+
+Etkinlik(Activity): Ekip üyelerinin yorum paylaşabileceği etkinlik için etkinlik geçmişi.
+
+Kullanıcı Geri Bildirimi(User Feedback): SDK'nın kullanıcı geri bildirimi aracılığıyla kullanıcılardan toplanan herhangi bir geri bildirim .
+
+Ekler(Attachments) : Olaya eklenen yapılandırma veya günlük dosyaları gibi depolanan ek dosyalar.
+
+Etiketler (Tags): Sayıda yer alan tüm etkinliklerdeki etiketler hakkında daha ayrıntılı bilgi.
+
+Olaylar (Events): Sayıda yer alan tüm olayların listesi.
+
+Birleştirilmiş Sorunlar (Merged Issues): Bununla birleştirilmiş sorunların listesi.
+
+Benzer Sorunlar (Similar Issues): Birleştirebileceğiniz benzer yığın izine sahip sorunların listesi.

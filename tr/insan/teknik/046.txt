@@ -1,0 +1,9 @@
+Ortamlar, sentry.io'nun Issue Details(Sorun Ayrıntıları) sayfasında sorunları, yayınları ve kullanıcı geri bildirimlerini daha iyi filtrelemenize yardımcı olur . Bu sayfada, en son sürüme odaklanarak belirli bir ortam hakkındaki bilgileri görüntüleyebilirsiniz. Çok aşamalı bir yayın süreci kullanıyorsanız, uyarıları yalnızca belirli yayın aşamalarıyla sınırlamak için farklı bir varsayılan ortam seçebilir ve öznitelikle eşleşen koşullar ayarlayabilirsiniz.
+
+Farklı hizmetleri veya uygulamaları ayırmak için projeleri ve farklı ortamları ayırmak için ortamları veya her biri içindeki aşamaları serbest bırakmak için kullanın. Sentry'nin web kullanıcı arayüzünün filtrelerinde bir veya daha fazla proje seçtiyseniz, ortam seçici yalnızca seçili projelerden olaylarla ilişkili ortamları gösterir.
+
+Ortamlar her kuruluş için benzersizdir. Ancak ortam ayarları, proje başına ortamları gizleyebildiğiniz için proje başına tanımlanır.
+
+Sentry, ortam etiketine sahip bir olay aldığında ortamları otomatik olarak oluşturur. Ortamlar büyük/küçük harfe duyarlıdır. Ayrıca , her SDK için belgelendiği gibiinit , SDK'nızı ilk kez oluşturduğunuzda bir ortam oluşturabilirsiniz .
+
+Bir sorunda birden çok ortamdan olay varsa, bu ortamlardan herhangi birini seçtiğinizde sorun görünür. Sentry, bir sorunu benzer olayların bir gruplaması olarak tanımlar. Belirli bir ortamla ilgili bir sorun içinde bir veya daha fazla etkinliği etiketlerseniz, bu sorun, o ortam tarafından filtrelendiğinde görünümünüzde görünür.

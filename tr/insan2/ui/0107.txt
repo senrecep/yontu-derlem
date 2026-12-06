@@ -1,0 +1,40 @@
+Yardıma ihtiyacınız varsa parola desteğini ziyaret edebilirsiniz.
+Hesaplarınız başka bir tarayıcıda kayıtlıysa onları Firefox’a aktarabilirsiniz
+Hesaplarınız Firefox dışında kayıtlıysa onları başka bir tarayıcıdan veya dosyadan içe aktarabilirsiniz
+Düzenle
+Kaldır
+Web sitesi adresi
+Giriş yaptığınız web sitesinin tam adresiyle aynı olmalı.
+Kullanıcı adı
+Kopyala
+Kopyalandı!
+Parola
+Parolayı göster
+Değişiklikleri kaydet
+Kaydet
+İptal
+Mozilla Firefox
+Hesabınızı düzenlemek için Windows hesap bilgilerinizi girin. Bu sayede hesaplarınızı daha güvenli bir şekilde koruyabiliriz.
+kayıtlı hesabı düzenleme
+Parolanızı görmek için Windows hesap bilgilerinizi girin. Bu sayede hesaplarınızı daha güvenli bir şekilde koruyabiliriz.
+kayıtlı parolayı gösterme
+Parolanızı kopyalamak için Windows hesap bilgilerinizi girin. Bu sayede hesaplarınızı daha güvenli bir şekilde koruyabiliriz.
+kayıtlı parolayı kopyalama
+Hesaplarınızı dışa aktarmak için Windows hesap bilgilerinizi girin. Bu sayede hesaplarınızı daha güvenli bir şekilde koruyabiliriz.
+kayıtlı hesapları ve parolaları dışa aktarma
+Kayıtlı parola ve hesaplarınızı görmek için lütfen ana parolanızı girin
+Giriş yap
+Bu hesap kaldırılsın mı?
+Bu işlem geri alınamaz.
+Evet, bu hesabı kaldır
+{ $count } hesap kaldırılsın mı?
+Bu işlem Firefox tarayıcısına kaydettiğiniz hesabı ve burada görünen ihlal uyarılarını kaldıracaktır. Bu işlemi geri alamazsınız.
+{ $count } hesap hepsi tüm cihazlardan kaldırılsın mı?
+Bu işlem Firefox tarayıcısına kaydettiğiniz hesabı Firefox Hesabınızla eşitlenen tüm cihazlardan kaldıracaktır. Burada görünen ihlal uyarıları da kaldırılacaktır. Bu işlemi geri alamazsınız.
+Hesapları ve parolaları dışa aktarma
+Parolalarınız okunabilir metin olarak kaydedilecek (örn. KotuP@r0la), yani dışa aktarılan dosyayı açabilen herkes parolalarınızı görebilecektir.
+Dışa aktar…
+İçe aktarma tamamlandı
+Ayrıntılı içe aktarma özetini görüntüle
+Kaydedilmemiş değişikliklerden vazgeçilsin mi?
+Kaydedilmemiş değişikliklerin tümü kaybolacak.

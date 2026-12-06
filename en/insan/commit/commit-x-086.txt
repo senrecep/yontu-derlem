@@ -1,0 +1,3 @@
+fix(input-datepicker): refactor unnamed slot to named content slot
+
+unnamed slot is now removed, you have to use named slot="content" in order to pass content to the calendar overlay frame

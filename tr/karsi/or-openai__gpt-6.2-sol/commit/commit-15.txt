@@ -1,0 +1,3 @@
+Loglarda parola alanını maskele
+
+Daha önce açık metin olarak kaydedilen parola değerleri artık loglarda maskeleniyor.

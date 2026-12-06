@@ -1,0 +1,1 @@
+java 102 de bulunan java-generics dosyasi bos oldugu icin silindi.

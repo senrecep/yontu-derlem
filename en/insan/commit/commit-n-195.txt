@@ -1,0 +1,8 @@
+Move SHA ARG down in Dockerfile
+
+The SHA changes at every version. If it's at the top of the Dockerfile
+it invalidates all subsequent steps.
+
+It's now moved as low as possible only for the steps which require it.
+
+Also renamed VERSION to SHA everywhere for consistency.

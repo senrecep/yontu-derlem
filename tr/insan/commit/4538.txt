@@ -1,0 +1,4 @@
+🚀 Artık dosyalar GitHub'tan bağımsız 🚀
+
+- Dosyaların GitHub'a yönlendirmesi engellendi
+- WebSitesi üzerinden direkt olarak indirilebilmekte

@@ -1,0 +1,7 @@
+Remove old performance platform code
+
+We no longer talk to the performance platform so there is no use
+for this.
+
+Our code for our performance dashboard (https://www.notifications.service.gov.uk/performance)
+still stands.

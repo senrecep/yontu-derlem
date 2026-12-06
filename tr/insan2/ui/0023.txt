@@ -1,0 +1,40 @@
+Sayfa yükleniyor
+Başlatılıyor…
+Şu anki ağ ölçülüdür. Ölçülü bağlantıların veri sınırları veya ilişkili ücretleri vardır. Veriyi azaltmak için kendiliğinden güncellemeler duraklatılacak. Ölçülmeyen bağlantı kullanılabildiğinde kendiliğinden güncellemeler sürecek. O zamana dek güncellemeler elle kurulabilir. Başka seçenek olarak, eğer şu anki ağ yanlışlıkla ölçülü tanımlandıysa bu ayar değiştirilebilir.
+Ağ Ayarlarını Aç
+Sayfayı yönet
+Yönetilecek inceleme yok
+sistem
+kullanıcı
+Dal
+Biçim
+Kurulum
+Daha…
+Önerilen Ses ve Görüntü Uygulamaları
+Önerilen Oyunlar
+Önerilen Grafik Uygulamaları
+Önerilen Verimlilik Uygulamaları
+Seçilen üçüncü taraf kaynaklardan ek yazılıma erişin.
+Bu yazılımların bazıları sahiplidir; bu nedenle kullanım, paylaşım ve kaynak koda erişim konusunda kısıtlamaları vardır.
+Daha çoğunu öğren…
+Etkinleştir
+Genel bakış sayfası
+Üçüncü Taraf Yazılım Depoları Etkinleştirilsin mi?
+Önceki
+Sonraki
+Editörün Seçtikleri
+Son Çıkanlar
+Kategoriler
+Uygulama Verisi Bulunamadı
+%s deposunu kaldırmak istediğinizden emin misiniz?
+%s kaynağından olan tüm uygulamalar kaldırılacak ve yeniden kullanmak için depoyu yeniden kurmanız gerekecek.
+%s uygulamasını kaldırmak istediğinizden emin misiniz?
+%s kaldırılacak ve tekrar kullanmak için yeniden kurmanız gerekecek.
+Kendiliğinden Güncellemeler
+Mobil veya ölçülen bağlantılarda kendiliğinden güncelleme devre dışıdır.
+Kendiliğinden Güncelleme Bildirimleri
+Güncellemeler kendiliğinden kurulduğunda bildirim göster.
+Kurulu bazı yazılımlar %s ile uyumlu değil. Eğer devam ederseniz, takip edenler yükseltme sırasında kendiliğinden kaldırılacak:
+Uyumsuz Yazılım
+Devam Et
+“%s” deposunu devre dışı bırak?

@@ -1,0 +1,36 @@
+PDF aç
+Farklı kaydet
+Belgeyi yazdır
+Sayfaya git
+Geçerli sayfayı yer imlerine ekle
+Yakınlaştır
+Uzaklaştır
+Sayfayı pencereye sığdır
+Sayfayı genişliğe sığdır
+Gerçek boyut
+Saat yönünde döndür
+Tam ekrana geç
+Tam ekrandan çıkmak için Esc tuşuna basın.
+Belgede ara
+Sonraki eşleşme
+Önceki eşleşme
+Aramanızla eşleşen metin bulunamadı.
+Küçük resimleri göster
+Yer imlerini gizle
+Tek sayfa görünümü
+Çift sayfa görünümü
+Sürekli kaydırma
+Metni seçmek için imleci metnin üzerinde sürükleyin.
+Seçili metni kopyala
+Bağlantıyı kopyala
+Not ekle
+Vurgula
+Değişiklikleri geri al
+Yan paneli kapat
+Belge özellikleri
+Bu belgeyi açmak için parola girin.
+Parola yanlış. Lütfen yeniden deneyin.
+PDF dosyası açılamadı.
+Geçerli bir sayfa numarası girin.
+Bu belge yazdırmaya izin vermiyor.
+Değişiklikler kaydedilemedi. Dosyayı farklı bir konuma kaydetmeyi deneyin.

@@ -1,0 +1,35 @@
+Değiştir
+Tümünü Değiştir
+Yoksay
+Tümünü Yoksay
+Sözlüğe Ekle
+Önerileri Göster
+Benzer Sözcükler
+Yazım ve Dilbilgisi
+Kişisel Sözlüğü Düzenle
+Otomatik Düzelt
+Bu kuralı yoksay
+Yazım denetimi tamamlandı, hata bulunamadı.
+Bu sözcük için bir öneri bulunamadı.
+Önerilen düzeltmeyi uygulamak için tıklayın.
+Büyük/küçük harf kullanımını düzelt
+Eşanlamlısıyla değiştir
+Dil algılanamadı, lütfen bir dil seçin.
+Özel sözlüğe başarıyla eklendi.
+Yazım hatalarını denetle
+Sonraki Hata
+Önceki Hata
+Ayrı yazılması gereken birleşik sözcük
+Noktalama işaretinden sonra boşluk bırakın.
+Yinelenen sözcüğü kaldır
+Sözlük güncellemesi başarısız oldu.
+Tüm belgeyi yeniden tara
+Yanlış yazılmış olabilecek sözcük
+Olası yazım hatalarını vurgula
+Kuralları Yönet
+Düzeltmeyi Geri Al
+Metin çok uzun, yazım denetimi duraklatıldı.
+Geçerli sözcüğü kütüphaneden sil
+Yazım denetimi etkinleştirildi.
+Biçimlendirmeyi koru
+Bu öneri bağlama uygun görünmüyor.

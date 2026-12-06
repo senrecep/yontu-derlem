@@ -1,0 +1,3 @@
+Sepet sayfasında indirim kodunun iki kez uygulanmasını engelle
+
+Kullanıcı aynı indirim kodunu birden fazla kez uygulayabiliyordu. Kodun yalnızca bir kez uygulanmasını sağlayacak kontrol eklendi.

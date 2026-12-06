@@ -1,0 +1,5 @@
+Add test check for all services expected in the cluster
+
+Services are defined in the `/tests/config/<cluster>.yaml` file in the
+infra repository. This check takes all services and confirms they
+currently exist in the cluster your kubeconfig is pointing at.

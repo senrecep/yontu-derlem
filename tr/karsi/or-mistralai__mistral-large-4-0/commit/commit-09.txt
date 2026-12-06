@@ -1,0 +1,3 @@
+Arama isteğine debounce ekle
+
+Arama kutusuna her karakter girildiğinde istek atılıyordu. Artık kullanıcı yazmayı bıraktıktan kısa bir süre sonra tek istek gönderiliyor; böylece gereksiz istekler azalıyor.

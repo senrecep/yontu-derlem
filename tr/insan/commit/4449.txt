@@ -1,0 +1,3 @@
+App.js içindeki navigatorlar 2 komponent olarak bölündü, App.js sadeleştirildi
+
+Genel iyileştirmeler

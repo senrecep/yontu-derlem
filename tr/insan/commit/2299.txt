@@ -1,0 +1,3 @@
+Gereksiz değişkeni kaldır
+
+Co-authored-by: İrfan Subaş <irfan.subas@baum.omu.edu.tr>

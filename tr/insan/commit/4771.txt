@@ -1,0 +1,2 @@
+Syntax ile ilgili ufak hatalar duzeltildi. Gruplar sayfasinda yanlis
+olan fonksiyon ismi duzeltildi.

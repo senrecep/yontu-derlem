@@ -1,0 +1,1 @@
+fix, personel isten ayrilma bpmn i duzeltildi. rref #5323

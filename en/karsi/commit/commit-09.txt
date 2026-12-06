@@ -1,0 +1,5 @@
+Add dark theme option to settings page
+
+Add a theme selector to the settings page so users can switch
+between light and dark modes. The chosen theme is saved and
+applied across the app on future visits.

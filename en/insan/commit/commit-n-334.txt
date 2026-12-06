@@ -1,0 +1,8 @@
+Fix broken get_parent() in post preview template
+
+PR 7128 tried removing a custom parent() method in favor of using
+Wagtail's built-in get_parent(), but missed this one reference.
+
+To test, run a local server and visit:
+
+http://localhost:8000/compliance/amicus/

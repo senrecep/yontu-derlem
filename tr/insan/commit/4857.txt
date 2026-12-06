@@ -1,0 +1,2 @@
+Sirketler tablosundan Lokasyon tablosuna bağlantı yapıldı.
+ -Universitelerde html hatası giderildi.

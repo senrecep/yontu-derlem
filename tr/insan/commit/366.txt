@@ -1,0 +1,4 @@
+Theme switcher ve multilanguage bar css ve js değişklikleri
+
+landin page için Theme switcher ve multilanguage bar css ve js
+değişklikleri yapıldı

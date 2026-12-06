@@ -1,0 +1,40 @@
+Diğer kullanıcılarla konuşma yolu yok
+Kullanıcılar arasında denetlenmeyen sesli veya görüntülü konuşma işlevi
+Sosyal ağ kullanıcı adlarının veya e-posta adreslerinin paylaşımı yok
+Sosyal ağ kullanıcı adlarını veya e-posta adreslerini paylaşır
+Üçüncü şahıslarla kullanıcı bilgisi paylaşımı yok
+En son uygulama sürümünün denetlenmesi
+Başkalarının kullanıcıyı tanımasını sağlamayacak tanılama verisinin paylaşılması
+Başkalarının kullanıcıyı tanımasını sağlayacak bilgilerin paylaşılması
+Diğer kullanıcılarla fiziksel konum paylaşımı yok
+Diğer kullanıcılarla fiziksel konum paylaşımı
+Eş cinselliğe atıf yok
+Eş cinselliğe doğrudan olmayan atıflar
+Benzer cinsiyetteki insanlar arasında öpüşme
+Benzer cinsiyetteki insanların arasında görsel cinsî davranış
+Fuhşa atıf yok
+Fuhşa doğrudan olmayan atıflar
+Fuhuşa doğrudan atıflar
+Fuhuş eyleminin görsel betimlemeleri
+Eş aldatmaya atıf yok
+Eş aldatmaya doğrudan olmayan atıflar
+Eş aldatmaya doğrudan atıflar
+Eş aldatma eyleminin görsel betimlemeleri
+Cinselleştirilmiş karakterler yok
+Yetersizce giyinmiş insan karakterleri
+Açıkça cinselleştirilmiş insan karakterleri
+Kutsala saygısızlığa atıf yok
+Tarihsel saygısızlığa ilişkin betimlemeler veya atıflar
+Çağdaş zaman insan saygısızlığının betimlemeleri
+Çağdaş zaman saygısızlığının görsel betimlemeleri
+Görününür ölü insan kalıntıları yok
+Görününür ölü insan kalıntıları
+Parçalarına ayrılmış ölü insan kalıntıları
+İnsan bedenlerine saygısızlığın görsel betimlemeleri
+Köleliğe atıf yok
+Tarihsel köleliğe ait betimlemeler veya atıflar
+Çağdaş zaman köleliğinin betimlemeleri
+Çağdaş zaman köleliğinin görsel betimlemeleri
+Genel
+TÜMÜ
+Yalnızca Yetişkinler

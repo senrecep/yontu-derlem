@@ -1,0 +1,4 @@
+Kişisel bilgiler sayfasındaki değerler StudentInfo sınıfına eklendi, ulaşacak fonksiyonlar oluşturuldu
+
+Bölüm adı ve sitesini içeren veri asset olarak eklendi
+Çeşitli iyileştirmeler

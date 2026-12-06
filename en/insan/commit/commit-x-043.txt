@@ -1,0 +1,3 @@
+Only tests last two versions of each branch
+
+I don't think we need to test all versions of each branches

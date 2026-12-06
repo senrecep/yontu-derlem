@@ -1,0 +1,3 @@
+kitapekle
+
+foreign key sorunu çözüldü

@@ -1,0 +1,3 @@
+🐞 Hata düzeltmesi
+
+Dosyanın olmaması durumunda linklerin isteğe bağlı döndürülmesi sağlandı

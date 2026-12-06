@@ -1,0 +1,1 @@
+$table->double() için açıklama eklendi.

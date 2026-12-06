@@ -1,0 +1,3 @@
+Küçük değişiklik yapıldı!
+
+Dragabble değeri false olarak eklendi.

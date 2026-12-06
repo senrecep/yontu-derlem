@@ -1,0 +1,1 @@
+ADD, Cache sınıfının mirasçılarının prepare_data metodları zenginedeki değişikliğe bağlı olarak get_data_to_cache olarak değiştirildi. rref #5610

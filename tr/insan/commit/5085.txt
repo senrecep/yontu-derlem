@@ -1,0 +1,3 @@
+Excel Veri Çekme
+
+-Görüntüleme sayfalarında listeleri Excel tablosuna aktarma işlemi eklendi.

@@ -1,0 +1,37 @@
+Ekran Görüntüsü Al
+Bölge Seç
+Tam Ekran
+Etkin Pencere
+Kaydırmalı Yakalama
+Gecikme: 3 saniye
+Fare işaretçisini görüntüye dahil et
+Yakalama sırasında ekran çözünürlüğü değişti. Lütfen yeniden deneyin.
+Panoya Kopyala
+Dosyaya Kaydet
+Farklı Kaydet…
+Düzenleyicide Aç
+Paylaş
+Kenarlık ve gölgeyi yakalamaya ekle
+Seçim çok küçük. En az 10 × 10 piksellik bir alan seçin.
+Ok Ekle
+Metin Ekle
+Bulanıklaştır
+Kırp
+Geri Al
+Yinele
+Yazdır
+Görüntü biçimi
+Dosya adı deseni
+Kayıt klasörünü seç
+Hedef klasöre yazma izni yok. Görüntü kaydedilemedi.
+Ayarlar
+Kısayollar
+Sistem tepsisine küçült
+Ekran görüntüsü panoya kopyalandı
+Bu pencere yakalanamıyor: korumalı içerik görüntüleniyor.
+Disk alanı yetersiz. Görüntü kaydedilemedi.
+Bu kısayol başka bir uygulama tarafından kullanılıyor
+Vazgeç
+Kaydet
+Yakalamayı iptal etmek için Esc tuşuna basın
+Yeniden Dene

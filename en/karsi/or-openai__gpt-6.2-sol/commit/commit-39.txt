@@ -1,0 +1,3 @@
+Move test fixtures to a shared folder
+
+Centralize the fixtures so multiple test suites can reuse them.

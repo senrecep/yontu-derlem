@@ -1,0 +1,1 @@
+Kampanya onay ekranı kampanya kuralı dosya indirme metodu eklendi.

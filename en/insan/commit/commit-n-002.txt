@@ -1,0 +1,6 @@
+Set up pre-commit git hook using husky
+
+Install the hooks in the prepare script through a node call rather than just `husky install`
+as the package won't be installed on Heroku, which would make the `prepare` script fail.
+
+https://typicode.github.io/husky/#/?id=with-a-custom-script

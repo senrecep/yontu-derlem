@@ -1,0 +1,6 @@
+Improve handling of FIG search on small screens
+
+On smaller screens we need to close the TOC before jumping the user
+to the search result.
+
+https://github.local/CFPB/1071-data-collection/issues/266

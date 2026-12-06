@@ -1,0 +1,1 @@
+çakışan işlemler ve kendi cüzdan adresine para gönderim sorunu düzeltildi

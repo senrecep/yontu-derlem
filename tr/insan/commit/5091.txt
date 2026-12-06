@@ -1,0 +1,3 @@
+Yeni "Öğrenci" Sayfası
+
+- "Öğrenci Görüntüle" ile "Öğrenci Düzenle" ekranı birleştirildi.

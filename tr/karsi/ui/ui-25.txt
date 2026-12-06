@@ -1,0 +1,39 @@
+Oturum aç
+E-posta adresi
+Parola
+Parolanızı girin
+Beni hatırla
+Parolamı unuttum
+Hesabınız yok mu? Kaydolun
+E-posta adresi veya parola hatalı.
+Bu alan zorunludur.
+Geçerli bir e-posta adresi girin.
+Parolayı göster
+Parolayı gizle
+Google ile devam et
+Çok fazla başarısız deneme yaptınız. Lütfen 15 dakika sonra tekrar deneyin.
+Caps Lock açık
+Parolanızı mı sıfırlamak istiyorsunuz?
+Hesabınıza bağlı e-posta adresini girin, size bir sıfırlama bağlantısı gönderelim.
+Sıfırlama bağlantısı gönder
+Oturum açma ekranına dön
+Bu e-posta adresiyle kayıtlı bir hesap bulunamadı.
+E-postanızı kontrol edin
+Sıfırlama bağlantısını gönderdik. Gelen kutunuzda göremiyorsanız istenmeyen klasörüne bakın.
+Bağlantıyı yeniden gönder
+Yeni bağlantı isteyebilmek için 60 saniye bekleyin.
+Sıfırlama bağlantısının süresi dolmuş ya da bağlantı geçersiz.
+Yeni parola oluştur
+Yeni parola
+Yeni parolayı onayla
+Parolanız en az 8 karakter uzunluğunda olmalıdır.
+En az bir büyük harf, bir rakam ve bir özel karakter kullanın.
+Parolalar eşleşmiyor.
+Yeni parolanız eski parolanızla aynı olamaz.
+Parolayı güncelle
+Parolanız başarıyla değiştirildi.
+Şimdi oturum açın
+Bağlantı sorunu oluştu. İnternet bağlantınızı kontrol edip yeniden deneyin.
+Yardım
+Dil seçin
+Gizlilik Politikası

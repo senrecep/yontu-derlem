@@ -1,0 +1,3 @@
+Add resource limits to the Kubernetes deployment
+
+Limit container resource usage to prevent workloads from consuming excessive node resources.

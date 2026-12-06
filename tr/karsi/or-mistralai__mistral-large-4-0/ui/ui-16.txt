@@ -1,0 +1,38 @@
+Yol tarifi başlat
+Rotayı iptal et
+Sesli yönlendirmeyi aç
+Sessiz moda al
+Yakınlaştır
+Uzaklaştır
+3B görünüme geç
+Gece modunu aç
+Hedefe kalan mesafe: 12,4 km
+Tahmini varış süresi: 18 dk
+Trafik akışı: Orta yoğun
+Alternatif rota bulundu, 6 dk kazandırır
+Yeni rota hesaplanıyor…
+Dönüşü kaçırdınız, yeni rota hazırlanıyor
+GPS sinyali zayıf
+Konumunuz şu an güncellenemiyor
+İnternet bağlantısı kesildi
+Çevrimdışı harita gösteriliyor
+200 m sonra sağa dön
+800 m sonra kavşaktan sola dön
+Önümüzdeki viraj keskin, yavaşlayın
+Sağ şeridi kullanın
+Yol daralıyor, dikkatli olun
+Ücretli yola yaklaşıyorsunuz
+Tünel girişi, farlarınızı açın
+Hız kamerası 500 m ileride
+Hız sınırını aştınız
+Okul bölgesi, lütfen yavaşlayın
+Önde yol çalışması var
+Bu yol kapalı, alternatif rota öneriliyor
+Trafik kazası bildirildi
+Mola tesisi 15 km sonra
+Yakıt seviyesi düşük
+En yakın akaryakıt istasyonu: 3 km
+Elektrikli şarj istasyonu bul
+Yakındaki restoranlar
+Park yeri ara
+Rota tamamlandı, hedefinize vardınız

@@ -1,0 +1,6 @@
+Add Kaggle badge that directs to Kaggle notebooks.
+
+- `Kaggle` badge directs to Kaggle search query "sadedegel" limited with notebooks.
+- Notebooks that include the word `sadedegel` are listed.
+- Example notebooks will be hosted on Kaggle notebooks.
+- I believe this will also encourage people to load Turkish NLP datasets on Kaggle for the use of SadedeGel. Even encourage In-Class TR-NLP competitions in the future.

@@ -1,0 +1,37 @@
+İndirmek istediğimiz dosyanın direk indirme linkini biliyorsak bu dosyamızı herhangi bir ekstra program kullanmadan veya tarayıcıya ihtiyaç duymadan konsol üzerinden `wget` komutu yardımı ile indirmemiz mümkün. Gelin anlatıma `wget` komutunu ve kullanım şekillerini açıklayarak devam edelim.
+
+Eğer daha önce linux ile ilgili yönergeler okuduysanız veya videolar izlediyseniz `wget` komutuna mutlaka denk gelmişsinizdir. Kullanımı oldukça kolaydır ve parametreler alarak çalışır. Birkaç kullanım şekline değinecek olursak:
+
+`wget` komutunun en temel kullanım şeklidir. Hedef link aracılığı ile tekil dosya indirme işlevinde kullanılır.
+
+Örnek olarak aircrack-ng aracını indirdim. Ve indirme işlemini `ls -l` komutu ile teyit ettim.
+
+Ve.. bulunduğum dizin içerisine istediğim dosya(aircrack-ng) indirilmiş oldu.
+
+Bir metin belgesinin içerisine kayıt ettiğimiz linklerde yer alan dosyaları tek seferde `wget` komutu ile beraber `-i` parametresi kullanarak indirmemiz mümkün. Hemen örnek üzerinden bu durumu görelim.
+
+Örneğin ben T.C Resmi Gazetesi pdflerinden 5 tanesini aynı anda indirmek istiyorum diyelim. Bunun için bu pdflerin indirme linklerini bir metin belgesine kaydetmem gerekiyor. Ben bu işlemi `leafpad resmi_gazeteler` komutu ile "resmi_gazeteler" isimli bir dosya oluşturarak ve içerisine gerekli linkleri ekleyerek gerçekleştiriyorum.
+
+Artık sıra geldi toplu indirmelere. Bu işlem için konsola `wget -i resmi_gazeteler` komutumu giriyorum.
+
+PDF belgelerimiz toplu şekilde indirilmiş oldu şimdi de bu dosyaların varlığını teyit etmek için konsola `ls -l` komutunu verdim.
+
+Özel Konum Belirterek İndirmek : Eğer dosyanın konsolun üzerinde çalıştığı konuma değil de bizim istediğimiz özel bir konuma indirilmesini istersek bunun için `wget -P kaydedilecek_dizin_yolu dosya_linki` şeklinde komut vermemiz gerekiyor.
+
+Dosyamızı istediğimiz konuma indirmek için indireceğimiz dizin adresinin tam yolunu belirtmemiz gerekiyordu bu nedenle buradaki `~/Desktop` kullanımı sizi şaşırtmasın ~ işareti ana dizini temsil ediyor.
+
+Ve sonuç olarak indirdiğimiz konuma gelerek dosyanın varlığını teyit etmiş olduk.
+
+Özel Konum Ve İsim Belirterek İndirmek : İndirilecek dosyanın adını değiştirerek istediğimiz konuma indirmesini istersek `wget` komutumuzu `-O` parametresi ile birlikte `wget -O kaydedilecek_dizin_yolu /dosyanın_yeni_adı indirme_linki` şeklinde kullanıyoruz.
+
+Dosyamızı "aircrack" ismi ile indirip /Desktop dizinine kaydettik bu durumu da `ls -l` komutu ile teyit ettik.
+
+Ayrıca indirilen dosyanın konumunu değiştirmeden yalnızca ismini değiştirmek isterseniz de herhangi bir konum belirtmeden yalnızca yeni dosya ismini belirtmeniz yeterli olacaktır. Örneğin `wget yeni_isim dosya_link` şeklinde bir kullanım indirilen dosyanın isminde değişiklik yapılarak indirilmesini sağlar.
+
+Kesintiye Uğrayan İndirmenin Devam Ettirilmesi : Bir şekilde dosyanın indirme süreci kesilirse yani dosya tam olarak indirilemez ise dosyanın geri kalanının daha sonra indirilmesi mümkündür. Kesintiye uğrayan dosyayı tekrar indirmek için `wget` komutuna ek olarak `-c` parametresi eklenmelidir. Böylelikle `wget -c indirme_linki` şeklinde bir kullanım sonucunda eğer dosya tam olarak indirilemezse sonradan dosyayı tekrar baştan indirmek yerine kaldığı yerden devam ettirme şansımız olur. Bu durum özellikle de büyük dosyalar için gerçekten çok büyük kolaylık sağlıyor. Adım adım yaptığım işlemleri inceleyelim.
+
+İlk olarak içi tamamen boş olan /Documents dizinine `cd /Documents` komutu ile ulaştım. Bu dizinin içerisinin boş olduğunu `ls -l` komutu ile teyit ettim.
+
+/Documents dizini içerisinde iken `wget` komutu ile dosyamı indirmeye başladım. Daha sonra indirme işlemini Ctrl + Z tuş kombinasyonu ile durdurdum. Durdurmamdaki amaç daha sonra devam ettirebilme özelliğini test etmekti.
+
+İndirme işlemi durdurduktan sonra /Documents dizinini kontrol etmek için `ls -l` komutunu kullandım. Ve dosyamın 638681 bayt kadarının inmiş olduğunu gördüm.

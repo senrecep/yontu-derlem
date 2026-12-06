@@ -1,0 +1,42 @@
+Yazı Tipi Yükle
+Tümünü Etkinleştir
+Seçilenleri Devre Dışı Bırak
+Koleksiyona Ekle
+Yazı Tiplerini Yeniden Tara
+Önizleme Metnini Değiştir
+Aileye Göre Grupla
+Yalnızca Etkin Yazı Tiplerini Göster
+Değişken Yazı Tipi Eksenleri
+Kerning Tablosunu Görüntüle
+Lisans Bilgilerini Düzenle
+Yedekle ve Geri Yükle
+Tercihler…
+Yazı tipi, sistemdeki adıyla eşleştiği için yüklenmedi.
+Bu dosya desteklenmeyen bir biçimde. OTF, TTF, WOFF2 veya TTC deneyin.
+%1$d yazı tipi içe aktarıldı, %2$d yazı tipi atlandı.
+Yazı tipi önbelleği oluşturulurken bir hata oluştu.
+Aynı ada sahip bir yazı tipi zaten kurulu. Üzerine yazılsın mı?
+Seçili yazı tipi sistem tarafından kullanılıyor ve kaldırılamaz.
+Bozuk yazı tipi dosyası: glif tablosu okunamadı.
+Koleksiyon adı boş bırakılamaz.
+Bu işlem için yönetici izni gerekiyor.
+İndirme tamamlanmadı. İnternet bağlantınızı denetleyin.
+Yazı tipi klasörüne erişim izni yok.
+Lisans süresi doldu. Ticari kullanım için lisansı yenileyin.
+Yazı tipini sürükleyip bırakarak hızlıca yükleyebilirsiniz.
+Önizleme metnini düzenlemek için çift tıklayın.
+Devre dışı bırakılan yazı tipleri uygulamalarda görünmez, ancak diskte kalır.
+Değişken eksen değerlerini kaydetmek için Uygula düğmesine basın.
+Bir koleksiyon, birden çok klasördeki yazı tiplerini bir arada tutar.
+Kaldırılan yazı tipleri Çöp Kutusu'na taşınır.
+Yazı tipi adını, üreticiyi veya etiketi arayın
+Yükleniyor… %%%d tamamlandı
+Sistem yazı tipleri salt okunurdur.
+Karşılaştırma için en fazla dört yazı tipi seçebilirsiniz.
+Bu ailede kullanılabilir stil yok.
+Yazı tipi doğrulaması başarısız oldu: eksik ad tablosu.
+Değişiklikleri kaydetmeden çıkmak istiyor musunuz?
+Etiketleri düzenle
+Klasörü Finder'da Göster
+Önbelleği temizle ve yeniden başlat
+Yükseltme sürümünü denetle

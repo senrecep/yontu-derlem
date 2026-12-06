@@ -1,0 +1,5 @@
+Add script to seed local database with sample data
+
+Add a seed script that fills the local development database with
+sample records. This gives a quick way to get a working dataset for
+development and manual testing, without entering data by hand.

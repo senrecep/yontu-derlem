@@ -1,0 +1,6 @@
+--WebAPI--
+Exception handling için eklemeler yapıldı. Validation hatası için ValidationErrorDetails modeli, diğer hatalar için ErrorDetails modeli oluşturuldu. ExceptionMiddleware, Api tarafına entegre edildi.
+
+--AngularUI--
+BrandAddWithForm component reactive forma dönüştürüldü.
+Apiden kaynaklı hataları okumak için ErrorHelper oluşturuldu ve error oluşan yerlere eklendi.

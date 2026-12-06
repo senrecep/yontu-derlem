@@ -1,0 +1,1 @@
+Urunler sayfasi tamamlandi, buglar fixlendi, gereksiz dosyalar silindi.

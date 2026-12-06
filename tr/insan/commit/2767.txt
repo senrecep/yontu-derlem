@@ -1,0 +1,3 @@
+readme güncellendi
+
+12'lik Izgara(Grid) Sistemini Anlamak içerisindeki başlık düzenlendi.

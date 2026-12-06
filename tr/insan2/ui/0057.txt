@@ -1,0 +1,40 @@
+Kurulumu onarmak için CD'den veya kurulum paketlerinin bulunduğu dizinden kurulum uygulamasını başlatın.
+Merkezi yapılandırma ayarlarınıza ulaşırken genel bir hata meydana geldi.
+Aşağıdaki iç hatalar oluştu:
+%PRODUCTNAME ne yazık ki kurulum veya güncellemeden sonra bir kez yeniden başlatılmalıdır.
+Yazdırma etkin değil. Belgeler yazdırılamıyor.
+Yol yöneticisi kullanılabilir değil.
+$NAME Yazılım Lisans Anlaşması Ek:
+Aşağıda gösterilen Lisans Anlaşmasının tamamını okuyun. Lisans Anlaşmasını kabul etmek için konsola "evet" yazın ve Geri düğmesine basın. Kabul etmek istemiyorsanız "hayır" yazarak eklenti kurulumdan çıkabilirsiniz.
+["evet" ya da "hayır" girin]:
+Girişiniz yanlış. Lütfen "evet" ya da "hayır" girin:
+EVET
+HAYIR
+unopkg başlatılamadı. Kilit dosyası hali hazırda çalıştığını belirtiyor. Eğer çalışmıyor ise. şuradaki kilit dosyasını silin:
+HATA:
+Sistem bağımlılıklarının kontrolü
+Eklenti sistem bağımlılıkları yerine getiremediği için kurulamadı:
+Eklenti Yöneticisi
+Tüm kullanıcılar için kuruldu
+Süzgeç eklentileri bu bilgisayardaki tüm kullanıcılar için kullanılabilir durumdadır.
+Geçerli kullanıcı için kuruldu
+Süzgeç eklentileri sadece mevcut oturumu açmış olan kullanıcı için kullanılabilir durumdadır.
+Tümleşik eklentiler işletim sistemine özel kurulum paketleriyle birlikte sistem yöneticisi tarafından kurulurlar. Bu eklentiler buradan kurulamaz, güncellenemez veya kaldırılamazlar.
+Eklentileri Göster
+Kaldırmak, etkinleştirmek ve etkisiz hale getirmek istediğiniz eklentiyi seçin. Bazı eklentiler için Seçenekler iletişim penceresini de açabilirsiniz.
+Seçenekler
+Kurulu bir eklenti seçin ve Seçenekler penceresini açın.
+Güncellemeleri Denetle
+Tüm kurulu eklentilerin güncellemelerini kontrol etmek için tıklayın. Sadece seçtiğiniz eklentilerin güncellemelerini kontrol etmek içerik menüsünden Güncelle komutunu seçin. Kullanılabilir güncellemelerin kontrolü hemen başlayacaktır.
+Ekle
+Yeni bir eklenti eklemek için Ekle düğmesine tıklayın.
+Kaldırmak istediğiniz eklentiyi seçin ve Kaldır'a tıklayın.
+Daha fazla çevrimiçi eklenti yükle...
+Eklentileri bir grup olarak Web'te bulabilirsiniz.
+Eklenti Yöneticisi %PRODUCTNAME eklentilerini ekler, kaldırır, açar, kapatır ve günceller.
+Eklentiyi kimin için kurmak istiyorsunuz?
+%PRODUCTNAME ile aynı anda çalışan çok kullanıcı varsa eklenti kurulumunu çok kullanıcılı ortama göre yüklemeniz gerekir.
+Bütün kullanıcılar için
+Sadece benim için
+Eklenti Yazılım Lisans Anlaşması
+Kabul

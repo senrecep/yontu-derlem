@@ -1,0 +1,40 @@
+İndirme Boyutu
+Geliştirici
+Lisans
+Özgür
+Sahipli
+Eklentiler
+Seçilen eklentiler uygulama ile birlikte kurulacak.
+İncelemeler
+İnceleme Yaz
+Daha Çoğunu Göster
+Bu; yazılımı özgürce çalıştırma, kopyalama, dağıtma, öğrenme ve düzenleme anlamına gelir.
+Sahipli Yazılım
+Bu, yazılımın bir kişi veya bir şirket tarafından sahiplenildiği anlamına gelir. Yazılımın kullanımında genellikle kısıtlamalar vardır ve kaynak koda çoğunlukla erişilemez.
+Bilinmeyen Yazılım Lisansı
+Bu yazılımın lisans koşulları bilinmiyor.
+Uygulama böyle derecelendirildi çünkü şu özellikleri taşıyor:
+Bu derecelendirme için ayrıntı yok.
+ve
+%s betiği/betikleri için kullanılabilir yazı tipleri
+%s için kullanılabilir yazılım
+İstenen Yazılım Bulunamadı
+web sitesinde
+%s dosyasını sağlayan, kullanılabilir uygulama yok.
+%s desteği için kullanılabilir uygulama yok.
+%s betik desteği için kullanılabilir yazı tipi yok.
+%s biçimi için kullanılabilir ek kodek yok.
+%s desteği için kullanılabilir Plazma kaynağı yok.
+%s için kullanılabilir yazıcı sürücüsü yok.
+bu web sitesi
+Herhangi bir arama sonucu bulunamadı
+Kod çözücüler sayfası
+Hoş Geldiniz
+Yazılımlar’a Hoş Geldiniz
+Yazılımlar uygulaması, gereksindiğiniz tüm yazılımları tek bir yerden kurmanıza olanak tanır. Bizim önerdiklerimize bakın, kategorilere göz atın ya da istediğiniz uygulamaları bulmak için arama yapın.
+Hadi Alışverişe Çıkalım
+Kaldırıldı
+Geçmiş
+Sistem Uygulamaları
+Kurulan sayfa
+Yazılım kataloğu indiriliyor

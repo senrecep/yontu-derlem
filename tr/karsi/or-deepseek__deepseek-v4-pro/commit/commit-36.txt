@@ -1,0 +1,3 @@
+Sepette aynı indirim kodunun iki kez uygulanabilmesi sorunu giderildi.
+
+İndirim kodu kontrolünde yapılan eksiklik nedeniyle kullanıcılar aynı kodu birden fazla kez uygulayabiliyordu. Bu hata düzeltilerek her kodun yalnızca bir defa kullanılması sağlandı.

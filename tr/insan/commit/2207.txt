@@ -1,0 +1,6 @@
+Modellerdeki eksik validasyonları ekle
+
+Models
+ - Curriculum
+ - CurriculumCourse
+ - CurriculumCourseGroup

@@ -1,0 +1,40 @@
+Yazılımı çalıştır
+Dosyalar
+Dosyalara eriş ve düzenle
+Nautilus olarak da bilinen Dosyalar, GNOME masaüstünün ön tanımlı dosya yöneticisidir. Kolay bir şekilde dosyalarınızı yönetmenizi ve dosya sisteminiz içinde gezinmenizi sağlar.
+Nautilus, bir dosya yöneticisinin sahip olabileceği tüm temel işlevlere ve daha çoğuna sahiptir. Hem bilgisayarınızdaki hem de ağ üzerindeki dosyalarınızı ve klasörlerinizi tarayabilir, harici ortamlara veri yazabilir ve okuyabilir, betik ve uygulamaları çalıştırabilir. Üç tür görünüm şekline sahiptir: Simge, Liste ve Ağaç. Nautilus’un işlevleri eklentiler ve betiklerle arttırılabilir.
+GNOME Projesi
+Döşeme Görünümü
+Liste Görünümü
+Arama
+Diğer Konumlar
+Yeni Pencere
+Tarayıcı penceresinde yeni açılan sekmelerin nereye konumlandırılacağı
+Eğer “after-current-tab” olarak ayarlanmışsa, yeni sekmeler geçerli sekmeden sonra eklenir. Eğer “end” olarak ayarlanmışsa, yeni sekmeler sekme listesinin sonuna eklenir.
+Yol çubuğu yerine her zaman konum girişini kullan
+Eğer seçiliyse, Nautilüş tarayıcı pencereleri her zaman yol çubuğu yerine konum araç çubğu için metinsel girişi kullanır.
+Özyinelemeli aramanın nerede gerçekleştirileceği
+Nautilus hangi konumlardaki alt klasörler üzerinde arama yapmalı? Uygun değerler “local-only”, “always”, “never”.
+Son kullanma ya da son değiştirmeden herhangi birini kullanarak arama tarihlerini süzün
+Son kullanma ya da son değiştirmeden herhangi birini kullanarak arama tarihlerini süzün.
+Kalıcı olarak silmek için bir bağlam menüsü seçeneği gösterilmesi
+Eğer seçiliyse, Nautilus çöp kutusunu es geçmek için bağlam menüsünde kalıcı olarak silme seçeneği gösterecektir.
+Kopyalanan ya da seçilen dosyalardan bağlantılar oluşturmak için bağlam menüsü seçeneklerinin gösterilmesi
+Eğer seçiliyse, Nautilus kopyalanan ya da seçilen dosyalardan bağlantılar oluşturmak için bağlam menüsü seçenekleri gösterir.
+Dosyaların silinirken ya da Çöp boşaltılırken onay için sorulması
+Eğer seçiliyse, Nautilus bir dosyayı silerken ya da Çöp’ü boşaltırken onay için size soracaktır.
+Bir klasördeki öge sayısının gösterilmesi
+Klasörlerdeki dosya sayılarının ne zaman gösterileceği. Eğer “always” ayarlı ise dosyalar, klasör uzaktaki bir sunucuda olsa bile sayılır. Eğer “local-only” ayarlı ise yalnızca yerel dosya sistemlerindeki dosyaların miktarı gösterilir. “never” ayarlı ise hiçbir zaman öge sayısını hesaplama zahmetine girilmez.
+Dosyaları açma/başlatma için kullanılan tıklama yöntemi
+Geçerli değerler; dosyaları bir tıklama ile başlatmak için “single”, veya iki tıklama ile başlatmak için “double”dır.
+Çalıştırılabilir dosyalar etkinleştirildiği zaman yapılacak işlem
+Çalıştırılabilir dosyalar etkinleştirildiği zaman yapılacak işlem (tek veya çift tıklamada). Geçerli değerler, uygulama olarak başlatmak için “launch”, ne yapılacağının bir perncere ile sorulması için “ask”, ve metin dosyası olarak görüntülemek için “display”dir.
+Bilinmeyen MIME tipleri için paket yükleyicisinin göster
+Bilinmeyen bir MIME türü açıldığında onu işleyecek bir uygulama aramak için paket yükleyici penceresinin açılması.
+Nautilus tarayıcı penceresinde ek fare düğmeleri kullan
+“İleri” ve “Geri” düğmelerine sahip fareleri olan kullanıcılar için, bu anahtar Nautilus’un herhangi birine basıldığında bir şey yapıp yapmayacağını belirler.
+Tarayıcı penceresinde “İleri” komutunu etkinleştirecek fare düğmesi
+“İleri” ve “Geri” tuşlarına sahip faresi olan kullanıcılar için, bu anahtar hangi düğmenin tarayıcı penceresinde “İleri” komutunu etkinleştireceğini belirtir. Geçerli değerler 6 ile 14 arasındadır.
+Tarayıcı penceresinde “Geri” komutunu etkinleştirecek fare düğmesi
+“İleri” ve “Geri” tuşlarına sahip faresi olan kullanıcılar için, bu anahtar hangi düğmenin tarayıcı penceresinde “Geri” komutunu etkinleştireceğini belirtir. Geçerli değerler 6 ile 14 arasındadır.
+Dosya küçük resimleri ne zaman gösterilsin

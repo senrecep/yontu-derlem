@@ -1,0 +1,1 @@
+java 102 de bulunan java 8 features konusunun yarisi yazildi diger yarisi da en kısa zamanda yazılacak.

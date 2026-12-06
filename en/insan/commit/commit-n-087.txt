@@ -1,0 +1,3 @@
+test(namespace): handle empty annotations by printing the offender
+
+Previously a failure in the 'it must have appropriate annotations' test would fail and not inform the viewer of how it failed. This commit fails with a custom message, outlining the oddending namespace.

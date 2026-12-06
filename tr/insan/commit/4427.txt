@@ -1,0 +1,1 @@
+ProgressBar componenti oluşturuldu, fotoğraf yüklerken % kaç yüklendiği gösterilen diyalog oluşturuldu

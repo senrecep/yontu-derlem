@@ -1,0 +1,1 @@
+[feature]-[471]-[semver:minor]-Diary güncellendi

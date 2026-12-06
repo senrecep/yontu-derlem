@@ -1,0 +1,1 @@
+Blok managment'da id class ve arkaplan rengi verebilmeyi sağlayqan güncellemeyi yaptım.

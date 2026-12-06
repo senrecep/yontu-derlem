@@ -1,0 +1,3 @@
+Gelir-Gider Formu Kodları Oluşturuldu.
+
+Gelir-Gider formu kodları oluşturuldu. Stok Takibi formunda güncellemeler yapıldı.

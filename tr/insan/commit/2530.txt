@@ -1,0 +1,3 @@
+Orta boy bir güncelleme :+1:
+
+Footer, Main ve Discord presence componentlerinin değişiklerini hedefleyen güncelleme yapıldı.

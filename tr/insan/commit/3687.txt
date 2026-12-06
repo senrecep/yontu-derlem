@@ -1,0 +1,1 @@
+ADD, Sol menüdeki iş akışı ismi değiştirildi, bazı İngilizce simler Türkçe'ye çevrildi. rref #5393

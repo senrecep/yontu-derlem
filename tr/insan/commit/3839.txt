@@ -1,0 +1,2 @@
+kurum_sicik_no Personel altına taşındı
+rref #5250

@@ -1,0 +1,45 @@
+Vim Editörü Terminalden kullanılabilen ve komut alabilen yaygın kullanıma sahip bir editördür. Vim editörü kullanımının yaygın olmasının nedeni çok hafif bir editör olmasından kaynaklanmaktadır. Uzaktan erişim durumunda bağlantı(ağ/network) üzerinde fazlaca yük bindirmeden kolayca efektif şekilde gerekli işlemleri yerine getirir. Günümüzde daha yetenekli editörler de vardır ancak biraz eski alışkanlıklardan biraz da hafif şekilde çalışmasından dolayı hala tercih edilen bir editördür. Genelde öğrenmek isteyen kişilere ilk öğrenim aşamasında fazlaca karışık gelse de sonraları kullandıkça benimsenir. Bu durumu ileride sizler de gözlemleyeceksiniz. Ayrıca önceki adı `vi` olan editörün günümüzde gelişmiş versiyonu, `vim` ismini almış ve görsel arayüze sahip versiyonu ise `gvim` adıyla isimlendirilmiştir.
+
+Editörü konsoldan açmak istersek `vim` komutu yeterli olacaktır. Ayrıca görsel arayüze sahip versiyonu olan `gvim` editörünü açmak için de `gvim` şeklinde komut kullanımı yeterli olacaktır. Ancak yeri gelmişken belirteyim görsel arayüz genel olarak pek tercih edilmiyor. Kullanıcılar terminal üzerinden tek pencerede hızlı işlem yapmak adına ve biraz da geçmişten gelen alışkanlıklarından dolayı editörü terminal üzerinden kullanmayı tercih ediyorlar.
+
+Editörle çalışmak için i tuşuna basıyoruz ve editör sol alt köşede --INSERT-- yazısı ile içerik almaya hazır olduğunu belirtiyor.
+
+Örnek olması açısından editöre aşağıdaki şekilde birkaç dize yazı ekledim.
+
+Gerekli ifadeleri girdikten sonra komut vermek istersek ESC tuşuna bastıktan sonra komutları `:` karakteri başta olacak şekilde vermemiz gerekiyor. Kullanabileceğimiz bazı komutlar aşağıdaki şekildedir.
+
+:q = Eğer yapılan değişiklikler kayıt edilmişse Vim editörünü kapatır. Aksi durumda uyarı verecektir.
+
+:wq = Yapılan değişiklikleri kaydeder ve çıkar. Daha önce isim verilmemiş bir dosya ise :wq dosya_ismi şeklinde kullanılmalıdır.
+
+Dosya oluşturmak üzere vi editöründe ESC tuşuna basıp `:wq vi_dosyasi` komutunu girelim.
+
+Dosyamız oluştu, hemen bu durumu teyit etmek için `ls -l` komutunu kullanalım.
+
+vi_dosyasi isimli dosyanın oluşturulduğunu teyit ettikten sonra tekrar `vim` editörü ile açmak için `vim vi_dosyasi` şeklinde komutumuzu kullanıyoruz.
+
+Dosya oluşturup tekrar açtığımıza göre artık daha farklı komutlara ve diğer konsol komutlarını vim editörü aracılığı ile nasıl kullanacağımıza bakalım.
+
+:r dosya_adı = Hedef dosyayı okur ve içeriği mevcut dosyaya aktarır. Daha iyi anlaşılması için örneği inceleyin.
+
+İlk önce vim editörü ile x_dosyasi ve y_dosyasi isminde iki dosya oluşturuyorum ve bu dosyaların içerisine:
+
+x_dosyasi için ; "Bu dosya x dosyasının içeriğini temsil ediyor".
+
+y_dosyasi için ; "Bu dosya ise y dosyasının içeriğini temsil etmekte.."
+
+İfadelerini ekliyorum daha sonra dosya içeriklerini `cat` komutu yardımı ile inceleyerek teyit ediyorum.
+
+Şimdi Vim editörü ile oluşturulan bu dosyalardan birini diğerine eklemeye geldi sıra; Ben x_dosyasi'na y_dosyasi içeriğini eklemek üzere, x_dosyasi'nı `vim x_dosyasi` komutu ile açıyorum.
+
+Vim editörü içerisinde açılan x_dosyası'ndayken `:r y_dosyasi` komutunu veriyorum.
+
+Böylelikle y_dosyasi içerisinde yer alan ifadeler x_dosyasi içerisine eklenmiş oldu.
+
+Bu durumu hemen `cat` komutu yardımı ile teyit ettik zaten.
+
+Konsol komutlarını vim editörü içerisinde kullanabileceğimizden bahsetmiştik. Bunu yapabilmemiz için komuttan önce iki nokta üst üste ve ünlem karakterlerini kullanmalıyız yani örnek kullanımı `:!komut` şeklindedir. Hemen bu durumu `ls` komutu için deneyelim.
+
+Vim editörü içerisinde `:!ls` komutunu verdiğimizde sistem otomatik olarak vim editöründen çıkarak konsolda bize `ls` komutunun çıktılarını bastı. Eğer bu durumda tekrar vim editörüne dönmek istersek enter tuşuna basmamız yeterli olacaktır.
+
+Şimdi biz neden konsol varken bu editörden komut vermekle uğraşalım diye düşünmüş olabilirsiniz sizlere bu durumu örnek ile açıklayalım.

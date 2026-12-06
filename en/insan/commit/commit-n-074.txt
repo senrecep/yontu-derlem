@@ -1,0 +1,4 @@
+Rewrite ASSUMPTION comments to be more relevant
+
+I've moved the ones about annual billing to the subquery functions
+where the comment is relevant.

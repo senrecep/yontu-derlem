@@ -1,0 +1,40 @@
+Tercihler
+Genel
+Görünüm
+Renk Şeması
+Yazı Tipi
+Kısayollar
+Gelişmiş
+Kaydet
+İptal
+Uygula
+Geri Al
+Varsayılanlara Dön
+Aç
+Kapat
+Etkinleştir
+Devre Dışı Bırak
+Gözat...
+Sistem varsayılanını kullan
+Koyu
+Açık
+Özel
+Blok
+Çubuk
+Altı çizili
+Yanıp sönen
+Yanıp sönmesin
+Kaydırma çubuğunu göster
+Otomatik gizle
+Her zaman üstte
+Sesli zil
+Görsel zil
+Zilsiz
+Yazı tipi boyutu
+Şeffaflık
+Kaydırma geçmişi (satır)
+Değişiklikler anında uygulanır.
+İpucu: Bir kısayolu değiştirmek için üzerine çift tıklayın.
+Hata: Yazı tipi yüklenemedi.
+Hata: Ayarlar kaydedilemedi; yazma izni yok.
+Uyarı: Geçersiz renk kodu girildi.

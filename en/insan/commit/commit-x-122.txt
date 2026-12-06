@@ -1,0 +1,19 @@
+correctly handle cors preflight requests for paths with query params (#4378)
+
+Motivation:
+
+Assume that a cors preflight request is made for `http://host/path`. This PR attempts to ensure that cors preflight requests for paths with query parameters (i.e. `http://host/path?a=b`) are handled correctly.
+
+Previously, cors preflight requests were handled correctly for paths with query parameters.
+https://github.com/line/armeria/blob/dd33f1c84140383f750434690fec9915898f68cc/core/src/main/java/com/linecorp/armeria/server/HttpServerHandler.java#L352-L354
+
+Since armeria version 1.15.0, the raw path is used to query for a cors service. This change deviates from the previous behavior.
+https://github.com/line/armeria/blob/0d3fa085fe0ab22f8818a7fcde363d0ce6ac196a/core/src/main/java/com/linecorp/armeria/server/ServiceRouteUtil.java#L48-L67
+
+Modifications:
+
+- Even for cors preflight requests, the parsed path is used to search for the correct service config.
+
+Result:
+
+- Cors requests with a query param work correctly.

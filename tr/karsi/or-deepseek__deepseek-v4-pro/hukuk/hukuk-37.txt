@@ -1,0 +1,22 @@
+Madde 1 - Ödünç Verme Esasları
+(1) Kütüphaneden ödünç materyal almaya yetkili kullanıcılar, üniversite mensupları ile dış kullanıcılardır. Ödünç verme işlemleri, kullanıcı kimlik kartı ile otomasyon sistemi üzerinden gerçekleştirilir.
+(2) Referans kaynakları, süreli yayınlar, nadir eserler ve tezler ödünç verilmez. Bu materyaller yalnızca kütüphane içinde kullanılabilir.
+(3) Ödünç alınan materyaller üçüncü kişilere devredilemez; materyali alan kullanıcı iade edilene kadar materyalden sorumludur.
+
+Madde 2 - Kullanıcı Grupları ve Ödünç Süreleri
+(1) Kullanıcı grupları ve ödünç süreleri aşağıdaki gibidir:
+a) Akademik personel: 30 gün süreyle en fazla 10 kitap,
+b) Lisansüstü öğrenciler: 21 gün süreyle en fazla 7 kitap,
+c) Lisans öğrencileri: 14 gün süreyle en fazla 5 kitap,
+d) İdari personel: 14 gün süreyle en fazla 3 kitap,
+e) Dış kullanıcılar: 7 gün süreyle en fazla 2 kitap.
+(2) Ödünç süresi, materyalin ödünç verildiği tarihte başlar. Süre bitiminden önce, materyal başka bir kullanıcı için ayrılmamışsa en fazla iki defa yenilenebilir.
+(3) Yenileme işlemleri, kütüphane otomasyon sistemi üzerinden çevrimiçi olarak veya danışma masasından yapılabilir.
+
+Madde 3 - Gecikme Bedeli
+(1) Ödünç alınan materyali süresinde iade etmeyen kullanıcılara gecikme bedeli uygulanır. Gecikme bedeli, geciken her materyal için günlük 1,00 TL'dir. Dış kullanıcılar için bu bedel günlük 2,00 TL olarak uygulanır.
+(2) Gecikme bedelini ödemeyen kullanıcıların ödünç alma hakları, borç ödenene kadar askıya alınır. Geciken materyalin iade edilmemesi ve toplam gecikme süresinin 30 günü aşması durumunda, materyal kayıp sayılır ve ilgili hükümler uygulanır.
+
+Madde 4 - Kayıp ve Hasar Durumu
+(1) Ödünç materyalin kaybolması veya kullanılamaz hale gelmesi halinde, kullanıcı aynı eserin güncel baskısını temin ederek kütüphaneye teslim etmekle yükümlüdür. Eserin temin edilememesi durumunda, güncel piyasa değeri kütüphane hesabına yatırılır.
+(2) Kayıp veya hasar bedeli ödenmediği takdirde, kullanıcının kütüphane hizmetlerinden yararlanma hakkı, yükümlülük yerine getirilene kadar dondurulur.

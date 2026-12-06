@@ -1,0 +1,5 @@
+Kılavuz sayfaları üretimine tablo desteği eklendi.
+socket.2 dosyası bu arada elden geçirildi.
+bind.2 id'sindeki sorun düzeltildi.
+HTML için rastgele id üretimi, güncellemeyi gereksiz yere
+şişirdiğinden durduruldu. Değişmez id'ler gerektiğinde elle atanacak.

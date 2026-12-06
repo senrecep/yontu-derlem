@@ -1,0 +1,1 @@
+Kampanya tanımı ve hedef tanımında görüntülenmeyecek durumuna göre görüntüle butonlarının görünürlüğü değiştirildi.

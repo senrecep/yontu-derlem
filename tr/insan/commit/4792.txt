@@ -1,0 +1,3 @@
+Meslekler tablosuna tanim niteligi eklendi ve fonksiyonlar yeni eklenen
+nitelige uygun hale getirildi. Kisiler sayfasindaki buton gorunumu
+duzeltildi.

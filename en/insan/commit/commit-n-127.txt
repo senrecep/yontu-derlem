@@ -1,0 +1,3 @@
+Delete auth-keys runbook
+
+This runbook is related to updating the authorizing keys for bastion and nodes. In eks, the team uses systems manager so this is no longer needed

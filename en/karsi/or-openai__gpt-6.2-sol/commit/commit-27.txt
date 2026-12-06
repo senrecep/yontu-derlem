@@ -1,0 +1,3 @@
+Fix Windows build by using platform-aware paths
+
+Replace the hard-coded path separator so build paths work on Windows as well as Unix-like systems.

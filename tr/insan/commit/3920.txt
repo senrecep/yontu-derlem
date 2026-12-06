@@ -1,0 +1,1 @@
+Firma kaydinda unique değerler kontrol edildi ve kontrolü sağlandı. rref #5723

@@ -1,0 +1,8 @@
+Make the resource mutex to guard only resource::m_valid .
+
+resource::m_lock is changed to cybozu::spinlock from std::mutex
+because the lock now guards only one variable, namely, m_valid.
+
+To guard send buffers in tcp_socket, another mutex is introduced.
+Related to these changes, resource::m_cond_write is moved to
+tcp_socket as well.

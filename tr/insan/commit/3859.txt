@@ -1,0 +1,1 @@
+ADD, Raporlama eklentisi view metodu yazıldı. rref #5595

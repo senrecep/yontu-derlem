@@ -1,0 +1,3 @@
+veriler24.h
+
+Veri 24 yapıldı

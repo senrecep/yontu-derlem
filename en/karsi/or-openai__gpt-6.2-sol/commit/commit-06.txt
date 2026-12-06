@@ -1,0 +1,3 @@
+Fix unresponsive menu button on mobile
+
+Ensure tapping the menu button opens the menu on mobile screens.

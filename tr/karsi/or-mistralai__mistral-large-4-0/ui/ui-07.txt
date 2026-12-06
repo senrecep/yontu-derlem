@@ -1,0 +1,38 @@
+Etkinlik oluştur
+Başlık
+Başlık boş bırakılamaz
+Başlangıç tarihi
+Bitiş tarihi
+Başlangıç saati bitiş saatinden önce olmalı
+Tüm gün
+Tekrarlama
+Hiçbir zaman
+Her gün
+Her hafta
+Her ay
+Her yıl
+Hatırlatma
+Hatırlatma eklenemedi, lütfen tekrar deneyin
+Etkinlik saatinde
+10 dakika önce
+30 dakika önce
+1 saat önce
+1 gün önce
+Konum
+Mekan ara
+Katılımcı davet et
+En fazla 100 kişi davet edilebilir
+Not ekle
+Dosya ekle
+Dosya boyutu 25 MB'ı aşıyor
+Bu dosya türü desteklenmiyor
+Renk seç
+Gizlilik
+Herkese açık
+Sadece davetliler
+Özel
+Video konferans ekle
+Kaydet
+İptal
+Etkinlik oluşturuldu
+İnternet bağlantısı bulunamadı

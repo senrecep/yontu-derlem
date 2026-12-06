@@ -1,0 +1,4 @@
+Remove dark banner :visited pseudo class
+
+On second thought, dark banner links should only appear gray on hover,
+not on visited links, otherwise they appear disabled which isn't great.

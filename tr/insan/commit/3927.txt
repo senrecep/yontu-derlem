@@ -1,0 +1,1 @@
+ADD, Hitap sebep kodları raporlama ekranından kaldırıldı. rref #5436

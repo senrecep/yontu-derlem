@@ -1,0 +1,6 @@
+feat: kullanıcı listesine sayfalama eklendi
+
+Kullanıcı listesi artık tüm kayıtları tek seferde döndürmek yerine
+sayfa ve sayfa boyutu parametreleriyle parça parça getiriliyor.
+Varsayılan sayfa boyutu 20 olarak belirlendi; yanıta toplam kayıt
+ve toplam sayfa sayısı bilgisi eklendi.

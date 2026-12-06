@@ -1,0 +1,3 @@
+test(config): remove 'file-exist' tests and helpers
+
+the bastion nodes no longer exist. Because of this we no longer need to test it.

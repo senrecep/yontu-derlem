@@ -1,0 +1,3 @@
+veriler13.h 
+
+metinde birleştirildi

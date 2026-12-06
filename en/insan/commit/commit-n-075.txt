@@ -1,0 +1,5 @@
+Push org usage free allowance column into subquery
+
+This is simpler than doing the same outer join twice and also means
+we have less work to do when we replicate this approach to the all
+services usage function for SMS.

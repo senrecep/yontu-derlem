@@ -1,0 +1,1 @@
+Rails Engine'in ürettiği dummy test uygulaması ofans üretmemeli

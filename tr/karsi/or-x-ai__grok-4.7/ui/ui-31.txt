@@ -1,0 +1,47 @@
+Alarm kur
+Zamanlayıcıyı başlat
+Duraklat
+Sıfırla
+Kaydet
+İptal
+Sil
+Düzenle
+Tekrarla
+Ertele
+Kapat
+Yeni alarm
+Yeni zamanlayıcı
+Alarm sesi
+Titreşim
+Etiket
+Saat
+Dakika
+Saniye
+Haftanın günleri
+Her gün
+Hafta içi
+Hafta sonu
+Özel tekrar
+Ses düzeyi
+Artan ses
+Sessiz modda çal
+Bildirimleri göster
+Kalan süre
+Geçen süre
+Tur ekle
+Turları temizle
+Alarm zamanı geçersiz
+Bu saatte başka bir alarm var
+Zamanlayıcı süresi sıfır olamaz
+Ses dosyası bulunamadı
+İzin gerekli: bildirimler kapalı
+Alarm kaydedilemedi, yeniden deneyin
+Zamanlayıcı arka planda durduruldu
+Erteleme süresi çok kısa
+En fazla yirmi alarm ekleyebilirsiniz
+Etiket boş bırakılamaz
+Seçilen günler için alarm kurulacak
+Uyandırmak için sesi yükseltin
+Zamanlayıcı bitince ekran yanacak
+Uzun basarak alarmı silebilirsiniz
+Değişiklikler henüz kaydedilmedi

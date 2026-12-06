@@ -1,0 +1,7 @@
+Yıllardır kullandığım editörden ayrılmanın zamanı geldiğini hissetmeye başladım. Sekiz yıldır her sabah açtığım, kısayollarını ezbere bildiğim, hatta bazen rüyamda bile kod yazdığım o tanıdık pencere... Artık bana dar gelmeye, yetersiz kalmaya başladı. Her yeni proje başlarken aynı eski arayüzle karşılaşmak içimi sıkmaya başlamıştı.
+
+Geçen hafta cesaret edip yeni bir editör indirdim ve ilk açtığımda tuhaf hissettim. Parmaklarım refleks olarak eski kısayollara gitti, panik oldum, her şey yabancıydı. Ama birkaç gün içinde ellerimin yeni düzene, yeni sekmelere alışmaya başladığını fark ettim. Bu, uzun süredir sevdiğim bir alışkanlıktan vazgeçmek gibiydi; biraz hüzünlüydü ama aynı zamanda tazelenmiş, hafiflemiş hissettim.
+
+Yeni editör beklediğimden çok daha hızlı, daha sade ve akıllıca. Eski editörümün eksik yanlarını, o hantal yapısını şimdi daha iyi görüyorum; ne kadar kördüğüm! Şimdi kod yazarken parmaklarım dans ediyor sanki, daha az yoruluyorum ve çok daha fazla üretiyorum.
+
+Değişiklik her zaman zordur, hele ki sekiz yıllık bir bağlılık söz konusuysa. Ama bazen büyümek, ilerlemek için eski kalıpları kırmak, konfor alanından çıkmak gerekir. Yeni editörüm şimdiden vazgeçilmezim oldu bile. İyi ki cesaret etmişim.

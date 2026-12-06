@@ -1,0 +1,40 @@
+Eklenti yükle
+Eklentiyi kaldır
+Güncellemeleri denetle
+Tümünü güncelle
+Etkinleştir
+Devre dışı bırak
+Ayarları aç
+Eklenti mağazasına göz at
+Yüklü eklentiler
+Önerilen eklentiler
+Sürüm geçmişini göster
+Ayrıntıları görüntüle
+Sorun bildir
+Yeniden başlat
+İptal
+Eklenti adına veya yayıncıya göre arayın
+Bu eklenti uygulama yeniden başlatıldığında etkinleşir.
+Yeni bir sürüm kullanılabilir.
+Otomatik güncellemeleri açmak için tıklayın.
+Eklenti indirilemedi. İnternet bağlantınızı denetleyip yeniden deneyin.
+Bu eklenti, uygulamanızın sürümüyle uyumlu değil.
+Eklenti dosyası bozuk ya da eksik.
+Kaldırma işlemi tamamlanamadı. Eklenti şu anda kullanımda.
+Yayıncının imzası doğrulanamadı.
+Diskte yeterli boş alan yok.
+Bu eklentinin çalışması için başka bir eklenti gerekiyor.
+Sunucuya ulaşılamıyor. Daha sonra yeniden deneyin.
+Önce kaldırılması gereken bir çakışma bulundu.
+Yerel dosyadan yükle…
+Sıralama ölçütü
+En çok indirilenler
+Son güncellenenler
+Yalnızca etkin olanları göster
+İzinleri gözden geçir
+Bu eklenti dosyalarınıza erişim istiyor.
+Değişikliklerin uygulanması için uygulamayı yeniden başlatın.
+Eklenti başarıyla yüklendi.
+Önbelleği temizle
+Yayıncının web sitesini ziyaret et
+Geri bildirim gönder

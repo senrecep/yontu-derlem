@@ -1,0 +1,6 @@
+Remove 50/50 hero's reliance on Jumbo hero styles
+
+The 50/50 hero used to be a variation of the Jumbo hero, requiring the
+element to have both classes (__jumbo and __50-50). It can now stand on
+its own and only needs the latter modifier class. Its documentation has
+been moved from the "Variations" to the "Types" section.

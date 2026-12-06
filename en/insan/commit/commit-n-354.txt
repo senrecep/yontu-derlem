@@ -1,0 +1,6 @@
+Change jump link background to @gray-5
+
+This improves the accessibility of jump links on mobile by increasing
+the contrast between the foreground text and background color.
+
+Fixes issue 1201.

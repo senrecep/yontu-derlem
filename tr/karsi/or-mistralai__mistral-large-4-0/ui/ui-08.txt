@@ -1,0 +1,38 @@
+Uygulama Kilitli
+Parolanızı girerek kilidi açın
+Kilidi Aç
+Parolayı Unuttum
+Çıkış Yap
+Yanlış parola. Lütfen tekrar deneyin.
+Kalan deneme hakkı: 3
+Çok fazla hatalı deneme. Uygulama geçici olarak kilitlendi.
+Tekrar denemek için 30 saniye bekleyin.
+Güvenlik kilidi aktif
+Oturumunuz güvenlik nedeniyle otomatik olarak sonlandırıldı.
+Parola ipucu
+İpucu Göster
+İpucu Gizle
+Ana anahtarla kilidi aç
+Parmak iziyle aç
+Yüz tanımayla aç
+Biyometrik doğrulama başarısız oldu.
+Tekrar deneyin veya parolanızı girin.
+Şimdi Kilitle
+Oturum Kilidi
+Arka plana alındığında otomatik kilitlensin
+Evet, kilitle
+Hayır, kilitleme
+Otomatik kilit süresi: 5 dakika
+Son kilit açma: Bugün 09.42
+Şüpheli giriş denemesi algılandı.
+Bu cihazdan ilk kez giriş yapılıyor.
+Bu cihazı tanıyor musunuz?
+Evet, bu benim cihazım
+Hayır, bu cihaz değil
+Parolalarınız bu cihazda uçtan uca şifrelenerek saklanır.
+Ana parolayı değiştirmek için önce kilidi açmanız gerekir.
+Parola sıfırlama bağlantısı e-postanıza gönderildi.
+Hesabınız geçici olarak kilitlendi.
+Destek ekibiyle iletişime geçin veya daha sonra tekrar deneyin.
+Kilit ekranı temasını değiştir
+Sistem temasını kullan

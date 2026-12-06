@@ -1,0 +1,35 @@
+Geliştirici Araçları Hakkında
+Firefox Geliştirici Araçları’nı etkinleştir
+Öğeyi incele özelliğini kullanmak için Firefox Geliştirici Araçları’nı etkinleştirin
+Geliştirici Araçları’ndaki Denetçi ile HTML ve CSS kodlarını inceleyip düzenleyin.
+Firefox Geliştirici Araçları ile WebExtension’ları, web worker’ları, service worker’ları ve daha fazlasını geliştirip hatalarını ayıklayın.
+Bir Geliştirici Araçları kısayolunu etkinleştirdiniz. Yanlışlıkla olduysa bu sekmeyi kapatabilirsiniz.
+Denetçi ve Hata Ayıklayıcı gibi araçlarımızla web sitenizin HTML, CSS ve JavaScript kodlarını mükemmelleştirin.
+Tarayıcınızı daha rahat kullanabilmeniz için Firefox Geliştirici araçları varsayılan olarak kapalı gelir.
+Geliştirici Araçları hakkında daha fazla bilgi al
+Geliştiri Araçları’nı etkinleştir
+Bu sekmeyi kapat
+Firefox Geliştirici Araçları’na hoş geldiniz!
+Mozilla Geliştirici Bülteni
+Geliştiricilere yönelik haberler, ipuçları ve kaynaklar e-posta adresinize gelsin.
+E-posta
+Mozilla’nın bilgilerimi bu gizlilik politikasında açıklandığı şekilde kullanmasına onay veriyorum.
+Abone ol
+Teşekkürler!
+Daha önce bir Mozilla bültenine abone olmadıysanız aboneliğinizi onaylamanız gerekebilir. Lütfen gelen kutunuzu veya spam klasörünüzü kontrol edin.
+Firefox Developer Edition
+Geliştirici Araçları’ndan daha fazlasını mı istiyorsunuz? Geliştiriciler ve çağdaş iş akışları için özel olarak hazırladığımız Firefox tarayıcısını deneyin.
+Daha fazla bilgi al
+Denetçi
+Konsol
+Hata ayıklayıcı
+Ağ
+Depolama
+Responsive Tasarım Modu
+Görsel Düzenleme
+Performans
+Bellek
+Abonelik isteği başarısız oldu ({ $errorDescription }).
+Beklenmeyen bir hata oluştu.
+Abonelik isteği zaman aşımına uğradı.
+Geliştirici Araçları’nı başarıyla etkinleştirdiniz! Başlamak için Web geliştirici menüsünü inceleyin veya { $shortcut } kısayoluyla araçları açın.

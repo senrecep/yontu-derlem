@@ -1,0 +1,7 @@
+3.0.2 (#32)
+
+* 🐞👨‍🔧 SUMMARY link oluşturma sorunu giderildi, link için * kullanıldı
+
+* 👨‍💻✨
+
+* 🧪👨‍🔧 Testlerdeki madde karakteri * olarak ayarlandı

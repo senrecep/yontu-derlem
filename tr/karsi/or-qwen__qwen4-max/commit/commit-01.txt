@@ -1,0 +1,1 @@
+fix: giriş formunda boş parola gönderiminde sunucu hatası yerine doğrulama uyarısı gösteriliyor

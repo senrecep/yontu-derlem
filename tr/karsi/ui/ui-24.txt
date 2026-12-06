@@ -1,0 +1,40 @@
+Eşitle
+Şimdi eşitle
+Eşitlemeyi duraklat
+Eşitlemeyi sürdür
+Tüm dosyalar güncel
+Eşitleniyor…
+128 dosyadan 42'si yükleniyor
+Değişiklikler denetleniyor…
+Eşitleme duraklatıldı
+Çevrimdışısınız. Bağlantı kurulunca eşitleme kendiliğinden sürecek.
+Klasörü tarayıcıda aç
+Bağlantıyı kopyala
+Yalnızca çevrimiçi tut
+Bu cihazda her zaman tut
+Yerel alan boşalt
+Eşitleme ayarları…
+Eşitlenecek klasörleri seç
+Çakışmaları görüntüle
+Her iki sürümü de sakla
+Yerel sürümü koru
+Buluttaki sürümü koru
+Bu dosya başka bir cihazda değiştirildi.
+Dosya yüklenemedi: depolama alanınız dolu.
+Dosya adı geçersiz karakterler içeriyor: \ / : * ? " < > |
+Dosya, izin verilen 50 GB sınırını aşıyor.
+Sunucuya bağlanılamadı. Lütfen internet bağlantınızı denetleyin.
+Oturumunuzun süresi doldu. Eşitlemeye devam etmek için yeniden oturum açın.
+Bu klasöre yazma izniniz yok.
+Dosya başka bir uygulama tarafından kullanıldığı için eşitlenemedi.
+Yeniden dene
+Ayrıntıları göster
+Son eşitleme: 2 dakika önce
+Pil tasarrufu modunda eşitleme duraklatılır.
+Ölçülü bağlantıda eşitleme yapılmaz.
+Silinen dosyalar 30 gün boyunca çöp kutusunda kalır.
+Bu dosyayı eşitlemeden çıkar
+Hesabın bağlantısını kes
+Eşitleme hatalarını bildir
+3 öğe eşitlenemedi
+Yükleme hızını sınırla

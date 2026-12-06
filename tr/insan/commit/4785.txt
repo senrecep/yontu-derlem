@@ -1,0 +1,3 @@
+User guide için ilgili sayfaların raporu eklendi.
+Makale, işilanları ve öneriler sayfalarının raporu eklendi.
+Developer için hazırlanan raporda düzeltme yapıldı.

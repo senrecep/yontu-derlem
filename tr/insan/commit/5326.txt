@@ -1,0 +1,31 @@
+[Diary] - [Ufuk Yetişkin] - [25.03.2022]- Günlük aktivite eklendi (#42)
+
+* [Diary] - [Ufuk Yetişkin] - [25.03.2022]- Günlük aktivite eklendi
+
+* Conflict hatasını gidermek için rebase gerçekleştirildi.
+
+* Conflict hatası giderildi.
+
+* Tekrar push edildi
+
+* Pull origin branch/38 yapıldı ve force ile push yapıldı
+
+* Hata girilmeye çalışıldı.
+
+* Tekrar push edildi
+
+* Pull origin branch/38 yapıldı ve force ile push yapıldı
+
+* force ile pushlandı.
+
+* PR düzeltildi
+
+* Pr düzeltildi
+
+* pr düzenlendi
+
+* 1-Tekrardan düzenleme yapıldı.
+
+* Tekrar push edildi
+
+* Pull origin branch/38 yapıldı ve force ile push yapıldı

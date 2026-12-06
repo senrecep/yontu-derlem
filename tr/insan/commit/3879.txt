@@ -1,0 +1,1 @@
+zato fake icin requirments dosyaslari duzenlendi. zato fake doc uretirken ve gelistirme sirasinda importlarin hata vermemesi icin eklendi.

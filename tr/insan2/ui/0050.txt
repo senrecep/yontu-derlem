@@ -1,0 +1,40 @@
+Bu işlem gerçekleştirilemedi. Bu işlem için şu anda sistemde kurulu olmayan %PRODUCTNAME program modülü gerekli.
+Seçilen $(FILTER) süzgeci kurulu değil. Şimdi kurmak ister misiniz?
+Seçilen $(FILTER) süzgeci sürümünüzde bulunmuyor. Sipariş etmek için gereken bilgileri web sitemizde bulabilirsiniz.
+%PRODUCTNAME'e Hoş Geldiniz.
+Buraya bir belge sürükleyip bırakın veya sol taraftan bir uygulama seçerek bir tane oluşturun.
+Geçerli sürüm
+Bir Kopya Kaydet
+Karşılaştır
+Birleştir
+Özelliği Kaldır
+Girilen değer ile belirlenen tür eşleşmiyor. Değer metin olarak saklanacak.
+Biçem zaten var. Üzerine yazılsın mı?
+Başa al
+Bu ad bir şablon adı olarak kullanılıyor.
+Bu biçem mevcut değil.
+Bu Biçem temel Biçem olarak kullanılamaz, çünkü özyinelemeli referans ile sonuçlanacaktır.
+Bu isim bir varsayılan biçem olarak mevcut. Lütfen başka bir isim seçin.
+Seçili biçemlerden bir veya birkaçı belgede kullanılıyor. Eğer bu biçemleri silerseniz metin ana biçeme geri dönecektir. Bu biçemleri yine de silmek istiyor musunuz?
+Kullanılan biçemler:
+Parola onayı hatalı
+Gönder
+Yazı tipi
+Sürüm Açıklaması Ekle
+(hiç isim ayarlanmadı)
+Biçem Listesi
+Hiyerarşik
+Doldurma Biçim Kipi
+Seçimden Yeni Biçem
+Biçemi Güncelle
+Gerçekten kaydı iptal etmek istiyor musunuz? Şimdiye kadar yapılan tüm kayıtlar silinecektir.
+Kaydı İptal Et
+İlk kullanım için şablonlar hazırlanıyor.
+Varsayılan yazıcı bulunamadı. Bir yazıcı seçip yeniden deneyin.
+Yazıcı çalıştırılamadı. Yazıcı yapılandırmasını kontrol edin.
+Yazıcı şu an kullanılıyor
+(salt okunur)
+Sayfa boyutu ve yön ayarları değişti. Geçerli belgede yeni ayarlar kaydedilsin mi?
+Sayfa boyutunu değiştirdiniz. Değiştirilen ayarlar belgede kullanılsın mı?
+Belge kapatılamıyor çünkü bir yazdırma işlemi yürütüyor.
+Mesajın gönderilmesinde hata oluştu. Eksik bir kullanıcı hesabı veya eksik bir kurulum hata sebebi olabilir. Lütfen %PRODUCTNAME ayarlarını veya e-posta programı ayarlarını kontrol edin.

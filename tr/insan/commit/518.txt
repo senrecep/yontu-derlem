@@ -1,0 +1,4 @@
+highcharts js dosyaları linkleri değiştirildi
+
+highcharts js dosyaları linkleri değiştirildi, local js dosyalarını
+çekecek şekilde değiştirildi

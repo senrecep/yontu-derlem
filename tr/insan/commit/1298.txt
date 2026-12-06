@@ -1,0 +1,1 @@
+"table_news" öğesi için sütun genişliği ve metin yönü set edildi.

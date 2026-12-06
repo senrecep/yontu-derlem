@@ -1,0 +1,1 @@
+kayit_onkayit wf silinip ogrenci_isleri_onkayit_onay ve ogrenci_on_kayit wf lari olusturuldu. rref #5325

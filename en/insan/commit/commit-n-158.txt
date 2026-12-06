@@ -1,0 +1,6 @@
+Remove the `bash` syntax hint from the code blocks
+
+This hint means the word 'select' is red, when
+everything else is black. This doesn't make sense
+in the context of the code snippets, so I'm 
+removing it.

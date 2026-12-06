@@ -1,0 +1,36 @@
+Alarmı Düzenle
+Geri Sayım Başladı
+Geçersiz saat değeri
+Titreşim
+Zamanlayıcıyı Sıfırla
+Süre dolduğunda tekrarla
+Ses seviyesi çok düşük, duyamayabilirsiniz
+Yeni Zamanlayıcı
+Alarmı Sil
+Süre eklemek için dokunun
+Bildirim izni gerekli
+Sonsuz erteleme kapalı
+Saniye hassasiyeti açık
+Zamanlayıcı bitti
+Alarm için etiket yaz
+Yinelenen Günler
+Başlatmak için basılı tutun
+Alarm zaten bu saatte kurulu
+Duraklat
+Yakında çalacak alarmlar
+Dijital kadran
+Süre dolmak üzere
+Silmek istediğinize emin misiniz?
+Tüm alarmları sessize al
+Zamanlayıcı kaydedilemedi
+Sesi kapatmak için cihazı ters çevir
+Hızlı süre seçimi için kaydırın
+Alarm ekranı boş
+Zamanlayıcı süresi dolduğunda cihazı titret
+Hafta sonu atla
+Hatırlatıcı ekle
+Süreyi manuel gir
+Arka planda çalışmaya devam ediyor
+Alarm kurulamadı, lütfen tekrar deneyin
+Zamanlayıcı tamamlandı
+Kalan süre gösterilsin

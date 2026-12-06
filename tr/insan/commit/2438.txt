@@ -1,0 +1,1 @@
+covid testi için route ve controller

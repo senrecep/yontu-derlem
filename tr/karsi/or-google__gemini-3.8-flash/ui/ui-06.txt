@@ -1,0 +1,35 @@
+Yeni bir güncelleme mevcut
+Şimdi Güncelle
+Güncellemeleri Denetle
+Güncelleme sunucusuna bağlanılamadı, lütfen internet bağlantınızı kontrol edin.
+Daha Sonra Hatırlat
+Sürüm Notlarını Görüntüle
+İndiriliyor... (%45 tamamlandı)
+Yetersiz disk alanı: Kurulum için en az 1,2 GB boş alan gerekiyor.
+Kurulum Tamamlandı
+Değişikliklerin geçerli olması için uygulamayı yeniden başlatın.
+Şimdi Yeniden Başlat
+Bu sürümü atla
+Otomatik Güncellemeleri Etkinleştir
+Güncellemeleri her gün arka planda sessizce denetler.
+İndirme işlemi duraklatıldı.
+Güncelleme Geçmişi
+İndirilen paket doğrulanamadı, dosya bütünlüğü bozulmuş olabilir.
+Güncellemeyi İptal Et
+Gelişmiş Dağıtım Ayarları
+Kararlı Kanal
+Beta Güncellemelerini Al
+Kurulum sırasında bir hata oluştu (Hata Kodu: 0x80070005).
+Yazılımınız güncel. Son denetleme: Bugün 14:30.
+Ayrıntıları Göster
+Güncellemeleri yalnızca sınırsız bir ağa bağlıyken indirir.
+İndirmeyi Sürdür
+Dosya bütünlüğü kontrol ediliyor...
+Arka Planda Yükle
+Önceki Sürüme Geri Dön
+İşlem zaman aşımına uğradı, uzak sunucu yanıt vermiyor.
+Yönetici ayrıcalıkları gerekiyor: Lütfen yönetici olarak yeniden deneyin.
+Hata Günlüğünü Dışa Aktar
+Güncelleme sıklığını buradan özelleştirebilirsiniz.
+Zamanlanmış Güncellemeler
+Yeniden Başlatmayı Ertele

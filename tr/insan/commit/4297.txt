@@ -1,0 +1,3 @@
+Update campaign-api.yaml
+
+yeni parametreler eklendi

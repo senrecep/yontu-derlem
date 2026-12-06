@@ -1,0 +1,40 @@
+Tamam
+İptal
+Uygula
+Varsayılanları Yükle
+Genel
+Görünüm
+Renkler
+Klavye Kısayolları
+Gelişmiş
+Yazı tipi ailesi
+Yazı tipi boyutu
+İmleç şekli
+Arka plan rengi
+Metin rengi
+Saydamlık düzeyi
+Sınırsız kaydırma
+Çıkışta terminali kapat
+Bağlantıları otomatik algıla
+Orta tıklama ile yapıştır
+Geçersiz profil adı!
+Bu kısayol zaten atanmış.
+Değişiklikleri kaydetmeden çıkmak istediğinize emin misiniz?
+Saydamlık yalnızca birleşik pencere yöneticilerinde çalışır.
+UTF-8 karakter kodlamasını etkinleştir
+İmleç rengi
+Sekme başlığı biçimi
+Pencere başlığı biçimi
+Satır aralığı
+Kenar boşluğu
+Tuş bağlantıları
+Eylem
+Kısayol
+Hata: Ayar dosyası okunamadı.
+Uyarı: Bu ayar kararsızlığa neden olabilir.
+Renk seçiciyi aç
+Yardım
+Hakkında
+Ayarları dışa aktar
+Ayarları içe aktar
+Geçersiz renk kodu! #RRGGBB biçiminde olmalıdır.

@@ -1,0 +1,1 @@
+FIX: bazi testler threaded pyoko icin duzeltildi

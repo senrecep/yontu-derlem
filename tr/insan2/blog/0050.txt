@@ -1,0 +1,47 @@
+Daha önce bu konuda bir makale yazmıştım. CSS Editörleri başlığı ile yazdığım bu makaleye gelen bir yorum bu konuda tekrar bir yazı yazmam gerektiğini hatırlattı bana.
+
+Yazının üzerinden 11 seneden fazla zaman geçmiş. Yazıda bahsettiğim Front Page, CoffeeCup HTML Editor ve TopStyle kapıya kilit vurmuş. Macromedia Dreamweaver olmuş Adobe Dreamweaver. Style Master'ın kullananı kalmamış. CSSEdit isim değiştirmiş Espresso olmuş. Microsoft® Expression ölü doğan projeler listesine eklenmiş. Geliştirici dünyası hız gelişiyor.
+
+Genel olarak kod yazma araçlarını ikiye ayırabilriz. Metin editörleri ve Tümleşik Geliştirme Ortamı diye Türkçe'ye çevirdiğimiz IDE'ler.
+
+2008 yılında piyasa çıkan Sublime Text ilk inceleyeceğiz editör. Sublime Text metin editörü kategorisine giriyor.
+
+Uzun süredir Sublime Text kullanıyorum. Ara sıra diğer editörleri ve IDE'leri denesem de Sublime Text'ten va geçemiyorum. Hızı ve arayüzü beni etkileyen en önemli etkenler. Eklentilerin yardımyla bir arayüz geliştiricinin tüm ihtiyaçlarını karşılaycak bir araç oluyor.
+
+Listedeki en yeni editör. Microsoft'un gelişmiş IDE'si Visual Studio'nun ismini kullansa da Electron alt yapısı ile tekar yazılan açık kaynaklı bir editör.
+
+Etkin olarak Sublime Text kullanıyor olsam da ara sıra diğer editörleri denerim. En sık denediğim editör VS Code diyebilirim. Her ay yeni sürüm çıkması çok güzel.
+
+Arayüzünü Sublime Text'ten alıştığım temaya benzetememem ve herhangi bir dosyayı açtığımda kod renklendirmesini sonradan yapması beni düşündürüyor. Asıl önemli konu ise Sublime Text'teki hızı yakalayamamış olmam.
+
+Github tarafından Electron alt yapısı ile geliştirilmiş bir editör. 2014 senesinde çıkmış.
+
+Kullanmadığım için kendi tanımları ve internette gördüğüm eksilerini yazdım.
+
+Adobe'un Atom ile aynı zamanda (2014) çıkardığı editörüdür.
+
+Vim dışında bu listedeki en eski editör. 2003 senesinde çıkmış. Sadece Windows'ta çalışıyor.
+
+2003 yılından beri ayakta olamsını hızı ve basitliği ile sağlıyor. Diğer editörlere nazaran daha az özelliği olmasına karşın hız isteyenler için güzel bir seçenek. Tüm ihtiyaçlar için çözümlerinin olmaması kötü. Yeni çıkan teknolojilere çok hızlı destek gelmemesi de diğer kötü yanı.
+
+30 yılı aşkın ayakta kalan bir editör. Metin editörü kategorisinin en yalın hali. Son zamanlarda popülerliği tekrar artıyor. Ruby geliştiricileri arasında bayağı popüler.
+
+Ben sahibinden.com'da çalışırken kullanmak zorunda kaldığım için mi bilmiyorum ama çok sevemediğim bir editör. Öğrenme eğrisi en yüksek editör diyebilirim. Uzak bilgisayarlar ile çalışanlar için kullanışlı bir editör.
+
+Şimiye kadar yazdıklarımız metin editörü kategorisindeydi. WebStorm ise Tümleşik bir araçtır.
+
+Öğretim görevlisi, öğrenciler veya edu maili olanlara ücretsiz (Bu bilg için Kadir'e ve Akın'a teşekkürlerimi sunarım.)
+
+2-3 kere denememe rağmen çok alışamadım. Bazı ayarları yapınca hızlandığı söyleyen arkadaşlarım var. Ancak Sublime Text hızını görünce geçemedim bir türlü. Arayüzü de beni cezbetmiyor.
+
+WYSIWYG (What you see is what you get / Ne görürsen onu alırsın) bir editör olarak yukarıdaki araçlardan ayrılıyor.
+
+Eski göz ağrım. Yavaşlığı ve bütünleşik yapıdaki kullanmadığım kısımları çıkaramamamdan dolayı vazgeçmiştim. Fiyatı da vaz geçememde önemli bir etken tabi.
+
+Ben bu iki kategoriyi Tümevarım ve Tümden gelim felsefesi ile yorumluyorum. IDE'ler Tümden gelim ile bize bütünleşik özellikler sunarken metin editörleri tümevarım mantığı ile özellikleri ihtiyacımız oldukça yüklümemize olanak sağlıyor.
+
+IDE'lerin tümleşik özelliklerini ayıklamaktansa metin editörlerinin ihtiyaç duydukça özellik ekleme mantığı bana daha mantıklı geliyor.
+
+Yukarıdaki editörlerin hangisini tercih ederseniz edin muhakkak kısayollarını ezberleyin.
+
+Sizlerinde katkısını bekliyorum kullanıp memnun kaldığınız editörleri yorum kısmına yazın.

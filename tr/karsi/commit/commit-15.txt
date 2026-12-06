@@ -1,0 +1,5 @@
+Loglarda parola alanı maskelendi
+
+Loglama sırasında parola alanı açık metin olarak yazılıyordu. Bu da
+hassas bilgilerin log dosyalarına sızmasına yol açıyordu. Parola
+değerleri artık loga yazılmadan önce maskeleniyor.

@@ -1,0 +1,3 @@
+veriler8.h düzeltildi
+
+, yerine \n konuldu

@@ -1,0 +1,2 @@
+Veritabani baglantisiyla ilgili hata duzeltildi. Connection.commit kodu
+eklenerek hata giderildi.

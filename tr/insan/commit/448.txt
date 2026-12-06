@@ -1,0 +1,3 @@
+logout işleminde session değişkeni silindi
+
+logout işleminde session değişkeni silindi

@@ -1,0 +1,38 @@
+Yeni eklenti yükle
+Tüm eklentileri güncelle
+Eklentiyi kaldır
+Kaldırma işlemi geri alınamaz, emin misiniz?
+Etkinleştir
+Devre dışı bırak
+Ayarlar
+Daha fazla eklenti keşfet
+Yükleniyor…
+Bağımlılıklar kontrol ediliyor
+Bu eklenti mevcut sürümle uyumlu değil
+Beklenmeyen bir hata oluştu
+Güncelleme denetleniyor
+Güncelleme başarısız oldu, tekrar dene
+Dosya bozuk veya eksik
+İnternet bağlantısı kurulamadı
+Yükleme yetkisi reddedildi
+Disk alanı yetersiz
+Vazgeç
+Onayla
+Yeniden başlatmayı gerektirir
+Değişiklikleri uygula
+Toplu işlem yap
+Uyumluluk sorunu bildir
+Yükleme sırası kaydediliyor
+Depodaki bütün sürümleri listele
+Güvenilmeyen kaynaklardan gelen eklentilere izin ver
+Devre dışı eklentileri gizle
+Yapılandırma dışa aktar
+Yedeği geri yükle
+Meta veriler okunamadı
+Bağımlılık çözümlenemedi
+Profil ile çakışan eklenti var
+Bu eklenti zaten yüklü
+Yönetici parolası gerekli
+Güvenlik taraması atlandı
+Manuel güncellemeyi dene
+İmza doğrulanamadı

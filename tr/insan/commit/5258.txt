@@ -1,0 +1,5 @@
+[feature]-[20]-[semver-minor]-Git ve Markdown .md dosyaları docs dokü… (#40)
+
+* [feature]-[20]-[semver-minor]-Git ve Markdown .md dosyaları docs dokümanı içerisine taşındı.
+
+* Readme.md dosyasıda içerikler başlığı altında yönlendirmeler gerçekleştirildi.

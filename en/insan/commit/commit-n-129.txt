@@ -1,0 +1,7 @@
+ADR EKS Fallback to r5.2xlarge
+
+Now taking account of the 110 pod per node limit that k8s imposes by default,
+r5.2xlarge is significantly better than r5.4xlarge as a fallback.
+
+Sheet updated too:
+https://docs.google.com/spreadsheets/d/1JpZudxmGkP-JNpOs36hipFPbWGCCkaCmi9pP_Rc9yng/edit#gid=383355774

@@ -1,0 +1,4 @@
+Introduce `MoreTypes` utility class (#234)
+
+The static methods of this class allow one to construct complex types,
+against which expression types can subsequently be matched.

@@ -1,0 +1,5 @@
+Nasılların tamamı arşive konuldu.
+Fakat sitedeki fiziksel konumları değişmeyecek.
+Kitaplık altında değil, arşiv bölümünde listelenecekler.
+Kılavuz sayfaları derleme kodları güncellendi.
+HTML sayfa yapısı değişti.

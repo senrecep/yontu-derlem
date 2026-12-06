@@ -1,0 +1,1 @@
+Expo silindi, vanilla react native ye geçiş

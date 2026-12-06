@@ -1,0 +1,5 @@
+Fix missing JS error when running locally
+
+When you run the docs website locally, it gets served at
+http://localhost:4000/design-system/, in which case the reference to the
+search script doesn't resolve properly. This fixes that.

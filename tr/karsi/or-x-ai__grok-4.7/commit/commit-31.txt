@@ -1,0 +1,3 @@
+Veritabanı bağlantı havuzu boyutunu ortam değişkeninden oku
+
+Bağlantı havuzu boyutu artık sabit bir değer yerine ortam değişkeninden alınıyor. Böylece ortam bazlı yapılandırma kod değişikliği gerektirmeden yapılabiliyor.

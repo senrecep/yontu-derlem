@@ -1,0 +1,6 @@
+Github Workflow
+
+  Add bandint, pylint, flake8 packages into requirements.txt
+  Add sklearn, nltk into prod.requirements.txt
+  Cap bandit error for sadedegel server default host value 0.0.0.0
+  Ensure that nltk sbd model pickle is downloaded before unit testing.

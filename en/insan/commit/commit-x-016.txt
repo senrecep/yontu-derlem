@@ -1,0 +1,9 @@
+fix: added missing i8n keys and fixed some UI problems
+
+- Added ShowDirectionAction and FavoriteAction i18n keys
+- Added null check and warning text for missing shelves
+- Fixed responsibility problems for favorites dashlet
+- Fixed broken folder tree if that is folder
+-
+
+Refs: #55953

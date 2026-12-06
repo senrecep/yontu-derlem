@@ -1,0 +1,4 @@
+Dockerfile'ı sadeleştir, imaj boyutunu yarıya indir
+
+Dockerfile küçültüldü ve imaj boyutu yaklaşık %50 azaldı.
+Böylece imaj indirme ve dağıtım süreleri kısalıyor.

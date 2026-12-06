@@ -1,0 +1,1 @@
+hedef seçiminde aynı hedef grubu girilmesi engellendi

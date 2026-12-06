@@ -1,0 +1,40 @@
+Çevir
+Kopyala
+Yapıştır
+Temizle
+Kaydet
+İptal
+Paylaş
+Dilleri değiştir
+Sesli oku
+Geçmişi aç
+Sık kullanılanlara ekle
+Ayarlar
+Yardım
+Hakkında
+Çıkış
+Kaynak dili seçin
+Hedef dili seçin
+Metni buraya yazın
+Çeviriyi kopyalamak için tıklayın
+Dilleri yer değiştirir
+Seçili metni sesli okur
+Çeviri geçmişini gösterir
+Çeviri başarısız oldu
+İnternet bağlantısı yok
+Metin çok uzun
+Dil algılanamadı
+Sunucuya ulaşılamıyor
+Bu dil çifti desteklenmiyor
+Oturum süresi doldu
+Geçersiz giriş
+Çeviri kaydedilemedi
+Pano boş
+Lütfen bir dil seçin
+Karakter sınırı aşıldı
+Çevrimdışı çeviri kullanılamıyor
+Dosya yüklenemedi
+Biçim desteklenmiyor
+Değişiklikler kaydedilsin mi?
+Tümünü seç
+Geri al

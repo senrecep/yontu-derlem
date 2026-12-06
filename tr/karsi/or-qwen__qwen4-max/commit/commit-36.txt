@@ -1,0 +1,6 @@
+fix: sepette indirim kodunun iki kez uygulanmasını engelle
+
+Sepet sayfasında aynı indirim kodu tekrar gönderildiğinde indirim
+tutarı ikinci kez düşürülüyordu. Kod uygulanmadan önce sepette zaten
+tanımlı olup olmadığı kontrol ediliyor; tekrar denemelerinde indirim
+uygulanmıyor ve kullanıcıya uyarı mesajı gösteriliyor.

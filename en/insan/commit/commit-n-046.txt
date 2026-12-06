@@ -1,0 +1,6 @@
+don't set the text to the name of email branding
+
+currently, if you don't specify text at all, it gets set to the name.
+This looks like it's an old holdover from when we first implemented this
+code in 2018. Currently, we always send through empty string from admin,
+so this code never triggers.

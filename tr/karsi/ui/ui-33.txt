@@ -1,0 +1,41 @@
+Çevir
+Kaynak dil
+Hedef dil
+Dilleri değiştir
+Dili otomatik algıla
+Metni buraya yazın veya yapıştırın
+Çeviriyi kopyala
+Panoya kopyalandı
+Sesli dinle
+Metni temizle
+Dosya yükle
+Belge çevir
+Geçmiş
+Kaydedilenler
+Ayarlar
+Yardım ve geri bildirim
+Oturumu kapat
+Çeviri yapılamadı. Lütfen tekrar deneyin.
+İnternet bağlantısı yok
+Karakter sınırı aşıldı (en fazla 5.000 karakter)
+Bu dosya türü desteklenmiyor
+Dosya boyutu 10 MB'ı geçemez
+Dil algılanamadı, lütfen kaynak dili seçin
+Mikrofon erişimine izin verilmedi
+Sunucuya ulaşılamıyor, daha sonra tekrar deneyin
+Sesli giriş için mikrofon simgesine dokunun
+Çevirileri kaydetmek için yıldız simgesine dokunun
+Çeviri önerisi gönder
+Bu çeviriyi değerlendirin
+Alternatif çevirileri göster
+Çevrimdışı kullanım için dil paketini indir
+İndirme tamamlandı
+Dil paketi indirilemedi, depolama alanınızı kontrol edin
+Geçmişi temizle
+Tüm geçmiş silinsin mi? Bu işlem geri alınamaz.
+İptal
+Sil
+Arayüz dili
+Karanlık tema
+Kısayol: Çevirmek için Ctrl + Enter
+Oturumunuzun süresi doldu, lütfen yeniden giriş yapın

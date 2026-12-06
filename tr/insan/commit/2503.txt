@@ -1,0 +1,3 @@
+Main.tsx güncellendi!
+
+Icon kütüphanesi olumlu yanıt vermediği için farklı bir icon kütüphanesi kullandım.

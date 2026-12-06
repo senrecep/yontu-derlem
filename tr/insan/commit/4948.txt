@@ -1,0 +1,3 @@
+eski modele yeni motoru entegre etmeye çalışıyorum
+
+yeni bulduğum pmsm modelini ekledim ama Vd Vq tarafı sıkıntılı. ya motorun ölçümlerinde sıkıntı var (encoder kısmı), ya da motorun içindeki dönüşümlerde (clarke park vs). bunun için clarke park'ı eski modeldeki motorun içinden çekeceğim. Bir de pmsm modülünün ölçümlerini daha farklı yapan biri var mı diye bakacağm. Denemelerde hız şu an için devredışı. Iq_ref i elimle veriyorum sabit bir sinyal

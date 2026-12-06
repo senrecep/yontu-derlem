@@ -1,0 +1,5 @@
+feat: dosya yükleme sınırını 50 MB'a yükselt
+
+Yükleme başına izin verilen maksimum dosya boyutu 10 MB'dan
+50 MB'a çıkarıldı. Daha büyük dosyalar artık boyut kontrolüne
+takılmadan yüklenebilecek.

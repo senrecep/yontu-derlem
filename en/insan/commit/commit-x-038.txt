@@ -1,0 +1,5 @@
+Replace flatMap() with something that works on node < 12
+
+* It was used in a command option config so always run.
+* It meant any existing/old command would now fail with node < 12.
+zsh:1: command not found: q

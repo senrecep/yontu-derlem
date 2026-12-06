@@ -1,0 +1,3 @@
+Update Main.tsx
+
+Icon boyutu büyütüldü.

@@ -1,0 +1,43 @@
+Yazdır
+İptal
+Uygula
+Yazıcı Seçimi
+Kağıt Boyutu
+Dikey
+Yatay
+Özellikler
+Sayfa Aralığı
+Tümü
+Geçerli Sayfa
+Özel Aralık
+Kopya Sayısı
+Harmanla
+Sayfa Başına Slayt
+Düzeylere Göre Yazdır
+Tek Taraflı
+Çift Taraflı (Uzun Kenar)
+Çift Taraflı (Kısa Kenar)
+Yazdırma Önizlemesi
+Ayarları Varsayılan Yap
+Gelişmiş Ayarlar
+Sayfa Düzeni
+Yönlendirme
+Kenar Boşlukları
+Yakınlaştırma
+Sığacak Şekilde Küçült
+Seçili yazıcıya bir yazdırma işi gönderir.
+Değişiklikleri kaydetmeden pencereyi kapatır.
+Seçili yazıcının kağıt ve kalite seçeneklerini açar.
+Yazdırılacak belge bölümünü belirler.
+Sayfa numaralarını virgül veya tire ile ayırarak girin (örn: 1-5, 8, 11-13).
+Birden çok kopyayı sıralı setler hâlinde gruplandırır.
+Seçilen yazıcıya şu anda erişilemiyor.
+Yazıcıda kağıt sıkışması oluştu. Lütfen yazıcıyı kontrol edin.
+Kurulu yazıcı bulunamadı. Lütfen bir yazıcı ekleyin.
+Toner seviyesi düşük, yazdırma kalitesi etkilenebilir.
+Varsayılan yazıcı ayarları geri yüklendi.
+Yazdırma işi başlatılamadı. Yazdırma biriktirici hizmeti çalışmıyor.
+Belgenin tamamı yazdırılamayacak kadar büyük, sayfa aralığını daraltın.
+Bu belge türü için çift taraflı yazdırma desteklenmiyor.
+Geçersiz sayfa aralığı girdiniz. Lütfen kontrol edip tekrar deneyin.
+Özel kenar boşluğu değerleri sıfırlandı.

@@ -1,0 +1,1 @@
+REMOVE: string aramalari ile getirilen son bahar / guz donemi methodlari kaldirildi.

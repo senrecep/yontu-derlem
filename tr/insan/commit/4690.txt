@@ -1,0 +1,2 @@
+HomePage için feature temel tasarımı yapıldı.
+Footer tasarımı yapıldı ve app comp.'e eklendi.

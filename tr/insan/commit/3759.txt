@@ -1,0 +1,1 @@
+REFACTOR: kurum ici / disi gorevlendirme view ve test code clean up, pep8

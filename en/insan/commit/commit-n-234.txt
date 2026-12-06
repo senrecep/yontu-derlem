@@ -1,0 +1,3 @@
+Lockdown additional params to persona mode only
+
+- We don't want these additional params to appear in prod. The persona login is only used for dev and QA, so we are locking it down to persona only

@@ -1,0 +1,3 @@
+deps: bağımlılıkları güncelle
+
+Bağımlılıklar güncellendi. Bir kütüphanenin ana sürümü değişti.

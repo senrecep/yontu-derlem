@@ -1,0 +1,3 @@
+Properly specify schemes in the CSP (#5846)
+
+**Why**: Schemes are meant to be rendered with a colon and no slashes, e.g. `http:` instead of `http://`

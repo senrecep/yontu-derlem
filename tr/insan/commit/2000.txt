@@ -1,0 +1,3 @@
+Update plugins/tenant/acme/config/tenant.yml
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

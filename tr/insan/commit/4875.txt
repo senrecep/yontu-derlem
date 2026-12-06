@@ -1,0 +1,9 @@
+Gruplar tablosunda kişiler tablosunu işaret eden KISILER_ID foreign
+key'i tanımlandı. Ekleme, silme ve güncelleme işlemleri yapılarak
+yeniden düzenlendi. ON DELETE CASCADE ve ON UPDATE CASCADE komutları ile
+FK için tablolar arası senkronizasyon sağlandı.
+Gruplar için "Oluşturan kişi" adlı bir selection box eklendi ve arayüzde
+kişi isimlerinin görünmesi sağlandı. Kişi ismi seçildiğinde ID değeri de
+gelerek GRUPLAR tablosundaki KİŞİLER_ID foreign key kısmının
+güncellemesi sağlandı. ADD, DELETE, UPDATE ve SELECT queryleri FK için
+test edildi ve doğru çalıştığı gözlemlendi.

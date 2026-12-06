@@ -1,0 +1,3 @@
+style.css dosyası oluşturuldu
+
+arkaplan rengi verme,a etiketi ,p etiketi, ul etiketi, h başlık etiketleri,nav, footer  etiketlerine stil vermek için  css kodları yazıldı

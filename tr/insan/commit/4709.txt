@@ -1,0 +1,4 @@
+Giriş, Çıkış, Kayıt işlemlerinden sonra yönlendirme eklendi.
+Route'lar düzenli bir formata getirildi.
+Toastr'ye bir kaç küçük tasarım ayarı eklendi.
+Bütün projede ki route işlemleri yeni formata göre düzenlendi.

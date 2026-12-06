@@ -1,0 +1,2 @@
+Workflow XOR kosullarinda mantiksal  degiskenleri tasimasi icin IS nesnesi eklendi.
+Bu ekleme ile workflow state'i ile istemci arasinda uyumsuzluk durumunda XOR gatewayin aradigi degiskeni bulamamasi nedeniyle hata olusmasi yerine, varsayilan olarak None degeri ile calismasini sagliyoruz.

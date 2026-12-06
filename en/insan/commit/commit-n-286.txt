@@ -1,0 +1,3 @@
+Fix "service provider configuration" link to in-page heading
+
+**Why**: Currently links to homepage, which does not contain the relevant information about service provider configuration.

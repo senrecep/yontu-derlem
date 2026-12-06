@@ -1,0 +1,6 @@
+Add instructions for using `destroy-cluster.sh`
+
+* Move current instructions into a "delete 
+manually" section
+* Add a "use the delete script" section, with
+prominent warnings

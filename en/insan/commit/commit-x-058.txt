@@ -1,0 +1,7 @@
+Add "lock_memory" config option.
+
+This patch introduces a new configuration option "lock_memory".
+Default is false.
+
+This option will be used to lock memory to prevent them from being
+swapped by using mlockall(2).

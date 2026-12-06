@@ -1,0 +1,1 @@
+ADD, Kan grubu datasından kaynaklanan problem düzeltildi. Personel modelinde kan grubu integer'a çevrildi. rref #5436

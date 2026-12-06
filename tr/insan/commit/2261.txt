@@ -1,0 +1,1 @@
+ProspectiveStudentJob için fixture ekle ve düzenle

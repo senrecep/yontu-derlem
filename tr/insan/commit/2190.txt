@@ -1,0 +1,1 @@
+AcademicCalendar modeli için pg_search ekle

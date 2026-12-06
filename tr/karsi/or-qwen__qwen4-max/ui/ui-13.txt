@@ -1,0 +1,38 @@
+Yedeklemeyi Başlat
+Yedekleme geçmişi
+Hedef klasör seçilmedi. Lütfen bir konum belirleyin.
+Şimdi Yedekle
+Ayarlar
+Diskte yeterli boş alan yok. En az 2 GB boş alan gerekiyor.
+İptal
+Yedeklenecek dosyaları seç
+Otomatik yedekleme sıklığı
+Bu klasöre yazma izniniz yok.
+Zamanlanmış yedeklemeler
+Geri Yükle
+Bağlantı kesildi. Ağ bağlantınızı denetleyip yeniden deneyin.
+Yedekleme sürüyor, lütfen pencereyi kapatmayın.
+Duraklat
+Sürümü seç
+Şifreler eşleşmiyor.
+Hariç tutulan dosya türleri
+Yedekleme doğrulama
+Sürüm bulunamadı. Arşiv bozulmuş olabilir.
+Yeniden Dene
+Sıkıştırmayı etkinleştir
+Hedef disk çıkarıldı. İşlem durduruldu.
+Günlüğü görüntüle
+Yedekleme konumu
+Şifreleme anahtarı geçersiz. Yedeği açmak için doğru anahtarı girin.
+Uygula
+Son yedekleme: hiç yapılmadı
+Klasör ağacı yenilenirken bir hata oluştu.
+Artımlı yedekleme
+Tam yedekleme
+Oturum süresi doldu. Bulut hesabınızda yeniden oturum açın.
+Değişiklikleri Kaydet
+Bildirimleri kapat
+Seçilen dosyalardan bazıları başka bir program tarafından kullanılıyor ve atlandı.
+Arşivi dışa aktar
+Yedeklemeyi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.
+Yardım

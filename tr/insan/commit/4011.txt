@@ -1,0 +1,1 @@
+Kampanya tanımı kazanımlar sekmesinde max tutar alanının gösterimi değiştirildi.

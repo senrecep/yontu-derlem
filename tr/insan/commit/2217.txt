@@ -1,0 +1,1 @@
+Test ortamında attribute varlık kontrolü yapma

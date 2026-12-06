@@ -1,0 +1,5 @@
+Admin paneli için geçiş efekti eklendi.
+
+Paneller arası geçiş yapmak için CTRL belirteçi eklendi.
+"shrink" ve "delay" CSS verileri eklendi.
+HTML üzerinde yeni altyapıya göre güncellemeler yapıldı.

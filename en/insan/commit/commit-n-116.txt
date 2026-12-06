@@ -1,0 +1,3 @@
+Add CreateHelloWorldApp and options datatype
+
+This was created off the back of needing a helloworld application with an ingress rule. This function lets you specify some arguments and create that app in a namespace of your choice.

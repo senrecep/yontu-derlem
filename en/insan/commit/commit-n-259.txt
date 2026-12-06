@@ -1,0 +1,3 @@
+Remove useless simple_form default class (#5814)
+
+**Why**: Because the class would already be applied, and in some cases we aren't applying the option correction, since it must be passed as the html keyword of simple_form_for.

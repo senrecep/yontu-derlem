@@ -1,0 +1,5 @@
+Default character count locale to closest 'lang' attribute
+
+Commit is a bit bulky for what sounds a simple thing, but it's mostly behind the scene logistics:
+- extracting the helper for creating dom elements in its own file
+- introducing a function to get the value of an attribute from the closest parent with it

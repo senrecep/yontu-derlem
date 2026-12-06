@@ -1,0 +1,39 @@
+Eşitlemeyi Duraklat
+Eşitlemeyi Sürdür
+Şimdi Eşitle
+Eşitleme Geçmişi
+Seçici Eşitleme…
+Çakışmaları Gözden Geçir
+Çevrimdışı Kullanılabilir Yap
+Bağlantıyı Yeniden Dene
+Eşitleme Durumunu Göster
+Klasörü Eşitlemeden Çıkar
+Değişiklikleri Geri Al
+Yerel Kopyayı Koru
+Bulut Kopyasını Koru
+Her İki Kopyayı da Sakla
+Eşitleme Geçmişini Dışa Aktar
+Hesap Bağlantısını Kaldır
+Eşitleme kuyruğu temizleniyor…
+Değişiklikler aranıyor…
+Son eşitleme: az önce
+Eşitleme tamamlandı. Tüm dosyalar güncel.
+Dosya adı bu klasörde kullanılamaz.
+Yeterli depolama alanı yok. Eşitleme durduruldu.
+Oturum süresi doldu. Lütfen yeniden giriş yapın.
+Bu dosya başka bir cihazda değiştirildi.
+Eşitleme sırasında bağlantı kesildi. Değişiklikler sıraya alındı.
+İzin reddedildi: bu klasöre yazma erişiminiz yok.
+Dosya yolu çok uzun. Adı kısaltıp yeniden deneyin.
+Eşitleme duraklatıldı, pil tasarrufu etkin.
+Ölçülü bağlantıda eşitleme yapılmaz. Ayarlardan değiştirebilirsiniz.
+Bazı dosyalar eşitlenemedi. Ayrıntıları görmek için tıklayın.
+Sürüm çakışması: iki kopya da saklandı.
+Dosya başka bir uygulama tarafından kilitlendiği için eşitlenemedi.
+Yerel veritabanı onarılıyor, bu işlem birkaç dakika sürebilir.
+Bu klasör zaten başka bir hesapla eşitleniyor.
+Sunucuya ulaşılamıyor. İnternet bağlantınızı denetleyin.
+Dosya boyutu yükleme sınırını aşıyor.
+Eşitlemeyi duraklatmak bekleyen yüklemeleri sırada tutar.
+Kullanılabilir alanı artırmak için eski sürümleri temizleyin.
+Ayrıntılı eşitleme durumunu görmek için simgenin üzerine gelin.

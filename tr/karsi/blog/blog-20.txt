@@ -1,0 +1,7 @@
+Dolabın köşesinde yıllardır tozlanan eski dizüstümü geçen hafta nihayet çıkardım. Pili çoktan şişmişti, ekranında da bir çizgi vardı ama içimden bir ses "bu daha ölmedi" diyordu. Hafta sonu bir kahve demledim, makineye hafif bir Linux kurdum ve işe koyuldum.
+
+İlk iş olarak aile fotoğraflarımızı toplayacağım küçük bir dosya sunucusu kurdum. Sonra reklam engelleyici ekledim; evdeki herkesin telefonu birden ferahladı, annem bile fark etti. Akşam da film arşivimi televizyondan izleyebileceğim bir medya sunucusu ayarladım.
+
+Tabii her şey pürüzsüz gitmedi. Bir ara ağ ayarlarını öyle bir bozdum ki bir saat boyunca internetsiz kaldık ve evde hafif bir isyan çıktı. Ama o hatayı çözdüğümde hissettiğim keyif paha biçilemezdi.
+
+Şimdi o eski makine kapağı kapalı halde modemin yanında sessizce çalışıyor. Elektrik faturasına etkisi neredeyse yok, bana kattığı şey ise epey fazla. Bir şeyi çöpe atmak yerine ona yeni bir hayat vermek gerçekten güzelmiş.

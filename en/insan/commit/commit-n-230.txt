@@ -1,0 +1,3 @@
+Redirect directly to the recruitment cycle the user is in
+
+If the user has already selected a recruitment cycle from the recruitment cycle switcher

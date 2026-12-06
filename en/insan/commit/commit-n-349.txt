@@ -1,0 +1,10 @@
+Add title attributes to video iframes
+
+Lighthouse tests currently fail on the video page due to missing titles
+on the (hard-coded) video iframes. This commit adds titles to them.
+
+Here's an example of a failing nightly Lighthouse run:
+https://github.com/cfpb/design-system/runs/3335572033?check_suite_focus=true
+
+With this change, Lighthouse now scores the video page 100% for
+accessibility.

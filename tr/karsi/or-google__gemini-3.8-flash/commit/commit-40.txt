@@ -1,0 +1,5 @@
+refactor(export): dışa aktarılan CSV sütun sırası değiştirildi
+
+Dışa aktarılan CSV dosyasındaki sütunların sıralaması yeniden düzenlendi.
+
+ÖNEMLİ UYARI: Bu değişiklik, CSV çıktısını sütun indekslerine göre otomatik işleyen sistemler ve harici entegrasyonlar için kırıcı değişiklik (breaking change) niteliğindedir. Hatalı veri eşleşmelerini önlemek adına ayrıştırıcıların (parser) yeni sütun sırasına göre güncellenmesi veya doğrudan sütun başlıkları üzerinden işlem yapılması gerekmektedir.

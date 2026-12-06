@@ -1,0 +1,4 @@
+Remove redundant heading class
+
+The element has an `h1` class in the markup so it's not needed in the
+stylesheet.

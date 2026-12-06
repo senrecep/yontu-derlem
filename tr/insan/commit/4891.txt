@@ -1,0 +1,2 @@
+INSERT INTO ve CREATE fonksiyonlari eklendi. Daha once hazirlanan html
+sayfasi tasarimi degistirildi.

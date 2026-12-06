@@ -1,0 +1,40 @@
+Yeni Anket
+Anketi Aç
+Kaydet
+Farklı Kaydet
+Önizleme
+Yayınla
+Paylaş
+Dışa Aktar
+İçe Aktar
+Geri Al
+İleri Al
+Kes
+Kopyala
+Yapıştır
+Sil
+Tümünü Seç
+Soru Ekle
+Sayfa Ekle
+Bölüm Başlığı Ekle
+Görsel Ekle
+Mantık Dallanması
+Zorunlu Yap
+Seçenekleri Karıştır
+Diğer Seçeneği Ekle
+Puanlamayı Etkinleştir
+Anket Ayarları
+Tema Seç
+Yardım
+Hata Bildir
+Soru metni zorunludur.
+Lütfen en az iki seçenek girin.
+Seçenekler aynı olamaz.
+Başlık en fazla 200 karakter olabilir.
+Dosya yüklenirken hata oluştu.
+Desteklenmeyen dosya türü.
+Anket yayınlandıktan sonra düzenlenemez.
+Kaydedilmemiş değişiklikler var.
+Oturum zaman aşımına uğradı.
+Sürükle bırak ile sıralayabilirsiniz.
+Yanıt türünü değiştirmek mevcut seçenekleri silebilir.

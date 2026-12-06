@@ -1,0 +1,20 @@
+feat(dışa aktarım)!: CSV sütun sırasını yeniden düzenle
+
+Dışa aktarılan CSV dosyasındaki sütunların sırası güncellendi. Sütun
+adları, sayısı ve içerikleri aynı kaldı; yalnızca yazılma sıraları
+değişti. Başlık satırı yeni sırayı yansıtacak şekilde üretiliyor.
+
+BREAKING CHANGE: Sütunları konuma (indeks) göre okuyan tüketiciler bu
+değişiklikten etkilenir ve yanlış alanları okuyabilir. Etkilenmesi
+muhtemel yerler:
+
+- Sabit indeks kullanan içe aktarım/entegrasyon scriptleri
+- ETL işleri ve zamanlanmış raporlar
+- Kolon sırasına göre hazırlanmış Excel/şablon dosyaları
+- Örnek CSV içeren test fixture'ları ve beklenen çıktılar
+
+Sütunları başlık adına göre eşleyen kod etkilenmez. Tüketicilerin
+indeks tabanlı erişimi başlık tabanlı erişime çevirmesi önerilir; bu
+mümkün değilse ilgili script ve şablonların yeni sıraya göre
+güncellenmesi gerekir. Değişiklik, dosyayı kullanan ekiplere duyurulmalı
+ve sürüm notlarında açıkça belirtilmelidir.

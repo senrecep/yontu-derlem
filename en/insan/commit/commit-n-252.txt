@@ -1,0 +1,3 @@
+Replace SecureHeaders CSP tooling with built in Rails tooling (#5757)
+
+**Why**: So that we can use the baked in Rails behavior for managing the CSP.

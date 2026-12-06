@@ -1,0 +1,11 @@
+Fix xss vulnerability from usage of append (#2391)
+
+http://api.jquery.com/append/ points out that `append` can introduce
+cross-site-scripting (XSS) vulnerabilities.
+
+In this particular case, we have identified an XSS issue as following:
+
+Spin up a Luigi instance and navigate to /static/visualiser/index.html#tab=graph&visType=svg&taskId=%3Cscript%3Ealert(1)%3C%2Fscript%3E.
+You should see an alert box pop up displaying 1.
+
+Use `text` instead of `append` should fix it.

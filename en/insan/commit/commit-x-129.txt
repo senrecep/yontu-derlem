@@ -1,0 +1,6 @@
+feat(tooltip): Enhance passing ratio value for stacked area/bar
+
+Make to pass 'ratio' to tooltip.format.value callback for
+stacked area/bar type.
+
+Fix #2921

@@ -1,0 +1,36 @@
+Abonelik yönetimi
+Mevcut plan
+Planı değiştir
+Ödeme yöntemleri
+Kart ekle
+Varsayılan ödeme yöntemi yap
+Fatura geçmişi
+Faturayı indir
+Fatura bilgilerini düzenle
+Değişiklikleri kaydet
+Aboneliği iptal et
+Aboneliği yeniden etkinleştir
+Otomatik yenileme açık
+Bir sonraki ödeme tarihi
+Ödeme geçmişini görüntüle
+Aboneliğiniz dönem sonunda sona erecek.
+Dönem sonuna kadar planınızı kullanmaya devam edebilirsiniz.
+Makbuzlar hesap e-posta adresinize gönderilir.
+Kart numaranızı kontrol edin.
+Kartınızın son kullanma tarihi geçmiş.
+Güvenlik kodu kartınızın ön veya arka yüzünde yer alır.
+Ödeme alınamadı. Farklı bir kartla tekrar deneyin.
+Kart eklenemedi. Lütfen tekrar deneyin.
+Faturalar yüklenemedi. Sayfayı yenileyin.
+Değişiklikleriniz kaydedildi.
+İptal talebiniz alındı.
+Yeni planınız bir sonraki fatura döneminde başlayacak.
+Henüz faturanız yok.
+İptal talebini geri al
+Fatura e-posta adresi
+Ödemeyi yeniden dene
+Ödeme alındı.
+Geçerli bir e-posta adresi girin.
+Bu kartı kaldırmadan önce başka bir kartı varsayılan olarak ayarlayın.
+Ödeme yöntemini kaldır
+Aboneliği kullanmaya devam et

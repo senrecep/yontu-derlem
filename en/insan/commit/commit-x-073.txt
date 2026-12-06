@@ -1,0 +1,5 @@
+Update github.com/robfig/cron to v3
+
+The module was too old and its `cron.Parse` method was not
+standard conforming.  Switching to v3 and using `cron.ParseStandard`
+resolves the problem.

@@ -1,0 +1,5 @@
+Fix .form-control select on Webkit
+
+_form.scss in govuk_elements sets -webkit-appearance: none on all elements using .form-control.
+This causes the dropdown button to disappear on Chrome/Safari.
+This PR fixes the class on the select element.

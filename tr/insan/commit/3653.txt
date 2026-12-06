@@ -1,0 +1,1 @@
+ADD, Ogretim uyesi etkinlik listeleme is akisi kullanici izinleri tamamlandi. rref #5736

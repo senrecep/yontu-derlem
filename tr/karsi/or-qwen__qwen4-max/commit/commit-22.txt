@@ -1,0 +1,5 @@
+feat: başarısız işleri üç kez yeniden dene
+
+Başarısız olan bir iş artık doğrudan hata durumuna geçmiyor; toplam
+üç deneme yapıldıktan sonra başarısız sayılıyor. Böylece geçici
+hatalar işi düşürmüyor ve manuel yeniden çalıştırma ihtiyacı azalıyor.

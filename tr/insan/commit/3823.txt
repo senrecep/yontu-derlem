@@ -1,0 +1,1 @@
+ADD HizmetBorclanmaSil class'ı ve handle metodu eklendi rrefs #5036, refs GH-151

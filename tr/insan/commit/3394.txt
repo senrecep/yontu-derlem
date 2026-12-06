@@ -1,0 +1,3 @@
+Fotoğrafları gösteren Masonry layout responsive hale getirildi
+
+Frontend importları ufak düzeltme

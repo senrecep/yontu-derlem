@@ -1,0 +1,1 @@
+blok oluşturulduğunda hızlı bir biçimde haber verebilmek için kullanmak üzere soket yapısı eklenecek. Ayrıca soket yapıları validatör'ün sırası gelmeden önce açılacak böylece gönderim esnasında zaman kaybı yaşanmayacak

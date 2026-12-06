@@ -1,0 +1,1 @@
+Kampanya kazanımlar ilk modal açılışında kazanım tipi görüntülenmeme sorunu giderildi.

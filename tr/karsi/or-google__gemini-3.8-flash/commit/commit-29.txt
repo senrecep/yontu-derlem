@@ -1,0 +1,1 @@
+refactor: İngilizce arayüz metinleri ayrı bir dosyaya taşındı

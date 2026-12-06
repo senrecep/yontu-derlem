@@ -1,0 +1,1 @@
+Öğretim görevlisi ve öğrenci için sınav etkinliği getir methodları yazıldı. Testleri yazıldı. rref #5398

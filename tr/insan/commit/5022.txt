@@ -1,0 +1,6 @@
+Anasayfa Genel Tasarımı
+
+25.04.2022
+20.47
+-------------------------------------------
+Anasayfadan diğer sayfalara geçiş için butonlar konuldu.

@@ -1,0 +1,4 @@
+"table_news" bölmesi tamamlandı.
+
+"table_news" bölmesi tamamlandı.
+JQUERY ile boy ölçeklendirme yapıldı.

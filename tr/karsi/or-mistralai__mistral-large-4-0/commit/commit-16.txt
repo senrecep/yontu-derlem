@@ -1,0 +1,3 @@
+Docker imaj boyutunu yarıya indir
+
+Dockerfile'ı optimize ederek ve gereksiz katmanları kaldırarak imaj boyutunu %50 azalttım.

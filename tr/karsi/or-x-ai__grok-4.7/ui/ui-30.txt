@@ -1,0 +1,40 @@
+Kaydet
+İptal
+Kişiyi sil
+Fotoğrafı değiştir
+Favorilere ekle
+Favorilerden çıkar
+Yeni alan ekle
+Alanı kaldır
+Varsayılan numara yap
+Kopyala
+Yapıştır
+Tümünü seç
+Paylaş
+QR kodu göster
+Dışa aktar
+Değişiklikleri geri al
+Ad alanı boş bırakılamaz
+Soyadı çok uzun
+Geçersiz e-posta adresi
+Telefon numarası eksik
+Bu numara zaten kayıtlı
+Web adresi tanınmadı
+Doğum tarihi geçersiz
+Fotoğraf yüklenemedi
+Dosya boyutu çok büyük
+Değişiklikler kaydedilemedi
+Bağlantı kurulamadı, tekrar deneyin
+Bu alanı silmek istediğinize emin misiniz
+Zorunlu alanları doldurun
+Kaydedilmemiş değişiklikler var
+Kişi fotoğrafını değiştirmek için tıklayın
+Uluslararası biçim kullanın
+Not yalnızca size görünür
+Birincil e-postayı seçin
+Etiket ekleyin
+Sesli arama başlat
+Mesaj gönder
+Konumu haritada aç
+Kişiyi birleştir
+Gruba taşı

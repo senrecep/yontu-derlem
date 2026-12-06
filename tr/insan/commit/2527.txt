@@ -1,0 +1,3 @@
+Küçük değişiklikler
+
+Tippy ve react animations paketleri eklendi.

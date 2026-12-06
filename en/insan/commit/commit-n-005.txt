@@ -1,0 +1,5 @@
+Import Element.dataset polyfill
+
+At the minute browsers that do not support `HTMLElement.dataset` (including IE8-10) are not correctly reading config from their data attributes, as we are no longer importing the polyfill.
+
+Looks like this was missed as part of the refactor in 0a87bbf1eb54a636e9fdfaaa7d7a5b992c06583e.

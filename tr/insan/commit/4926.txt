@@ -1,0 +1,5 @@
+bazı değişiklikler (açıklamaya bak)
+
+48V -> 24V
+Iq_ref 15'e indi.
+inertia modülüne 2.31e-7 girince iq (-3,3) arasında falan takılıyor. referans değere yaklaşmyıor.

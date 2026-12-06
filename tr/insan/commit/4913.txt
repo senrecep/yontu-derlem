@@ -1,0 +1,1 @@
+Permission isimleri düzeltildi ve tasarım eklendi, slider order eklendi, contents form select eklendi, breadcrumblar kaldırıldı

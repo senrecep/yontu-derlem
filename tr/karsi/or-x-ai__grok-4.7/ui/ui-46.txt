@@ -1,0 +1,42 @@
+Güvenlik Duvarı Ayarları
+Gelen Kurallar
+Giden Kurallar
+Bağlantı Güvenliği Kuralları
+Gelişmiş Ayarlar
+Profiller
+Günlükler
+Kural Ekle
+Kuralı Düzenle
+Kuralı Sil
+Kuralı Kopyala
+Yukarı Taşı
+Aşağı Taşı
+Etkinleştir
+Devre Dışı Bırak
+Tümünü Seç
+Uygula
+Kaydet
+İptal
+Sıfırla
+Varsayılanlara Dön
+İçe Aktar
+Dışa Aktar
+Yenile
+Ara
+Etki alanı profili için ayrı kurallar tanımlayın
+Özel ağlarda gelen bağlantıları engellemek için bu seçeneği açın
+Seçili kural kalıcı olarak silinir ve geri alınamaz
+Değişiklikler güvenlik duvarı hizmeti yeniden başlatıldıktan sonra geçerli olur
+Bağlantı noktası numarasını veya aralığını girin
+Kaynak ve hedef adreslerini CIDR biçiminde yazın
+Bu işlem tüm özel kuralları kaldırır
+Geçersiz IP adresi girdiniz
+Bağlantı noktası 1 ile 65535 arasında olmalıdır
+Bu kural adı zaten kullanılıyor
+Ayarlar kaydedilemedi, lütfen yeniden deneyin
+Yönetici izni olmadan bu değişiklik uygulanamaz
+Seçili profil bulunamadı
+Kural içe aktarılırken biçim hatası oluştu
+Güvenlik duvarı hizmetine bağlanılamadı
+En az bir protokol seçmelisiniz
+Zaman aşımı süresi boş bırakılamaz

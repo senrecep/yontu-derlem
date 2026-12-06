@@ -1,0 +1,38 @@
+Altyazılar
+Altyazıları aç
+Altyazıları kapat
+Altyazı ekle
+Dosyadan yükle
+Altyazı indir
+Dili seç
+Otomatik altyazı
+Altyazı yok
+Yazı tipi
+Yazı boyutu
+Yazı rengi
+Arka plan rengi
+Kenarlık
+Konum
+Alt
+Üst
+Gecikme
+Öne al
+Geri al
+Senkronize et
+Kodlama
+Stil
+Opaklık
+Önizleme
+Uygula
+Sıfırla
+Kaydet
+İptal
+Altyazı görünümünü özelleştirin
+Altyazıyı videoyla eşitleyin
+Desteklenen biçimler: SRT, VTT, ASS
+Altyazı dosyası yüklenemedi
+Desteklenmeyen dosya biçimi
+Altyazı bulunamadı
+Geçersiz zaman damgası
+Senkronizasyon başarısız
+Ağ hatası, altyazı alınamadı

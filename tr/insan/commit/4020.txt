@@ -1,0 +1,1 @@
+Kampanya görüntüleme ekranlarındaki ek istekler tamamlandı.

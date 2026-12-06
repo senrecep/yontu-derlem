@@ -1,0 +1,1 @@
+ADD, Crud izinleri eklendi. Testte tanımlı kullanıcı değiştirildi. rref #5644

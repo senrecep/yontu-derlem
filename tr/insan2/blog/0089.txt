@@ -1,0 +1,25 @@
+Birkaç gün kadar önce kapalı test sürecindeki Github Copilot, bu özelliğin beta testine gönüllü olan kişiler için kullanıma açıldı. Peki nedir bunun Alamet’i Farikası? Bir developerin gözüyle gelin CoPilot’un bize neler katabildiğine bakalım. Ayrıca neden yapay zeka diyerek kendini yırtanların iddia ettiği gibi programlama alışkanlıklarımızı tamamen değiştiremeyeceğini analiz edelim.
+
+Teknolojinin daha hızlı gelişmesi ile birlikte pek çok şirket kendi sorunlarına daha hızlı çözümler arama konusunda deli gibi çalışıyor. Özellikle binlerce programcınızın elinizin altında bulunduğu Microsoft gibi bir şirketseniz bu ihtiyaç daha da fazla elbette. Microsoft, bu tip sorunlara “şaşırmayın ama” yapay zekada çözüm bulmuş.
+
+Olayı biliyorsunuzdur diye kısa keseceğim. Yapay zeka dediğimiz şey basitçe aldığı girdileri ve kendi çıktılarını karşılaştırıp her adımınızda bir önceki adımdan daha doğru çözüme ulaştırmayı hedefleyen programlama algoritmasıdır, yani programınıza deneyimden öğrenebilme yeteneği kazandırmanızdır.
+
+Microsoft da yapay zeka destekli bir programlama asistanı olan GitHub Copilot’u duyurdu. Temel amacını IDE’lerin otomatik tamamlama ve eksikler için öneride bulunma özelliğinin biraz daha büyük boyutlusunu düşünün. Ama adamlar burada sadece basir bir kelime değil komple fonksiyon implementasyonu önerisinde bulunuyor.
+
+GitHub Copilot, temelde GitHub’daki açık kaynak projeleri ve mevcut kodunuzu kullanan bir veri tarama motoru ve IDE üzerinden mevcut kodunuza destek atan bir eklenti olarak iki kısımdan oluşmakta.
+
+Veri tarama motoru bütün kodları analiz ediyor. Sıklıkla kullanılan algoritmalara dair modeller çıkarıyor ve sonuç olarak bir fonksiyonu tanımlamaya siz daha başlarken size en uygun implementasyon önerisini yapıyor.
+
+Olaya büyük perspektiften bakınca CoPilot bize daha hızlı kod yazma imkanı vererek aslında çok büyük bir lutufta bulunuyor gibi görünüyor olabilir. Hatta bazı aşırı abartan Yapay Zeka hayran kitlesi gelecekte programcılara gerek yok CoPilot kendi kodlarını kendi yazacak da diyebilir. Ben bu iki konuda da pek iyimser değilim.
+
+Ana sorumuz şu. Kodlamaya ne kadar zaman harcıyoruz?
+
+Küçük geliştiriciler olarak bizim yaptığımız şeyler genellikle ortaya bir amaca hizmet eden bir uygulama ortaya koymak. Büyük kütüphanelerden bahsetmiyorum. Örneğin PDF’leri birleştiren basit bir komut satırı dosyası gibi şeyler genellikle yaptığımız. Yazılım şirketlerinde çalışan arkadaşlarımdan gözlemle onların yaptıkları ise önceden yazılmış bir koddaki olası hataları ortaya çıkartmak ve gerekli olması halinde yeni özellikler eklemek. Şimdi biraz gerçekçi olalım. Aslında çoğu yazılım şirketinde kod yazmak için harcadığımız zaman, genel yazılım geliştirme döngüsünün çok çok küçük bir kısmı. Bir yazılımın ortaya çıkış sürecinde, ihtiyaçlardan ve buna ait çözümleri ortaya raporlamakla başlayan bir süreç var. Bu sürecin sonunda bir yol haritası konularak çalışılmaya ve ilk ürün çıkarılmaya çalışılır. Bu sırada tabi ki kodlamada ihtiyacımıza yönelik sektörde kullanılan çözümleri inceleriz bazen hazır kodlar arasında dolaşıp bunu projeye ekleyebilir miyim deriz. Hatta aptalca gibi görünse bile basit bir string concatenation operasyonu için bile araştırma yaparız. Ardından bir ürün çıkartırız ancak bu aşamadan sonra ise çok dhaa büyük bir süreç başlar, test aşaması. Defalarca kere farklı durumlar için yazılımımızı test ederiz, bazen kullanıcı feedbackleri ile tasarımsal değişimler yapılırken bazen bir hatayı supress etmek için kodun bazı kısımlarında büyük çaplı değişimler yaparız.
+
+Sonuç olarak, kodlama veya direk yazılım mühendisliği, gerçek dünyanın yüksek karmaşıklığı nedeniyle zordur. Yavaş kodlama nedeniyle şimdiye kadar hiçbir proje başarısız olmadı, ancak güncel sorunlara cevap verememesi veya hatalarına zamanında müdahale edememesi sebebiyle çoğu yazılım maalesef çürüyüp gitti.
+
+Daha hızlı kodlamak kimseyi daha iyi bir programcı yapmaz. Analiz, tasarım ve ihtiyaca yönelik yerinde çözümler üretmek, sizi daha iyi bir yazılım mühendisi yapacak şeylerdir.
+
+Pek çok programcı hızlı kod yazma konusunda takıntılıdır. Bilgisayar mühendisi olmayı seçtiğim yol biraz çetrefilliydi. Bilmem daha önce anlattım mı ama bir Fen Lisesi öğrencisi olarak dört bir yandan ya tıp yazacaksın ya diş yazacaksın baskısında bu yolu seçtim. Ve daha lise 1'de iken (dile kolay 8 sene geçmiş) bir yazılımcı ile tanışma fırsatı bulmuştum.
+
+Böyle muhabbet arasında geçenlerde girdiği bir iddiayı anlattı. “Ben gecede 10 bin satır kod yazdım” dedi. Peki dedim nasıl bir şey, zor mu, 10 bin satır sonuçta boru mu. Bana şunu söyledi: “Yaptığım iş bir görevi gerçekleştirmesi için aylar öncesinden planladığım bir çözümdü. Tek yaptığım oturup tasarımı koda geçirmem oldu. Çok zor bir şey değil ki” ve bana oturup algoritma nedir konusunda 2 saatlik bir ders anlattı. Yazılım mühendisliği çözüme sonuç oluşturma aşamasında kendini belli eder. Yoksa körlemesine kod yazma dediğimiz şeyi herkes yapar. Bir göreve ait çözüm oluştırma hızını deneyiminiz ve konuya dair analiziniz belirler.

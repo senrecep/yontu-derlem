@@ -1,0 +1,1 @@
+add, komisyon uyesi atama testi ver permissionlar eklendi. rref #5710

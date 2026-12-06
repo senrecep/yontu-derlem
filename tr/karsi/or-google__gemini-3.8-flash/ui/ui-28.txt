@@ -1,0 +1,35 @@
+Bağlan
+Bağlantıyı Sına
+İptal
+Sunucu Adresi (Host)
+Bağlantı Noktası (Port)
+Veri Tabanı Adı
+Kullanıcı Adı
+Parola
+Parolayı Hatırla
+Kimlik Doğrulama Yöntemi
+Yeni Bağlantı Profili
+Bağlantı Ayarlarını Dışa Aktar
+Gelişmiş SSL Ayarları
+SSH Tüneli Kullan
+Zaman Aşımı Süresi (sn)
+Salt Okunur Modda Bağlan
+Hata: Sunucuya ulaşılamıyor, ana makine adresini kontrol edin.
+Bağlantı başarılı! Sunucu yanıt verdi.
+Hata: Geçersiz kullanıcı adı veya şifre (Erişim reddedildi).
+Hata: Belirtilen veri tabanı sunucuda bulunamadı.
+Port numarası 1 ile 65535 arasında bir değer olmalıdır.
+SSL sertifikası doğrulanamadı.
+Bağlantı sınanıyor, lütfen bekleyin...
+Varsayılan bağlantı noktası PostgreSQL için 5432, MySQL için 3306'dır.
+Yerel anahtar deposunda saklanan şifreli parolayı temizler.
+Güvenli bağlantı gerektiren uzak sunucular için bu seçeneği etkinleştirin.
+Son Bağlantılardan Yükle
+Profili Farklı Kaydet...
+Varsayılan Bağlantı Olarak Ayarla
+Bağlantı Grubunu Değiştir
+Hata: Ağ soketi zaman aşımına uğradı (ETIMEDOUT).
+SSH Özel Anahtar Dosyası Seç (.pem, .ppk)
+Sürücü Seçin (Driver)
+Sürücü eksik; gerekli istemci kütüphanesini indirin.
+Bağlantı adresi boş bırakılamaz.

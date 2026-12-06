@@ -1,0 +1,1 @@
+Ogrenci modelinde ve kimlik bilgileri formunda düzenlemeler

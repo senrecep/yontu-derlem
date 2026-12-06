@@ -1,0 +1,36 @@
+Erişilebilirlik
+Ayarları kaydet
+Metin boyutu
+Ekran okuyucuyu aç
+Değişiklikler kaydedilemedi. Yeniden deneyin.
+Yüksek kontrast
+Varsayılan ayarları geri yükle
+Metni büyütmek için kaydırıcıyı sağa sürükleyin.
+Hareketi azalt
+Altyazıları göster
+Renk filtreleri
+Önizlemeyi aç
+Bu cihaz titreşimli geri bildirimi desteklemiyor.
+Klavye kısayolları
+Odağın hangi öğede olduğunu görmek için odak çerçevesini açın.
+Sesli betimleme
+Değişiklikleri uygula
+Bu kısayol zaten kullanılıyor. Başka bir tuş birleşimi seçin.
+İşaretçi boyutu
+Dokunma ve basılı tutma süresi
+Ekran okuyucunun konuşma hızını ayarlayın.
+Yanıp sönen içerikleri karart
+Otomatik altyazı dili
+Bu dil için otomatik altyazı kullanılamıyor.
+Düğme etiketlerini seslendir
+Değişiklikleri geri al
+Bir sonraki öğeye geçmek için Tab tuşuna basın.
+Bağlantıların altını çiz
+Sol ve sağ kanalları birleştir
+Sesi dene
+Ayarlar yüklenemedi. Sayfayı yenileyin.
+Oynatmayı duraklat
+Bildirimleri sesli oku
+Kaydetmeden çık
+Değişiklikleri görmek için önizlemeyi açın.
+Yalnızca bu uygulamaya uygula

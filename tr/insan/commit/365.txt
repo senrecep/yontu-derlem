@@ -1,0 +1,3 @@
+action / yetki admin işlem sayfası modül kodları eklenmiştir
+
+action / yetki admin işlem sayfası modül kodları eklenmiştir

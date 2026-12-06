@@ -1,0 +1,3 @@
+Ünvan seçim alanını iyileştir
+
+Fixes: #549

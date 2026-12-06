@@ -1,0 +1,4 @@
+Update AhmetEginkaya.rst
+
+Boşluklarla ilgili düzenleme yapıldı.
+Kodların görünmemesi sorunu düzeltildi.

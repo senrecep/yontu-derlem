@@ -1,0 +1,3 @@
+Oturum açma denemelerini dakikada 5 ile sınırla
+
+Kaba kuvvet saldırılarını önlemek amacıyla kullanıcı başına dakikada en fazla 5 deneme yapılabilir.

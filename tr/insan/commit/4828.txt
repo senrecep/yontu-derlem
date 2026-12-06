@@ -1,0 +1,4 @@
+Member4 için Universiteler tablosu eklendi.
+
+ - Developer kısmına universiteler tablosu eklendi
+ - Database tablo screen shoot eklendi

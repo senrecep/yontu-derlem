@@ -1,0 +1,4 @@
+Add paas network policies for sidekiq monitoring
+
+Allow prometheus to connect to each sidekiq worker instance via paas
+network policies on port 8080

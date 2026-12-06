@@ -1,0 +1,17 @@
+fix: fatura PDF'inde vergi tutarının yanlış yuvarlanması
+
+Muhasebe ekibinin aylık mutabakat sırasında, PDF çıktısındaki KDV
+tutarının arayüzde ve veritabanında görünenden 0,01 TL düşük olduğu
+bir faturayı bildirmesiyle ortaya çıktı.
+
+Aynı faturayı test ortamında yeniden ürettik: üç kalemli, küsuratlı
+bir ara toplamda PDF'teki vergi 1.234,56 TL yerine 1.234,55 TL
+görünüyordu. PDF şablonundaki biçimlendirme yardımcısı, tutarı
+kuruşa çevirirken yarıyı yukarı yuvarlamak yerine aşağı kesiyordu
+(truncation); arayüz ve muhasebe kaydı ise doğru yuvarlama
+kullandığı için iki değer ayrışıyordu.
+
+Yuvarlama, tüm para alanlarının ortak kullandığı yardımcıya
+taşındı; böylece PDF, arayüz ve kayıt aynı sonucu üretiyor.
+Küsurat sınırındaki tutarlar (0,005 ve 0,015 gibi) için regresyon
+testleri eklendi.

@@ -1,0 +1,38 @@
+Altyazılar
+Altyazı ayarları
+Altyazıları aç
+Altyazıları kapat
+Altyazı dili
+Otomatik çevrilmiş
+Yazı tipi boyutu
+Yazı tipi rengi
+Arka plan rengi
+Arka plan saydamlığı
+Kenar stili
+Gölge
+Dış çizgi
+Kabartma
+Varsayılana sıfırla
+Uygula
+İptal
+Önizleme
+Altyazı dosyası yükle
+Senkronizasyonu ayarla
+Gecikme: +0,5 sn
+Altyazıları daha erken göstermek için eksi değer girin.
+Kısayol: Altyazıları açıp kapatmak için C tuşuna basın.
+Seçtiğiniz dilde altyazı bulunmuyor.
+Altyazı dosyası okunamadı. Lütfen SRT veya VTT biçiminde bir dosya seçin.
+Dosya boyutu 2 MB sınırını aşıyor.
+Altyazılar yüklenirken bir hata oluştu. Daha sonra yeniden deneyin.
+Bağlantı kesildi, altyazılar şu anda görüntülenemiyor.
+Ayarlarınız bu cihaz için kaydedildi.
+Altyazı konumunu değiştirmek için metni sürükleyin.
+Ekranın üstünde göster
+Ekranın altında göster
+Konuşmacı adlarını göster
+Ses efektlerini göster
+İşitme engelliler için altyazı
+Satır aralığı
+Bu ayar yalnızca tam ekran modunda geçerlidir.
+Geçersiz gecikme değeri. −10 ile +10 saniye arasında bir değer girin.

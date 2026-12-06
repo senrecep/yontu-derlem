@@ -1,0 +1,3 @@
+Kişiler tablosuna dil ve meslek bilgileri eklendi. Dil bilgisi dil
+tablosundan, meslek bilgisi meslekler tablosundan dış anahtarla çekildi.
+Fonksiyonlar yeni bilgilere göre düzenlendi.

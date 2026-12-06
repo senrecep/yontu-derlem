@@ -1,0 +1,1 @@
+Kampanya tanımı hedef ekleme ve çatı limiti ekleme kampanya dropdownları searchable ng-multiselect-dropdown'la değiştirildi.

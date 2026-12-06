@@ -1,0 +1,56 @@
+Bağlan
+Bağlantıyı Kes
+Sına
+Kaydet ve Kapat
+Vazgeç
+Yeni Bağlantı
+Bağlantıyı Düzenle
+Bağlantıyı Sil
+Bağlantı Dizesini Kopyala
+Sık Kullanılanlara Ekle
+Son Kullanılanlar
+Profilleri Yönet
+Sunucu adı veya IP adresi girin
+Port numarası (varsayılan: 3306)
+Kullanıcı adı
+Parola
+Parolayı Göster
+Parolayı Veri Tabanına Kaydet
+Veritabanı seçin
+SSL Modu: Tercih Et
+CA Sertifika Dosyası
+İstemci Sertifika Dosyası
+Anahtar Dosyası
+SSH Tüneli ile Bağlan
+SSH Ana Bilgisayarı
+SSH Kullanıcı Adı
+Kimlik Doğrulama Yöntemi: Parola / Anahtar Dosyası
+Bağlantı Zaman Aşımı (sn)
+Sorgu Zaman Aşımı (sn)
+Bağlantı Adı (isteğe bağlı etiket)
+Renk Etiketi
+Bağlantıyı dışa aktar
+Bağlantıyı içe aktar
+Test bağlantısı başarılı.
+Sunucuya bağlanılamadı. Lütfen ağ ayarlarınızı kontrol edin.
+Geçersiz kullanıcı adı veya parola.
+"veritabani_adi" veritabanı bulunamadı.
+Port numarası 1 ile 65535 arasında bir değer olmalıdır.
+SSL sertifika zinciri geçersiz veya süresi dolmuş.
+SSH tüneli kurulamadı; anahtar dosyası formatı tanınmıyor.
+Bu bağlantı adı zaten mevcut. Lütfen farklı bir ad girin.
+Parola alanı zorunludur.
+Zaman aşımı süresi aşıldı. Sunucu yanıt vermiyor.
+Bağlantı önbelleği temizlendi.
+Varsayılan ayarları geri yükle
+Bağlantı dizesi ayrıştırılamadı. Sözdizimini kontrol edin.
+Gelişmiş Seçenekler
+Şifreyi panoya kopyala
+Bağlantıyı çoğalt
+Sorgu sekmesinde aç
+Sıkıştırma protokolünü etkinleştir
+Otomatik yeniden bağlan
+Keepalive aralığı (sn)
+Bağlantı havuzu boyutu
+Sürücü sürümü uyumsuz; en az 8.0.0 gerekli.
+Sertifika parmak izini doğrula

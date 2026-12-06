@@ -1,0 +1,2017 @@
+Aramayı sonlandır
+Sessize al
+Hoparlör
+Görüntülüye geç
+Beklet
+Tuş takımı
+Kişi ekle
+Arama aktar
+Kayıt başlat
+Kayıt durdur
+Mikrofon kapalı
+Bağlanıyor
+Çalıyor
+Görüşme sürüyor
+Karşı taraf meşgul
+Arama reddedildi
+Ulaşılamıyor
+Şebeke yok
+Bağlantı koptu
+Yeniden ara
+Ses düşük
+Gürültü azaltma açık
+Bluetooth kulaklık
+Yakındaki cihazlar
+Favorilere ekle
+Kişiyi engelle
+Spam olarak işaretle
+Arama geçmişi
+Son aramalar
+Hızlı arama
+Numara kopyalandı
+Arama başarısız
+Zaman aşımı
+Sunucuya bağlanılamadı
+İzin gerekli
+Mikrofon izni kapalı
+Kulaklık takılı değil
+Arama beklemeye alındı
+Üçlü görüşme
+Konferans oluştur
+Katılımcıyı çıkar
+Sesi yükselt
+Eko iptali açık
+Görüşme kalitesi düşük
+Veri tasarrufu açık
+Wi-Fi araması
+Hücresel ağa geç
+Arka plana al
+Bildirimleri kapat
+Arama sırasında rahatsız etme
+Gelen aramayı yanıtla
+Sessizce reddet
+Mesaj bırak
+Sesli mesaj
+Kayıt alanı dolu
+Kayıt kaydedilemedi
+Dosya çok büyük
+Paylaş
+Kopyala
+Kişilere kaydet
+Numara geçersiz
+Ülke kodu eksik
+Arama kısıtlandı
+Hesap askıda
+Oturum süresi doldu
+Yeniden giriş yap
+Güncelleme gerekli
+Sürüm desteklenmiyor
+Deneme sürümü bitti
+Premium gerekli
+Arama limiti doldu
+Dakika paketi bitti
+Bakiye yetersiz
+Ücretli arama
+Onayla ve ara
+İptal
+Tamam
+Kapat
+Geri
+Ayarlar
+Yardım
+Geri bildirim gönder
+Sorun bildir
+Bağlantıyı test et
+Ses testi
+Mikrofon testi
+Hoparlör testi
+Kalibrasyon tamam
+Cihaz bulunamadı
+Eşleştirme başarısız
+Bluetooth kapalı
+Yakınlık sensörü
+Ekran kilitli
+Arama sırasında ekranı açık tut
+Otomatik yanıt
+Titreşim
+Zil sesi
+Sessiz mod
+Rahatsız etme
+Öncelikli kişiler
+Acil arama
+Konum paylaş
+Konum paylaşılamadı
+Canlı altyazı
+Altyazı kapalı
+Çeviri açık
+Dil seç
+Türkçe
+Karşı taraf çevrimdışı
+Son görülme gizli
+Yazıyor
+Aramaya katıl
+Davet gönder
+Davet reddedildi
+Bekleme odası
+Moderatör
+Sesi kapatıldı
+Elinizi kaldırın
+Tepki gönder
+Ekran paylaş
+Paylaşım durdu
+Kayıt bildirimi
+Bu görüşme kaydediliyor
+Gizlilik
+Şifreli arama
+Uçtan uca şifreleme
+Anahtar doğrulanamadı
+Güvenli bağlantı
+Sertifika hatası
+Tekrar dene
+Daha sonra dene
+Destek ekibine yaz
+Çağrı merkezi
+Hızlı geri ara
+Kaçırılan arama
+Cevapsız
+Yönlendirildi
+Sesli mesaja düştü
+Mesajınız kaydedildi
+Dinle
+Sil
+Arşivle
+Yıldızla
+Sabitle
+Gruba ekle
+Kişi bulunamadı
+Rehber izni kapalı
+Senkronize et
+Kişiler güncelleniyor
+Arama yapılıyor
+Lütfen bekleyin
+Karşı taraf yanıt vermiyor
+Hat meşgul olabilir
+Farklı bir numara dene
+Uluslararası arama
+Dolaşım açık
+Ek ücret uygulanabilir
+Devam et
+Vazgeç
+Emin misin?
+Arama sonlandırılsın mı?
+Kayıt silinsin mi?
+Bu kişi engellensin mi?
+Engeli kaldır
+Sessizden çıkar
+Hoparlörü kapat
+Yakın konuş
+Mikrofonu kontrol et
+Ses gelmiyor
+Karşı taraf seni duyamıyor
+Bağlantı zayıf
+Daha iyi sinyal ara
+Wi-Fi’ye bağlan
+Mobil veri kapalı
+Uçak modu açık
+Uçak modunu kapat
+SIM kart yok
+SIM okunamadı
+Çift SIM
+Hat seç
+İş hattı
+Kişisel hat
+Arama kimliği gizli
+Numaran gizlenecek
+Kimlik göster
+Geri arama
+Otomatik geri ara
+Planlanmış arama
+Hatırlatıcı
+Alarm kur
+Görüşme notu
+Not ekle
+Not kaydedildi
+Etiketle
+Önemli
+Takip et
+Sonra ara
+Müsait değil
+Meşgul
+Toplantıda
+Yolda
+Kısa tut
+Acil
+Düşük öncelik
+Kalite: iyi
+Kalite: orta
+Kalite: zayıf
+Gecikme yüksek
+Paket kaybı
+Jitter uyarısı
+Ses netleştirildi
+Arka plan gürültüsü
+Rüzgar azaltma
+Dış mekan modu
+Toplantı modu
+Tek elle kullanım
+Büyük düğmeler
+Yüksek kontrast
+Ekran okuyucu
+Erişilebilirlik
+Kısayollar
+Çift dokunarak sessize al
+Kaydırarak sonlandır
+Basılı tut
+Bırak
+Yükleniyor
+Hazır
+Çevrimiçi
+Çevrimdışı
+Bağlantı kuruldu
+Görüşme bitti
+Süre kaydedildi
+Özet hazır
+Döküm oluşturuluyor
+Döküm başarısız
+Özet paylaşıldı
+Kopyalandı
+Panoya alındı
+Dışa aktar
+PDF olarak kaydet
+Bağlantı oluştur
+Bağlantı süresi doldu
+Davet bağlantısı
+Katılım kodu
+Kod hatalı
+Tekrar gir
+Maksimum katılımcı
+Oda dolu
+Beklemede bırakıldın
+Moderatör seni çıkardı
+Tekrar katıl
+Oturum kapatıldı
+Başka cihazdan açıldı
+Bu cihazda devam et
+Aramayı bu telefona al
+Masaüstüne aktar
+Kulaklığa geç
+Araç kiti
+Android Auto
+CarPlay
+Eller serbest
+Sürüş modu
+Bildirim: gelen arama
+Dokunarak yanıtla
+Kaydırarak reddet
+Hızlı mesaj
+Şimdi konuşamam
+Seni sonra ararım
+Toplantıdayım
+Yoldayım
+Mesaj gönderildi
+Mesaj gönderilemedi
+Tekrar gönder
+Taslak kaydedildi
+Şablon seç
+Özel mesaj
+Karakter sınırı
+Çok uzun
+Kısalt
+Gönder
+Sesli not
+Not kaydı başladı
+Kayıt çok kısa
+En az bir saniye
+Kaydet ve gönder
+Yalnızca kaydet
+Çöpe at
+Geri al
+Değişiklikler kaydedilmedi
+Çıkılsın mı?
+Kaydetmeden çık
+Düzenle
+Yeniden adlandır
+Grup adı
+Arama başlığı
+Başlık boş olamaz
+Geçersiz karakter
+Yalnızca harf ve rakam
+Kaydedildi
+Güncellendi
+Silindi
+Geri yükle
+Geri yüklenemedi
+Ağ hatası
+Tekrar dene veya iptal et
+Önbellek temizlendi
+Depolama yetersiz
+Yer aç
+Kayıtlar silinsin mi?
+Son 30 gün
+Tümünü seç
+Seçimi kaldır
+Seçilenleri sil
+Dışa aktarma hazır
+İndir
+Paylaşım iptal
+İzin reddedildi
+Ayarlardan izin ver
+Bildirim izni
+Rehber izni
+Telefon izni
+Mikrofon olmadan arama yapılamaz
+Hoparlör kullanılamıyor
+Cihaz desteklemiyor
+Özellik bu bölgede yok
+Yakında
+Beta
+Deneysel
+Geri bildirim için teşekkürler
+Anketi atla
+Puan ver
+Beğenmedim
+Beğendim
+Daha sonra hatırlat
+Bir daha gösterme
+İpucu: kulaklığı takınca ses otomatik geçer
+İpucu: sessize almak için mikrofon simgesine dokun
+İpucu: bekletince karşı taraf müzik duyar
+İpucu: kayıt başlamadan önce karşı tarafa bildir
+İpucu: zayıf sinyalde Wi-Fi aramasını dene
+İpucu: gürültülü yerde gürültü azaltmayı aç
+İpucu: konferansta el kaldırmak için tepkiyi kullan
+İpucu: kaçırılan aramalar bildirimde görünür
+İpucu: engellenen kişiler seni arayamaz
+İpucu: gizli kimlik bazı hatlarda çalışmayabilir
+Hata: arama kurulamadı
+Hata: medya sunucusuna ulaşılamadı
+Hata: ses akışı kesildi
+Hata: kayıt dosyası oluşturulamadı
+Hata: kimlik doğrulama başarısız
+Hata: oturum bulunamadı
+Hata: eşzamanlı arama sınırı
+Hata: numara biçimi hatalı
+Hata: arama yönlendirme kapalı
+Hata: hizmet geçici olarak kullanılamıyor
+Menü: yeni arama
+Menü: kişiler
+Menü: sesli mesajlar
+Menü: kayıtlar
+Menü: ayarlar
+Menü: hesap
+Menü: gizlilik
+Menü: bildirimler
+Menü: ses ve titreşim
+Menü: gelişmiş
+Menü: hakkında
+Menü: çıkış yap
+Düğme: ara
+Düğme: bitir
+Düğme: yanıtla
+Düğme: reddet
+Düğme: sessiz
+Düğme: hoparlör
+Düğme: video
+Düğme: daha fazla
+Düğme: geri ara
+Düğme: mesaj
+Durum: bağlanıyor…
+Durum: çalıyor…
+Durum: görüşmede
+Durum: beklemede
+Durum: aktarılıyor
+Durum: kaydediliyor
+Durum: yeniden bağlanıyor
+Durum: sonlandırıldı
+Durum: meşgul
+Durum: ulaşılamıyor
+İpucu metni: numarayı ülke koduyla gir
+İpucu metni: rehberden seçmek için kişi simgesine dokun
+İpucu metni: uzun basarak hızla ara
+İpucu metni: kaydırmalı sessize alma açık
+İpucu metni: arama sırasında ekran uyanık kalır
+Uyarı: bu arama ücretli olabilir
+Uyarı: kayıt yasal olmayabilir, kontrol et
+Uyarı: karşı taraf kayıt bildirimi alacak
+Uyarı: zayıf ağ görüşmeyi bölebilir
+Uyarı: pil düşük, arama kesilebilir
+Uyarı: depolama dolmak üzere
+Onay: aramayı sonlandır
+Onay: kaydı sil
+Onay: kişiyi engelle
+Onay: tüm geçmişi temizle
+Onay: hesaptan çık
+Başarılı: arama kaydedildi
+Başarılı: kişi eklendi
+Başarılı: engel kaldırıldı
+Başarılı: ayarlar güncellendi
+Başarılı: yedek tamamlandı
+Boş durum: henüz arama yok
+Boş durum: sesli mesaj yok
+Boş durum: kayıt bulunamadı
+Boş durum: sonuç yok
+Boş durum: çevrimdışı kişilerin yok
+Yükleme: kişiler getiriliyor
+Yükleme: geçmiş eşitleniyor
+Yükleme: kayıt işleniyor
+Yükleme: çeviri hazırlanıyor
+Yükleme: bağlantı deneniyor
+Erişilebilirlik: aramayı sonlandır düğmesi
+Erişilebilirlik: mikrofon kapalı
+Erişilebilirlik: hoparlör açık
+Erişilebilirlik: görüşme süresi
+Erişilebilirlik: karşı taraf adı
+Erişilebilirlik: sinyal gücü düşük
+Kısayol: sessize al
+Kısayol: hoparlörü aç
+Kısayol: aramayı bitir
+Kısayol: tuş takımını göster
+Kısayol: kişiyi ekle
+Bildirim başlığı: gelen sesli arama
+Bildirim metni: yanıtlamak için dokun
+Bildirim: kaçırılan arama
+Bildirim: yeni sesli mesaj
+Bildirim: kayıt hazır
+Bildirim: bağlantı yeniden kuruldu
+Sekme: tuş takımı
+Sekme: son aramalar
+Sekme: kişiler
+Sekme: sesli mesaj
+Araç çubuğu: ara
+Araç çubuğu: düzenle
+Araç çubuğu: ara geçmişte
+Araç çubuğu: filtrele
+Filtre: tümü
+Filtre: cevapsız
+Filtre: gelen
+Filtre: giden
+Filtre: kayıtlı
+Sırala: en yeni
+Sırala: en eski
+Sırala: ada göre
+Sırala: süreye göre
+Arama çubuğu: kişi veya numara ara
+Arama çubuğu: kayıtlarda ara
+Temizle
+Filtreyi sıfırla
+Sonuç bulunamadı
+Yazımı kontrol et
+Farklı bir sözcük dene
+Kişi ayrıntıları
+Numarayı düzenle
+Birincil numara yap
+Etiket: mobil
+Etiket: ev
+Etiket: iş
+Etiket: diğer
+Fotoğraf ekle
+Fotoğrafı kaldır
+Zil sesi seç
+Özel zil
+Varsayılan zil
+Titreşim deseni
+Sessiz zil
+Engelle ve bildir
+Engelle, bildirme
+Spam listesine ekle
+Numara bildir
+Sahte arama şüphesi
+Güvenilir olarak işaretle
+Doğrulandı
+Doğrulanmamış
+İşletme hesabı
+Kişisel hesap
+Çevrimiçi durumu gizle
+Son görülmeyi gizle
+Okundu bilgisini kapat
+Arama gizliliği
+Rehberi eşitle
+Yalnızca bu cihaz
+Bulut yedekleme
+Yedekleme kapalı
+Son yedek: bugün
+Yedekle
+Geri yükle
+Hesabı sil
+Verileri indir
+Dışa aktarma istendi
+İşleniyor, bu biraz sürebilir
+Hazır olduğunda bildirim alacaksın
+Dil: Türkçe
+Bölge: Türkiye
+Saat biçimi: 24 saat
+Tarih biçimi
+Ses düzeyi: arama
+Zil düzeyi
+Bildirim düzeyi
+Medya düzeyi ayrı
+Bağlı cihaz: kulaklık
+Bağlı cihaz yok
+Cihaz seç
+Varsayılan çıkış: ahize
+Varsayılan çıkış: hoparlör
+Otomatik kulaklık
+Yakınlık ile ekranı kapat
+Ekran zaman aşımı
+Arama sırasında kilidi açma
+Acil durum kişileri
+Acil aramayı paylaş
+Konum yalnızca acilde
+Her zaman sor
+Bir kez izin ver
+İzin verme
+Açıkla: mikrofon neden gerekli
+Açıkla: rehber neden gerekli
+Daha fazla bilgi
+Gizlilik politikası
+Kullanım koşulları
+Lisanslar
+Sürüm
+Güncellemeleri denetle
+Güncel
+Yeni sürüm var
+İndir ve kur
+Daha sonra
+Zorunlu güncelleme
+Uygulama yeniden başlatılacak
+Oturumun açık kalacak
+Çıkış yapılıyor
+Görüşürüz
+Tekrar hoş geldin
+Hesabın hazır
+İlk aramanı yap
+Rehberini içe aktar
+Atla
+Başla
+Devam
+Geri
+İleri
+Bitir
+Kurulum tamam
+Örnek arama
+Deneme araması başlat
+Test numarası
+Kendi numaranı doğrula
+Kod gönderildi
+Kodu gir
+Kod hatalı, tekrar dene
+Süre doldu, yeni kod iste
+Doğrulama tamam
+Numaran eklendi
+İkinci hat ekle
+Hat kaldırılsın mı?
+Birincil hat değiştirilemez
+Önce başka hat seç
+Fatura
+Kullanım
+Kalan dakika
+Sınırsız paket
+Yenileme tarihi
+Paket yükselt
+Paket düşür
+İptal et
+Abonelik yenilenmeyecek
+Dönem sonuna kadar açık
+Ödeme yöntemi
+Kart ekle
+Ödeme başarısız
+Ödeme alındı
+Makbuz gönderildi
+Fatura adresi
+Vergi numarası
+Şirket bilgisi
+Kaydet ve devam et
+Zorunlu alan
+Geçerli e-posta gir
+Geçerli telefon gir
+Şifre çok kısa
+Şifreler eşleşmiyor
+Hesap oluşturuldu
+Giriş yap
+Şifremi unuttum
+Sıfırlama bağlantısı gönderildi
+Bağlantı geçersiz
+Yeni şifre belirle
+Şifre güncellendi
+İki adımlı doğrulama
+Uygulama kodu
+Yedek kodlar
+Kodları güvenli yerde sakla
+Cihazı güvenilir yap
+Bu cihazı kaldır
+Oturumlar
+Diğer oturumları kapat
+Şüpheli giriş
+Konumunu tanımıyoruz
+Bu sendin mi?
+Evet, bendim
+Hayır, hesabımı koru
+Hesap geçici kilitlendi
+Destek ile iletişime geç
+Arama ekranına dön
+Ana sayfa
+Son görüşme
+Hızlı işlemler
+Sık arananlar
+Önerilen
+Yakın zamanda
+Sabitlenmiş
+Sabitlemeyi kaldır
+Grubu ara
+Herkesi ekle
+Yalnızca yöneticiler konuşabilir
+Katılımcıları sessize al
+Tek tek aç
+El kaldıranlar
+Sıradaki
+Söz ver
+Sözü geri al
+Ekranı paylaşan
+Paylaşımı iste
+İstek gönderildi
+İstek reddedildi
+Kayıt duraklatıldı
+Kayıt devam ediyor
+İşaret koy
+İşaretler
+Öne çıkan an
+Klip oluştur
+Klip hazır
+Süreyi kırp
+Başlangıç
+Bitiş
+Önizle
+Dışa aktarılıyor
+İptal edildi
+Tamamlandı
+Paylaşım bağlantısı kopyalandı
+Bağlantı herkese açık
+Yalnızca davetliler
+Şifre korumalı
+Şifre belirle
+Şifre kaldır
+Oda adı
+Oda oluştur
+Odaya katıl
+Kod ile katıl
+Bağlantı ile katıl
+Bekleme süresi aşıldı
+Ev sahibi gelmedi
+Toplantı başlamadı
+Erken katılım kapalı
+Lobi
+Lobiden al
+Tümünü al
+Reddet
+Katılımcı bekliyor
+Bir katılımcı bekliyor
+Adın görünsün
+Görünen ad
+Kameran kapalı
+Bu ekranda kamera yok
+Yalnızca ses
+Ses kalitesi: HD
+Ses kalitesi: standart
+Bant genişliği sınırlı
+Veri uyarısı
+Wi-Fi önerilir
+Yine de devam et
+Hücresel ile ara
+Arama yönlendirme
+Meşgulken yönlendir
+Cevap yoksa yönlendir
+Ulaşılamazsa yönlendir
+Yönlendirme numarası
+Sesli mesaja yönlendir
+Yönlendirme kapalı
+Çalma süresi
+Hemen sesli mesaja
+Asla sesli mesaja
+Karşılama kaydı
+Karşılama metni
+Kendi sesinle kaydet
+Varsayılan karşılama
+Karşılamayı dinle
+Karşılamayı değiştir
+Mesaj sonrası ara
+Otomatik ara
+Yalnızca bildir
+Öncelik: yüksek
+Öncelik: normal
+Sessiz saatler
+Hafta içi
+Hafta sonu
+Özel saat aralığı
+Bu kişiler her zaman ulaşabilir
+İstisna ekle
+İstisna kaldır
+Acil durum baypası
+Titreşimle bildir
+Yalnızca LED
+Bildirim yok
+Kilit ekranında gizle
+İçeriği göster
+Yalnızca ad
+Yalnızca uygulama adı
+Hassas bildirim
+Önizleme kapalı
+Grup araması
+Birebir arama
+Zamanlanmış
+Yinelenen
+Bir kez
+Her gün
+Haftalık
+Aylık
+Saat seç
+Tarih seç
+Saat dilimi
+Yerel saat
+Hatırlat: 5 dk önce
+Hatırlat: arama anında
+Katılımcılara bildir
+Davet e-postası
+Takvime ekle
+Takvim izni gerekli
+Etkinlik oluşturuldu
+Çakışan etkinlik
+Yine de planla
+Başka saat öner
+Müsaitlik paylaş
+Meşgul görün
+Rahatsız etme ile eşle
+Odak modu
+Odak sırasında sessiz
+Odak bitti, bildirimler açık
+Widget: hızlı ara
+Widget: son kişi
+Widget ekle
+Ana ekrana ekle
+Kısayol oluşturuldu
+Kısayol kaldırılamadı
+Uygulama sabitle
+Arama sırasında başka uygulamaya geçme
+Ekran kaydı uyarısı
+Ekran kaydı algılandı
+Kayıt karşı tarafta da görünebilir
+Devam etmek istiyor musun?
+Gizliliği koru ve reddet
+Yine de katıl
+Filigran
+Katılımcı adı ekranda
+Gizli mod
+Gizli modda geçmiş tutulmaz
+Geçmiş kapalı
+Bu arama kaydedilmeyecek
+Anladım
+Bir daha sorma
+Yasal uyarı
+Kayıt için onay gerekebilir
+Bölgene göre değişir
+Bilgi amaçlıdır, hukuk tavsiyesi değildir
+Kabul et
+Reddet ve çık
+Çerezler
+Yalnızca zorunlu
+Analitik kapalı
+Çökme raporları gönder
+Tanılama verisi
+Kimlik içermez
+Gönderme
+Rapor gönderildi
+Sorun kimliği kopyalandı
+Destek bu kimliği isteyebilir
+Sohbet ile destek
+Arama ile destek
+Bekleme süresi yaklaşık
+Sıradasın
+Temsilci bağlanıyor
+Görüşme notun eklendi
+Memnuniyet anketi
+Çok kötü
+Kötü
+Orta
+İyi
+Çok iyi
+Yorumun opsiyonel
+Gönder ve kapat
+Teşekkürler
+Görüşmen bize yardımcı oldu
+Başka bir sorun var mı?
+Hayır, tamam
+Evet, yeni talep
+Talep numarası
+Takip et
+Çözüldü olarak işaretle
+Yeniden aç
+Ek dosya
+Ekran görüntüsü ekle
+Dosya türü desteklenmiyor
+En fazla 10 MB
+Yükleme başarısız
+Yeniden yükle
+Kaldır
+Önizleme yok
+İndirme tamam
+Dosyayı aç
+Uygulama bulunamadı
+Paylaşım sayfası
+Yakındaki cihazla paylaş
+Bağlantıyı kopyala
+QR kod
+Kodu tara
+Kamera izni gerekli
+Kod okunamadı
+Geçersiz kod
+Süre dolmuş kod
+Yeni kod oluştur
+Kod yenilendi
+10 dakika geçerli
+Ekranı karşıya tut
+Yaklaştır
+Işığı aç
+İptal ve elle gir
+Elle kod
+Yapıştır
+Panoda kod yok
+Kod uygulandı
+Odaya alınıyorsun
+Adın soruluyor
+Misafir olarak katıl
+Hesapla katıl
+Farklı hesap
+Hesap değiştir
+Bu hesapta oda yok
+Davet gerekli
+Ev sahibine yaz
+İstek yollandı
+Onay bekleniyor
+Süre: sınırsız
+Süre: 40 dk
+Süre dolmak üzere
+5 dakika kaldı
+1 dakika kaldı
+Süre uzatılsın mı?
+Uzat
+Bitir ve kaydet
+Kaydetmeden bitir
+Özet e-postası
+Katılımcılara gönder
+Yalnızca bana
+Gönderme
+Özet hazırlanamadı
+Metin çok kısa
+Yeterli konuşma yok
+Elle not ekle
+Madde işaretleri
+Düz metin
+Konuşmacı etiketleri
+Konuşmacı 1
+Konuşmacı 2
+Adları düzelt
+Birleştir
+Ayır
+Dökümü düzenle
+Değişiklikler kaydedildi
+Sürüm geçmişi
+Önceki sürüme dön
+Bu sürüm silindi
+Geri alınamaz
+Kalıcı olarak sil
+Çöp kutusuna taşı
+Çöp kutusu
+30 gün sonra silinir
+Şimdi boşalt
+Boşaltılıyor
+Yer açıldı
+Depolama: kayıtlar
+Depolama: önbellek
+Önbelleği temizle
+Güvenli
+Medya yeniden inecek
+Temizlensin mi?
+Evet, temizle
+Hayır
+Seçim gerekli
+En az bir öğe seç
+Çok fazla öğe
+En fazla 50
+Sınır aşıldı
+Bazıları atlandı
+Ayrıntı
+Neden atlandı
+İzin yok
+Başka kullanıcıya ait
+Kilitli kayıt
+Düzenleniyor
+Başkası düzenliyor
+Salt okunur
+Yalnızca görüntüle
+Düzenleme iste
+İstek iletildi
+Düzenleme açıldı
+Düzenleme kapatıldı
+Yorum ekle
+Yorumlar kapalı
+Yanıtla
+Beğen
+Beğeni kaldırıldı
+Bildir
+Bu içeriği bildir
+Nefret
+Spam
+Taciz
+Diğer
+Açıklama yaz
+İncelemeye gönderildi
+Teşekkürler, ekibimiz bakacak
+Hesap askıya alındı
+İtiraz et
+İtiraz gönderildi
+Karar bekleniyor
+Erişim kısıtlı
+Yalnızca okuma
+Arama yapamazsın
+Kısıtlama kalkınca haber ver
+Tamam, anladım
+Yardım merkezine git
+Topluluk kuralları
+Güvenli arama
+Rahatsız edici içerik bildir
+Numara engellendi
+Engel listesi
+Engellenen yok
+Listeyi yönet
+Numara veya kişi ara
+Engel nedeni
+İstenmeyen arama
+Taciz
+Yanlış numara
+Diğer neden
+Not ekle, yalnızca sen görürsün
+Engel tarihi
+Engeli düzenle
+Sessize al, engelleme
+Bildirimleri sustur
+Yalnızca bu sohbet
+Tüm gruplar
+8 saat
+1 gün
+1 hafta
+Süresiz
+Susturma bitti
+Yeniden aç
+Özel zil ata
+Titreşim: kısa
+Titreşim: uzun
+Titreşim: yok
+LED rengi
+Mavi
+Yeşil
+Kırmızı
+Kapalı
+Kilit ekranı kısayolu
+Hızlı ayarlar kutusu
+Kutuyu özelleştir
+Sıfırla
+Varsayılanlara dön
+Özel düzen silinecek
+Emin misin, geri alınamaz
+Düzen kaydedildi
+Düğme sırası
+Sık kullanılanları üste al
+Gizle
+Göster
+Daha fazla işlem
+İşlem menüsü
+Kopyala, yapıştır, paylaş
+Numara panoya kopyalandı
+Yapıştırmak için uzun bas
+Geçersiz yapıştırma
+Yalnızca rakam
+Boşluklar temizlendi
+Biçim düzeltildi
+Ara ve kaydet
+Kaydetmeden ara
+Kişi oluşturulamadı
+Rehber dolu
+Yer açıp tekrar dene
+İçe aktarma
+Dışa aktarma
+vCard
+CSV
+Biçim seç
+Dosya seç
+İçe aktarıldı
+Bazı satırlar atlandı
+Hata günlüğü
+Günlüğü paylaş
+Günlük boş
+Tanılama kapalı
+Ayarlardan aç
+Geliştirici seçenekleri
+Günlük düzeyi
+Hata ayıklama kapalı
+Yalnızca hatalar
+Ayrıntılı günlük pili etkiler
+Kapatman önerilir
+Anladım, kapat
+Açık bırak
+Laboratuvar özellikleri
+Riskli olabilir
+Kararsız
+Yalnızca test
+Üretimde kullanma
+Özelliği aç
+Özelliği kapat
+Yeniden başlatma gerekir
+Şimdi yeniden başlat
+Sonra
+Değişiklik uygulanmadı
+Uygulama kapanacak
+Arama sürüyorsa kesilir
+Önce aramayı bitir
+Bitir ve yeniden başlat
+İptal, aramaya dön
+Görüşme koruması
+Arama bitene kadar güncelleme yok
+Koruma açık
+Koruma kalktı
+Güncelleme indiriliyor
+Yüzde
+İndirme duraklatıldı
+Wi-Fi bekleniyor
+Mobil veriyle indir
+Ek ücret olabilir
+Onayla
+İndirme sürüyor
+Kurulum
+Kurulum başarısız
+Yeterli alan yok
+Paket bozuk
+Yeniden indir
+Mağazaya git
+Sürüm notları
+Yenilikler
+Düzeltmeler
+Bilinen sorunlar
+Ses kesilmesi giderildi
+Bluetooth gecikmesi azaltıldı
+Kayıt hatası düzeltildi
+Teşekkürler, sürüm notunu oku
+Kapat ve devam et
+İlk açılış
+Kısa tur
+Tur: ara düğmesi burada
+Tur: sessize alma burada
+Tur: kayıt burada
+Tur: daha fazla menüde
+Turu atla
+Sonraki ipucu
+Son ipucu
+Harika, hazırsın
+Hadi ara
+Örnek kişi
+Kendini ara
+Eko testi
+Kısa bir bip duyacaksın
+Bip geldi mi?
+Evet
+Hayır, tekrar çal
+Ses aygıtı değişti
+Çıkış güncellendi
+Giriş güncellendi
+Varsayılan mikrofon
+Harici mikrofon
+Dizüstü mikrofonu
+Telefon mikrofonu
+Otomatik seç
+Elle seç
+Seviye çok yüksek
+Seviye çok düşük
+İdeal aralıkta
+Konuşmaya devam et
+Sessizlik algılandı
+Hâlâ orada mısın?
+Evet, buradayım
+Yanıt yok, arama bekletildi
+Devam et düğmesine bas
+Otomatik sonlandırma: 2 dk
+Sayaç başladı
+Sayaç durdu
+Ertele
+Erteleme kapalı
+Enerji tasarrufu
+Arka plan kısıtlı
+Pil optimizasyonunu kapat
+Aramaların kesilmemesi için
+Ayarlara git
+Daha sonra hatırlat
+Optimizasyon zaten kapalı
+İyi durumdasın
+Ağ: Wi-Fi
+Ağ: 5G
+Ağ: 4G
+Ağ: Ethernet
+Ağ bilinmiyor
+VPN açık
+VPN aramayı etkileyebilir
+VPN’i kapatmayı dene
+Yine de bağlan
+Proxy hatası
+Sertifika güvenilmiyor
+Güvenli değil
+Bağlanma
+Riski anladım, devam
+Önerilmez
+Güvenlik duvarı engelledi
+Bağlantı noktası kapalı
+Yöneticiye sor
+Kurumsal hesap
+Yönetilen cihaz
+Politika: kayıt yasak
+Politika: aktarım yasak
+Politika: harici paylaşım kapalı
+Yöneticin bu işlemi kapattı
+Bilgi için BT ekibine yaz
+Kişisel hesaba geç
+Bu cihazda izin yok
+Kayıtlı cihaz ekle
+Cihaz limiti doldu
+Eski cihazı kaldır
+Kaldırma onaylandı
+Yeni cihaz eşlendi
+Eşleştirme kodu
+Kodu diğer cihazda gir
+Süre: 2 dakika
+Kod yenile
+Eşleşme tamam
+Eşleşme iptal
+Diğer cihaz çevrimdışı
+Bildirim gönderildi
+Açılınca senkron başlar
+Senkron çatışması
+Bu cihazı tut
+Diğerini tut
+Elle birleştir
+Birleştirme bitti
+Yinelenen kişiler
+Birleştir
+Ayrı tut
+Öneri
+Aynı numara
+Farklı ad
+Adı seç
+Fotoğrafı seç
+Birleşik kişi kaydedildi
+Geri alınabilir
+Geri alma süresi: 30 sn
+Geri alındı
+Süre doldu
+Kalıcı
+Kişi silindi
+Çoklu silme
+1 kişi silindi
+Seçilen kişiler silindi
+Bazıları silinemedi
+Neden: salt okunur hesap
+Neden: senkron hatası
+Yeniden dene
+Tümünü yeniden dene
+Kuyruk
+İşlem sırada
+Arka planda sürüyor
+Bildirimle haber verilecek
+İşlem iptal edildi
+Kısmen tamamlandı
+Ayrıntılı rapor
+Raporu indir
+Rapor yok
+Veri yok
+Tarih aralığı seç
+Bu hafta
+Bu ay
+Özel aralık
+Başlangıç bitişten sonra olamaz
+Aralık çok geniş
+En fazla 1 yıl
+Uygula
+Sıfırla
+Dışa aktarılan dosya hazır
+Bağlantı 24 saat geçerli
+Süresi dolunca yeniden oluştur
+E-posta ile gönder
+Alıcı ekle
+Konu
+İleti
+Gönderiliyor
+Gönderildi
+Alıcı geçersiz
+Bazı alıcılar başarısız
+Yeniden dene başarısız olanları
+Tümü başarılı
+Bitti
+Başka bir işlem
+Ana ekrana dön
+Arama ekranını aç
+Yeni sesli arama
+Tuş takımından ara
+Kişiden ara
+Sesli mesajı dinle
+Kaydı aç
+Ayarlara git
+Hesaba git
+Çıkış
+Oturum açık
+Misafir
+Giriş yapmadan sınırlı
+Giriş yap, tüm özellikler açılır
+Şimdi giriş yap
+Misafir olarak devam
+Reklam
+Reklamı kapat
+Destek için yükselt
+Reklamsız deneyim
+Planları gör
+Aylık
+Yıllık
+Tasarruf
+Ücretsiz dene
+Deneme başladı
+İstediğin zaman iptal
+Ödeme bugün alınmaz
+Deneme bitince ücret
+Hatırlatma göndereceğiz
+Koşullar
+Abone ol
+Abonelik etkin
+Yönet
+Mağazada yönet
+İptal mağazada yapılır
+Bu uygulamada iptal edilemez
+Anladım
+Fatura geçmişi
+Makbuz yok
+Henüz ödeme yok
+Sonraki yenileme
+İptal edildi, dönem sonu
+Yeniden abone ol
+Plan değişti
+Yükseltme hemen uygulanır
+Düşürme dönem sonunda
+Onay gerekiyor
+Onaylandı
+İptal edildi
+İşlem penceresi kapandı
+Yeniden başlat
+Destek kodu
+Kodu kopyala
+Destek görüşmesinde söyle
+Kod geçersiz
+Yeni kod üret
+Üretildi
+Eski kod iptal
+Tek kullanımlık
+Kullanıldı
+Süresi geçti
+Yenile
+Arama kalitesi anketi
+Ses nasıldı?
+Net
+Kesik kesik
+Gecikmeli
+Duyulmadı
+Karşı taraf sorunu
+Benim tarafım
+Bilmiyorum
+Gönder
+Atla
+Geri bildirimin kaydedildi
+Teşekkürler
+Başka bir şey söylemek ister misin?
+İsteğe bağlı
+Karakter kaldı
+Sınır doldu
+Kısaltman gerekiyor
+Gönderilemedi, bağlantı yok
+Taslak duruyor
+Bağlanınca gönder
+Şimdi değil
+Gönderim kuyruğa alındı
+İletildi
+Okundu
+İletilemedi
+Karşı taraf engellemiş olabilir
+Numara değişmiş olabilir
+Farklı kanaldan dene
+Mesaj yerine ara
+Ara düğmesi
+Hızlı yanıtlar
+Özel hızlı yanıt ekle
+Hızlı yanıt silindi
+En fazla 8 yanıt
+Yer kalmadı
+Birini sil, yenisini ekle
+Düzenleme modu
+Bitti
+Sürükle
+Sıra değişti
+Sıfırlandı
+Varsayılan yanıtlar yüklendi
+Özel yanıtların silinecek
+Onayla
+Vazgeçildi
+Değişiklik yok
+Kaydedilecek bir şey yok
+Zaten güncel
+Yenilemek için çek
+Yenilendi
+Yeni kayıt yok
+Liste güncel
+Son güncelleme: şimdi
+Son güncelleme: az önce
+Çevrimdışı veri
+Son bilinen durum
+Bağlanınca güncellenir
+Çevrimdışı arama yapılamaz
+Ağ gerekli
+Uçak modunu kapat veya Wi-Fi aç
+Ağ ayarları
+Tekrar dene
+Hâlâ çevrimdışı
+Bağlandı
+Kaldığın yerden devam
+Taslak arama
+Yarım kalan arama yok
+Kurtarıldı
+Kurtarılamadı
+Oturum eski
+Yeniden bağlan
+Kimlik yenilendi
+Devam edebilirsin
+Beklenmeyen hata
+Bir şeyler ters gitti
+Tekrar dene
+Sorun sürerse bildir
+Hata kodu
+Kodu kopyala ve destekle paylaş
+Uygulama günlükleri eklendi
+Günlük eklenemedi
+Yine de gönder
+Gönderilmedi
+İnternet gerekli
+Depolama izni gerekli
+Dosya kaydedilemedi
+Konum seç
+İndirilenler
+Belgeler
+Seçilen klasör
+Klasör oluşturulamadı
+Ad kullanılıyor
+Farklı ad dene
+Kaydedildi
+Aç
+Paylaş
+Sil
+Taşı
+Kopyala
+Yeniden adlandır
+Bilgi
+Boyut
+Süre
+Tarih
+Biçim
+Bit hızı
+Örnekleme
+Mono
+Stereo
+Dönüştür
+Dönüştürme sürüyor
+Dönüştürüldü
+Dönüştürülemedi
+Biçim desteklenmiyor
+Kalite seç
+Küçük dosya
+Dengeli
+Yüksek kalite
+Orijinal
+Yer kaplar
+Yine de kaydet
+Sıkıştır
+Sıkıştırıldı
+Önizleme hazır
+Dinlemeden kaydetme
+Önce dinle
+Beğenmedim, yeniden kaydet
+Üzerine yaz
+Yeni dosya
+Her ikisini sakla
+Yer yetersiz, üzerine yaz
+İptal, yer aç
+Yer açıldı, tekrar dene
+Kuyruk temizlendi
+İndirmeler durdu
+Tümü duraklatıldı
+Tümü sürdürülüyor
+Tek tek yönet
+İndirme iptal
+Dosya yarım kaldı
+Yarım dosyayı sil
+Silindi
+Sağlam dosya korundu
+Bütünlük doğrulandı
+Bütünlük hatalı
+Yeniden indirmen önerilir
+İndir
+Daha sonra
+Dosya kullanılıyor
+Arama bitince dene
+Kilitli
+Başka uygulama açık
+Kapat ve tekrar dene
+Paylaşım sayfası açılamadı
+Uygulama yok
+Mağazadan yükle
+Bağlantı kopyalandı, tarayıcıda aç
+Tarayıcıda aç
+Uygulamada aç
+Derin bağlantı hatalı
+Sayfa bulunamadı
+Ana sayfaya dön
+Geri git
+İleri git
+Yenile
+Yüklenemedi
+Önbelleği yoksay
+Zorla yenile
+Eski sürüm gösteriliyor
+Güncel sürüm için yenile
+İçerik güncellendi
+Yeni ileti
+Yeni arama
+Rozeti temizle
+Tümünü okundu say
+Okunmamış yok
+Filtre: okunmamış
+Filtre: yıldızlı
+Filtre: ekli
+Temizle
+Uygulandı
+Eşleşen yok
+Filtreyi gevşet
+Tümünü göster
+Sıralama değişti
+Görünüm: liste
+Görünüm: ızgara
+Kompakt
+Rahat
+Yoğunluk
+Yazı boyutu
+Sistemi izle
+Küçük
+Büyük
+Çok büyük
+Önizleme
+Uygula ve kapat
+Tema
+Sistem
+Açık
+Koyu
+Saf siyah
+OLED için
+Vurgu rengi
+Mavi
+Yeşil
+Mor
+Özel
+Renk seçici
+Hex kodu
+Geçersiz renk
+Uygulandı
+Simge
+Varsayılan simge
+Alternatif simge
+Simge değişince yeniden başlar
+Değiştir
+Simge güncellendi
+Başlatıcı yenilemesi gerekebilir
+Ana ekrana bak
+Hâlâ eski simge
+Birkaç saniye bekle
+Yeniden başlat
+İpucu kapatıldı
+İpuçlarını yeniden aç
+Ayarlar, gelişmiş, ipuçları
+İpuçları açık
+İpuçları kapalı
+Yeni kullanıcıya göster
+Gösterme
+Tur tamamlandı
+Turu sıfırla
+Sıfırlandı, sonraki açılışta
+Hoş geldin
+Adın ne?
+Adın görünecek
+Boş bırakma
+Çok uzun ad
+Kaydet
+Profil fotoğrafı
+Galeriden seç
+Fotoğraf çek
+Kaldır
+Kırp
+Döndür
+Kaydet
+Yükleniyor
+Yüklendi
+Yüklenemedi
+Tekrar dene
+Küçük resim hazır
+Profil güncellendi
+Başkaları bunu görür
+Gizle
+Yalnızca kişiler
+Herkes
+Kimse
+Görünürlük kaydedildi
+Durum mesajı
+Durum boş
+Durumun çok uzun
+Durum kaydedildi
+Temizle
+Durum süresi
+Süresiz
+Bugün
+Bu akşam
+Özel süre
+Süre doldu, durum silindi
+Yenile
+Durum: müsaitim
+Durum: meşgulüm
+Durum: dışarıdayım
+Durum: tatildeyim
+Özel durum
+Emoji ekle
+Emoji yok
+Klavyeden seç
+Ekle
+Kaldır
+Önizleme
+Görünüm iyi
+Kaydet ve paylaş
+Yalnızca kaydet
+Paylaşıldı
+Paylaşılmadı, gizlisin
+Görünür yap ve paylaş
+İptal
+Tamam
+Kapat
+Bitti
+Devam
+Geri
+İleri
+Atla
+Bitir
+Yeniden başla
+Sıfırla
+Uygula
+Vazgeç
+Evet
+Hayır
+Tamam
+İptal
+Kapat
+Kaydet
+Sil
+Düzenle
+Paylaş
+Kopyala
+Yapıştır
+Kes
+Tümünü seç
+Seçimi temizle
+Ara
+Filtrele
+Sırala
+Yenile
+Daha fazla
+Daha az
+Genişlet
+Daralt
+Aç
+Kapat
+Gizle
+Göster
+Etkin
+Devre dışı
+Açık
+Kapalı
+Otomatik
+Elle
+Varsayılan
+Özel
+Yok
+Hiçbiri
+Tümü
+Seçili
+Seçilmedi
+Zorunlu
+İsteğe bağlı
+Önerilen
+Yeni
+Beta
+Yakında
+Deneysel
+Kilitli
+Açık
+Sınırlı
+Sınırsız
+Ücretsiz
+Ücretli
+Deneme
+Süresi doldu
+Etkin
+Askıda
+Doğrulandı
+Beklemede
+Reddedildi
+Onaylandı
+İptal
+Başarısız
+Başarılı
+Kısmi
+Bilinmiyor
+Yükleniyor
+Hazır
+Boş
+Hata
+Uyarı
+Bilgi
+Başarı
+Kritik
+Düşük
+Orta
+Yüksek
+Acil
+Sessiz
+Normal
+Yüksek ses
+Kulaklık
+Hoparlör
+Ahize
+Bluetooth
+Kablolu
+Kablosuz
+Bağlı
+Bağlı değil
+Eşleşiyor
+Eşleşti
+Başarısız
+Unutuldu
+Yakın
+Uzak
+Zayıf
+Güçlü
+Mükemmel
+Yok
+Aranıyor
+Çalıyor
+Konuşuluyor
+Beklemede
+Sonlandı
+Meşgul
+Reddedildi
+Cevapsız
+Yönlendirildi
+Sesli mesaj
+Kayıt
+Canlı
+Duraklatıldı
+Sürüyor
+Bitti
+İşleniyor
+Hazır
+Başarısız
+Sırada
+İptal
+Zaman aşımı
+Yeniden denenecek
+Vazgeçildi
+Kullanıcı iptal etti
+Sistem iptal etti
+Ağ iptal etti
+Pil nedeniyle durdu
+İzin olmadığı için durdu
+Depolama doldu
+Limit doldu
+Hizmet kapalı
+Bakım
+Bakım bitince dene
+Tahmini süre yok
+Kısa süre
+Birkaç dakika
+Lütfen bekleyin
+İşlem uzun sürebilir
+Ekranı kapatma
+Uygulamayı kapatma
+Arka planda sürebilir
+Bildirim alacaksın
+İstersen bekleyebilirsin
+İptal güvenli
+İlerleme kaybolmaz
+İlerleme kaybolur
+Emin misin?
+Bu işlem geri alınamaz
+Devam edilsin mi?
+Kaydetmeden çıkılsın mı?
+Değişiklikler var
+Kaydet
+Vazgeç
+Silinsin mi?
+Kalıcı olarak silinsin mi?
+Evet, sil
+Hayır, kalsın
+Kopyalansın mı?
+Üzerine yazılsın mı?
+Yeni kopya oluştur
+Eski dosyayı tut
+İkisini de tut
+Yer yok
+Yer aç
+Seçimi onayla
+Seçim boş
+Bir öğe seç
+Çoklu seçim
+Bitti
+İptal
+Seçilen: hazır
+Uygula
+Uygulanamadı
+Kısmen uygulandı
+Ayrıntıyı gör
+Gizle
+Rapor et
+Yoksay
+Yoksayıldı
+Geri al
+Geri alındı
+Geri alınamadı
+Pano boş
+Kopyalandı
+Yapıştırıldı
+Paylaşıldı
+Paylaşım iptal
+Kaydedildi
+Kaydedilemedi
+Güncellendi
+Güncellenemedi
+Silindi
+Silinemedi
+Yüklendi
+Yüklenemedi
+İndirildi
+İndirilemedi
+Gönderildi
+Gönderilemedi
+Alındı
+Okundu
+İletildi
+İletilemedi
+Eşitlendi
+Eşitlenemedi
+Yedeklendi
+Yedeklenemedi
+Geri yüklendi
+Geri yüklenemedi
+Doğrulandı
+Doğrulanamadı
+Eşleşti
+Eşleşmedi
+Bağlandı
+Bağlanamadı
+Ayrıldı
+Ayrılmadı
+Katıldı
+Katılamadı
+Çıkıldı
+Çıkılamadı
+Başlatıldı
+Başlatılamadı
+Durduruldu
+Durdurulamadı
+Duraklatıldı
+Sürdürüldü
+Sürdürülemedi
+Kayda başlandı
+Kayıt durdu
+Kayıt başarısız
+Dosya hazır
+Dosya yok
+Dosya bozuk
+Dosya kilitli
+Dosya büyük
+Dosya boş
+Ad geçersiz
+Ad kullanılıyor
+İzin yok
+Oturum yok
+Hesap yok
+Ağ yok
+Sunucu hata
+İstemci hata
+Zaman aşımı
+İptal edildi
+Bilinmeyen hata
+Tekrar dene
+Daha sonra
+Destek
+Kapat
+Tamam
+Anladım
+Teşekkürler
+Hoş geldin
+Güle güle
+İyi günler
+İyi akşamlar
+Görüşmek üzere
+Sonra konuşuruz
+Müsait olunca ara
+Şimdi ara
+Hemen ara
+Planla
+Ertele
+Hatırlat
+Sustur
+Aç
+Kapat
+Gizle
+Göster
+Sabitle
+Çöz
+Yıldızla
+Yıldızı kaldır
+Arşivle
+Arşivden çıkar
+Engelle
+Engeli kaldır
+Bildir
+Yoksay
+Sessize al
+Sesi aç
+Hoparlör
+Ahize
+Kulaklık
+Video yok
+Yalnızca ses
+Kamera kapalı
+Ekran kapalı
+Ekran açık
+Paylaşım yok
+Paylaşım var
+Kayıt yok
+Kayıt var
+Şifreli
+Şifresiz
+Doğrulandı
+Doğrulanmadı
+Güvenli
+Riskli
+Ücretli
+Ücretsiz
+Yerel
+Uluslararası
+Dolaşım
+Ev ağı
+Wi-Fi araması
+Hücresel arama
+Acil
+Normal
+Öncelikli
+Düşük öncelik
+Grup
+Birebir
+Planlı
+Anlık
+Gelen
+Giden
+Cevapsız
+Reddedilen
+Yönlenen
+Sesli mesaj
+Kayıtlı görüşme
+Notlu
+Notuz
+Etiketli
+Etiketsiz
+Favori
+Sık aranan
+Yeni kişi
+Mevcut kişi
+Bilinmeyen numara
+Gizli numara
+Kısa kod
+Uzun numara
+Geçerli
+Geçersiz
+Eksik
+Fazla
+Biçimli
+Ham
+Kopyalandı
+Düzenlendi
+Kaydedildi
+Silinmeye hazır
+Onay bekliyor
+İşleniyor
+Tamamlandı
+Başarısız
+Yeniden dene
+İptal
+Kapat
+Bitti
+Hazır
+Bekle
+Devam
+Dur
+Başla
+Bitir
+Kaydet
+Vazgeç
+Evet
+Hayır
+Tamam
+İptal et
+Onayla
+Reddet
+Kabul et
+Atla
+Geri dön
+İlerle
+Yenile
+Temizle
+Sıfırla
+Uygula
+Düzenle
+Sil
+Paylaş
+Kopyala
+Yapıştır
+Ara
+Filtrele
+Sırala
+Seç
+Seçimi kaldır
+Tümünü seç
+Daha fazla göster
+Daha az göster
+Ayrıntılar
+Özet
+Tam metin
+Kısalt
+Genişlet
+Daralt
+Oynat
+Durdur
+Duraklat
+Sürdür
+İleri sar
+Geri sar
+Başa al
+Sona git
+Ses aç
+Ses kıs
+Sessiz
+Hoparlör açık
+Hoparlör kapalı
+Mikrofon açık
+Mikrofon kapalı
+Kulaklık bağlı
+Kulaklık yok
+Bluetooth ara
+Cihaz bağlanıyor
+Bağlantı hazır
+Arama başlıyor
+Karşı taraf aranıyor
+Yanıt bekleniyor
+Görüşme başladı
+Süre işliyor
+Görüşme bekletildi
+Görüşme sürdürülüyor
+Aktarım sürüyor
+Katılımcı ekleniyor
+Katılımcı ayrıldı
+Konferans dolu
+Kayıt sürüyor
+Kayıt duraklatıldı
+Altyazı açık
+Çeviri kapalı
+Ağ zayıf
+Ağ iyi
+Yeniden bağlanılıyor
+Bağlantı geri geldi
+Görüşme sona erdi
+Süre kaydedildi
+Geçmişe eklendi
+Değerlendir
+Kapat
+Yeni arama başlat

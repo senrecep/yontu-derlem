@@ -1,0 +1,1 @@
+test alanı css leri ana dosyalardan ayrıldı

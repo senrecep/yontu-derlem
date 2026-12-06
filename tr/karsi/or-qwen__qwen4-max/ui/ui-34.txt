@@ -1,0 +1,40 @@
+Sıkıştır
+Arşive Ekle...
+Bu arşiv zaten var. Üzerine yazılsın mı?
+Seçili dosyaları tek bir arşivde birleştirir.
+Farklı Kaydet...
+Arşiv bozuk veya desteklenmeyen bir biçimde.
+Buraya Ayıkla
+Sıkıştırma düzeyi: En iyi
+Parola yanlış. Yeniden deneyin.
+Arşivi Test Et
+Ayıklanacak dosyaların konumunu seçin.
+Gözat...
+Diskte yeterli boş alan yok.
+Bölümlere ayır (her bölüm 100 MB)
+Son Kullanılan Arşivler
+Dosya başka bir uygulama tarafından kullanılıyor.
+Kurtarma kaydı oluştur
+Sıkıştırma düzeyi yükseldikçe işlem süresi uzar.
+İptal
+Hedef klasöre yazma izniniz yok.
+Dosya adlarını da şifrele
+Arşivde hiçbir dosya bulunamadı.
+Parola Koruması Ekle...
+Orijinal dosyalar ayıklama sonrası silinir.
+Yeniden Dene
+Seçili öğelerin dosya yolu çok uzun.
+Arka Planda Devam Et
+Biçim: ZIP
+Sıkıştırma sırasında beklenmeyen bir hata oluştu.
+Sağ tık menüsüne ekle
+Ayıklamayı durdurmak istediğinize emin misiniz?
+Arşivi açmadan içeriğini görüntüler.
+Günlüğü Kaydet
+Ağ konumuna bağlanılamadı: zaman aşımı.
+Tamam
+Parolayı göster
+Dosya adında geçersiz karakterler var.
+Tümünü Seç
+İşlem kullanıcı tarafından iptal edildi.
+Önayarlar...

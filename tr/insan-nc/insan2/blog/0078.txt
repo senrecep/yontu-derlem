@@ -1,0 +1,25 @@
+Kısa Sınav - 3 yazımda belirttiğim gibi, ClickOnce ile deploy ettiğiniz uygulamalarda, güncellemeleri programatik olarak kontrol etmek için ApplicationDeployment class'ını kullanırız.
+
+Öncelikle bilinmesi gereken, ApplicationDeployment class'ından yeni bir instance oluşturamazsınız. Çünkü public bir constructor'ı yoktur.
+
+ApplicationDeployment class'ından yeni bir örnek oluşturmak için, gene ApplicationDeployment class'ının static ve singleton CurrentDeployment property'sini kullanırız.
+
+Artık elimizde bir değişken olduğuna göre, bu değişkeni kullanarak uygulamamızda güncelleme olup-olmadığını sorgulayabiliriz.
+
+Uygulamanın yeni versiyonu olup-olmadığını kontrol eder, geriye bool tipinde değer döner.
+
+CheckForUpdate() fonksiyonu ile aynı işi yapar, fakat asenkron çalışabilir.
+
+Versiyon kontrolü tamamlandığında CheckForUpdateCompleted event'i otomatik olarak çağırılır.
+
+Uygulamanın yeni versiyonu olup-olmadığını kontrol eder, geriye UpdateCheckInfo tipinde değer döner.
+
+Genelde CheckForDetailedUpdate() fonksiyonunu çağırmakta fayda vardır. Çünkü, daha güncel versiyonun çıktığını bulduğumuzda, kullanıcıya mesaj vermek isteyeceğiz. Mesaja yazacağımız detaylı bilgiye UpdateCheckInfo class'ı aracılığıyla ulaşabiliriz. Bu bilgiyi bize CheckForDetailedUpdate() fonksiyonu döndürüyor.
+
+Uygulamanın güncellenebilir son versiyonunun versiyon bilgisi. (Version tipinde değer döner)
+
+Uygulamanın ClickOnce ile deploy'u sırasında "UpdateRequired" seçeneğinin seçilip seçilmediğinin bilgisi. (bool tipinde değer döner) Eğer true değer içeriyorsa, kullanıcıya mesaj verilmeli, çalışan uygulaman kapatılmalı ve güncelleme yapılmalıdır.
+
+Kullanıcıda çalışan uygulamadan daha güncel bir versiyonun bulunup bulunmadığı bilgisi. (bool tipinde değer döner)
+
+Güncellenecek dosyaların toplam boyutu bilgisi. (long tipinde değer döner)

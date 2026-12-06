@@ -1,0 +1,40 @@
+Gizlilik ayarlarını kaydet
+Çerezleri temizle
+İzlemeyi engelle
+Gizlilik ve güvenlik
+Üçüncü taraf çerezlerini engelle
+Geçmişi sil
+Parolaları yönet
+Site izinlerini sıfırla
+Gizli pencerede aç
+İzleme korumasını aç
+Konum erişimine izin verme
+Mikrofon iznini kaldır
+Kamera erişimini engelle
+Otomatik doldurmayı kapat
+Gizlilik raporunu görüntüle
+Çerezler silinemedi, yeniden deneyin
+İzleyici engelleme şu anda kullanılamıyor
+Geçmiş temizlenirken bir hata oluştu
+Bu site için izin kaydedilemedi
+Ayarlar uygulanamadı, bağlantınızı kontrol edin
+Seçili veriler silinsin mi?
+Tüm çerezler ve site verileri kalıcı olarak kaldırılır
+Gizli modda geçmiş kaydedilmez
+Üçüncü taraf çerezleri sitelerin sizi siteler arasında izlemesini sağlar
+İzleme koruması bilinen izleyicileri engeller
+Konumunuz yalnızca izin verdiğiniz sitelerle paylaşılır
+Parolalarınız bu cihazda şifreli olarak saklanır
+Otomatik doldurma kapalıyken formlar elle doldurulur
+Gizlilik raporu son yedi gündeki engellenen izleyicileri gösterir
+Site izinleri sıfırlandığında tüm siteler yeniden izin isteyecek
+Hassas site verilerini sil
+Reklam kişiselleştirmesini kapat
+Parmak izi korumasını etkinleştir
+Güvenli DNS kullan
+İzinleri gözden geçir
+Veriler dışa aktarılamadı
+Bu işlem geri alınamaz
+Koruma düzeyi değiştirilemedi
+Bildirim iznini reddet
+Ödeme yöntemlerini gizle

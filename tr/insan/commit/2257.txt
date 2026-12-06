@@ -1,0 +1,1 @@
+Patron için locale dosyalarını düzenle

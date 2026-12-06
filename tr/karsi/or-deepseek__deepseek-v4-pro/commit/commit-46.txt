@@ -1,0 +1,3 @@
+Harita bileşeni için geç yükleme eklendi
+
+Harita yüklenirken sayfa donuyordu. Bileşene geç yükleme (lazy loading) özelliği eklenerek bu sorun giderildi.

@@ -1,0 +1,3 @@
+veriler18.h düzeltildi
+
+Gereksiz Veriler Silindi

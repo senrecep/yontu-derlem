@@ -1,0 +1,40 @@
+Hakkında
+Lisans
+Kapat
+Tamam
+İptal
+Sürüm bilgisi
+Telif hakkı
+Lisans sözleşmesini görüntüle
+Kabul et
+Reddet
+Etkinleştir
+Lisans anahtarını girin
+Geçersiz lisans anahtarı.
+Lisans doğrulanamadı.
+Lisans süresi doldu.
+Bağlantı kurulamadı.
+Güncellemeleri denetle
+Web sitesini aç
+Destek
+Gizlilik ilkesi
+Kullanım koşulları
+Üçüncü taraf lisansları
+Kopyala
+Panoya kopyalandı.
+Lisans dosyası bulunamadı.
+Bu özellik lisans kapsamı dışında.
+Deneme süresi sona erdi.
+Lisansı yenile
+Satın al
+Uygulama bilgilerini gösterir
+Lisans durumunu görüntüler
+Anahtarı doğrular ve etkinleştirir
+Sürüm numarasını kopyalar
+Sözleşme metni yüklenemedi.
+Sunucu yanıt vermiyor.
+Lisans başarıyla etkinleştirildi.
+Etkinleştirme başarısız oldu.
+Daha fazla bilgi
+Kayıtlı kullanıcı
+Lisans türü

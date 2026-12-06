@@ -1,0 +1,36 @@
+Yeni Bağlantı
+Bağlan
+Bağlantıyı Sına
+Kaydet
+İptal
+Bağlantı Profilleri
+Son Kullanılan Bağlantılar
+Profili Düzenle
+Profili Sil
+Veri Tabanı Türü
+Sunucu Adı veya IP Adresi
+Bağlantı Noktası
+Veri Tabanı Adı
+Kullanıcı Adı
+Parola
+Parolayı Göster
+Parolayı Hatırla
+Gelişmiş Ayarlar
+SSL/TLS Kullan
+Sunucu Sertifikasını Doğrula
+Bağlantı Zaman Aşımı (saniye)
+Varsayılan bağlantı noktasını kullanmak için bu alanı boş bırakın.
+Bir sunucu adı veya IP adresi girin.
+Bağlanmadan önce ayarları sınayabilirsiniz.
+Bağlantı profiline ayırt edici bir ad verin.
+Bağlantı kuruluyor…
+Bağlantı başarıyla kuruldu.
+Sunucuya ulaşılamadı. Sunucu adresini ve ağ bağlantınızı kontrol edin.
+Bağlantı zaman aşımına uğradı.
+Kullanıcı adı veya parola hatalı.
+Belirtilen veri tabanı bulunamadı.
+Bağlantı noktası 1 ile 65535 arasında bir sayı olmalıdır.
+Sunucu sertifikası doğrulanamadı.
+Bu adla bir bağlantı profili zaten var.
+Değişiklikleri kaydetmeden çıkmak istiyor musunuz?
+Yeniden Dene

@@ -1,0 +1,3 @@
+Seed dataları için dizin oluştur
+
+db/seed_data adında bir dizin oluşturuldu

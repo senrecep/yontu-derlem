@@ -1,0 +1,4 @@
+Run Lighthouse properly in desktop mode
+
+The previous configuration was wrong, and was running in mobile mode,
+which we don't want because most of the DS traffic is desktop.

@@ -1,0 +1,1 @@
+Tüm dosyalar Google AOSP kod stiline göre yeniden formatlandı

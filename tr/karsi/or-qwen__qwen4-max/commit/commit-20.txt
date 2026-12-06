@@ -1,0 +1,12 @@
+Türkçe karakterli dosya adlarının indirilememesini düzelt
+
+İndirme adresi oluşturulurken dosya adı URL'e ham haliyle ekleniyordu.
+Adında ç, ğ, ı, ö, ş, ü gibi ASCII dışı karakter geçen dosyalarda istek
+adresi bozuluyor, sunucu eşleşen bir kaynak bulamadığı için 404
+dönüyordu. Bu yüzden yalnızca Türkçe karakter içeren adlar etkileniyor,
+ASCII adlı dosyalar sorunsuz iniyordu.
+
+Dosya adı artık URL'e eklenmeden önce yüzde kodlamasından (percent
+encoding) geçiriliyor; Content-Disposition başlığında da RFC 5987
+uyumlu filename* alanı kullanılarak adın UTF-8 olarak korunması
+sağlanıyor.

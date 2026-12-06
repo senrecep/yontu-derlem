@@ -1,0 +1,9 @@
+Python'a başlamamın sebebi pek havalı değil: her pazartesi aynı Excel dosyasını elle düzenlemekten bıkmıştım. Bir arkadaşımdan "şunu bir kodla yapsan iki saniye sürer" cümlesini duyunca, o akşam bilgisayarıma Python kurdum. Kurulum bile kırk dakika sürdü, orası ayrı bir hikâye.
+
+Ekranda "Merhaba dünya" yazısını görünce kendimi dâhi gibi hissettim. Yemin ederim, o iki kelime için bir hafta boyunca herkese anlattım. Sonra işler ciddileşti. Döngüler, listeler, o meşhur girinti hataları... Bir keresinde sırf bir boşluk yüzünden üç saat ekranla bakıştım. Hatayı bulunca sevinmek yerine sinirlendim, çünkü çözüm bu kadar basit olmamalıydı sanki. YouTube'da izlediğim adam her şeyi öyle rahat yapıyordu ki, aynısını denediğimde ekran bomboş kalıyordu. Sonradan anladım: o adam on yıllık tecrübesini yirmi dakikalık videoya sığdırıyordu, bense ilk haftamdaydım.
+
+En zor kısmı kod yazmak değil, hata mesajı okumak oldu meğer. İlk haftalarda kırmızı yazıları görünce kapatıp kaçıyordum. Şimdi anlıyorum ki o yazılar bana kızmiyor, yol tarif ediyor.
+
+Dönüm noktam küçük bir şeydi: klasördeki yüzlerce fotoğrafın adını tarihiyle değiştiren on satırlık bir betik yazdım. Betik dediğim şey, aslında internetten bulduğum üç satırı değiştirerek yaptığım bir şeydi ama olsun. Çalıştı. Gerçekten çalıştı. Dosyaların isimlerinin bir bir değiştiğini izlerken koltuğumdan kalkıp mutfakta bir tur attım. Kimseye anlatamadım, kimse anlamazdı.
+
+Hâlâ çok şey bilmiyorum, çoğu zaman Stack Overflow'dan kopyala yapıştır yapıyorum. Ama artık bir sorunla karşılaşınca "keşke biri çözse" değil, "bunu nasıl otomatikleştiririm" diye düşünüyorum. Sanırım bir dil öğrenmek tam olarak bu: yeni kelimeler değil, yeni bir bakış.

@@ -1,0 +1,9 @@
+Üç yıl boyunca her sabah aynı ritüelle başladım: bilgisayarı aç, kahveyi koy, not uygulamamı aç. Etiketler, şablonlar, otomatik bağlantılar, renk kodlu klasörler... Kendimi çok düzenli biri sanıyordum. Arkadaşlarıma bile önerir, kurulumumu gururla gösterirdim. Geçen ay bir şeyi fark ettim ve hepsini bıraktım.
+
+Fark ettiğim şu: Not almaktan çok, not alma sistemimle uğraşıyordum. Yeni bir eklenti çıktığında heyecanlanıyor, bir akşamımı onu kurmaya harcıyordum. Şablonlarımı "biraz daha iyi" hale getirmek için forumlarda saatler geçiriyordum. Ama dönüp baktığımda, o üç yılda yazdığım gerçekten işe yarar notların sayısı bir elin parmaklarını geçmiyordu.
+
+Bir de şu his vardı: Uygulama her güncellendiğinde bir şeylerin bozulacağı korkusu. Bir eklenti çalışmayı bıraktığında, yüzlerce notum garip sembollerle dolu anlamsız metinlere dönüşüyordu. Bir keresinde önemli bir toplantı notunu bulmak için yarım saat uğraştım ve sonunda kâğıda yazdığım hâlini buldum. Kendi düşüncelerime erişmek için bir yazılımın insafına kalmak bana giderek daha tuhaf gelmeye başladı.
+
+Şimdi ne mi kullanıyorum? Düz metin dosyaları. Bir klasör, içinde tarihle adlandırılmış dosyalar. Arama yapmam gerekince terminalden basit bir komut yazıyorum. Hepsi bu. Ne eklenti var ne senkronizasyon derdi ne de abonelik ücreti. İlk birkaç gün eksiklik hissettim, itiraf edeyim. Parmaklarım hâlâ olmayan kısayollara uzanıyordu.
+
+Ama sonra garip bir şey oldu: Yazmaya başladım. Gerçekten yazmaya. Sistemi düşünmeden, sadece aklımdakini kaydetmeye. Belki bir gün yine süslü bir araca dönerim, kim bilir. Şimdilik sadeliğin tadını çıkarıyorum ve o kahveyi soğumadan içebiliyorum.

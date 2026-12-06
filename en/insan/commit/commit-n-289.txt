@@ -1,0 +1,3 @@
+Stop telling people to email us to get access to the dashboard (#129)
+
+**Why**: We live in a brave new world where they don't have to

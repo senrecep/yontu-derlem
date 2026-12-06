@@ -1,0 +1,3 @@
+Harç borçlandırma süreçlerini modelle
+
+Merkezi yerleştirme ile kayıtlanan öğrencilerin borçlandırılmaları ile ilgili akış diyagramları oluşturuldu.

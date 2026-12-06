@@ -1,0 +1,1 @@
+Listeleme ekranlarına kolona göre sıralama eklendi.

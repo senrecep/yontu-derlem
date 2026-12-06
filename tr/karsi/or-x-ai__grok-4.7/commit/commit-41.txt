@@ -1,0 +1,1 @@
+Bildirim e-postalarının konu satırlarını kısalt

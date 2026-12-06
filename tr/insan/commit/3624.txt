@@ -1,0 +1,1 @@
+REMOVE, Kullanılmayan talep_durum dicti kaldırıldı. rref #5668

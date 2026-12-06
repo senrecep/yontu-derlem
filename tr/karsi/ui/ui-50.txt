@@ -1,0 +1,35 @@
+Kaynak Ekle
+RSS veya site adresini girin
+Adres geçerli bir URL biçiminde değil.
+Kaynağı Ara
+Popüler kaynaklara göz atın
+Bu kaynak zaten listenizde.
+Kategori Seç
+Teknoloji
+Spor
+Ekonomi
+Kültür ve Sanat
+Yeni klasör oluştur
+Klasör adı boş bırakılamaz.
+İpucu: Çoğu sitenin akışını yalnızca ana sayfa adresiyle bulabilirsiniz.
+Akış bulunamadı. Adresi kontrol edip tekrar deneyin.
+Kaydet
+İptal
+Önizle
+Kaynak yükleniyor…
+Sunucuya bağlanılamadı.
+Bağlantı zaman aşımına uğradı.
+OPML dosyasından içe aktar
+Dosya okunamadı ya da biçimi desteklenmiyor.
+Bildirimleri aç
+Yalnızca okunmamışları göster
+Güncelleme sıklığı
+Her saat
+Günde bir kez
+İpucu: Kaynağı uzun basarak yeniden adlandırabilirsiniz.
+Bu akış güvenli olmayan bir bağlantı kullanıyor.
+Kaynak başarıyla eklendi.
+Değişiklikleri kaydetmeden çıkmak istiyor musunuz?
+Vazgeç
+Ücretsiz planda en fazla 50 kaynak ekleyebilirsiniz.
+Yardım ve Geri Bildirim

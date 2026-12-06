@@ -1,0 +1,40 @@
+Hakkında
+Lisans
+Uygulama Hakkında
+Sürüm 4.2.1 (derleme 20240517)
+Telif Hakkı © 2018–2025 Yazılım A.Ş. Tüm hakları saklıdır.
+Bu yazılım MIT Lisansı altında dağıtılmaktadır.
+Lisans metnini görüntülemek için "Lisansı Göster" düğmesine tıklayın.
+Güncellemeleri kontrol et
+Yeni sürüm mevcut: 4.3.0
+Şimdi indir
+Güncellemeyi daha sonra indir
+Teşekkürler! Destek olduğunuz için minnettarız.
+Katkıda bulunanlar
+Geliştirici ekibi
+Çeviri: Türkçe topluluğu
+Test edenler
+Bağımlılıklar
+Açık kaynak kütüphanelerini görüntüle
+Kapat
+Tamam
+İptal
+Kopyala
+Panoya kopyalandı
+Güncelleme indirilemedi: internet bağlantınızı kontrol edin.
+Lisans dosyası bulunamadı (LICENSE).
+Disk alanı yetersiz. Lütfen en az 200 MB boş alan bırakın.
+Erişim reddedildi: bu işlem için yönetici izni gerekir.
+Yapılandırma dosyası okunamadı.
+Beklenmeyen bir hata oluştu. Lütfen uygulamayı yeniden başlatın.
+Hata raporu gönder
+Geri bildiriminiz alındı, teşekkürler.
+Bu pencereyi kapatmak istediğinizden emin misiniz?
+Kaydedilmemiş değişiklikler kaybolacak.
+Evet, kapat
+Hayır, geri dön
+Pencereyi sürükleyerek taşıyın
+Bu düğme ayarlar penceresini açar
+Lisans anahtarını buraya yapıştırın
+Lisans anahtarı geçersiz veya süresi dolmuş.
+Daha fazla bilgi için yardım sayfasını ziyaret edin.

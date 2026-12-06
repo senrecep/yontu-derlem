@@ -1,0 +1,1 @@
+Controllerde yazılan business kodları, business katmanına taşındı. Güncelleme ve silme işlemleri yazıldı.

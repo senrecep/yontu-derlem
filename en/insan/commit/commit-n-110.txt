@@ -1,0 +1,5 @@
+refactor(tests): init new go module and create test directory
+
+the files in this directory are a straight copy from `./tests` (with a slightly different layout). The old directory still exists at the point of this commit, but will be removed later down the line.
+
+n

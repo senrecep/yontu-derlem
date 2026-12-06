@@ -1,0 +1,35 @@
+Yeni Fatura Oluştur
+Taslak Olarak Kaydet
+Onayla ve Gönder
+Cari Hesap Seçiniz
+Lütfen geçerli bir Vergi Kimlik Numarası giriniz.
+Tevkifat Uygula
+İskonto Oranı (%)
+PDF Olarak İndir
+Fatura tutarı sıfırdan büyük olmalıdır.
+e-Fatura Mükellefiyetini Sorgula
+Yazdır
+Bu işlem faturayı kalıcı olarak iptal edecektir.
+Yeni Kalem Ekle
+Vade tarihi fatura tarihinden önce olamaz.
+Para Birimi
+İrsaliyeden Faturaya Aktar
+Zorunlu alan: En az bir ürün veya hizmet eklemelisiniz.
+KDV Muafiyet Sebebi
+e-Fatura gönderimi başarısız oldu: GİB sunucusuna ulaşılamıyor.
+Tahsilat Ekle
+Faturayı Çoğalt
+KDV dahil fiyat girişi yapmak için kutuyu işaretleyin.
+Düzenleme Tarihi
+Fatura Numarası Otomatik Üretilsin
+Genel Toplam
+İptal Et
+Girdiğiniz TCKN 11 haneli olmalıdır.
+Excel'e Aktar
+Fatura İptal Talebi Oluştur
+Açıklama metni en fazla 250 karakter olabilir.
+Ödeme Durumu: Bekliyor
+Kaydedilmemiş değişiklikler kaybolacak, emin misiniz?
+E-posta Olarak İlet
+İrsaliye Numarası Eşleştir
+Toplu Fatura İşlemleri

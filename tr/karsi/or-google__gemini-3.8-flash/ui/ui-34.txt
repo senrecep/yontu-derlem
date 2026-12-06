@@ -1,0 +1,35 @@
+Arşive Ekle...
+Buraya Çıkart
+Arşiv adı ve parametreleri
+Sıkıştırma yöntemi: En iyi
+Parolayı Göster
+Hata: Belirtilen hedef sürücüde yeterli boş alan yok.
+Ciltlere böl, boyut (bayt)
+Arşivleme tamamlandıktan sonra kaynak dosyaları sil
+Dosyaları Sına
+Geçersiz parola, lütfen tekrar deneyin.
+Katı arşiv oluştur
+İşlem tamamlandığında bilgisayarı kapat
+Dosya çıkartma konumu seçin
+İptal
+Arşivleme işlemi duraklatıldı
+Gözat...
+Hata: Arşiv dosyası bozuk veya tanınmayan bir biçimde.
+Şifreleme algoritması: AES-256
+Dosya adlarını şifrele
+Var olan dosyaların üzerine yazmadan önce sor
+Tümüne Evet
+İşlem devam ediyor, lütfen bekleyin...
+Dosya kilitli: Başka bir uygulama tarafından kullanılıyor.
+Dosya Bütünlüğünü Doğrula
+Sıkıştırma oranı: %42
+SFX (kendinden açılan) arşiv oluştur
+Arşiv hasar görmüş, onarılsın mı?
+Dosyaları klasöre çıkart:
+Hata: Yazma korumalı bir ortama dosya çıkartılamaz.
+Kurtarma kaydı ekle
+Varsayılan Ayarları Geri Yükle
+Arka Planda Çalıştır
+Desteklenmeyen arşiv biçimi.
+Parola Belirle
+Kalan süre hesaplanıyor...

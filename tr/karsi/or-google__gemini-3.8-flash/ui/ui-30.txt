@@ -1,0 +1,37 @@
+Değişiklikleri Kaydet
+Vazgeç
+Fotoğrafı Değiştir
+Fotoğrafı Kaldır
+Ad
+Soyad
+Şirket veya kurum adı
+İş Unvanı
+Telefon numarası ekle
+E-posta adresi ekle
+Geçersiz e-posta formatı girdiniz.
+Telefon numarası en az 10 haneli olmalıdır.
+Ad veya soyad alanından en az biri doldurulmalıdır.
+Yeni Alan Ekle
+Doğum Günü Seç
+Tarih bugünden ileri bir zaman olamaz.
+İlişki Türü Seçin
+Notlar (Yalnızca bu cihazda görünür)
+Özel Zil Sesi Belirle
+Favorilere Ekle
+Kişiyi Sil
+Bu kişiyi silmek istediğinizden emin misiniz?
+Başka Bir Kişiyle Birleştir
+Kişiyi Paylaş
+QR Kod Oluştur
+SIM Kartına Kopyala
+Hesap Seçimi: Cihaz / Bulut
+Kaydedilmemiş değişiklikler silinsin mi?
+Adres (Ev / İş)
+Web sitesi bağlantısı ekleyin
+Sosyal Medya Profili Ekle
+Fotoğraf boyutu 5 MB'tan küçük olmalıdır.
+Değişiklikler kaydedilemedi, lütfen tekrar deneyin.
+Bu numara zaten kayıtlı bir kişiye ait.
+Tüm aramaları doğrudan sesli mesaja yönlendir
+Etiket Seç veya Oluştur
+Kartviziti Dışa Aktar

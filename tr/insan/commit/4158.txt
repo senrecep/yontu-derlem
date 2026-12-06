@@ -1,0 +1,1 @@
+müşteri modulu servis bağlanması tamamlandı.

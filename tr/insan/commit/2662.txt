@@ -1,0 +1,1 @@
+java 101 icindeki java strings isimli konu basligi silindi. aynı konu numbers-strings konusu icinde anlatiliyor cunku.

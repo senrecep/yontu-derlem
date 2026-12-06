@@ -1,0 +1,3 @@
+FotoImages alanı düzenlendi
+
+FotoImages alanı parçalanarak Imgs ve Videos olarak yeniden oluşturuldu.

@@ -1,0 +1,5 @@
+style(Flicking): Change the position of this keyword
+
+To prevent and get rid the possibility of some mal-minification transformation.
+
+Ref #84

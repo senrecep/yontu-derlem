@@ -1,0 +1,13 @@
+Fix `RequestLog` is not completed when sanitizer throws an exception (#4248)
+
+Motivation:
+
+ - A request isn't completed when a request or response content preview sanitizer throws an exception.
+
+Modification:
+
+- Catch `Exception` while applying the content sanitizer.
+
+Result:
+
+- The request completes though the content sanitizer fails.

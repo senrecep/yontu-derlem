@@ -1,0 +1,37 @@
+Geçişler
+Geçiş süresini saniye cinsinden girin (0,1–60).
+Tüm Slaytlara Uygula
+Geçiş efekti uygulanamadı; slayt salt okunur olarak işaretlenmiş.
+Efekt Seçenekleri…
+Önizlemeyi Oynat
+Seçili slaydın geçiş efektini ve zamanlamasını kaldırır.
+Otomatik Geçiş Süresi
+Tıklayınca İlerlet
+Geçiş sesi dosyası bulunamadı, ses kaldırıldı.
+Yumuşak Solma
+Geçiş süresi 0,1 ile 60 saniye arasında olmalıdır.
+Geçişi Kaldır
+Sunudaki tüm slaytlara aynı geçişi uygular.
+Geçiş Sesi: [Ses Yok]
+Sonraki Slayta Kadar Döngü
+Zamanlamayı Sıfırla
+Bu efekt donanım hızlandırması gerektiriyor; grafik sürücünüzü güncelleyin.
+Yön: Sağdan
+Geçiş galerisi yüklenemedi. Uygulamayı yeniden başlatmayı deneyin.
+Slayt Geçişlerini Gizle
+Hız: Orta
+Süre geçersiz. Lütfen sayısal bir değer girin.
+Geçiş Kitaplığını Aç…
+Varyant Seç
+Bu slayt için geçiş önizlemesi oluşturulamıyor.
+Geçiş efektini seçmek için galeriden bir küçük resme tıklayın.
+Sesi Tüm Geçişlere Uygula
+Geçiş ayarları kaydedilemedi: dosyaya yazma izniniz yok.
+Hem Tıklayınca Hem Süre Dolunca
+Sunum modunda geçişler devre dışı bırakıldı.
+Varsayılan Geçiş Olarak Ayarla
+Geçiş süresi slayt süresinden uzun; slayt erken ilerleyecek.
+Geçişler sekmesine dön
+Efekt seçenekleri bu geçiş türü için kullanılamıyor.
+Slaytı Geçiş Ayarlarıyla Kopyala
+Uygula

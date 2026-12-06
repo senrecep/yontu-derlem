@@ -1,0 +1,1 @@
+modeldeki hatalar giderildi. motor 45 derece döndükten sonra duruyor

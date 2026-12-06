@@ -1,0 +1,1 @@
+Kampanya güncelleme route pathleri düzeltildi.

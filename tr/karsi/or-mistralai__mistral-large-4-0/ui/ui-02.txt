@@ -1,0 +1,37 @@
+Dosya
+Düzenle
+Görünüm
+Git
+Araçlar
+Yardım
+Yeni sekme
+Yeni klasör oluştur
+Yeniden adlandır
+Sil
+Özellikler
+Birlikte aç...
+Paylaş
+Yazdır
+Çıkış
+Kaydet
+Farklı kaydet...
+İptal
+Tamam
+Uygula
+Kapat
+Göz at...
+Yeniden Dene
+Yükleniyor...
+5 öğe seçildi (2,3 GB)
+Bu işlem geri alınamaz. Devam etmek istiyor musunuz?
+Dosya başka bir işlem tarafından kullanılıyor.
+Erişim reddedildi. Yönetici izni gerekebilir.
+Yeterli disk alanı yok.
+Dosya bulunamadı. Taşınmış veya silinmiş olabilir.
+Ağ bağlantısı kesildi. Yeniden deneniyor...
+Geçersiz dosya adı. Şu karakterleri içeremez: \ / : * ? " < > |
+Bu klasör boş.
+Çift tıklayarak açın
+Daha fazla seçenek için sağ tıklayın
+F2 ile yeniden adlandırın
+Sürükleyip bırakarak taşıyın

@@ -1,0 +1,1 @@
+➕ Verilen listedeki tüm elemanları çarpan fonksiyon eklendi

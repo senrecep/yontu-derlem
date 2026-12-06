@@ -1,0 +1,3 @@
+LG-4792: Split "Use another phone number" to newline (#5851)
+
+**Why**: Typographical and margin improvements ahead of switch to Public Sans font. Also serves as a general simplification and avoids unnecessary HTML interpolation to locale strings.

@@ -1,0 +1,1 @@
+Available course fixture ve model testleri ekle

@@ -1,0 +1,3 @@
+run make_tree for the smallest child first
+
+this will put the biggest child next to the parent (in the item just before), which should improve cache locality)

@@ -1,0 +1,3 @@
+Add Simple Chart block to other page types (#7248)
+
+Right now the Simple Charts block is only available on Browse page types. This PR adds the Simple Charts block to several other page types based on needed or likely future expanded use-cases: Blog and Newsroom pages, Learn pages, Story pages, and Document Detail pages.

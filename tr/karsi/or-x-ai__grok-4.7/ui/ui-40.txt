@@ -1,0 +1,40 @@
+Öneriyi uygula
+Yoksay
+Tümünü yoksay
+Sözlüğe ekle
+Değiştir
+Tümünü değiştir
+Sonraki hata
+Önceki hata
+Yazım denetimini başlat
+Denetimi durdur
+Öneriler
+Daha fazla öneri
+Özel sözlük
+Dil ayarları
+Otomatik düzelt
+Büyük/küçük harf duyarsız
+Seçili sözcüğü önerilen yazımla değiştirir
+Bu oluşumu yok sayar ve denetime devam eder
+Sözcüğü kişisel sözlüğünüze ekler
+Belgedeki tüm benzer hataları düzeltir
+Yazım önerisi bulunamadı
+Sözlük dosyası yüklenemedi
+Denetim sırasında bir hata oluştu
+İnternet bağlantısı olmadan öneri alınamıyor
+Seçim çok uzun; lütfen daha kısa bir metin deneyin
+Bu dil için sözlük yüklü değil
+Öneri uygulanamadı
+Değişiklik geri alınamadı
+Kişisel sözlük kaydedilemedi
+Öneri listesi boş
+Yazımı düzelt
+Öneriyi kopyala
+Bağlamı göster
+Ayrıntıları gizle
+Kuralları yönet
+İstisnalar
+Denetim tamamlandı
+Hata bulunamadı
+Lütfen bir sözcük seçin
+Öneri hizmeti şu anda kullanılamıyor

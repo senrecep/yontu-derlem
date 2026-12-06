@@ -1,0 +1,7 @@
+Explain generating and updating kops config
+
+There were no instructions explaining how to go
+from the terraform code we have in our repo, to 
+changing the running cluster.
+
+This commit aims to bridge that gap.

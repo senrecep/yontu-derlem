@@ -1,0 +1,41 @@
+Güncellemeleri şimdi denetle
+Güncelleme indir
+Şimdi yeniden başlat
+Daha sonra hatırlat
+Ayarlar
+Otomatik güncellemeleri aç
+Yüksek ağ trafiğinde indirmeyi ertele
+Güncelleme geçmişi
+Sürüm notlarını görüntüle
+Hata: Sunucuya ulaşılamadı (Hata kodu: 0x80070422)
+İnternet bağlantınızı kontrol edip tekrar deneyin
+İndirme yarıda kesildi, yeniden deneniyor...
+Yetersiz disk alanı: En az 2 GB boş alan gerekli
+Bu güncelleme Windows 10 veya sonraki bir sürümü gerektirir
+İpucu: Güncellemeleri gece saatlerinde indirmek için zamanlama ayarlayın
+İndirme %67 tamamlandı
+Donanım uyumluluğu kontrol ediliyor...
+Güvenlik yaması başarıyla yüklendi
+Kritik güncelleme mevcut
+Dosya
+Araçlar
+Yardım
+Araçlar > Tanılama
+Proxy ayarlarını yapılandır
+Güncelleme önbelleğini temizle
+Beta kanalına geç
+Kararlı kanal
+Güncelleme indirmesi duraklatıldı
+Devam et
+Vazgeç
+Kapat
+Daha fazla bilgi
+Tekrar dene
+Uyarı: Bu işlem geri alınamaz
+Oturumunuz yakında sona erecek; güncelleme şimdi yüklensin mi?
+Yeni sürüm 2.4.1 kullanıma hazır
+Mevcut sürümünüz artık desteklenmiyor
+İndirilen dosya doğrulanıyor...
+Checksum uyuşmazlığı algılandı, dosya yeniden indiriliyor
+Bu işlem için yönetici izni gerekiyor
+Güncelleme tamamlandı! Değişikliklerin geçerli olması için uygulamayı yeniden başlatın

@@ -1,0 +1,52 @@
+Bul
+Değiştir
+Tümünü Değiştir
+Sonrakini Bul
+Öncekini Bul
+Vurgula
+Seçime Göre Bul
+Büyük/Küçük Harf Eşleştir
+Tam Sözcük Eşleştir
+Düzenli İfade Kullan
+Sarmalı Tamamla
+Arama Seçenekleri
+Değiştirme Seçenekleri
+Kapat
+Yardım
+Aranan metin boş bırakılamaz.
+Değiştirilecek metin bulunamadı.
+Eşleşme bulunamadı.
+1 eşleşme değiştirildi.
+Tüm eşleşmeler değiştirildi. Toplam: 5
+Arama sonuçlandı, başa dönüldü.
+Geçersiz düzenli ifade.
+Dosyanın sonuna ulaşıldı. Baştan aramaya devam edilsin mi?
+Değişiklikler geri alınamaz. Devam etmek istediğinize emin misiniz?
+Önceki Aramalar
+Arama Geçmişi
+Aranacak metin:
+Yeni metin:
+Bul ve Değiştir
+Hızlı Bul
+Gelişmiş Bul ve Değiştir
+Araç Çubuğunda Göster
+Dosya İçinde Bul
+Seçili Bölgede Değiştir
+Büyük harf küçük harf duyarlılığını aç/kapat
+Yalnızca tam sözcükleri eşle
+Arama kapsamını tüm belgeye genişlet
+Değiştirme yapıldı.
+Değiştirme yapılmadı.
+Aranan metin çok uzun.
+Hafıza yetersiz.
+Kullanıcı iptal etti.
+Bu işlem biraz zaman alabilir.
+Eşleşenleri işaretle
+İşaretleri temizle
+Özel karakterleri göster
+Değiştirip sonrakine geç
+Tüm belgede kaç tane olduğunu say
+Sayım sonucu: 12 eşleşme
+Seçenekleri sıfırla
+Varsayılanlara dön
+Düzenli ifade hatası: Parantezler eşleşmedi.

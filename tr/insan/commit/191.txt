@@ -1,0 +1,4 @@
+e2image.8 çevirisi eklendi
+çeşitli CSS düzeltmeleri
+dosyalarda küçük düzeltmeler
+dtd dizininde temizlik

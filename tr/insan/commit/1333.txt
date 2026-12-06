@@ -1,0 +1,4 @@
+JQUERY üzerinde major iyileştirmeler....
+
+Ders değerlerini alan kod betiği eklendi.
+Açıklama satırları güncellendi.

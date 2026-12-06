@@ -1,0 +1,6 @@
+"quote" işaretçileri "single quote" olarak güncellendi.
+
+"quote" işaretçileri "single quote" olarak güncellendi.
+"page_back" ve "page_front" ID sınıfları eklendi.
+"page_back" ile "page_front" arasındaki GUI geçişini sağlayan kod betiği
+eklendi.

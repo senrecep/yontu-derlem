@@ -1,0 +1,3 @@
+makina özelliği seç event handle eklendi
+
+makina özelliği seç event handle eklendi

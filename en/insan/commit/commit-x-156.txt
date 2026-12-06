@@ -1,0 +1,7 @@
+Migrate from JSR 305 to JSpecify (#181)
+
+JSpecify's annotations have more well-defined semantics. Its `@Nullable`
+annotation is also a type-use annotation recognized by Google Java
+Format, so the formatter places it after any field or method modifiers.
+
+See https://jspecify.dev

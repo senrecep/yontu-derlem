@@ -1,0 +1,12 @@
+Request location permission only when the map opens
+
+Previously the app asked for location access on first launch, before
+the user had seen any feature that needed it. With no context, many
+users denied the request, and on most platforms a denied permission
+is hard to request again. That left the map without location data even
+for users who would have granted it.
+
+The request now happens when the user first opens the map. At that
+point the reason for asking is clear, so users are more likely to say
+yes. Users who never open the map are never asked at all. Startup also
+has one less dialog.

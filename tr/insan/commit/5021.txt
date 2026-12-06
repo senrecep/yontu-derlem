@@ -1,0 +1,4 @@
+Öğrenci Ekleme Backend
+
+Öğrenci Ekleme Backend Yapılıdı.
+(VeriTabanında Sıkıntı Var)

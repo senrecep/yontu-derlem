@@ -1,0 +1,3 @@
+Update appsettings.Test.json
+
+UPDATED FOR REDİS CONNECTİON

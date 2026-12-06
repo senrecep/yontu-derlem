@@ -1,0 +1,5 @@
+Support for threads
+
+This is partly so we can max out the CPU cores while running ann-benchmarks (since other libraries might be multithreaded)
+
+See https://github.com/erikbern/ann-benchmarks/pull/28#issuecomment-231733072

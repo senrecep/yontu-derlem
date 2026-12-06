@@ -1,0 +1,3 @@
+Generate new SAML cert for 2022 (#5797)
+
+**Why**: So that the development environment mirrors the deployed environments with 2022 keys

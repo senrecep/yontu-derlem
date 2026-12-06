@@ -1,0 +1,1 @@
+Sayinin basamaklar toplami ve sayinin asal olup olmadigi recursive fonksiyonlar ile yapildi.Bazı ek bilgiler eklendi.

@@ -1,0 +1,40 @@
+Klavye Düzeni Ayarları
+Ekle
+Kaldır
+Varsayılana Sıfırla
+Kaydet
+İptal
+Uygula
+Düzen Seç
+Yeni Düzen Oluştur
+Dışa Aktar
+İçe Aktar
+Kısayol Ata
+Gelişmiş Ayarlar
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Dil Seçenekleri
+Klavye Profilleri
+Farklı Kaydet
+Bu kısayol zaten kullanımda
+Geçersiz düzen dosyası biçimi
+Kaydedilirken bir hata oluştu, lütfen tekrar deneyin
+Dışa aktarma işlemi başarısız oldu
+En az bir klavye düzeni kalmalıdır
+Silinen düzen geri alınamaz, devam etmek istiyor musunuz
+Kısayol atamak için yeni tuş kombinasyonuna basın
+Sürükleyerek düzen sırasını değiştirebilirsiniz
+Aktif düzen listede kalın yazı tipiyle gösterilir
+Değişiklikler anında uygulanır
+Çakışan kısayol, lütfen başka bir kombinasyon seçin
+Düzen adı boş olamaz
+Bu ad zaten mevcut, farklı bir ad girin
+Varsayılan düzen silinemez
+Düzen başarıyla içe aktarıldı
+İçe aktarma sırasında hata oluştu, dosya bozuk olabilir
+Tüm değişiklikler kaybolacak, emin misiniz
+Önizleme
+Kapat

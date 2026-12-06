@@ -1,0 +1,40 @@
+Adres defteri verilerinizi içeren dosya biçimini seçin.
+Virgülle veya sekmeyle ayrılmış dosya (.csv, .tsv)
+LDIF dosyası (.ldif)
+vCard dosyası (.vcf, .vcard)
+SQLite veritabanı dosyası (.sqlite)
+Mork veritabanı dosyası (.mab)
+Bir adres defteri dosyası seçin
+Alan adlarını eşleştir
+Kaynak alanlara karşılık gelen adres defteri alanlarını seçin. İçe aktarmak istemediğiniz alanların işaretini kaldırın.
+Seçilen verilerin nereye aktarılacağını seçin
+Kaynak dosya:
+"{ $addressBookName }" adında yeni bir dizin oluştur
+Seçilen verileri "{ $addressBookName }" dizinine aktar
+"{ $addressBookName }" adlı yeni bir adres defteri oluşturulacak.
+İçe aktarmak istediğiniz iCalendar (.ics) dosyasını seçin.
+İçe aktarılacak öğeleri seçin.
+Öğeler yükleniyor…
+Öğeleri filtrele…
+Tümünü seç
+Seçimi temizle
+Seçilen öğelerin nereye aktarılacağını seçin.
+"{ $targetCalendar }" adında yeni bir takvim oluştur
+1 öğeyi "{ $targetCalendar }" takvimine aktar
+"{ $targetCalendar }" adlı yeni bir takvim oluşturulacaktır.
+Tamamlandı.
+Hata
+Seçilen zip dosyası 2 GB’den büyük. Lütfen önce dosyayı arşivden çıkarıp bunun yerine çıkarılan klasörden içe aktarın.
+Zip dosyası çıkarılamadı. Lütfen elle çıkardıktan sonra klasörden içe aktarın.
+İçe aktarma beklenmedik bir şekilde başarısız oldu. Hata Konsolu'nda daha fazla bilgi mevcut olabilir.
+Dosyada içe aktarılabilir öğe bulunamadı.
+Dışa aktarma beklenmedik bir şekilde başarısız oldu. Hata Konsolu'nda daha fazla bilgi mevcut olabilir.
+Profil bulunamadı.
+İlk satır, alan adlarını içerir
+Kaynak alanı
+İlk kayıt
+İkinci kayıt
+Adres defteri alanı
+Hesapları, iletileri, adres defterlerini ve ayarları bir ZIP dosyasına aktar.
+Mevcut profiliniz 2 GB'den büyükse manuel olarak yedeklemenizi öneririz.
+Profil klasörünü aç

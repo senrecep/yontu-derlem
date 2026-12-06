@@ -1,0 +1,1 @@
+yavaş testleri ayrı bir CI işine taşı

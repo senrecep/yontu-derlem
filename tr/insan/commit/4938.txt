@@ -1,0 +1,3 @@
+hız dönüşümü düzenlendi.
+
+iq_feedback teki dalgalanma çözülmeye çalışılıyor.

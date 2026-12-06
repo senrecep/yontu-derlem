@@ -1,0 +1,6 @@
+Yetkilendirme verileri için seed.rb'yi güncelle
+
+- Yetkilendirme verilerinin db:seed esnasında oluşturulması sağlandı
+- Geliştirme ve test süreçlerini, hzılandırmak ve kolaylaştırmak için
+  geçici bir süreliğine tam yetkili dummy bir kullanıcı oluşturuldu.
+- sample_data.sql.enc.gz son düzeltmelere göre güncellendi.

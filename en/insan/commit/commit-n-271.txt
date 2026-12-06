@@ -1,0 +1,3 @@
+Remove unused _show_identities partial from completions screen (#5724)
+
+**Why**: The user should not be on the completions screen if they don't have a service provider. This commit adds a before action to ensure that and removes the unused partial.

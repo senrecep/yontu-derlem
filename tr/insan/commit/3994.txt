@@ -1,0 +1,1 @@
+kod ici aciklamalar eklendi kadro islemleri crudview

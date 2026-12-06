@@ -1,0 +1,1 @@
+Boş parola gönderiminde artık sunucu hatası yerine form uyarısı gösteriliyor

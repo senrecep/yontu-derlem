@@ -1,0 +1,10 @@
+make the billing report query functions return raw query
+
+this allows calling functions to manipulate the query further (by adding
+more filters for example) and is a useful stepping stone to merging some
+of the functions
+
+we only need to do this to fetch_usage_for_all_services_sms for our
+planned further refactoring, however, keep it consistent by updating
+fetch_usage_for_all_services_letter and
+fetch_usage_for_all_services_letter_breakdown too.

@@ -1,0 +1,7 @@
+Geçen hafta kendi tarayıcı eklentimi yazmaya karar verdim. Aslında uzun zamandır aklımdaydı ama bir türlü oturup başlamamıştım. Büyük bir proje olsun istemedim. Küçük, işe yarar bir şey yeterdi: açık sekmeler arasında kaybolduğumda bana nazikçe hatırlatan bir araç. Masaya oturdum, dokümantasyonu açtım, bir kahve koydum ve kodun içine daldım.
+
+İlk saat epey tökezledim. Manifest dosyası, izinler, arka plan betiği... Hepsi yabancı geliyordu. Bir yerde takılınca foruma baktım, bir yerde kendi kendime denedim. Yine de adım adım ilerledikçe işin mantığı oturmaya başladı. Önce bir buton ekledim, sonra küçük bir bildirim. Akşam olduğunda eklenti tarayıcıma yüklenmişti ve gerçekten çalışıyordu. O anki sevinç, sandığımdan büyüktü.
+
+En güzel kısmı, bir şeyin tam olarak benim istediğim gibi davranmasıydı. Hazır araçlar güzel ama bazen tam oturmuyor. Kendi yazdığım bu küçük parça ise bana ait. Hataları da benim, düzeltmeleri de. Bir şeyi bozduğumda nedenini görmek bile öğretici geldi.
+
+Şimdi aklımda yeni fikirler var. Belki bir okuma listesi, belki sessiz bir odak modu. Acele etmiyorum. Bu işin tadı, yavaş yavaş kendi aracını büyütmekte.

@@ -1,0 +1,40 @@
+Seçilen şifreleme takımı çalıştırılamadı.
+İstemci, SSL oturumu için anahtar üretmeyi beceremedi.
+Sunucu, üzerinde çalışılan değişim çözüm yolu için hiçbir anahtara sahip değil.
+İşlem sürerken PKCS#11 jetonu eklendi veya kaldırıldı.
+Gerekli bir işlemi yapmak üzere aranan PKCS#11 jetonu bulunamadı.
+Karşı tarafla güvenli iletişim kurulamadı: Ortak sıkıştırma algoritması yok.
+Hâlihazırdaki SSL karşılaması bitmeden başka bir karşılamaya girişilemez.
+Eşten yanlış karşılama özeti değerleri alındı.
+Sunulan sertifika seçilen anahtar değiştirme çözüm yoluyla kullanılamaz.
+SSL istemci doğrulaması için hiçbir sertifika makamına güvenilmiyor.
+İstemcinin SSL oturum kimliği sunucunun oturum ön belleğinde bulunamadı.
+Eş, aldığı bir SSL kaydının şifresini çözemedi.
+Eş izin verilenden daha uzun olan bir SSL kaydı aldı.
+Eş, sertifikanızı dağıtan yetkiliyi tanımıyor ve ona güvenmiyor.
+Eş geçerli bir sertifika aldı, ancak erişim engellendi.
+Eş bir SSL karşılama iletisini çözemedi.
+Eş imza doğrulama ya da anahtar değişim hatası olduğunu bildiriyor.
+Eş görüşmenin ihracat düzenlemeleriyle uyumlu olmadığını bildiriyor.
+Eş uyumsuz ya da desteklenmeyen iletişim kuralı sürümü olduğunu bildiriyor.
+Sunucu için şifrelerin istemcinin desteklediğinden daha güvenli olması gerekiyor.
+Eş bir iç hata yaşadığını bildiriyor.
+Eş kullanıcı karşılamayı iptal etti.
+Eş SSL güvenlik değişkenlerinin yeniden görüşülmesine izin vermiyor.
+SSL sunucusu bu yuva için ayarlanmadı ve devre dışı bırakılmadı.
+SSL eşi istenen TLS eklentisini desteklemiyor.
+SSL eşi verdiğiniz URL'den sertifikanıza ulaşamadı.
+SSL eşi istenen DNS için sertifikaya sahip değil.
+SSL eşi sertifika için OCSP yanıtı alamadı.
+SSL eşi bozulmuş sertifika özeti bildirdi.
+SSL beklenmeyen bir Yeni Oturum Talebi el sıkışma iletisi aldı.
+SSL kusurlu bir Yeni Oturum Talebi el sıkışma iletisi aldı.
+SSL çözülemeyen bir sıkıştırılmış kayıt aldı.
+Bu SSL soketinde yeniden işleme izin verilmiyor.
+Eş, eski nesil (potansiyel olarak güvensiz) el sıkışması talebinde bulundu.
+SSL beklenmeyen bir sıkıştırılmış kayıt aldı.
+SSL, Sunucu Anahtarı Değişimi el sıkışma iletisinde zayıf bir geçici Diffie-Hellman anahtarı aldı.
+SSL, geçersiz NPN uzantı verisi aldı.
+SSL 2.0 bağlantıları için SSL özelliği desteklenmiyor.
+Sunucular için SSL özelliği desteklenmiyor.
+İstemciler için SSL özelliği desteklenmiyor.

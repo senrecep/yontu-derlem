@@ -1,0 +1,3 @@
+Eklentiler alanı düzenlendi
+
+Tarayıcıda kullandığım eklentiler alanına eklemeler yapıldı.

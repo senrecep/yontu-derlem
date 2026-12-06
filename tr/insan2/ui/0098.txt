@@ -1,0 +1,40 @@
+Sürüm { $version } Yeni neler var?
+Güncelleme geçmişini göster…
+Otomatik olarak yüklensin (Önerilir)
+Denetlensin ama yükleme kararı bana bırakılsın
+Hiçbir zaman denetlenmesin (Önerilmez)
+Firefox kapalıyken
+Bu ayar, bu Firefox kurulumunu kullanan tüm Windows hesaplarına ve Firefox profillerine uygulanacaktır.
+Güncellemeleri yüklemek için arka plan hizmetini kullan
+Güncelleme bildirimlerini daha az göster
+Güncelleme ayarları kaydedilirken hata oluştu
+Firefox bir hatayla karşılaştı ve bu değişikliği kaydetmedi. Bu güncelleme ayarının değiştirilmesi için aşağıdaki dosyaya yazma izninizin olması gerekir. Siz veya sistem yöneticiniz bu dosya için Kullanıcılar grubuna tam denetim vererek hatayı giderebilirsiniz. Dosyaya yazılamadı: { $path }
+Güncelleme sürüyor
+Firefox bu güncellemeyi uygulamaya devam etsin mi?
+Devam et
+Performans
+Önerilen performans ayarlarını kullan
+Bu ayarlar bilgisayarınızın donanımına ve işletim sistemine göre seçilmiştir.
+Mümkün olduğunda donanım ivmelenmesini kullan
+İçerik işlemi sınırı
+Daha fazla içerik işlemine izin verdiğinizde, çok sayıda sekme açıkken performans artar ama daha fazla bellek kullanılır.
+İçerik işlemi sayısını değiştirmek yalnızca çok işlemli Firefox ile mümkündür. Çok işlemin etkin olmadığını kontrol etmeyi öğrenin
+Gezinti
+Otomatik kaydırmayı kullan
+Akıcı kaydırmayı kullan
+Kaydırma çubuklarını her zaman göster
+Gerektiğinde dokunmatik klavyeyi göster
+Sayfaların içinde hareket etmek için her zaman ok tuşlarını kullan
+Yazmaya başlar başlamaz arama yap
+Görüntü içinde görüntü video düğmelerini etkinleştir
+Medya oynatmayı klavye, kulaklık veya sanal arayüzle yönet
+Gezinirken yeni uzantılar öner
+Gezinirken yeni özellikler öner
+Ağ ayarları
+Firefox tarayıcınızın internete nasıl bağlanacağını yapılandırın.
+Yeni pencere ve sekmeler
+Giriş sayfanızı, yeni pencereleri ve yeni sekmeleri açtığınızda ne görmek istediğinizi seçin.
+Giriş sayfası ve yeni pencereler
+Yeni sekmeler
+Firefox giriş sayfası (varsayılan)
+Firefox Başlangıç (Varsayılan)

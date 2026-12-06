@@ -1,0 +1,39 @@
+Yazım Denetimi
+Yoksay
+Tümünü Yoksay
+Sözlüğe Ekle
+Değiştir
+Tümünü Değiştir
+Otomatik Düzelt
+Geri Al
+Seçenekler
+İptal
+Kapat
+Öneri Al
+Sonrakini Bul
+Önerileri Göster
+Önerileri Gizle
+Dil Ayarları
+Sözlük Yönetimi
+Yoksayılanları Sıfırla
+Tüm Belgeyi Denetle
+Bu sözcüğü bir kez yoksay
+Seçili sözcüğü özel sözlüğe ekle
+Seçili öneriyle değiştir
+Daha fazla öneri göster
+Yazım denetimini duraklat
+Öneriyi panoya kopyala
+Öneri bulunamadı.
+Sözlük yüklenemedi.
+Yazım denetimi tamamlandı.
+Bu sözcük sözlükte bulunamadı.
+Öneri listesi boş.
+Bir hata oluştu.
+Lütfen bir dil seçin.
+Değişiklikler kaydedildi.
+Yazım denetimi devam ediyor...
+Doğru yazım önerileri
+Sözcük düzeltildi.
+Sözlüğe eklenemiyor.
+Denetim Dili
+Varsayılan Sözlük

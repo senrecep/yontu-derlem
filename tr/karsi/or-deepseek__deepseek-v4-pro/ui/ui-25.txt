@@ -1,0 +1,35 @@
+Giriş yap
+Şifremi unuttum
+E-posta adresinizi girin
+Parola sıfırlama bağlantısı gönder
+Giriş bilgilerinizi kontrol edip tekrar deneyin
+Geçersiz e-posta adresi biçimi
+Şifreniz en az 8 karakterden oluşmalıdır
+Yeni şifrenizi oluşturun
+Yeni şifrenizi onaylayın
+Şifreler eşleşmiyor
+Bu e-posta adresiyle kayıtlı bir hesap bulunamadı
+Sıfırlama bağlantısı geçerliliğini yitirmiş
+Önce sizi tanıyalım, bilgilerinizi girin
+Güvenlik anahtarınızı unuttuysanız destekle iletişime geçin
+Oturum açma denemesi çok fazla, lütfen bekleyin
+Parola sıfırlama e-postası yola çıktı
+Gelen kutunuzu ve spam klasörünü kontrol edin
+Hesabınız doğrulanmadı, e-postanızı inceleyin
+Yeni şifre başarıyla kaydedildi
+Artık yeni şifrenizle giriş yapabilirsiniz
+Kullanıcı adı veya e-posta
+Parolanızı girin
+Oturumu açık tut
+Hesabınız yok mu? Hemen kaydolun
+Bağlantıyı yeniden gönder
+Geri dön
+Kimlik doğrulama kodu gerekli
+Cep telefonunuza gelen kodu girin
+Şifre değiştir
+Profil ve güvenlik ayarları
+Hesabımdan çıkış yap
+Geçici olarak kilitlenen hesaplar için yardım alın
+Destek talebi oluştur
+Yardım merkezini ziyaret et
+Güvenli çıkış yapmayı unutmayın

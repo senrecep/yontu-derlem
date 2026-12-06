@@ -1,0 +1,36 @@
+Bul ve Değiştir
+Aranan metin
+Yerine yazılacak metin
+Sonrakini Bul
+Öncekini Bul
+Değiştir
+Değiştir ve Sonrakini Bul
+Tümünü Değiştir
+Tüm Eşleşmeleri Vurgula
+Arama Seçenekleri
+Büyük/küçük harfe duyarlı
+Yalnızca tam sözcükleri eşleştir
+Düzenli ifade kullan
+Sonda başa dön
+Yalnızca seçimde ara
+Belgenin tamamında ara
+Açık belgelerde ara
+Arama Geçmişi
+Arama Geçmişini Temizle
+Kapat
+Aranacak metni girin.
+Sonraki eşleşmeye gitmek için Enter tuşuna basın.
+Önceki eşleşmeye gitmek için Shift+Enter tuşlarına basın.
+Eşleşen metni silmek için değiştirme alanını boş bırakın.
+Aramayı seçili metinle sınırlamak için önce bir metin seçin.
+Eşleşme bulunamadı.
+{toplam} eşleşmeden {sıra}. eşleşme
+{adet} eşleşme değiştirildi.
+Belgenin sonuna ulaşıldı. Arama baştan devam ediyor.
+Belgenin başına ulaşıldı. Arama sondan devam ediyor.
+Düzenli ifade geçersiz.
+Arama alanı boş bırakılamaz.
+Değiştirilecek eşleşme yok.
+Belge salt okunur olduğu için değişiklik yapılamadı.
+Açık belge yok.
+Arama iptal edildi.

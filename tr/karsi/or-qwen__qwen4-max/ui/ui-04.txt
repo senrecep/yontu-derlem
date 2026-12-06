@@ -1,0 +1,36 @@
+Yazdır
+Seçili yazıcı çevrimdışı görünüyor. Bağlantıyı denetleyip yeniden deneyin.
+Önizlemeyi Yenile
+Sayfa Yapısı…
+Kopya sayısını belirler ve çıktının kaç kez alınacağını gösterir.
+İptal
+Kâğıt tepsisi boş. Kâğıt ekleyip devam edin.
+Çift Taraflı Yazdırma
+Yazıcı Özellikleri…
+Belgenin yalnızca geçerli sayfasını yazdırır.
+Yazdırma aralığı geçersiz. Lütfen geçerli bir aralık girin.
+Kenar Boşluklarını Ayarla
+Seçili yazıcının kâğıt, kalite ve renk ayarlarını açar.
+Uygula
+Kâğıt sıkışması algılandı. Sıkışan sayfayı çıkarıp yazdırmayı sürdürün.
+Yazdırma Kuyruğunu Aç
+Varsayılan Yazıcı Olarak Ayarla
+Toner düzeyi düşük. Baskı kalitesi düşebilir.
+Başlık ve Altbilgi
+Sayfaları uzun kenardan çevirerek arkalı önlü yazdırır.
+Kapat
+Yazıcı sürücüsü bulunamadı. Sürücüyü yükleyip uygulamayı yeniden başlatın.
+Kâğıt Kaynağı
+Bu sayfa boyutu seçili yazıcı tarafından desteklenmiyor.
+Özellikler…
+Yazdırma işi kuyruğa eklenemedi. Yazdırma biriktiricisi çalışmıyor olabilir.
+Renk Yönetimi
+Önizleme oluşturulamadı. Belge bozuk olabilir.
+Seçimi Yazdır
+Yalnızca tek numaralı sayfaları yazdırır.
+Bu belgeyi yazdırma izniniz yok. Yöneticinize başvurun.
+Arkalı önlü yazdırma bu yazıcıda kullanılamıyor.
+Sığdır ve Ortala
+Yazdırma işi gönderiliyor, lütfen bekleyin…
+Yazıcı yanıt vermiyor. İş iptal edildi.
+Ters Sırayla Yazdır

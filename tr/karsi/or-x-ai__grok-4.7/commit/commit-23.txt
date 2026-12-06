@@ -1,0 +1,3 @@
+test: test verisi üreten betiği yeniden yaz
+
+Betik baştan yazılarak test verisi üretimi sadeleştirildi.

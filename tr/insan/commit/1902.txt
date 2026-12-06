@@ -1,0 +1,3 @@
+veriler20.h düzenlendi
+
+şişli değil Şişli

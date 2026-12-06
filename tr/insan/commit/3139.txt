@@ -1,0 +1,3 @@
+Update README.md
+
+Fonsiyona Parametre(params) ve Geridönüş(return) Eklemek konusu ilk defa yazıldı.

@@ -1,0 +1,35 @@
+Faturayı Kaydet
+Yeni Fatura
+Müşteri adı boş bırakılamaz
+Faturayı Sil
+Yazdır
+Fatura tarihi bugünden büyük olamaz
+Önizleme
+Gönder
+Ürün barkodu geçersiz
+Müşteri Seç
+Ürün Ekle
+Satır miktarı 1'den az olamaz
+Satır Sil
+Kopyala
+Yapıştır
+Toplam tutar negatif olamaz
+Hesapla
+Lütfen bir ödeme yöntemi seçin
+İptal
+Kapat
+Faturayı kaydetmeden çıkmak istiyor musunuz?
+Dosya
+Düzen
+Görünüm
+Araçlar
+Yardım
+Yeni fatura oluşturmak için tıklayın
+Fatura Aç
+Mevcut bir faturayı açmak için tıklayın
+Farklı Kaydet
+Seçili müşteriye ait detayları görüntüle
+PDF Dışa Aktar
+Geçerli bir vade tarihi girin
+Excel Dışa Aktar
+Ürün stok kodu sistemde bulunamadı

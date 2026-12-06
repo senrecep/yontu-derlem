@@ -1,0 +1,3 @@
+readme güncellendi.
+
+codepen bağlantıları platforma uygun hale getirildi.

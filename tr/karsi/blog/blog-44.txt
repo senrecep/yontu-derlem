@@ -1,0 +1,11 @@
+Geçen hafta sonu hayatımın en yorucu ama en keyifli kırk sekiz saatini geçirdim. Uzun zamandır göz ucuyla takip ettiğim bir oyun geliştirme yarışmasına sonunda katıldım. Cuma akşamı tema açıklandığında ekrana bakıp kaldım: "Geri dönüş." İlk yarım saat boyunca aklıma tek bir fikir gelmedi, sadece çay demledim ve odada volta attım.
+
+Sonra birden bir şey belirdi kafamda: zamanı geri sararak bulmacaları çözen küçük bir robot. Kulağa basit geliyordu, değil mi? Hiç de öyle değilmiş. Geri sarma mekaniğini kodlamak, sandığımdan çok daha fazla uğraştırdı. Cumartesi gecesi saat üçte robotum duvarların içinden geçiyor, ben de ekrana bağırıyordum.
+
+En zor kısmı aslında teknik sorunlar değildi. Bir noktada fikrimi tamamen çöpe atıp baştan başlamayı düşündüm. İçimdeki o ses "Zaten bitiremeyeceksin" deyip duruyordu. Neyse ki biraz yürüyüşe çıktım, kafamı dağıttım ve döndüğümde kapsamı küçültmeye karar verdim. On bölüm yerine beş bölüm. Süslü menüler yerine tek bir başlangıç ekranı.
+
+Pazar akşamı, teslim saatine yirmi dakika kala oyunu yükledim. Ellerim titriyordu. Ses efektlerini kendi ağzımla kaydetmiştim ve robotun "bip" sesi aslında benim mutfakta çıkardığım tuhaf bir ses. Bunu kimseye söylemedim, şimdi size söylüyorum.
+
+Sonuçlar açıklandığında ilk yüze bile giremediğimi gördüm. Ama inanın, hiç umurumda değil. Birkaç kişinin oyunuma bıraktığı yorumları okurken gülümsedim. Biri "Robotun sesi çok tatlı" yazmıştı. Mutfaktaki o anı hatırlayıp kahkaha attım.
+
+Bu yarışmadan öğrendiğim en önemli şey şu oldu: Bitmiş küçük bir oyun, hayalimdeki dev projeden çok daha değerli. Bir sonrakine şimdiden hazırım.

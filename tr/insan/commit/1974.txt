@@ -1,0 +1,1 @@
+Stimulusjs kullanarak içerik yükleme komponent'i ekle

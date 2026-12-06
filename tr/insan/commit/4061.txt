@@ -1,0 +1,1 @@
+yetki modulu kontroller tarafına eklendi

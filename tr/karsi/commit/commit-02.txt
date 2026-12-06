@@ -1,0 +1,5 @@
+Kullanıcı listesine sayfalama eklendi
+
+Kullanıcı listesi artık tüm kayıtları tek seferde yüklemiyor, sayfa sayfa
+getiriyor. Böylece çok sayıda kullanıcı olduğunda sayfa daha hızlı
+açılıyor ve listede gezinmek kolaylaşıyor.

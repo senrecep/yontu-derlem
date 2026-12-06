@@ -1,0 +1,38 @@
+Yazdır
+İptal
+Yazıcı hazır
+Yazıcı çevrimdışı
+Kâğıt sıkıştı. Lütfen arka kapağı açıp sıkışan kâğıdı çıkarın.
+Toner azalıyor
+Mürekkep kartuşunu değiştirin
+Belge yazdırılıyor…
+Yazdırma kuyruğunu temizle
+Varsayılan yazıcı olarak ayarla
+Yazıcı özellikleri
+Baskı kalitesini seçmek için tıklayın
+Kâğıt tepsisi boş
+Sürücü yüklenemedi. Yönetici haklarıyla yeniden deneyin.
+Isınıyor, lütfen bekleyin
+Test sayfası yazdır
+Çift taraflı yazdırma
+Kâğıt boyutu desteklenmiyor
+Yazıcıya bağlanılamıyor. Kablo bağlantısını denetleyin.
+İşi duraklat
+Devam et
+Renkli yazdırmak için bu seçeneği işaretleyin
+Baskı kafası temizleniyor
+Ağ yazıcısı ekle
+Bu işlem birkaç dakika sürebilir
+Yazdırma işi başarısız oldu
+Kopya sayısı
+Yatay
+Dikey
+Yazıcı kapağı açık
+Mürekkep düzeyini denetle
+Taslak modu mürekkep tasarrufu sağlar
+Bellek yetersiz. Belgeyi daha küçük parçalar hâlinde gönderin.
+Sürücüyü güncelle
+Yazdırma tamamlandı
+Atık mürekkep haznesi dolmak üzere
+Gelişmiş ayarlar
+Yazıcı meşgul, işiniz sıraya alındı

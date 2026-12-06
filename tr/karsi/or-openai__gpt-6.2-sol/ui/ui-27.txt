@@ -1,0 +1,35 @@
+Güç Ayarları
+Güç Modu
+Dengeli
+Yüksek Performans
+Güç Tasarrufu
+Pil Seviyesi
+Şarj Oluyor
+Pil Kullanım Geçmişi
+Kalan Pil Süresi
+Ekranı Kapat
+Ekranı kapatmadan önce beklenecek süre
+Uykuya Al
+Hazırda Beklet
+Bilgisayarı Kapat
+Yeniden Başlat
+Kapak Kapatıldığında
+Güç Düğmesine Basıldığında
+Pil Kullanırken
+Prize Takılıyken
+Hiçbir Şey Yapma
+Otomatik Uyku
+Ekran Parlaklığını Azalt
+Pil seviyesi düştüğünde güç tasarrufu modunu aç.
+Bilgisayar kullanılmadığında ekranı karart.
+Uyku modunda az miktarda güç tüketilmeye devam eder.
+Hazırda bekletme, açık oturumunuzu diske kaydeder.
+Yüksek performans modu pilin daha hızlı tükenmesine neden olabilir.
+Pil seviyesi çok düşük. Bilgisayarınızı prize takın.
+Pil durumu okunamadı.
+Güç ayarları kaydedilemedi.
+Bu cihaz hazırda bekletmeyi desteklemiyor.
+Bilgisayar uyku moduna alınamadı.
+Değişiklikleri Uygula
+Varsayılanları Geri Yükle
+İptal

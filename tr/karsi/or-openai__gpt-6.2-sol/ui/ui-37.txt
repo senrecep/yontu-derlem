@@ -1,0 +1,36 @@
+Para Transferi
+Para Gönder
+Gönderen Hesap
+Alıcı Bilgileri
+Kayıtlı Alıcılar
+Yeni Alıcı Ekle
+Kendi Hesaplarım Arasında
+IBAN ile Gönder
+Kolay Adres ile Gönder
+Alıcının adını ve soyadını girin.
+IBAN’ı başında TR olacak şekilde girin.
+Geçerli bir IBAN girin.
+Transfer Tutarı
+Kullanılabilir Bakiye
+Bakiyeniz bu transfer için yeterli değil.
+Günlük transfer limitinizi aştınız.
+Transfer Ücreti
+Toplam Çekilecek Tutar
+Transfer Tarihi
+Şimdi Gönder
+İleri Tarihte Gönder
+Geçmiş bir tarih seçemezsiniz.
+Açıklama (isteğe bağlı)
+Açıklama en fazla 140 karakter olabilir.
+Devam Et
+Transferi Gözden Geçir
+Onaylamadan önce alıcı bilgilerini kontrol edin.
+Onayla ve Gönder
+Doğrulama Kodunu Gir
+Doğrulama kodunun süresi doldu.
+Yeni Kod Gönder
+Alıcıyı Kaydet
+Transfer Başarılı
+Dekontu Görüntüle
+Dekontu Paylaş
+Transfer Geçmişi

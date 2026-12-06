@@ -1,0 +1,4 @@
+ext4.5 çevirisi bitti.
+blkid.8 çevirisne başlandı.
+Çevrilecek dosyalar planlandı.
+kodlarla iyileştirme vb. yapıldı.

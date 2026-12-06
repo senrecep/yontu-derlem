@@ -1,0 +1,3 @@
+Fotoğraf beğenme için cloud fonksiyonu eklendi
+
+Kullanıcı bir fotoğraf beğendiğinde gidip fotoğraf datasına beğendiğini eklemesi yerine cloud bu işlemi yapacak

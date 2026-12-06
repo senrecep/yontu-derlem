@@ -1,0 +1,6 @@
+Add tf, idf and tfidf to Doc object (resolves: #128)
+
+   Note that majority of the NLP approach takes a Doc as a single large
+   collection of tokens rather than Sentences of tokens.
+
+   Calculating tf and tfidf over Doc is important for this purpose.

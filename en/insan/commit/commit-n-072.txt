@@ -1,0 +1,6 @@
+Favour fixtures instead of billing setup functions
+
+This changes all the simpler, edge case tests to create their own
+billing rows where necessary. We can also use fixtures for some of
+the tedious and irrelevant parts of the setup, so that the actual
+setup in the test is still short and clear.

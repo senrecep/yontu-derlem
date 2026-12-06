@@ -1,0 +1,1 @@
+yeni node'un dahil edilme süreci test aşamasına alındı

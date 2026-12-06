@@ -1,0 +1,4 @@
+fix: loglardaki parola alanını maskele
+
+Parola değerleri loglarda açık metin olarak yazılıyordu.
+Hassas verinin sızmasını önlemek için bu alan artık maskeleniyor.

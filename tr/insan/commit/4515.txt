@@ -1,0 +1,9 @@
+👨‍🎨 YThemeCreator oluşturuldu (#11)
+
+* 👨‍🔬 Yeni sürüm çalışması
+* 📝 Dokümanlar yeniden oluşturuldu
+* 👨‍💻 Scriptler ayrı dizine alındı
+* 💦 Gereksizler kaldırıldı
+* 👨‍💻 Kod yapısı düzene alındı
+* 👨‍🎨 YThemeCreator oluşturuldu
+* 🏷️ Yeni versiyona geçildi

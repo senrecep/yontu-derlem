@@ -1,0 +1,38 @@
+Ana Sayfa
+Oyunlar
+Uygulamalar
+Kitaplar
+Abonelikler
+Arama
+Sepetim
+Hesap
+Ayarlar
+Satın Alımlarım
+İndirmeler
+Satın Al
+Ücretsiz İndir
+Sepete Ekle
+Şimdi Yükle
+Güncelle
+Daha Fazla Göster
+Tümünü Gör
+Paylaş
+Favorilere Ekle
+Yorum Yaz
+Yanıtla
+Şikayet Et
+Kaydet
+İptal
+Devam Et
+Geri Dön
+Ara...
+E-posta adresiniz
+Şifrenizi girin
+Bağlantınızı kontrol edip tekrar deneyin
+Sunucuya ulaşılamadı
+Yeterli depolama alanı yok
+Bu cihazla uyumlu değil
+Ödeme işlemi tamamlanamadı
+Yorumunuz paylaşıldı
+İndirme tamamlandı
+Aboneliğiniz yenilendi

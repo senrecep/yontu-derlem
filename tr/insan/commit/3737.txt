@@ -1,0 +1,1 @@
+ADD, Is akislari hidden yapildi. Ayni kullanicinin birden fazla kez hakem olarak eklenmesi engellendi. Davet gönderiminin sadece listeye yeni eklenmis hakem adaylarina yapilmasi saglandi. rref #5661

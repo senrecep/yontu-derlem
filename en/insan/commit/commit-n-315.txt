@@ -1,0 +1,4 @@
+Fix a reference to the FAFSA website, which has moved. (#7286)
+
+The EFIP tool's last page has links to federal help sites for students,
+and the FAFSA website has moved.

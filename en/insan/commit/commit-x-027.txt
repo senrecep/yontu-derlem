@@ -1,0 +1,3 @@
+Update whatsnew: issues closed and prepare for RC1 (#8954)
+
+I removed the number of issues at the start of 12 to prevent TODO ending up in the release notes. We are now close to release RC1, and the amount will be somewhat over 300 (as it currently looks).

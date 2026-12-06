@@ -1,0 +1,1 @@
+personel_isleri_1 kullanicisina hitap permissionlari eklendi. rref #5514

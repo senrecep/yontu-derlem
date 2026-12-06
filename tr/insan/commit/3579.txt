@@ -1,0 +1,3 @@
+Kullanılmayan view klasörleri silindi
+
+Kullanılmayan view klasörleri silindi

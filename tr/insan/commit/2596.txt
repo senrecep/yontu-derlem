@@ -1,0 +1,3 @@
+galeri modülü,
+emlak modülü
+haber modülü

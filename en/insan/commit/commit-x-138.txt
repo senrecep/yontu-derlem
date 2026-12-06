@@ -1,0 +1,8 @@
+fix(util): Enhance parsing date string
+
+When given datetime specifier mismatch with the given data,
+previously logging error about it, but from this commit
+will enhance to handle even the mismatch to mitigate strict
+data input format.
+
+Fix #1714

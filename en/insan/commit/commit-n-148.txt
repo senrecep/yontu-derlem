@@ -1,0 +1,7 @@
+Tell users to invoke the tools shell
+
+Instead of specifying the version of kops here,
+tell the user to do everything via the tools image
+
+This way, we only need to worry about keeping a
+single set of software versions in sync.

@@ -1,0 +1,35 @@
+Kitaplığım
+Okumaya Devam Et
+Tüm Kitaplar
+Koleksiyonlar
+Yazarlar
+Kitap veya yazar ara...
+Sırala: Son Okunanlar
+Başlığa göre (A-Z)
+Eklenme tarihine göre
+Yalnızca indirilenleri göster
+Izgara görünümü
+Liste görünümü
+Yeni koleksiyon oluştur
+Cihaza indir
+Cihazdan kaldır
+Okundu olarak işaretle
+Favorilere ekle
+Seçilenleri sil
+Ayrıntıları görüntüle
+Kitaplığı senkronize et
+Kitap kapağına uzun basarak çoklu seçim yapabilirsiniz.
+Bulut kitaplığınız güncel.
+Okuma ilerlemesi: %45
+Bu kitap henüz indirilmedi. Okumak için dokunun.
+Kitaplıkta henüz içerik yok. Mağazaya göz atın veya dosya aktarın.
+İnternet bağlantısı kesildi. Yalnızca indirilen kitaplar gösteriliyor.
+Dosya açılamıyor: Desteklenmeyen dosya biçimi.
+İndirme işlemi başarısız oldu. Lütfen tekrar deneyin.
+Yetersiz depolama alanı. Yeni kitap indirmek için yer açın.
+Bulut senkronizasyonu zaman aşımına uğradı.
+Dosya bozuk veya eksik indirilmiş.
+Filtreleri Temizle
+Aramanızla eşleşen kitap bulunamadı.
+Dosyayı İçe Aktar
+Koleksiyon adını girin

@@ -1,0 +1,1 @@
+Keras index sayfası tutorial kalıbına uyacak şekilde düzenlendi

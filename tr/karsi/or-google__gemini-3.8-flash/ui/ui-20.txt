@@ -1,0 +1,35 @@
+Altyazıları Aç / Kapat
+Altyazı Dili Seçin
+Yerel Dosyadan Altyazı Yükle (.srt, .vtt)
+Çevrimiçi Altyazı Ara
+Metin Boyutu
+Yazı Tipi Ailesi
+Altyazı Rengi
+Arka Plan Opaklığı
+Metin Kenarlığı ve Gölge
+Altyazı Senkronizasyonu (Gecikme Ayarı)
+Altyazıyı 0.5 sn İleri Al
+Altyazıyı 0.5 sn Geri Al
+Zamanlamayı Sıfırla
+Altyazı dosyası başarıyla yüklendi.
+Hata: Desteklenmeyen dosya biçimi.
+Altyazı dosyası okunamadı veya dosya bozuk.
+Eşleşen çevrimiçi altyazı bulunamadı.
+Kodlama hatası: Lütfen UTF-8 biçiminde bir dosya seçin.
+İpucu: Altyazı boyutunu video açıkken [ ve ] tuşlarıyla değiştirebilirsiniz.
+Ekran Konumu (Üst / Alt)
+Otomatik Altyazı İndir
+Altyazı İçi Arama Yap
+Karakter Kodlaması
+Varsayılan Ayarlara Dön
+Tüm Değişiklikleri Kaydet
+İptal
+İpucu: Ses ile altyazı uyuşmuyorsa senkronizasyon kaydırıcısını sürükleyin.
+İşitme Engelliler İçin Altyazıları Göster (SDH)
+Yapay Zekâ ile Otomatik Çevir
+Çeviri Dili
+Altyazı eşitleme başarısız oldu.
+Seçilen altyazı indiriliyor, lütfen bekleyin...
+Altyazı Önizlemesi
+Metin Saydamlığı
+Harici Altyazıyı Kaldır

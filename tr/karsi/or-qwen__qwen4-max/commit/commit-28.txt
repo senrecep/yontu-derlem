@@ -1,0 +1,4 @@
+Geri al: üretimde hataya yol açan değişiklik
+
+Bir önceki commit üretim ortamında hataya neden olduğu için geri alındı.
+Sorun giderilip doğrulandıktan sonra değişiklik yeniden uygulanacak.

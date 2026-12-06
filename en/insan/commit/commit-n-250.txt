@@ -1,0 +1,3 @@
+Fix a NoMethodError in the AccountShow view model (#5864)
+
+The `#personal_key_generated_at` was raising a `NoMethodError` when the user did not have an active profile. This led to `verified_at` being called on `nil`. This commit adds safe navigation operator so the method is falsy when there is not verified at date. This should be okay since the caller guards against nil in the template.

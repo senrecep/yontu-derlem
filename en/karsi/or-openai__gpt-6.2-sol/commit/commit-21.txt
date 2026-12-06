@@ -1,0 +1,3 @@
+Update README installation instructions
+
+Replace the old package name with the new one in the install section.

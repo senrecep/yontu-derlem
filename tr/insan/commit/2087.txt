@@ -1,0 +1,4 @@
+Profil ayarları için entegrasyon testi ekle
+
+Fixes: #416
+Closes: #416

@@ -1,0 +1,36 @@
+Alarm ekle
+Alarmı düzenle
+Alarmı kaydet
+Alarmı sil
+Alarmı aç
+Alarmı kapat
+Ertele
+Alarmı durdur
+Alarm sesi
+Titreşim
+Tekrarla
+Erteleme süresi
+Alarm adı
+Tek seferlik
+Her gün
+Hafta içi
+Hafta sonu
+Alarmın çalacağı günleri seçin.
+Henüz alarm eklemediniz.
+Alarm kaydedilemedi. Tekrar deneyin.
+Alarmı silmek istiyor musunuz?
+Zamanlayıcı ekle
+Başlat
+Duraklat
+Devam et
+Sıfırla
+Bir dakika ekle
+Süreyi ayarla
+Zamanlayıcı adı
+Son kullanılan süreler
+Kalan süre
+Süre doldu
+Süre dolduğunda çalacak sesi seçin.
+Süre sıfırdan büyük olmalıdır.
+Zamanlayıcı başlatılamadı. Tekrar deneyin.
+Tüm zamanlayıcıları durdur

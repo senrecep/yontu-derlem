@@ -1,0 +1,3 @@
+Eski ödeme modülü kaldırıldı, yeni sağlayıcıya geçildi
+
+Eski sağlayıcının (ProviderX) API desteğini sonlandırması ve ortaya çıkan güvenlik açıkları nedeniyle ödeme altyapısı tamamen yenilendi. Yeni sağlayıcı (ProviderY) daha yüksek işlem hızı, güncel güvenlik standartları ve daha iyi müşteri deneyimi sunuyor. Bu kapsamda eski modül koddan çıkarıldı, ilgili tüm bağımlılıklar ve yapılandırmalar güncellendi.

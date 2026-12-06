@@ -1,0 +1,3 @@
+[YTA-1317] Can select new video in Youtube player module.
+
+Additional data attribute to allow a link to change the played video.

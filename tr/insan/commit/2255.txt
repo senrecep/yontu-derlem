@@ -1,0 +1,3 @@
+Update lib/scripts/deploy.sh
+
+Co-Authored-By: İrfan Subaş <irfan.subas@baum.omu.edu.tr>

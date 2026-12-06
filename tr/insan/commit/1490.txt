@@ -1,0 +1,1 @@
+modal değişkenleri tek bir değişkene taşindi ve silme tuşu da tek bir değişkene taşindi

@@ -1,0 +1,5 @@
+👮‍♂️ SUMMARY'den çekilen metni kısıtlama eklendi
+
+`untik` anahatar değeri ile verilen metin bulunduğu satıra kadarki verileri ele alır.
+
+> Satır dahil değildir

@@ -1,0 +1,5 @@
+Eski API sürümü için kullanımdan kaldırma uyarısı ekle
+
+Eski API sürümüne yapılan isteklerde artık bir kullanımdan kaldırma
+uyarısı veriliyor. Böylece istemciler, bu sürüm tamamen kaldırılmadan
+önce yeni sürüme geçmeleri gerektiğini öğrenebilir.

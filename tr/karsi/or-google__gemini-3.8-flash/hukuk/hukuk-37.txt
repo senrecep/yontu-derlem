@@ -1,0 +1,16 @@
+MADDE 14 – Ödünç verme esasları
+(1) Kütüphaneden materyal ödünç alabilmek için geçerli bir üniversite kimlik kartının ibraz edilmesi ve kütüphane otomasyon sistemine aktif kaydın bulunması zorunludur. Başkasına ait kimlik kartı ile materyal ödünç alınamaz.
+(2) Kullanıcı gruplarına göre ödünç verilebilecek materyal sayısı ve süreleri aşağıda belirtilmiştir:
+a) Akademik personel: En fazla 15 adet kitap, 30 gün süreyle,
+b) İdari personel: En fazla 5 adet kitap, 15 gün süreyle,
+c) Lisansüstü öğrenciler: En fazla 10 adet kitap, 30 gün süreyle,
+ç) Ön lisans ve lisans öğrencileri: En fazla 5 adet kitap, 15 gün süreyle ödünç alabilir.
+(3) Referans kaynakları, süreli yayınların son sayıları, nadir eserler, tezler ve rezerv birimindeki kaynaklar kütüphane dışına ödünç verilmez; yalnızca kütüphane içerisinde incelenebilir.
+
+MADDE 15 – Süre uzatma ve ayırtma
+(1) Ödünç alınan materyalin iade süresi, başka bir kullanıcı tarafından ayırtılmamış olması kaydıyla, kütüphane otomasyon sistemi üzerinden veya bizzat müracaat edilerek en fazla iki defa uzatılabilir.
+(2) Başka bir kullanıcıda bulunan materyaller sistem üzerinden ayırtılabilir. İadesi gerçekleşen ayırtılmış materyal, ilgili kullanıcıya e-posta yoluyla bildirilir ve üç iş günü içinde teslim alınmayan materyalin ayırtma işlemi iptal edilir.
+
+MADDE 16 – Gecikme ve yaptırımlar
+(1) Ödünç aldığı materyali belirlenen sürede iade etmeyen kullanıcılara, geciken her gün ve her materyal için Daire Başkanlığınca belirlenen ve Üniversite Yönetim Kurulunca onaylanan miktarda gecikme cezası tahakkuk ettirilir.
+(2) Üzerinde gecikmiş materyal veya ödenmemiş para cezası bulunan kullanıcılar, bu yükümlülüklerini yerine getirmedikçe yeni materyal ödünç alamaz ve üniversiteden ilişik kesme işlemi yapamaz.

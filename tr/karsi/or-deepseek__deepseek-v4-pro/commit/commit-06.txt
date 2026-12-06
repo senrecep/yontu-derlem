@@ -1,0 +1,7 @@
+Tarih alanındaki saat dilimi sorununu düzelt
+
+Tarih alanı, UTC olarak saklanmasına rağmen kullanıcı arayüzünde yerel saat
+dilimine (UTC+3) dönüştürülmeden gösteriliyordu. Bu yüzden, özellikle gün
+sınırına yakın saatlerde tarih bir gün ileri ya da geri kayıyordu.
+Değişiklikle birlikte tarih alanı, bulunulan saat dilimine göre doğru
+şekilde biçimlendirilerek gün kayması giderildi.

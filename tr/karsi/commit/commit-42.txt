@@ -1,0 +1,5 @@
+Kubernetes dağıtımına kaynak sınırları ekle
+
+Container'lar için CPU ve bellek istekleri (requests) ile sınırları
+(limits) tanımlandı. Bu sayede pod'ların düğüm kaynaklarını aşırı
+tüketmesi önlenir ve zamanlayıcı daha doğru yerleşim kararları verebilir.

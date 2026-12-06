@@ -1,0 +1,2 @@
+home.html ve server.py dosyaları güncellendi. 
+isilanlari.html dosyası eklendi.

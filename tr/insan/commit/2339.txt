@@ -1,0 +1,1 @@
+Kullanıcının tüm positionlarını dahil et

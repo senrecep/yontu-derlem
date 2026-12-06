@@ -1,0 +1,1 @@
+Fetch references action-class eşleştirmeleri ekle

@@ -1,0 +1,40 @@
+802.1x istekçisi başarısız oldu
+802.1x istekçisinin kimlik doğrulaması çok uzun sürdü
+PPP hizmeti başlatılamadı
+PPP hizmetinin bağlantısı kesildi
+PPP başarısız
+DHCP istemci başlatılamadı
+DHCP istemci hatası
+DHCP istemcisi başarısız
+Paylaşımlı bağlantı hizmeti başlatılamadı
+Paylaşılmış bağlantı hizmeti başarısız oldu
+AutoIP hizmeti başlatılamadı
+AutoIP hizmet hatası
+AutoIP hizmeti başarısız oldu
+Hat meşgul
+Çevir sesi yok
+Hiçbir taşıyıcı (carrier) elde edilemedi
+Çevirme isteği zaman aşımına uğradı
+Çevirme denemesi başarısız
+Modem başlatma başarısız oldu
+Belirtilen APN seçilemedi
+Ağlar için arama yapılmıyor
+Ağ kaydı reddedildi
+Ağ kaydı zaman aşımına uğradı
+İstenilen ağa kaydolunamadı
+PIN doğrulanamadı
+Aygıt için bellenim dosyası (firmware) eksik olabilir
+Bağlantı kayboldu
+Mevcut bağlantı olduğu varsayıldı
+Modem bulunamadı
+Bluetooth bağlantı başarısız
+SIM Kart takılı değil
+SIM Pin gerekli
+SIM Puk gerekli
+Yanlış SIM
+Bağlantı bağımlılığı başarısız
+Firmware eksik
+Kablo takılı değil
+802.1X güvenliğinde (wpa-eap) tanımlanmamış hata
+hiçbir dosya seçilmedi
+eap-method dosyası doğrulamada belirtilmemiş hata

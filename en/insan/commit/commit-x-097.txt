@@ -1,0 +1,4 @@
+Correct path to the falling balls example
+
+It was renamed and previos commit will prevent situations when we miss
+such things

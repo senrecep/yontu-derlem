@@ -1,0 +1,5 @@
+fix(grid): Fix y grid to show for log axis type
+
+Make to use generated ticks for grid display.
+
+Fix #2710

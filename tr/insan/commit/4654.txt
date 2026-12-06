@@ -1,0 +1,7 @@
+--Api--
+Kiralama oluşturulurken validation eklendi.
+Dönüş tarihi, kira tarihinden küçük mü diye kontrol eklendi.
+RentalCreateDto adı RentalAddDto olarak refactor edildi.
+
+--AngularUI--
+Araç filtreleme kısmında marka ve model için select tasarımı değiştirildi.

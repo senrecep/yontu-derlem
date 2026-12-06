@@ -1,0 +1,23 @@
+.Net string sınıfı uygulamalarımızda sıklıkla kullandığımız sınıflardan biridir.
+
+.Net 1.1 versiyonundan itibaren gelişme göstermesine rağmen, hala bazı fonksiyonlarının eksik olduğunu veya tam anlamıyla kullanılmadığını düşünüyoum.
+
+Bu makalemde, string sınıfının çok bilinmeyen veya çok kullanılmayan özelliklerine ve methodlarına değinmeye çalışacağım.
+
+String değişkeni tekrar eden karakterler ile doldurmak için, String sınıfının constructor'ını kullanmak gerekir.
+
+String değişkenin değer içerip içermediğini belirlemek için string.Empty ve boş tırnaklar ("") ile karşılaştırmamız gerekir.
+
+İnternette çeşitli sitelerde, string.Empty ve boş tırnaklar ("") arasında seçim yapmak için yazılmış makalelere rastlayabilirsiniz.
+
+Aslında yapılan onlarca test gösteriyor ki, performans açısından bakıldığında string.Empty ve boş tırnaklar ("") arasında önemsenmeyecek kadar küçük bir fark vardır.
+
+Yapılan testler milyarlarca string değişken üzerinde yapılmasına rağmen ortaya çıkan fark göz ardı edilebilecek kadar düşük seviyededir.
+
+Bir string değişkenin içeriğini ters çevirmek için çeşitli algoritmalara internet üzerinden ulaşabilir veya kendi algoritmanızı geliştirebilirsiniz.
+
+String değişkenin değeri null olabileceği için, karşılaştırma operatörünü (==) kullanmaktan kaçınmamız gerekir.
+
+Bunun yerine String sınıfının static Compare method'unu kullanmamız daha doğrudur.
+
+Static Compare method'u sayesinde null referans'ları doğru şekilde karşılaştırabilir, büyük-küçük harf duyarlılığını yoksayabilir, farklı Culture'daki değerleri karşılaştırabiliriz.

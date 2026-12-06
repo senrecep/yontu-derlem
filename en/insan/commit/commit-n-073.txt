@@ -1,0 +1,4 @@
+Use consistent billing terminology in API code
+
+Ideally we should change the API as well, but at least this makes
+more of our code consistent with the terminology we've chosen.

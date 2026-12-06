@@ -1,0 +1,40 @@
+Güncellemeleri Denetle
+Şimdi Güncelle
+Daha Sonra Hatırlat
+İndir ve Yükle
+Bu Sürümü Atla
+Ayarlar
+Güncelleme Geçmişi
+Otomatik Güncellemeleri Etkinleştir
+Yardım
+Hakkında
+Çıkış
+İptal
+Kapat
+İleri
+Geri
+Bitir
+Güncelleme indiriliyor...
+Güncelleme yükleniyor...
+Güncelleme tamamlandı.
+Bir hata oluştu.
+Kullanılabilir güncelleme yok.
+Yeni sürüm mevcut!
+İndirme başarısız oldu.
+Yetersiz disk alanı.
+İnternet bağlantınızı kontrol edin.
+Geçersiz güncelleme paketi.
+Yükleme sırasında uygulamayı kapatmayın.
+Güncellemeleri denetlemek için tıklayın.
+İndirme ilerlemesi
+Kalan süre
+Duraklat
+Sürdür
+Yeniden dene
+Daha fazla bilgi
+Güncelleme mevcut
+Şimdi yüklemek ister misiniz?
+Yeniden Başlat
+Bağlantı zaman aşımına uğradı.
+Güncelleme sırasında bir sorun oluştu.
+Lütfen daha sonra tekrar deneyin.

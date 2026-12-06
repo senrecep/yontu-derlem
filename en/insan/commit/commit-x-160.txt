@@ -1,0 +1,4 @@
+Introduce `StringJoin` check (#194)
+
+This new `BugChecker` flags `String#format` invocations which can be
+replaced with a `String#join` or even `String#valueOf` invocation.

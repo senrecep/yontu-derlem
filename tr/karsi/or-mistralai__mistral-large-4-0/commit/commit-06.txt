@@ -1,0 +1,13 @@
+fix: tarih alanındaki zaman dilimi kaynaklı bir günlük kayma düzeltildi
+
+Saat bilgisi içermeyen tarih değerleri (örn. "2024-05-10") `Date`
+nesnesine çevrilirken UTC gece yarısı (00:00 UTC) olarak
+yorumlanıyordu. Bu değer yerel zaman dilimine çevrilip
+gösterildiğinde —özellikle UTC'nin gerisindeki dilimlerde (örn.
+UTC-5)— bir gün geriye kayıyor ve kayıt yanlış tarihte görünüyordu.
+Aynı sorun, yerel gece yarısı olarak saklanan tarihlerin UTC'ye
+çevrilip tekrar okunması sırasında da oluşuyordu.
+
+Tarih alanları artık saat/dakika bileşeni olmadan, yalnızca
+"yıl-ay-gün" üzerinden işleniyor; zaman dilimi dönüşümü
+uygulanmadan karşılaştırılıp saklanıyor.

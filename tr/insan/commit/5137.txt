@@ -1,0 +1,9 @@
+[feature] - [105] - [semver:minor] - Diary eklendi (#106)
+
+* [feature] - [105] - [semver:minor] - Diary eklendi
+
+* [feature] - [105] - [semver:minor] - Diary eklendi
+
+* [feature] - [105] - [semver:minor] - Diary eklendi
+
+* [feature] - [105] - [semver:minor] - Diary eklendi

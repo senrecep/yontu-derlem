@@ -1,0 +1,3 @@
+language paket öncelikle server side, sonra js cookie lang master çalışacak şekilde düzenlendi
+
+language paket öncelikle server side, sonra js cookie lang master çalışacak şekilde düzenlendi

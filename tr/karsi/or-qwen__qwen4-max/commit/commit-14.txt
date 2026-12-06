@@ -1,0 +1,5 @@
+feat: kullanıcı silinirken dosyalarını da sil
+
+Kullanıcı silme işleminde artık ona ait dosyalar da kaldırılıyor.
+Önceden bu dosyalar diskte sahipsiz kalıyor ve gereksiz yer
+kaplıyordu; silme işlemi artık dosyaları da kapsıyor.

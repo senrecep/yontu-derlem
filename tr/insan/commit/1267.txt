@@ -1,0 +1,1 @@
+cüzdan ID'si ve network ayarı ve block id değeri düzeltildi

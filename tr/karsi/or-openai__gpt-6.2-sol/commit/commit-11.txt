@@ -1,0 +1,4 @@
+Rapor sorgusunu hızlandırmak için sipariş tablosuna indeks ekle
+
+Ölçümlerde rapor sorgusunun çalışma süresi [önceki süre] ms’den
+[sonraki süre] ms’ye düştü.

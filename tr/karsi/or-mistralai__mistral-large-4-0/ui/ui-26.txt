@@ -1,0 +1,41 @@
+Geçişler
+Geçiş Uygula
+Tümüne Uygula
+Önizlemeyi Otomatik Oynat
+Süre
+Ses
+İleri
+Otomatik İlerleme
+Saniye sonra
+Tıklandığında
+Soluklan
+İtme
+Ortaya Aç
+Panjor
+Parçala
+Kenarlardan İçeri
+Yukarı Kaydır
+Dönen Küp
+Galeri
+Kapı
+Pencere
+Dalga
+Rastgele
+Hiçbiri
+Hızlı
+Orta
+Yavaş
+Soldan sağa
+Sağdan sola
+Kenar yumuşatma
+Bu geçiş bu slayta uygulanamıyor
+Ses dosyası bulunamadı
+Lütfen önce bir slayt seçin
+Geçiş önizlemesi oynatılamadı
+Süre 0 ile 30 saniye arasında olmalı
+Bu slayt gizli, geçiş görünmeyebilir
+Geçiş kopyalandı
+Tüm geçişler kaldırıldı
+Değişiklikler kaydedildi
+Varsayılan geçiş: Yok
+Dışa aktarma sırasında geçişler korunamadı

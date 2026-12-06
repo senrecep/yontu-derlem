@@ -1,0 +1,4 @@
+Increase bottom margin of card group headings
+
+Bumps it to 30px from the default 15px. Affects both topic card groups
+and breakout card groups (and our discontinued featured card groups).

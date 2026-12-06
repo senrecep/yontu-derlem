@@ -1,0 +1,3 @@
+clean ids_batch and ids_batch_df between each batch (#37)
+
+it was already working because it overwrote the content of the previous batch, but this is safer

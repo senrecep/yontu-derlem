@@ -1,0 +1,3 @@
+psikoloji.html
+
+header içerisine a etiketi ile nav kısmı olusturuldu. Section içerisine ul>li içerisine h3,img ve p etiketli article kısmı olusturuldu. Daha sonra da footer kısmı olusturuldu.

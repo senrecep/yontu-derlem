@@ -1,0 +1,7 @@
+Remove basic nlp building blocks from tokenize.helper
+
+   This turns out to be a very big change, hopefully we haven't broken
+   something.
+
+   Importing Doc, Sentences from   sadedegel.tokenize will still be
+   supported for backward compatilibity.

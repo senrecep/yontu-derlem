@@ -1,0 +1,7 @@
+fix(arama): arama isteklerine gecikme (debounce) eklendi
+
+Arama kutusuna her tuş vuruşunda doğrudan istek gönderiliyordu; bu,
+gereksiz ağ trafiğine ve yarış koşullarından kaynaklanan eski sonuçların
+görünmesine yol açıyordu. Artık istek, kullanıcı yazmayı bıraktıktan
+kısa bir süre sonra gönderiliyor; yeni tuş vuruşu bekleyen isteği iptal
+ediyor.

@@ -1,0 +1,3 @@
+Refactor
+
+This also fixes a bug where recruitment cycle text wasn't being displayed under "Organisation details". This was due to the use of `year` instead of `recruitment_cycle_year` in params

@@ -1,0 +1,2 @@
+settings crud_hitap wfler düzenlendi,
+rref #5250

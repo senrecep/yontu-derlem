@@ -1,0 +1,37 @@
+Yazı Tipini Değiştir
+Yazı tipi boyutu 6 ile 72 punto arasında olmalıdır.
+Varsayılanlara Sıfırla
+İmleç Şekli
+İmleç yanıp sönsün
+Kaydırma geçmişi satır sayısını belirler. Sınırsız seçmek bellek kullanımını artırabilir.
+Uygula
+Renk şeması yüklenemedi. Dosya bozuk ya da eksik olabilir.
+Yeni Profil Oluştur
+Profili Çoğalt
+Bu profil silinsin mi? Bu işlem geri alınamaz.
+Seçili metni otomatik olarak panoya kopyala
+Arka Plan Saydamlığı
+Saydamlık bazı pencere yöneticilerinde desteklenmeyebilir.
+Başlangıç Kabuğu
+Belirtilen kabuk bulunamadı: /bin/zsh
+Sekmeyi kapatmadan önce onay iste
+Kısayol zaten başka bir eylem tarafından kullanılıyor.
+Klavye Kısayolları
+Kısayolu ayarlamak için yeni tuş birleşimine basın.
+İptal
+Ayarlar kaydedilemedi. Yapılandırma dizinine yazma izniniz yok.
+Kalın metni parlak renklerle göster
+Zil Sesi
+Görsel zil kullan
+Komut tamamlandığında masaüstü bildirimi gönder
+Çalışma dizini yeni sekmede korunsun
+Geçersiz renk değeri. Lütfen #RRGGBB biçiminde girin.
+Satır Aralığı
+Bağlantıları tıklanabilir yap
+Bağlantıyı açmak için Ctrl tuşuna basılı tutarak tıklayın.
+Profili İçe Aktar
+Profili Dışa Aktar
+İçe aktarılan dosya geçerli bir profil içermiyor.
+Kodlama
+Değişikliklerin bir kısmı yeniden başlatmadan sonra etkinleşecek.
+Kapat

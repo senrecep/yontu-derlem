@@ -1,0 +1,33 @@
+Görevi Düzenle
+Bu görevi düzenlemek için yetkiniz yok.
+Son tarihi değiştirmek için takvim simgesine tıklayın.
+Arşive Taşı
+Görev kaydedilemedi. Lütfen bağlantınızı kontrol edip tekrar deneyin.
+Alt Görev Ekle
+Kartı sürükleyerek başka bir sütuna taşıyabilirsiniz.
+Kopyala
+Dosya boyutu 25 MB sınırını aşıyor.
+Sorumlu Ata
+Bir ekip arkadaşını etiketlemek için @ yazın.
+Bağlantıyı Kopyala
+Bu görev başka bir kullanıcı tarafından silinmiş.
+Etiket Ekle
+Öncelik düzeyi görevin panodaki sırasını etkiler.
+Yorumu Gönder
+Başlık alanı boş bırakılamaz.
+Görevi Tamamla
+Tamamlanan görevler 30 gün sonra otomatik olarak arşivlenir.
+Kontrol Listesi Oluştur
+Son tarih başlangıç tarihinden önce olamaz.
+Takip Et
+Takip ettiğiniz görevlerdeki değişiklikler için bildirim alırsınız.
+Görevi Sil
+Silinen görevler geri alınamaz.
+Etkinlik Geçmişini Göster
+Yorum yüklenirken bir sorun oluştu.
+Zaman Kaydı Başlat
+Tahmini süreyi saat cinsinden girin.
+Bağımlılık Ekle
+Bu görev kendisine bağımlı olamaz.
+Değişiklikleri İptal Et
+Kaydedilmemiş değişiklikleriniz var. Sayfadan çıkmak istediğinize emin misiniz?

@@ -1,0 +1,4 @@
+Make external logging optional
+
+We need to disable it in the load testing environment so it doesn't fill
+up Logit.io

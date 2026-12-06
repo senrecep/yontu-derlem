@@ -1,0 +1,4 @@
+Beğeniler, Profil tabları için komponentler oluşturuldu, beğenebilme özelliği eklendi
+
+Profil sayfasının tasarımı üzerinde çalışıldı
+Genel iyileştirmeler

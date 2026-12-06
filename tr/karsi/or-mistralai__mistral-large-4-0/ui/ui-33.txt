@@ -1,0 +1,37 @@
+Çevir
+Kaynak dil: Otomatik algıla
+Hedef dil seçin
+Metni buraya yazın veya yapıştırın…
+Sesli giriş
+Kamerayla çevir
+Dosyadan çeviri
+Geçmiş
+Kaydedilenler
+Sözlük
+Ayarlar
+Kopyala
+Paylaş
+Sesli dinle
+Temizle
+Dilleri değiştir
+Kopyalandı
+Çeviri panoya kopyalandı
+Yükleniyor…
+Çeviriliyor, lütfen bekleyin…
+Fotoğraf işleniyor…
+Metin algılanıyor…
+Bağlantı kurulamadı
+İnternet bağlantınızı kontrol edin
+Sunucu yanıt vermiyor, yeniden deneniyor…
+Çeviri tamamlanamadı
+Lütfen daha sonra tekrar deneyin
+Metin çok uzun, en fazla 5.000 karakter olmalı
+Boş metin çevrilemez
+Bu dil çifti şu an desteklenmiyor
+Günlük çeviri sınırına ulaştınız
+Premium ile sınırı kaldırın
+Kamera izni verilmedi
+Mikrofon izni verilmedi
+Çevrimdışı mod aktif, bazı özellikler kullanılamaz
+Son aramalar
+Tümünü temizle

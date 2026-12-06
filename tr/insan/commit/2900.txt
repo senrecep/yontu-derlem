@@ -1,0 +1,3 @@
+klasör ismi güncellendi
+
+platforma uygun hale getirildi.

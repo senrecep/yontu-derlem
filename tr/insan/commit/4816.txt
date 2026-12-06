@@ -1,0 +1,4 @@
+Gruplar icin database baglantisi olusturuldu. Ardindan insert konutu ile
+veritabani icine grup ozelligi eklemeleri yapildi. Html dosyasina
+vertiabanindan cekilen veriler aktarildi ve html icerigi dinamik olarak
+yazdirildi. Server.py dosyasi icersinde database duzenlemeleri yapildi.

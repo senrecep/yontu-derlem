@@ -1,0 +1,7 @@
+[FE-34] Remove first subdomain for cookie domain attribute
+
+This is to avoid the fact that cookies aren't being set on .servive.gov.uk
+domains because it's listed on https://publicsuffix.org/list/public_suffix_list.dat
+
+For more on the GDS cookie policy for .service.gov.uk subdomains, see:
+https://www.gov.uk/service-manual/operations/operating-servicegovuk-subdomains#cookies

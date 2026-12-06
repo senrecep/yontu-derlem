@@ -1,0 +1,1 @@
+Lib altına scripts dizini oluştur

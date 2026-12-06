@@ -1,0 +1,40 @@
+Duraklatma slaydında uygulama logosunu görüntüler.
+Duraklama süresi
+Duraklama Süresi
+Slayt gösterisi tekrarlamadan önce geçecek duraklama süresini girin. Eğer sıfır girerseniz gösteri bir duraklama slaytı göstermeden hemen tekrarlamaya başlayacaktır.
+Sunum Kipi
+Slaytları elle değiştir
+Bu kutu seçili iken slaytlar asla otomatik olarak değişmezler.
+Fare okunu görüntüle
+Slayt gösterisi boyunca fare işaretçisini gösterir.
+Kalem biçiminde fare oku
+Sunum sırasında çizim yapabileceğiniz fare işaretçisini bir kalem ile değiştirir.
+Canlandırmaya izin ver
+Slayt gösterisi sırasında canlandırmalı GIF dosyalarının tüm çerçevelerini görüntüler.
+Arkaplana tıklayınca slaytı değiştir
+Bir slaytın arka planına tıkladığınızda sıradaki slayta geçiş yapar.
+Sunumu hep önde göster
+Etkileme penceresi sunum sırasında üstte kalır. Başka hiçbir program penceresini sunumunuzun önünde göstermeyecektir.
+Slayt gösteriniz için hangi slayttan başlanacağı, slaytların sırasını, sunumun türünü ve işaretçi seöeneklerini de içeren ayarları tanımlar.
+Sayfaya sığdır
+Mevcut yazıcının sınırları dışındaki nesnelerin yazıcıdaki kağıda uyması için küçültülmesini belirler.
+Sayfaları döşe
+Sayfaların döşenmiş biçimde yazdırılacağını belirtir. Sayfalar veya slaytlar kağıttan daha küçükse bir kağıda birden fazla sayfa veya slayt yazdırılacaktır.
+Yazıcı ayarlarından kağıt tepsisi
+Yazıcı ayarlarındaki kağıt tepsinin kullanılacağını tanımlar.
+Belgeyi broşür biçiminde basmak için Broşür seçeneğini seçin.
+Ön
+Bir broşürün ön sayfasını yazdırmak için Ön sayfa yı seçin.
+Bir broşürün son sayfasını yazdırmak için Arkayı seçin.
+Sayfa Seçenekleri
+Sayfa adının yazdırılıp yazdırılmayacağını belirler.
+Geçerli tarihin yazdırılıp yazdırılmayacağını belirler.
+Saat
+Geçerli zamanın yazdırılıp yazdırılmayacağını belirler.
+Sunumdan gizlenen sayfaların yazdırılıp yazdırılmayacağını belirtir.
+Yazdır
+Özgün renklerde yazdırmak istediğinizi belirtir.
+Renkleri grinin tonları olarak yazdırmak istediğinizi belirtir.
+Belgeyi siyah beyaz yazdırmak istediğinizi belirtir.
+Kalite
+İçerik

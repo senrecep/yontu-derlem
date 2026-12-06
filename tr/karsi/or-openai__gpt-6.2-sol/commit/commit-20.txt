@@ -1,0 +1,4 @@
+Türkçe karakter içeren dosya adlarının indirilmesini düzelt
+
+İndirme sırasında dosya adlarındaki Türkçe karakterler doğru
+kodlanmadığı için istekler ilgili dosyalarla eşleşmiyordu.

@@ -1,0 +1,6 @@
+feat: webhook isteklerine imza doğrulaması ekle
+
+Gelen webhook istekleri, gövde ve paylaşılan gizli anahtarla
+üretilen imza üzerinden doğrulanıyor. İmza başlığı eksik veya
+geçersiz olan istekler işlenmeden reddediliyor; böylece sahte
+çağrıların uç noktalara ulaşması engelleniyor.

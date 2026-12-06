@@ -1,0 +1,39 @@
+Yeni mesajın var
+Sohbeti aç
+Bildirimleri sessize al
+1 saat boyunca sessize al
+Sabaha kadar sessize al
+Sesi tekrar aç
+Tümünü okundu olarak işaretle
+Bildirim ayarları
+Mesaj gönderilemedi. Tekrar denemek için dokun.
+Bağlantı kesildi, yeniden bağlanılıyor…
+Bildirim izni verilmedi. Ayarlardan izin verebilirsin.
+Yanıtla
+Hızlı yanıt yaz…
+Gönder
+Kapat
+Sonra hatırlat
+Bu sohbetten gelen bildirimleri gizle
+Grup bildirimlerini yalnızca bahsedildiğinde göster
+Birisi senden bahsettiğinde haberdar ol
+Bildirim önizlemesinde mesaj içeriğini göster
+Kilit ekranında içeriği gizle
+Bildirim sesi
+Titreşim
+Sessiz saatler
+Sessiz saatler etkin. Acil mesajlar yine de iletilecek.
+Bildirim yüklenemedi. Lütfen daha sonra tekrar dene.
+Bu mesaj silinmiş.
+Bu sohbet artık mevcut değil.
+Okunmamış mesajlara git
+Yeni mesajları görmek için aşağı kaydır
+Sesli mesaj gönderildi
+Bir fotoğraf paylaştı
+Seni bir gruba ekledi
+Arama cevapsız kaldı
+Geri ara
+Bildirimler kapalı. Önemli mesajları kaçırabilirsin.
+Bildirimleri aç
+Ayarlar kaydedilemedi. İnternet bağlantını kontrol et.
+Değişiklikler kaydedildi

@@ -1,0 +1,6 @@
+chore(dev-evn): Update the webpack's patch
+
+There was several issue on webpack.
+This commit is to solving that with the newly webpack 4.1.1 update.
+
+Ref #89

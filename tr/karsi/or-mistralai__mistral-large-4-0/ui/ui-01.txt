@@ -1,0 +1,38 @@
+Genel
+Hesaplar ve Kimlikler
+Yazım ve İmza
+Görünüm
+Bildirimler
+Gizlilik ve Güvenlik
+Eklentiler
+Gelişmiş
+Kaydet
+Vazgeç
+Değişiklikleri Uygula
+Ayarları Dışa Aktar…
+Ayarları İçe Aktar…
+Varsayılanlara Sıfırla
+Hesap Ekle…
+Hesabı Kaldır
+Sunucu Ayarlarını Sına
+Oturum Aç
+Şifremi Unuttum
+Devam Et
+Bağlantıyı Yeniden Dene
+Sunucuya bağlanılamadı. Lütfen internet bağlantınızı denetleyin.
+Kimlik doğrulanamadı. Kullanıcı adı ve parolanızı kontrol edin.
+Sunucu sertifikası güvenilir bulunmadı. Yine de bağlanmak istiyor musunuz?
+Posta kutusu senkronize edilirken beklenmeyen bir hata oluştu.
+Depolama kotanız dolmak üzere; eski iletileri silin veya arşivleyin.
+Bu işlem geri alınamaz. İletiyi kalıcı olarak silmek istediğinize emin misiniz?
+Göndermeden önce alıcı adreslerini yeniden gözden geçirin.
+Ek dosya boyutu izin verilen 25 MB sınırını aşıyor.
+Parola en az 8 karakter olmalı ve en az bir rakam içermelidir.
+İki aşamalı doğrulama başarıyla etkinleştirildi.
+Hareketsizlik nedeniyle oturumunuz 15 dakika içinde otomatik kapanacak.
+Yeni ileti geldiğinde masaüstü bildirimi göster
+Okunmamış ileti sayısını simgede göster
+Yalnızca Wi-Fi bağlıyken otomatik indir
+Koyu tema
+Varsayılan imza
+Yeni ileti bildirim sesi

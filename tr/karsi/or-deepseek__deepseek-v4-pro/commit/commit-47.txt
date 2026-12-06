@@ -1,0 +1,3 @@
+Aylık rapor e-postasının yanlış alıcılara gönderilmesi düzeltildi
+
+Alıcı listesini oluşturan sorguda, raporun ait olduğu ayın tarih aralığı yerine yanlışlıkla bir önceki ayın aralığı kullanılıyordu. Bu kayma nedeniyle e-postalar her ay, bir önceki dönemin alıcılarına iletiliyordu. Tarih filtresi güncellenerek doğru dönemin alıcılarının seçilmesi sağlandı.

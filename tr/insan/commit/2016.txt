@@ -1,0 +1,3 @@
+Update lib/tasks/static_analysis/liche.rake
+
+Co-Authored-By: Recai Oktaş <roktas@baum.omu.edu.tr>

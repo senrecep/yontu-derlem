@@ -1,0 +1,42 @@
+Altyazılar
+Altyazı Ayarları
+Altyazıları Aç
+Altyazıları Kapat
+Altyazı Parçası Seç
+Kapalı
+Otomatik (Önerilen)
+Türkçe
+Türkçe (SDH)
+İngilizce
+Altyazı Dosyası Yükle…
+Cihazdan Dosya Seç
+Çevrimiçi Altyazı Ara
+Yazı Boyutu
+Küçük
+Orta
+Büyük
+Yazı Tipi
+Yazı Rengi
+Arka Plan Rengi
+Arka Plan Saydamlığı
+Kenarlık ve Gölge
+Altyazı Konumu
+Zamanlama Kaydırma
+0,5 sn ileri al
+0,5 sn geri al
+Kaydırmayı Sıfırla
+Varsayılanlara Dön
+Uygula
+Kaydet
+Altyazıları açmak veya kapatmak için C tuşuna basın.
+Gecikmeyi 0,1 saniyelik adımlarla ayarlayın.
+Bu video için birden fazla altyazı parçası bulundu.
+Seçtiğiniz ayarlar yalnızca bu oturum için geçerlidir.
+Altyazı dosyası yüklenemedi. Dosya bozuk olabilir.
+Desteklenmeyen dosya biçimi. Yalnızca .srt, .vtt ve .ass dosyaları yüklenebilir.
+Altyazı dosyası 5 MB boyut sınırını aşıyor.
+Altyazı sunucusuna bağlanılamadı. İnternet bağlantınızı denetleyip yeniden deneyin.
+Bu video için altyazı bulunamadı.
+Karakter kodlaması algılanamadı; bazı harfler hatalı görünebilir.
+Altyazı zaman damgaları video süresini aşıyor.
+Ayarlarınız kaydedildi.

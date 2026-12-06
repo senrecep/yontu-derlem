@@ -1,0 +1,3 @@
+sanal fabrika module view dosyaları eklendi
+
+sanal fabrika module view  ve layout view dosyaları eklendi

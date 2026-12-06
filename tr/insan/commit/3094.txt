@@ -1,0 +1,3 @@
+readme güncellendi
+
+basics for everyone konusu için içerikler.md oluşturuldu.

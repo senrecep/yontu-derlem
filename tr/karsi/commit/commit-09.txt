@@ -1,0 +1,6 @@
+Arama kutusuna debounce eklendi
+
+Arama kutusuna yazılırken her tuş vuruşunda sunucuya istek
+gönderiliyordu. Girişe gecikme (debounce) eklendi. İstek artık
+kullanıcı yazmayı bıraktıktan sonra tek sefer gönderiliyor.
+Böylece gereksiz istekler ve sunucu yükü azalıyor.

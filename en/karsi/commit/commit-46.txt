@@ -1,0 +1,12 @@
+Load plugins lazily to cut startup time
+
+Plugins were previously imported and set up all at once during startup,
+even when the session never used them. They are now loaded the first
+time they are needed.
+
+Measured cold start (median of <N> runs, <environment>):
+- Before: <X> ms
+- After:  <Y> ms (<Z>% faster)
+
+Plugins now load on first use, which adds a one-time delay of about
+<W> ms to that first call.

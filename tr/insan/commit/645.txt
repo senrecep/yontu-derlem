@@ -1,0 +1,3 @@
+servis çağırılırken gereksiz parametre ve özellikler silindi
+
+servis çağırılırken gereksiz parametre ve özellikler silindi

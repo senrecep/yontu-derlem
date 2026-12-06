@@ -1,0 +1,3 @@
+İdari görev oluştur ekranı seçim alanlarını iyileştir
+
+Fixes: #551

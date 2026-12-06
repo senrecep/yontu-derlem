@@ -1,0 +1,6 @@
+Müfredat yarıyılı oluştururken oluşan hatayı düzelt
+
+Müfredata yarıyıl sayısı için validasyon ekler
+Term parametresini izinli form parametresi olarak ekler
+
+Reference: #1479

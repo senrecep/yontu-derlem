@@ -1,0 +1,19 @@
+Varsayalım ki web sitenizde belirli aktiviteleri paylaşıyorsunuz veya belki de toplantıları. İnsanların buluşma tarihlerini bir kenara not almalarını ve sonra da günü geldiğinde hatırlamalarını istiyorsunuz. Artık çoğu kullanıcının bir şekilde dijital ortamda takvim tuttuğunu varsayarsak neden onlara söz konusu aktivitelerini hızlı bir şekilde takvimlerine ekleme olanağı tanımlayalım? Şükür ki bu konuda genel geçer bir standart var; VCalendar!
+
+VCalendar standardı çoğu dijital takvim uygulaması ile uyumlu bir standart. Yapacağımız örnekte bir Generic Handler (ashx) kullanacağız. Söz konusu handler bize VCalendar davetiye dosyaları oluşturarak verecek. Siz uygulamalarınızda ashx dosyasına QueryString üzerinden parametreler göndererek farklı VCalendar dosyaları oluşturabilirsiniz.
+
+İlk olarak yukarıdaki şekilde istemciye göndereceğimiz verinin download edilmesi gereken bir uygulama dosyası olduğunu belirtelim. Böylece istemcideki tarayıcı bir download penceresi açacaktır. VCalendar dosyaları vcs uzantılıdır, istemciye doğrudan gönderdiğimiz istemcide kullanıcı bunu ister Outlook ile açar ister farklı bir uygulama ile kullanır, karar tamamen kullanıcıya kalmış.
+
+Bir sonraki adımda yukarıdaki şekilde parametrelerimizi tanımlayalım. Bu parametreleri siz uygulamalarınızda veritabanına bağlayabilirsiniz. Yaratacağımız VCalendar dosyası buradaki bilgileri içerecek.
+
+VCalendar dosyaları özünde text (metin) bazlı dosyalardır. O nedenle aslında sunucu tarafında bir metin yaratarak Binary olarak istemciye göndereceğiz. Bu nedenle istemciye göndereceğimiz tüm içeriği oluştururken elimizde bir Stream ve StreamWriter olması gerekiyor. Söz konusu Stream herhangi bir konuma yazdırılmayacağı için havada bir MemoryStream yaratarak ilerliyoruz. Söz konusu StreamWriter'ın AutoFlush özelliğini True olarak aktardığımızda artık tüm içerik otomatik olarak Stream'e aktarılıyor olacak.
+
+Yukarıdaki VCalendar standartlarına uygun dosyamızı yaratmaya başladık. PRODID özelliğine aktardığınız değer çok önemli değil. Aslında bu VCalendar dosyasını yaratan programın adını içermesi yeterli.
+
+Gördüğünüz gibi neredeyse tüm parametrelerimizi burada dosyamıza ekledik. Önemli olan noktalardan biri tüm tarih bilgilerinin ilk olarak UniversalTime'a yani global olarak geçerli zaman dilimine uyarlanması gerektiği. İkincisi ise tarih dosyaya yazdırılırken uyulması gereken format. Sonraki satırlarda diğer parametrelerimizi de aktardıktan sonra devam edebiliriz.
+
+Kodumuzun ilk satırında bu aktivitenin ne kadar önemli olduğuna dair bir değer aktardıktan sonra aktivite ile ilgili bir alarm ayarlıyoruz. PT30M ayarı ile aktiviteden yarım saat önce kullanıcının uyarılması gerektiğini belirtmiş olduk. Siz bu ayarları istediğiniz gibi değiştirebilirsiniz. Son olarak hem VEVENT gem de VCALENDAR'ı kapatarak dosyamızı sonlandırıyoruz.
+
+Sıra geldi oluşturduğumuz dosyayı istemciye göndermeye. İlk olarak istemciye gönderdiğimiz HTTPResponse'a bazı header bilgileri eklememiz gerekiyor. Bunlardan ilki istemcinin aldığı dosyayı hangi isimle açacağı. Bizim örneğimizde dosya adı aktivite.vcs şeklinde yer alıyor. İkincisi ise oluşturduğumuz dosyanın boyutu. Son olarak Response.BinaryWrite ile elimizdeki Stream'i istemciye gönderiyoruz.
+
+Eğer istemci bu adresi doğrudan açarsa karşısına bir VCalendar download penceresi gelecektir. Yarattığımız ashx dosyasını farklı aspx dosyaları içerisinde linkleyerek kullanıcıların linklere bastıklarında VCalendar dosyalarını indirebilmelerini sağlayabilirsiniz.

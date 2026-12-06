@@ -1,0 +1,7 @@
+login olduğu zaman detaylı araç listeleme sayfasına yönlendirme eklendi.
+Navbar'da profil düzenle ve çıkış butonlarının tasarımı değiştirildi.
+Authentication guard, giriş yapılması gereken sayfalar için eklendi.
+LoginGuard silindi ve Login sayfası açıldığında zaten bir kullanıcı sisteme giriş yapmışsa uyarı verip ana sayfaya yönlendirecek şekilde yazıldı.
+RegisterGuard, kayıt işlemi için aktif üyeyken engelleyecek şekilde yazıldı.
+CarListByParametersPage Component'de filtreleme için marka ve renk seçimi yapılması gerekiyordu, bu sadece marka, sadece renk ya da her ikisi için filtrelemeye uygun hale getirildi.
+AuthService'e logout methodu yazıldı.

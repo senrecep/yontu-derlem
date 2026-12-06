@@ -1,0 +1,1 @@
+Hedef tanımı toplam tutar ve işlem adedi validasyonları değiştirildi.

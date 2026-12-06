@@ -1,0 +1,5 @@
+Remove users in both cycles
+
+Update the UserAssociationsService to handle deleting users in the current AND next cycles when rollover is active.
+
+There was a bug that prevented users from getting the correct access when granting access using the UserAssociationService.

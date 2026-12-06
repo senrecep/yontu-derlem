@@ -1,0 +1,6 @@
+Öneriler tablosu oluşturuldu. öneriler.py dosyasında dış anahtar
+olarak kname ve kpozisyon alındı. Kişiler ve işilanları tablosuna
+sırasıyla başvurularak kişi isimlerinin ve pozisyon bilgilerinin
+seçilmesi sağlandı. server.py da gerekli değişiklikler yapıldı.
+oneriler.html, oneri_ara.html ve oneri_guncelle.html dosyaları eklendi.
+Ekleme, silme ve güncelleme işlemleri dış anahtar için test edildi.

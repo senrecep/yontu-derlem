@@ -1,0 +1,1 @@
+class silme işleminde öğrenciden sınıfı kaldırma işleminde optimize yapıldı

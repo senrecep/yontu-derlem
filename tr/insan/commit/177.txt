@@ -1,0 +1,2 @@
+değiştirge -> bağımsız değişken
+https://en.wikipedia.org/wiki/Dependent_and_independent_variables

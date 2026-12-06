@@ -1,0 +1,4 @@
+ostim sanal fabrika host üzerinde imajlar eklenmiş gözüküyor
+
+ostim sanal fabrika host üzerinde imajlar eklenmiş gözüküyor ve snkron
+çakışması var, sorunu çözer ümidiyle commitlendi

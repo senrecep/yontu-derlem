@@ -1,0 +1,11 @@
+Fix memory leak in websocket handler
+
+The websocket handler registered event listeners and a heartbeat
+interval for each new connection but never removed them when the
+connection closed. Every closed socket stayed referenced through
+these callbacks, so it could not be garbage collected. Memory use
+grew with every connection over the life of the process.
+
+Remove the listeners and clear the heartbeat interval in the close
+and error handlers. Also remove the connection from the active
+clients map so no references remain once the socket is gone.

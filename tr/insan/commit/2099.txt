@@ -1,0 +1,1 @@
+Akıllı arama formunu components altına taşı

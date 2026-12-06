@@ -1,0 +1,1 @@
+ufak hatalar giderildi ve optimize çalışıldı

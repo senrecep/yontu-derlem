@@ -1,0 +1,36 @@
+Arşiv oluştur
+Dosya
+Arşiv açılamadı: Dosya biçimi desteklenmiyor.
+Dosya eklemek için buraya sürükleyip bırakın.
+Dosya ekle…
+Dosyaları çıkar…
+Hedef klasörü seçin.
+Gözat…
+Hedef klasöre yazma izniniz yok.
+Sıkıştırma düzeyi
+Yüksek sıkıştırma düzeyi işlemi yavaşlatabilir.
+Parola belirle…
+Parolayı göster
+Parolalar eşleşmiyor.
+Arşivde ara…
+Tümünü seç
+Seçimi temizle
+Arşivin bütünlüğünü denetle
+Arşiv hasarlı veya eksik.
+Aynı adlı bir dosya zaten var.
+Üzerine yaz
+İkisini de sakla
+Bu dosyayı atla
+Tüm çakışmalara uygula
+İşlem tamamlandığında hedef klasörü aç.
+Diskte yeterli boş alan yok.
+Duraklat
+Sürdür
+İptal
+Sıkıştırma iptal edildi.
+Dosya başka bir uygulama tarafından kullanılıyor.
+Yeniden dene
+Çıkarma tamamlandı.
+Son kullanılan arşivler
+Arşivden sil…
+Seçilen dosyalar arşivden silinsin mi?

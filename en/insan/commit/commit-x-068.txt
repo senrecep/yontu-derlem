@@ -1,0 +1,9 @@
+clustering: replace deprecated gRPC method
+
+moco-controller connects to a moco-agent with an IP address of the Pod.
+However, the TLS certificate is issued with the service DNS name.
+
+So, moco-controller used to use `OverrideServerName` method of
+TransportCredentials, which is now deprecated.
+
+This commit replaces that method with `grpc.WithAuthority`.

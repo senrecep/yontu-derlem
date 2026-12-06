@@ -1,0 +1,4 @@
+Remove deprecated v1 endpoints
+
+Breaking change: Clients still calling v1 endpoints will no longer be
+able to use them. Migrate to the supported API endpoints before upgrading.

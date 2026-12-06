@@ -1,0 +1,4 @@
+Lint kurallarını sıkılaştır ve çıkan uyarıları gider
+
+Lint yapılandırmasındaki kurallar daha katı hâle getirildi. Yeni kuralların
+ortaya çıkardığı uyarılar kod tabanı genelinde düzeltildi.

@@ -1,0 +1,18 @@
+CarImage tablosuna api yardımıyla resim ekleme eklendi. Düzenleme-güncelleme yazılacak.
+
+ICarImageDal, EfCarImageDal eklendi.
+
+ICarImageService eklendi.
+CarImageManager eklendi ve implemente edilip kodları yazıldı.
+
+AutofacBusinessModule eklendi.
+
+FluentValidation eklendi.
+
+Sistemde bulunan tüm entitylere validator yazıldı.
+
+ValidationAspect eklendi.
+ValidationTool eklendi.
+
+FileResult tipi eklendi.
+FileHelper eklendi.

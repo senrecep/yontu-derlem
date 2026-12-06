@@ -1,0 +1,5 @@
+Improve `Tree` deletion suggestions (#347)
+
+When suggesting to remove a method or method annotation, also remove any
+trailing whitespace. This avoids the possible introduction of an empty
+line right at the start of a code block.

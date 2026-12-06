@@ -1,0 +1,1 @@
+Ders türü için controller ve view oluştur

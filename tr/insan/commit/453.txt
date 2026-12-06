@@ -1,0 +1,5 @@
+session role ve roleid değişkenleri atandı, bunların silinmesi ve ilgili alanlarda çağırılması ayarlandı
+
+session role ve roleid değişkenleri atandı, bunların silinmesi ve ilgili
+alanlarda çağırılması ayarlandı, kullanıcı login lduktan sonra redirect
+yapılan servis yeni türkçe kullanıcı adlarına göre değiştirildi

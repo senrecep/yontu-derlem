@@ -1,0 +1,6 @@
+Report line number in config syntax errors
+
+When the configuration loader encounters a syntax error, the error
+message now includes the line number where parsing failed. This
+makes malformed config files much easier to locate and fix, since
+users no longer have to search the whole file by hand.

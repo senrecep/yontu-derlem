@@ -1,0 +1,1 @@
+Sistemde DbContext'in Dispose probleminden dolayı birden fazla işlemde bazen hata veriyordu. Repository Abstract classı disposable olacak şekilde düzeltildi.

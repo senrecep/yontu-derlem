@@ -1,0 +1,5 @@
+Fix menu button not responding to taps on mobile
+
+The menu button ignored touch input on small screens, so mobile
+users could not open the navigation menu. Make sure tap events
+reach the button so the menu opens on touch devices.

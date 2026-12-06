@@ -1,0 +1,3 @@
+Resize oversized photos before saving uploads
+
+Scale down photos that exceed 4,000 pixels before saving them.

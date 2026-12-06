@@ -1,0 +1,1 @@
+E-posta doğrulama bağlantısının geçerlilik süresini 24 saate indir

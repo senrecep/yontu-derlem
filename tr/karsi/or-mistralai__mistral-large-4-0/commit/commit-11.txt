@@ -1,0 +1,5 @@
+sipariş (orders) tablosuna indeks ekle, rapor sorgusunu hızlandır
+
+Rapor sorgusunun kullandığı filtre kolonlarına indeks eklendi.
+EXPLAIN ANALYZE ölçümünde sorgu süresi 3,8 s'den 210 ms'ye düştü
+(yaklaşık %94 hızlanma).

@@ -1,0 +1,4 @@
+"table" içerikleri üzerinde iyileştirmeler...
+
+Margin ve Padding içerikleri güncellendi.
+Açıklama satırları güncellendi.

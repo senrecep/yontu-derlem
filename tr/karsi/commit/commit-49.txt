@@ -1,0 +1,1 @@
+Excel içe aktarımında boş satırlar atlanacak şekilde düzenlendi

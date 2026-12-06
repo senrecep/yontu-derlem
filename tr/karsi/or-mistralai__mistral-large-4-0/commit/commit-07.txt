@@ -1,0 +1,3 @@
+Bağımlılıkları güncelle ve [kütüphane]'yi ana sürüme yükselt
+
+Diğer bağımlılıklar en son sürümlere güncellendi. [Kütüphane] ana sürüm (major) değişimine uğradı; kırıcı değişiklikler (breaking changes) kontrol edilerek gerekli kod düzenlemeleri yapıldı.

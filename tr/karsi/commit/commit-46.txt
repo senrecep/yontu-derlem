@@ -1,0 +1,6 @@
+Harita bileşeni yüklenirken sayfanın donması giderildi
+
+Harita bileşeni sayfa açılırken hemen yüklendiği için ana iş parçacığı
+kilitleniyor ve sayfa donuyordu. Bileşen artık geç yükleniyor; yalnızca
+gerektiğinde içe aktarılıyor. Böylece ilk açılış hızlanıyor ve sayfa
+yüklenirken arayüz donmuyor.

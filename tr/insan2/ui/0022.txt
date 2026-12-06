@@ -1,0 +1,40 @@
+Yarına Dek Geçici Olarak Devre Dışı Bırakıldı
+Gece ışığı ekran rengini daha sıcak yapar. Bu göz yorgunluğunu ve uykusuzluğu önlemeye yardımcı olur.
+Zamanlama
+Gün Batımından Gün Doğumuna
+Elle
+Şu Zamandan
+ÖÖ
+ÖS
+Şu Zamana
+Ekranlar
+Bağlanan ekranların ya da projektörlerin nasıl kullanılacağını seçin
+Bilinmeyen
+Bölüm
+Genel Görünüm
+Öntanımlı Uygulamalar
+Çıkarılabilir Ortam
+Yapılacak şeyi sor
+Hiçbir şey yapma
+Klasör aç
+Diğer Ortamlar
+Ses CD’leri için bir uygulama seç
+Video DVD’leri için bir uygulama seç
+Müzik çalar bağlandığında çalıştırılacak uygulamayı seçin
+Kamera bağlandığında çalıştırılacak uygulamayı seçin
+Yazılım CD’leri için bir uygulama seç
+ses DVD’si
+boş Blu-ray diski
+boş CD diski
+boş DVD diski
+boş HD DVD diski
+Blu-ray video diski
+e-kitap okuyucu
+HD DVD video diski
+Resim CD’si
+Süper Video CD
+Windows yazılımı
+Öntanımlı Uygulamaları Yapılandır
+Hakkında
+Sisteminiz hakkında bilgi edinin
+Ayrıntılar

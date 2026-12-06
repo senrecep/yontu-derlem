@@ -1,0 +1,7 @@
+Exit process with code 1 on errors
+
+This commit required a pretty big refactor:
+
+* Enforce ES6 features (const, fat arrows, destructuring...)
+* Try to harmonize and unify Bacon streams (and error handling)
+* Safer usage of "colors" package

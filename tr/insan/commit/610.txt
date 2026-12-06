@@ -1,0 +1,3 @@
+makina kodu popup içinde required özelliği kaldırıldı
+
+makina kodu popup içinde required özelliği kaldırıldı

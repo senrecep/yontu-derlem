@@ -1,0 +1,1 @@
+FIX: on tanimli sube testi duzeltildi, on tanimli sube olusturma post  hook duzeltildi, model duzenlendi, test datasi eklendi

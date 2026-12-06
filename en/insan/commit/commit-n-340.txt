@@ -1,0 +1,5 @@
+Add variation group name to Banners page
+
+This fixes an accessibility error that Lighthouse discovered.
+Without this change, the heading order goes h1, h3.
+This adds the missing h2.

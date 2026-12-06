@@ -1,0 +1,3 @@
+Add manager cluster to the architecture diagram
+
+This change is connected to https://github.com/ministryofjustice/cloud-platform/issues/1759 and relates to the addition od an EKS cluster to manage critical components such as Prometheus

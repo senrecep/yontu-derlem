@@ -1,0 +1,1 @@
+ADD, UI grid ekranı için gerekli api sağlandı. rref #5612

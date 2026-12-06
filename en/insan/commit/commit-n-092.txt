@@ -1,0 +1,3 @@
+test(namespace): use client-go interface to cross-reference namespaces
+
+This will replace the terratest method of using the kubectl client on a machine. This allows us to control the output better and be more efficient with API calls.

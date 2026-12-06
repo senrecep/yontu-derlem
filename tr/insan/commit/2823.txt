@@ -1,0 +1,3 @@
+Update README.md
+
+Açıklama Satırları ile Çalışmak ve Genel Font Özellikleri hakkında ve alt konu başlıklarında genel birer tanım yazdım ve kod örnekleri ile destekledim.

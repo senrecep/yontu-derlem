@@ -1,0 +1,40 @@
+Altyazı ayarları
+Altyazılar
+Kapalı
+Açık
+Dili otomatik algıla
+Türkçe
+İngilizce
+Almanca
+Fransızca
+Daha fazla dil yükle
+Altyazıyı indir
+Yerel dosyadan aç
+Boyut
+Küçük
+Orta
+Büyük
+Çok büyük
+Yazı tipi
+Yazı rengi
+Arka plan rengi
+Kenarlık
+Anahat
+Gölge
+Konum
+Alt
+Üst
+Senkronizasyon
+0,5 saniye erken göster
+0,5 saniye geç göster
+Sıfırla
+Varsayılanlara dön
+Ayarları kaydet
+Altyazının ekranda nerede görüneceğini seçin
+Videonun sesiyle altyazının hizasını ayarlar
+Bu video için altyazı bulunamadı
+Altyazı dosyası yüklenemedi
+Desteklenmeyen dosya biçimi
+Ağ hatası: altyazılar alınamıyor
+Bağlantınızı kontrol edip yeniden deneyin
+Seçilen dil bu videoda mevcut değil

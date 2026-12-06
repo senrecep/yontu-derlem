@@ -1,0 +1,6 @@
+Replace MurmurHash with SipHash.
+
+The siphash implementation is borrowed from csiphash:
+https://github.com/majek/csiphash
+
+The hash key is initialized randomly at the program startup.

@@ -1,0 +1,35 @@
+Geçişler
+Efekt Seçenekleri
+Önizleme
+Tümüne Uygula
+Fare Tıklatmasında İlerle
+Otomatik Geçiş Süresi
+Süre
+Gecikme
+Geçiş Sesi
+Hafif Solma
+Sayfa Kıvrılması
+Yatay Süpürme
+Küp Dönüşü
+Morf Geçişi
+Parçalanma
+Dikey Bölünme
+Dairesel Açılma
+Rüzgâr Efekti
+Geçiş Yok
+Diğer Sesler...
+Döngüyü Sonraki Sese Kadar Sürdür
+Zamanlama Ayarları
+Yalnızca Seçili Slaytlara Uygula
+Bu slayt için geçiş efektini canlı önizleyin.
+Geçiş hızını saniye cinsinden ayarlayın.
+Seçilen geçiş efektini sunumdaki tüm slaytlara kopyalar.
+Efekt yönünü ve varyasyonunu buradan değiştirebilirsiniz.
+Otomatik ilerleme için slaytta bekleme süresi belirleyin.
+Geçersiz süre: Lütfen 0,1 ile 59 saniye arasında bir değer girin.
+Seçilen ses dosyası biçimi desteklenmiyor.
+3B geçiş efektleri mevcut grafik donanımınız tarafından desteklenmiyor.
+Morf geçişi uygulanamadı; slaytlar arasında eşleşen nesne bulunamadı.
+Otomatik geçiş süresi slayt üzerindeki medya oynatma süresinden kısa olamaz.
+Geçiş efekti kaldırıldı.
+Özel Geçiş Kitaplığı

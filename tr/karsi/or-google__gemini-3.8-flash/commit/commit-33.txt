@@ -1,0 +1,3 @@
+chore(lint): lint kurallarını sıkılaştır ve uyarıları gider
+
+Kod kalitesini ve tutarlılığını artırmak amacıyla linter yapılandırması güncellendi. Yeni kuralların tetiklediği tüm uyarı ve biçimlendirme hataları düzeltildi.

@@ -1,0 +1,4 @@
+page access control dispatch event fonksiyon değiştirildi
+
+page access control dispatch event fonksiyon değiştirildi, artık global
+config dosyasından değil sayfa erişim nesnesinden bakıyor

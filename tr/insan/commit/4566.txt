@@ -1,0 +1,4 @@
+👨‍🔧 Hata düzeltmesi ve temizleme
+
+- 🧹 Store yapısı kaldırıldı
+- 👨‍🔧 URL kontrolü düzeltildi

@@ -1,0 +1,1 @@
+Rename dosya-dizin-listeleme.md to readme.md

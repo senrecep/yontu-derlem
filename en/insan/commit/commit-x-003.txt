@@ -1,0 +1,3 @@
+Run unit tests on pull requests to develop branch.
+
+  They can intervene on their respective feature branches before any merge to develop.

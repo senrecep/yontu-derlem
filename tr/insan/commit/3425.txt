@@ -1,0 +1,3 @@
+Kamyon Satış Sayfasının Dil düzenlemeleri yapıldı.
+
+Servisten gelen Title bilgileri yerine statik başlıklar kullanılarak dil dosyaları düzenlendi.

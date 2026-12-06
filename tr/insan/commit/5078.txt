@@ -1,0 +1,6 @@
+Personel Veri Güncelleme
+
+15.34   22.05.2022   Pazar
+---------------------------------------------
+Personel Veri Güncelleme ekranı eklendi.
+Frontend genel tasarımı tamamlandı.

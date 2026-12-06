@@ -1,0 +1,14 @@
+Replace third-party logging library with standard library logger
+
+The external logging dependency gave us more than we needed. We only
+used basic leveled output, and the standard library logger covers that
+without adding another package.
+
+Dropping the dependency makes the dependency tree smaller, cuts the
+build and maintenance work that comes with keeping it updated, and
+removes a source of possible supply-chain and compatibility problems.
+It also makes the code easier for contributors to follow, because the
+standard logger is familiar and well documented.
+
+Logging behavior is unchanged except for small formatting differences
+in the output.

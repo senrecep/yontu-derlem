@@ -1,0 +1,3 @@
+Amend apprenticeship? method to return a boolean
+
+This is semantically more correct. I've changed the method being used in basic details to "apprenticeship"

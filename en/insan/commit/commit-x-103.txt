@@ -1,0 +1,5 @@
+Remove usages of flushDelayedKeyEvents
+
+I'm not sure about this commit, but currently it seems like this method does nothing because of fixes in JBR
+
+See 39265c4773de6a8e26e7ac376428687e1332dffe in IJ repository

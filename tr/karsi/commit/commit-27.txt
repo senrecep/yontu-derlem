@@ -1,0 +1,5 @@
+Oturum açma denemelerine hız sınırı eklendi
+
+Kaba kuvvet saldırılarını önlemek için oturum açma denemeleri
+dakikada beşle sınırlandırıldı. Sınır aşıldığında sonraki
+denemeler bir sonraki dakikaya kadar reddedilir.

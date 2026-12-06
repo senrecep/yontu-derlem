@@ -1,0 +1,40 @@
+1 ile %u arasında bir sayı girin:
+Bir uygulama seç:
+İS güncellemeleri kuruldu
+Son olarak kurulan güncellemeler gözden geçirme için uygun
+Değişikliklerin etkili olması için yeniden başlatmanız gerekiyor.
+Uygulama kullanıma hazır.
+Başlat
+Üçüncü Taraf Yazılım Kurulsun mu?
+Üçüncü Taraf Yazılım Deposu Etkinleştirilsin mi?
+Kuruluma devam etmek için bu yazılım deposu etkinleştirilmelidir.
+%s yazılımını kurmak ya da kullanmak, bazı ülkelerde yasa dışı olabilir.
+Bu kod çözücüyü kurmak ya da kullanmak, bazı ülkelerde yasa dışı olabilir.
+Bir Daha Uyarma
+Etkinleştir ve Kur
+Paket yöneticisinden gelen hata ayrıntıları:
+Ayrıntılar
+Güncellemeler kuruldu
+Bunların etkili olması için yeniden başlatmanız gerekiyor.
+Şimdi Değil
+Çizgi dizisi şiddeti yok
+Çizgi karakterler güvensiz durumlarda
+Çizgi karakterler saldırgan çatışma halinde
+Çizgi karakterlerin dahil olduğu görsel şiddet
+Fantezi şiddeti yok
+Güvensiz durumlardaki karakterler gerçeklikten kolayca ayırt edilebilir
+Agresif çatışma içindeki karakterler gerçeklikten kolayca ayırt edilebilir
+Gerçeklikten kolayca ayırt edilebilen canlı şiddet
+Gerçekçi şiddet yok
+Hafif gerçekçi karakterler güvenli olmayan durumlarda
+Agresif çatışma içindeki gerçekçi karakterlerin betimlemesi
+Gerçekçi karakterleri ilgilendiren canlı şiddet
+Kan dökme yok
+Gerçekçi olmayan kan dökme
+Gerçekçi kan dökme
+Kan dökme betimlemeleri ve vücut parçalarının sakatlanması
+Cinsel şiddet yok
+Tecavüz veya diğer şiddetli cinsel davranış
+Alkole atıf yok
+Alkollü içeceklere atıflar
+Alkollü içeceklerin kullanımı

@@ -1,0 +1,9 @@
+🚀 Yeni version 2.1.0
+
+- 📑 Yapılandırma dosyasının adı yenilendi
+- 🍱 Integration yapısı eklendi
+- 💒 Tüm yapılar tek dosya altında toplandı
+- ✍ Detaylı açıklamalar eklendi
+- ✨ Optimizasyon çalışması yapıldı
+- 🐞 Hata düzeltmesi
+- 🧪 Test yapılandırması yenilendi

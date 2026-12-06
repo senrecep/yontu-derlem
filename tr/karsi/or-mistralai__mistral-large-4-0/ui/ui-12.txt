@@ -1,0 +1,40 @@
+Bul
+Değiştir
+Aranacak:
+Değiştirilecek:
+Sonrakini bul
+Öncekini bul
+Değiştir
+Değiştir ve sonrakini bul
+Tümünü değiştir
+Tümünü bul
+Kapat
+Büyük/küçük harfe duyarlı
+Yalnızca tam sözcük eşleştir
+Düzenli ifade kullan
+Kelime kaydırma
+Seçim içinde ara
+Açık belgelerde ara
+Tüm projede ara
+Yön: Aşağı
+Yön: Yukarı
+Döngüsel arama
+Eşleşmeleri vurgula
+Arananları say
+Ayarları sıfırla
+Arama geçmişi
+Aranacak metni buraya yazın
+Değiştirme metni boş bırakılırsa silinir
+Bul ve Değiştir
+Gelişmiş seçenekler
+Düzenle > Bul ve Değiştir...
+Sonuçlar: 128 eşleşme bulundu
+Değiştirme tamamlandı: 42 eşleşme değiştirildi
+Arama tamamlandı, eşleşme bulunamadı
+Geçersiz düzenli ifade: sözdizimi hatası
+Arama metni boş olamaz
+Maksimum eşleşme sayısına ulaşıldı (10.000); arama durduruldu
+Salt okunur belge: değiştirme yapılamaz
+Bu işlem geri alınamaz. Tüm eşleşmeler değiştirilsin mi?
+İpucu: F3 sonrakini, Shift+F3 öncekini bulur
+Sayfanın sonuna ulaşıldı. Baştan devam edilsin mi?

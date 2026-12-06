@@ -1,0 +1,38 @@
+Kredi Kartı ile Öde
+Banka Kartı ile Öde
+Havale / EFT
+Kapıda Ödeme Seçeneği
+Kart Numarasını Girin
+Son Kullanma Tarihi (AA/YY)
+Güvenlik Kodu (CVC)
+Kart Üzerindeki İsim
+Ödemeyi Tamamla
+Sepete Dön
+Adres Bilgilerini Güncelle
+Fatura Bilgilerini Güncelle
+Kupon Kodu Uygula
+İndirim Kodunu Gir
+Taksit Seçeneklerini Görüntüle
+Toplam Tutar
+Ödenecek Tutar
+Geçersiz kart numarası.
+Lütfen geçerli bir son kullanma tarihi girin.
+Güvenlik kodu hatalı.
+Bu alan zorunludur.
+Kart bilgileriniz güvende.
+SSL ile şifrelenmiş bağlantı
+Yeni Kart Ekle
+Bu kartı kaydet
+Kaydet ve Devam Et
+Ödeme Başarısız
+Beklenmeyen bir hata oluştu.
+Sipariş özeti
+Sözleşmeyi okudum, onaylıyorum.
+Mesafeli Satış Sözleşmesi
+Gizlilik Politikası
+Hediye Kartı Kullan
+Puan Kullan
+Geçersiz indirim kodu.
+Bu kupon süresi dolmuş.
+Kart numarası eksik.
+Lütfen tüm alanları kontrol edin.

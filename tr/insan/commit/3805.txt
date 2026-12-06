@@ -1,0 +1,1 @@
+ADD, Etkinlik basvuru testler tamamlandi. rref #5736

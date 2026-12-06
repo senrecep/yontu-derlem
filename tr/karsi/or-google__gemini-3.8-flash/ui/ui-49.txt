@@ -1,0 +1,35 @@
+Aboneliği İptal Et
+Planı Değiştir
+Ödeme Yöntemi Ekle
+Faturayı İndir
+Faturalandırma Geçmişi
+Bir sonraki ödeme 14 Mayıs tarihinde kartınızdan tahsil edilecektir.
+Kart bilgileriniz doğrulanamadı, lütfen kontrol edip tekrar deneyin.
+Yıllık plana geçerek iki ay ücretsiz kullanım kazanın.
+Varsayılan Kart Olarak Ayarla
+Fatura Bilgilerini Güncelle
+Kartınızın son kullanma tarihi geçmiş.
+CVV kodu, kartınızın arka yüzündeki 3 haneli güvenlik numarasıdır.
+Otomatik Yenilemeyi Kapat
+Yetersiz bakiye nedeniyle son ödeme işlemi gerçekleştirilemedi.
+Promosyon Kodu Uygula
+Geçersiz veya süresi dolmuş kupon kodu.
+İptal talebiniz mevcut fatura döneminin sonunda geçerli olacaktır.
+Şimdi Öde
+Kurumsal Fatura Talebi
+Aboneliğiniz askıya alındı; erişimi sürdürmek için lütfen borcunuzu ödeyin.
+Mevcut Planım
+Kullanım Detayları ve Limitler
+Fatura Adresi Ekle
+Değişiklikleri Kaydet
+Bu işlem geri alınamaz, emin misiniz?
+Lütfen geçerli bir 16 haneli kart numarası giriniz.
+Aboneliği Yeniden Başlat
+Paketinizi dilediğiniz zaman ek ücret ödemeden yükseltebilirsiniz.
+Bankanız işlemi onaylamadı, lütfen müşteri hizmetleriyle görüşün.
+Bekleyen Ödeme
+Aboneliği 1 Ay Duraklat
+Güncel e-arşiv faturanız kayıtlı e-posta adresinize gönderildi.
+Ödeme Yöntemlerini Yönet
+Lütfen zorunlu alanları boş bırakmayınız.
+Yedek Ödeme Yöntemi Belirle

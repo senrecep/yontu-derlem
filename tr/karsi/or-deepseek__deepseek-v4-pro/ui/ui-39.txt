@@ -1,0 +1,35 @@
+Yakala
+İptal
+Kaydet
+Farklı Kaydet
+Panoya Kopyala
+Paylaş
+Ayarlar
+Çıkış
+Dosya Menüsü
+Düzen Menüsü
+Görünüm Menüsü
+Araçlar Menüsü
+Yardım Menüsü
+Tam Ekran Yakala
+Pencere Yakala
+Bölge Seç
+Kaydırmalı Yakala
+Zamanlayıcı
+İmleci Göster
+Sesle Bildir
+Bildirim Alanında Göster
+Başlangıçta Otomatik Başlat
+Kısayol Tuşlarını Özelleştir
+Gecikme Süresini Ayarla
+Hedef Klasör Seç
+Dosya Adı Şablonu
+Görüntü Kalitesini Ayarla
+Çıktı Biçimi Seç
+Yakalamayı başlatmak için tıklayın
+Dosya başarıyla kaydedildi
+Yakalama başlatılamadı
+Bellek yetersiz
+Dosya kaydedilemedi
+Geçersiz dosya adı
+Alan seçilmedi

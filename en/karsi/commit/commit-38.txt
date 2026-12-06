@@ -1,0 +1,8 @@
+Fix date picker first day of week for some locales
+
+The date picker always started the week on the same day regardless of
+locale, so the calendar grid was misaligned for locales whose week
+starts on a different day (e.g. Monday in most of Europe, Saturday in
+some Middle Eastern locales). Derive the first day of the week from
+the active locale and use it to order the weekday headers and lay out
+the calendar.

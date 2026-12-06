@@ -1,0 +1,1 @@
+Hedef bazlı rapora hedef validatorü geri alındı.

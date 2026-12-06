@@ -1,0 +1,4 @@
+npm modüllerine güncelleme
+
+React native run larken gradlew clean gerekiyor
+https://stackoverflow.com/a/43361999/12734824

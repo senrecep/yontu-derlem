@@ -1,0 +1,1 @@
+Credential bilgilerinin environment'lara göre ayarlanması sağla

@@ -1,0 +1,41 @@
+Yedeklemeyi Başlat
+Şimdi Yedekle
+Yedeklemeyi Duraklat
+Yedeklemeyi İptal Et
+Geri Yükle
+Hedef Klasörü Seç
+Kaynak Ekle
+Zamanlamayı Düzenle
+Yedekleme Planını Kaydet
+Planı Sil
+Ayarlar
+Günlükleri Aç
+Yedekleme Geçmişi
+Doğrulamayı Çalıştır
+Şifrelemeyi Aç
+Sıkıştırmayı Kapat
+Buluta Gönder
+Yerel Diske Kaydet
+Dışa Aktar
+İçe Aktar
+Kapat
+Yardım
+Son yedeklemenin durumunu gösterir
+Yedeklenecek klasörleri seçmek için tıklayın
+Yedekleme bitene kadar pencereyi kapatmayın
+Yalnızca değişen dosyalar kopyalanır
+Kaynak klasörler taranıyor
+Dosya listesi hazırlanıyor
+Arşiv oluşturuluyor
+Veriler sıkıştırılıyor
+Bütünlük denetimi yapılıyor
+Yedekleme tamamlandı
+Hedef konum bulunamadı
+Diskte yeterli boş alan yok
+Dosya kullanımda olduğu için atlandı
+Ağ bağlantısı kesildi
+Erişim izni reddedildi
+Yedekleme dosyası bozuk
+Parola doğrulanamadı
+Hedef yol geçersiz
+Geri yükleme başarısız oldu

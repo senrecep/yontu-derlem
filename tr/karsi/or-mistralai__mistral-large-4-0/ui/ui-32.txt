@@ -1,0 +1,38 @@
+Görevi kaydet
+Değişiklikleri geri al
+İptal et
+Görevi ata
+Kendime ata
+Öncelik ata
+Son tarih ekle
+Başlangıç tarihi
+Etiket ekle
+Alt görev oluştur
+Bağımlılık ekle
+Yorum yaz
+Dosya ekle
+Bağlantı kopyala
+Görevi kopyala
+Panoya taşı
+Listeye taşı
+Görevi arşivle
+Arşivden çıkar
+Görevi kalıcı olarak sil
+Açıklamayı düzenle
+Kartı genişlet
+Aktivite geçmişi
+Bildirimleri aç
+Görevi tamamlandı olarak işaretle
+Grupla: Durum
+Grupla: Öncelik
+Sırala: Son tarih
+Filtreleri uygula
+Filtreleri temizle
+Sürükleyerek kartın sırasını değiştirin
+Bu kart kilitli, düzenlemek için kilidi kaldırın
+Bu alan zorunludur
+Son tarih geçmiş bir tarihe ayarlanamaz
+Dosya boyutu 25 MB sınırını aşıyor
+Değişiklikler kaydedilemedi, bağlantınızı kontrol edip tekrar deneyin
+Bu göreve atanmış 5 kişi var, yine de taşımak istiyor musunuz?
+Yorum en az 2 karakter olmalıdır

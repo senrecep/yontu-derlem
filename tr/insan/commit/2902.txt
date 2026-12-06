@@ -1,0 +1,1 @@
+git bash ile git temel komutlari readme dosyası hazirlandı, resimler eklendi

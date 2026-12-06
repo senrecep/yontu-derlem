@@ -1,0 +1,5 @@
+--WebAPI--
+RentalDto'a ödeme durumu için isPaid alanı eklendi.
+
+Front-End
+Kira listeleme sayfasına ödeme yapılıp yapılmadığına dair detay i18nselect pipe kullanılarak gösterildi.

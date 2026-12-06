@@ -1,0 +1,40 @@
+Ping verisi kaynağı:
+Şu anki ping verileri
+Güncel veriler
+Arşivlenmiş ping verileri
+Alt oturum verilerini göster
+Ping'i seçin:
+Ping türü
+Ping
+Bugün
+Dün
+Daha eski
+Telemetri Verileri
+Geçerli depo:
+Daha fazla bilgi almak mı istiyorsunuz?
+Firefox Veri Belgeleri, veri araçlarlarımızla nasıl çalışabileceğinize dair rehberleri içerir.
+Firefox Telemetri istemcisi belgeleri kavram tanımlarını, API belgelerini ve veri referanslarını içerir.
+Telemetri panoları Mozilla'nın Telemetri aracılığıyla aldığı verileri görselleştirmenize olanak tanır.
+Sonda sözlüğü Telemetri’nin topladığı sondalarla ilgili ayrıntıları ve açıklamaları içerir.
+JSON görüntüleyicide aç
+Ana Sayfa
+Genel Veriler
+Ortam Verileri
+Oturum Bilgisi
+Değişkenler
+Anahtarlı Skalerler
+Histogramlar
+Anahtarlı Histogramlar
+Olaylar
+Basit Ölçümler
+Yavaş SQL Deyimleri
+Eklenti Ayrıntıları
+Yakalanan Yığınlar
+Geç Yazmalar
+Ham yük
+Ham JSON
+NOT: Yavaş SQL hata ayıklaması etkin durumda. Tam SQL dizgileri aşağıdaki gösterilebilir ama Telemetri'ye gönderilmezler.
+Yığınların fonksiyon adlarını topla
+Ham yığın verilerini göster
+yayın verilerini
+açık

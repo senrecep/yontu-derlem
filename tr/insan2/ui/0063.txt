@@ -1,0 +1,40 @@
+Lisansı göster
+'%NAME' isimli eklentiyi kurmak üzeresiniz. Kuruluma devam etmek için 'Tamam' tuşuna tıklayın. Kurulumu durdurmak için 'İptal' tuşuna tıklayın.
+Eklenti kurulumu şimdilik kapalıdır. Daha fazla bilgi için sistem yöneticinizle görüşün.
+Eklenti kaldırılması şimdilik kapalıdır. Daha fazla bilgi için sistem yöneticinizle görüşün.
+'%NAME' isimli eklentiyi kaldırmak üzeresiniz. Eklentiyi kaldırmak için 'Tamam' tuşuna tıklayın. Eklentiyi kaldırmaktan vazgeçmek için 'İptal' tuşuna tıklayın.
+Çok kullanıcılı ortamlarda paylaşılan eklentileri değiştirirken diğer kullanıcıların aynı %PRODUCTNAME ile çalışmadıklarından emin olun. Eklentiyi kaldırmak için 'Tamam' tuşuna tıklayın. Eklentiyi kaldırmaktan vazgeçmek için 'İptal' tuşuna tıklayın.
+Çok kullanıcılı ortamlarda paylaşılan eklentileri değiştirirken diğer kullanıcıların aynı %PRODUCTNAME ile çalışmadıklarından emin olun. Eklentiyi etkinleştirmek için 'Tamam' tuşuna tıklayın. Eklentiyi etkinleştirmekten vazgeçmek için 'İptal' tuşuna tıklayın.
+Çok kullanıcılı ortamlarda paylaşılan eklentileri değiştirirken diğer kullanıcıların aynı %PRODUCTNAME ile çalışmadıklarından emin olun. Eklentiyi kapatmak için 'Tamam' tuşuna tıklayın. Eklentiyi kapatmaktan vazgeçmek için 'İptal' tuşuna tıklayın.
+'%Name' eklentisi bu bilgisayarda çalıştırılamaz.
+Eklentiler kuruluyor...
+Kurulum bitti
+Hata yok.
+%NAME eklentisi indirilirken hata oluştu.
+Hata mesajı:
+%NAME eklentisi kurulurken hata oluştu.
+%NAME eklentisi için lisans anlaşması reddedildi.
+Eklenti kurulmayacak.
+Bilinmeyen
+Eklenti LibreOffice referans sürüm %VERSION ve yukarısına ihtiyaç duymakta
+Eklenti LibreOffice referans sürüm %VERSION sonrasını desteklememektedir
+Kullanılabilir yeni güncelleme yok.
+Kurulabilir güncelleme yok. Yok sayılan veya kapatılan güncellemeleri görmek için 'Tüm güncellemeleri göster' kontrol kutusunu işaretleyin.
+Bir hata meydana geldi:
+Bilinmeyen hata.
+Bu eklenti için daha fazla kullanılabilir açıklama yok.
+Eklenti güncellenemedi, çünkü:
+Gerekli %PRODUCTNAME sürümü uyumlu değil:
+tarayıcı tabanlı güncelleme
+Sürüm
+Bu güncelleme yoksayılacak.
+Uygulama başlatılamadı.
+Yapılandırma dizini "$1" bulunamadı.
+Kurulum veri yolu geçersiz.
+Bir iç hata meydana geldi.
+Yapılandırma dosyası "$1" hatalı.
+Yapılandırma dosyası "$1" bulunamadı.
+Yapılandırma dosyası "$1" bu sürümü desteklemiyor.
+Kullanıcı arayüzü dili sonlandırılamadı.
+Kullanıcı kurulumu tamamlanamadı.
+Yapılandırma hizmeti mevcut değil.

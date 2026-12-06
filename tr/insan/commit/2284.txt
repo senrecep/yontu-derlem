@@ -1,0 +1,4 @@
+Yönlendirme hatasını düzelt
+
+Kullanıcı profillerinden yapılan mernis isteklerinde \n
+kullanıcıyı yine profil sayfasına yönlendir.

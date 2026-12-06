@@ -1,0 +1,35 @@
+Aranan
+Değiştirilecek
+Sonrakini Bul
+Öncekini Bul
+Değiştir
+Tümünü Değiştir
+Tümünü Say
+Büyük/küçük harf duyarlı
+Yalnızca tam sözcükleri eşleştir
+Düzenli ifade kullan (Regex)
+Belge sonuna gelindiğinde başa dön
+Yalnızca seçili metinde ara
+Arama Kapsamı
+Geçerli Belge
+Açık Olan Tüm Belgeler
+Geçerli Proje Klasörü
+İptal
+Kapat
+Eşleşme bulunamadı.
+Arama kutusu boş bırakılamaz.
+Toplam %d eşleşme bulundu.
+%d eşleşme başarıyla değiştirildi.
+Geçersiz düzenli ifade sözdizimi.
+Belge salt okunur olduğu için değişiklik yapılamıyor.
+Aranacak metni veya ifadeyi buraya girin
+Yeni metni buraya girin
+Dosyalarda Bul ve Değiştir
+Arama geçmişini temizle
+Kaçış karakterlerini etkinleştir (\n, \t)
+Alt dizinleri dahil et
+Hariç tutulacak dosya filtreleri
+Büyük/küçük harf eşleştirmesini aç/kapat (Alt+C)
+Düzenli ifade kipini etkinleştir (Alt+R)
+Belgenin sonuna ulaşıldı, arama baştan sürdürülüyor.
+Seçili aralıkta değiştirilecek öğe bulunamadı.

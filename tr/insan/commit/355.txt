@@ -1,0 +1,3 @@
+ddslick ve bootstrap-modal plugin leri eklendi/değiştirildi
+
+ddslick ve bootstrap-modal plugin leri eklendi/değiştirildi

@@ -1,0 +1,11 @@
+Güncelleme yapıldı. (v1.1)(28.08.2021)
+
+-- Versiyon sürümü kontrolüne geçildi.
+-- Küçük düzeltmeler yapıldı.
+-- Takip Ettiğim İnstagram Hesapları alanına eklemeler yapıldı.
+-- Bookmarks , Social Klasörü alanına eklemeler yapıldı.
+-- Bookmarks , Document Klasörü alanına eklemeler yapıldı.
+-- Bookmarks , Css Klasörü alanına eklemeler yapıldı.
+-- Bookmarks , Js Klasörü alanına eklemeler yapıldı.
+-- Bookmarks , Js Klasörün altına Reactjs ve Vuejs alt klasörleri oluşturuldu ve içerikleri eklendi.
+-- Oluşturulan yeni klasörler için iconlar eklendi.

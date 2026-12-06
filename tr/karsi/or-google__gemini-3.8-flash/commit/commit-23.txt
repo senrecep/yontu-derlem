@@ -1,0 +1,3 @@
+Test verisi üretim betiği yeniden yazıldı
+
+Daha esnek, sürdürülebilir ve verimli bir yapı sağlamak amacıyla test verilerini oluşturan betik baştan tasarlandı.

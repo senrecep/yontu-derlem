@@ -1,0 +1,4 @@
+skip: Update marked module version
+
+Is to get rid the possible security issue.
+The issue should be solved from the egjs-jsdoc-template

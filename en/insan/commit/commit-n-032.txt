@@ -1,0 +1,5 @@
+Standardise on 'config' over options
+
+This matches what we're doing within components after a discussion when we spiked the config merging [1].
+
+[1]: https://github.com/alphagov/govuk-frontend/pull/2810#discussion_r955178143

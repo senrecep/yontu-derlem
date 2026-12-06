@@ -1,0 +1,41 @@
+Biçimlendir
+Bölümü Sil
+Uyarı: Bu işlem diskteki tüm verileri kalıcı olarak silecek.
+Sürücüyü Güvenle Çıkar
+Diskleri Yeniden Tara
+Birim Harfi ve Yolu Değiştir
+Sürücüyü Çevrimdışı Yap
+Sürücüyü Çevrimiçi Yap
+Bu bölüm sistem tarafından kullanılıyor; önce açık uygulamaları kapatın.
+GPT'ye Dönüştür
+MBR'ye Dönüştür
+İpucu: Birimi küçültmeden önce birleştirme yapmanız önerilir.
+Yeterli boş alan yok; en az 512 MB boş alan gerekiyor.
+Değişiklikleri Uygula
+Değişiklikleri Geri Al
+SMART Durumunu Görüntüle
+Uyarı: Sürücüde 12 yeniden atanmış sektör bulundu, yedek almanız önerilir.
+Disk salt okunur bağlı; yazma işlemleri devre dışı bırakıldı.
+Sürücü meşgul, işlem tamamlanamadı.
+Kurtarma bölümünü silmek sistemi önyüklenemez hâle getirebilir.
+Yönetici Olarak Yeniden Başlat
+Ayrıntıları Göster
+Ayrıntıları Gizle
+Bitişik Alanla Birleştir
+Bölümü Genişlet
+Bölüm tablosu okunamadı (hata kodu 0x8007045D).
+Bağlama Noktası Ekle
+Biçimlendirmek için önce birimin bağlantısını kesmelisiniz.
+İpucu: Askıya alınan işlemler yeniden başlatmadan sonra tamamlanır.
+Onaylamak için kutuya SİL yazın.
+Vazgeç
+Yine de Devam Et
+Disk 1 çıkarıldı, görünüm yenileniyor.
+Hata: Hedef disk, kaynak diskten daha küçük.
+Uyarı: BitLocker şifrelemesi etkin; devam etmeden önce korumayı askıya alın.
+Dosya sistemi RAW olarak görünüyor, onarım gerekiyor.
+Yeniden Dene
+Günlüğü Kaydet
+Sürücü sıcaklığı 58 °C, güvenli eşik değerinin üzerinde.
+İşlem geri alınamaz: ayrılmış alan kalıcı olarak silinecek.
+Bölüm boyutu 2 TB sınırını aşıyor; MBR düzeni desteklemiyor.

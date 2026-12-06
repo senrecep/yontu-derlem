@@ -1,0 +1,40 @@
+HTTP üzerinden DNS’i yapılandır.
+Başlangıçta varsayılan tarayıcı kontrolünü devre dışı bırak.
+İndirme klasörünü ayarla ve kilitle.
+İçerik engellemeyi etkinleştir veya devre dışı bırak ve isteğe bağlı olarak kilitle.
+Encrypted Media Extensions’ı etkinleştir veya devre dışı bırak ve isteğe bağlı olarak kilitle.
+Uzantıları yükle, kaldır veya kilitle. Yükleme seçeneğinde parametre olarak URL veya yol kullanılır. Kaldırma ve kilitleme seçeneklerinde ise uzantı kimliği kullanılır.
+Uzantı kurulumunun tüm yönlerini yönet.
+Otomatik uzantı güncellemelerini aç veya kapat.
+Firefox giriş sayfasını yapılandır.
+Flash yan uygulama kullanımını engelle ya da kullanımına izin ver.
+Varsayılan uygulama işleyicilerini yapılandır.
+false ise donanım ivmelenmesini kapat.
+Giriş sayfasını ayarla ve isteğe bağlı olarak kilitle.
+Belirli web sitelerinin eklenti yüklemesine izin ver.
+Her kurulum için ayrı bir profil oluşturmayı zorunlu tutan özelliği devre dışı bırak
+Varsayılan eski SameSite çerez davranışı ayarını etkinleştir.
+Belirtilen sitelerdeki çerezler için eski SameSite davranışına geri dön.
+Belirli web sitelerinin yerel dosyalara bağlantı vermesine izin ver.
+Yönetici tarafından yönetilen ve kullanıcı tarafından değiştirilemeyen yer imlerinin listesini yapılandır.
+Yalnızca elle güncellemeye izin ver ve kullanıcıyı güncellemeler hakkında bilgilendirme.
+Ana parola kullanılmasını zorunlu tut veya yasakla.
+Ağ tahminini (DNS prefetching) aç veya kapat.
+Yeni Sekme sayfasını etkinleştir veya devre dışı bırak.
+Firefox ile birlikte gelen varsayılan yer imlerinin ve akıllı yer imlerinin (en çok ziyaret edilenler, son kullanılan etiketler) oluşturulmasını devre dışı bırak. Not: Bu ilke yalnızca profil ilk kez çalıştırılmadan önce kullanılırsa etkili olur.
+Firefox tarayıcısının kullanıcı adı ve parolaları kaydetmeyi önermesini ayarla. true veya false olarak ayarlanabilir.
+Firefox tarayıcısının kullanıcı adı ve parolaları kaydetmeyi önermesi için varsayılan değeri ayarla. true veya false olarak ayarlanabilir.
+İlk açılış sayfasını değiştir. İlk açılış sayfasını devre dışı bırakmak istiyorsanız bu ilkeyi boş olarak ayarlayın.
+Güncelleme sonrası “Yenilikler” sayfasını değiştir. Güncelleme sonrası sayfasını devre dışı bırakmak istiyorsanız bu ilkeyi boş olarak ayarlayabilirsiniz.
+Parolaları parola yöneticisine kaydetmeyi aç.
+Dahili Firefox PDF göstericisi olan PDF.js’i devre dışı bırak veya yapılandır.
+Kamera, mikrofon, konum, bildirim ve otomatik oynatma izinlerini yapılandır.
+Görüntü içinde görüntü özelliğini aç veya kapat.
+Belirli web sitelerin varsayılan olarak açılır pencere açmasına izin ver.
+Bir tercihler alt kümesinin değerini ayarlayıp kilitle.
+Dosya indirirken nereye kaydedileceklerini sor.
+Vekil sunucu ayarlarını yapılandır.
+Uygulamada kullanılması istenen dilleri tercih sırasına göre ayarla.
+Kapanırken gezinti verilerini temizle.
+Arama çubuğunun varsayılan konumunu ayarla. Kullanıcı daha sonra özelleştirebilir.
+Arama motoru ayarlarını yapılandır. Bu ilke yalnızca Extended Support Release (ESR) sürümünde geçerlidir.

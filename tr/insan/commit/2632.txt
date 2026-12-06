@@ -1,0 +1,1 @@
+vs code icerisinde terminal kullanmadan git temel komutları readme dosyası hazırlandı

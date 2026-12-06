@@ -1,0 +1,38 @@
+Diski Biçimlendir
+Bu işlem seçili bölümdeki tüm verileri kalıcı olarak silecek.
+İptal
+Bölümü Sil
+Disk okunamadı. Bağlantıyı denetleyip yeniden deneyin.
+Değişiklikleri Uygula
+Bağlama noktasını değiştirmek için çift tıklayın.
+Yetersiz alan: Bölüm en az 512 MB olmalıdır.
+Yeniden Boyutlandır
+Bu disk şu anda kullanımda. Önce bağlantısını kesin.
+Bölüm Tablosu Oluştur
+Sistem diski değiştirilemez.
+Güvenli Kaldır
+Dosya sistemi hatalı. Onarmak ister misiniz?
+Diski Denetle
+Bekleyen işlemleri görmek için buraya tıklayın.
+İşlem tamamlanamadı: Erişim reddedildi.
+Ayrılmamış Alan
+Yönetici yetkisi gerekiyor.
+Bölümü Bağla
+Bu sürücüde kötü sektörler bulundu.
+Biçimlendirmeden önce önemli dosyalarınızı yedekleyin.
+Etiketi Düzenle
+Disk beklenmedik biçimde çıkarıldı.
+Yenile
+Seçili bölüm şifreli. Devam etmek için parolayı girin.
+Parola yanlış. Lütfen tekrar deneyin.
+Tüm Değişiklikleri Geri Al
+Bölüm boyutunu sürükleyerek ayarlayabilirsiniz.
+Disk sıcaklığı kritik düzeye ulaştı.
+Bağlantıyı Kes
+Bölüm hizalaması uygun değil; performans düşebilir.
+Disk Görüntüsü Oluştur
+Hedef disk, kaynak diskten küçük olamaz.
+Ayrıntıları Göster
+İşlem sürerken bilgisayarı kapatmayın.
+Bu dosya sistemi türü desteklenmiyor.
+Kapat

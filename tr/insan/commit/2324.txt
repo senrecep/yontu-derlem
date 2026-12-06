@@ -1,0 +1,1 @@
+Tenant yapılandırma düzenini değiştir

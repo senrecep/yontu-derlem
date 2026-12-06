@@ -1,0 +1,9 @@
+allow operations on single load generators
+
+For all the API functions exported in ponos.erl, before this commit all
+functions accepted only a list of load generators. In order to add,
+remove, init, and pause load generators, a list of load generators or
+load generator names were required.
+
+This has been changed for convenience to also allow referring to a
+single load generator.

@@ -1,0 +1,40 @@
+Kullanıcı Alıcı ya da Bilgi kullanmadan ileti göndermeye çalıştığında sor.
+Kullanıcı istenmeyen HTML göndermeye çalıştığında sor
+Kullanıcı HTML posta almak istemeyen alıcılara HTML posta göndermeye çalıştığında sor.
+Kullanıcı 10 ya da daha çok iletiyi aynı anda açmaya çalıştığında sor
+Eğer kullanıcı 10 ya da daha çok iletiyi bir kez açmayı denerse, kullanıcıya bunu gerçekten yapmak isteyip istemediğini sor.
+Çoklu ileti imlerken uyar
+Birden çok iletiyi imlerken, çıkan soru penceresini etkinleştir ya da kapat.
+Arama klasöründen iletiler silinirken sorulması
+Yineleyen iletileri arama klasöründen silmenin iletiyi yalnızca arama sonuçlarından silmediği ama kalıcı olarak sildiğini uyaran soruları kapatır/etkinleştirir.
+Klasör ağacındaki klasörün sürükle & bırak ile kopyalanıp kopyalanmayacağını sorar
+Geçerli değerler: “never” (asla) - klasör ağacında sürükle & bırak ile kopyalamaya izin vermez, “always” (her zaman) - sormadan klasör ağacında sürükle & bırak ile kopyalar, veya “ask” (sor) - (veya herhangi başka değer) kullanıcıya sorar.
+Klasörün klasör ağacında sürükle & bırak ile taşınıp taşınmayacağını sorar
+Olabilecek değerler: “never” (asla) - klasör ağacında sürükle & bırak ile taşımaya izin verme, “always” (her zaman) - klasör ağacında sürükle & bıraka sormadan izin ver, veya “ask” (sor) - (ya da başka herhangi bir değer) kullanıcıya sor.
+Liste iletilerine gizli olarak yanıtlarken kullanıcıya sor
+E-posta listesinden gelen iletiye özel yanıt yazdığınızda sizi uyarmak için çıkan yinelenen ekranları kapatır/açar.
+E-posta listesi özel yanıtları kendine yönlendirirse sor
+E-posta listesinden gelen iletiye özel yanıt yazdığınızda sizi uyarmak için çıkan yinelenen ekranları kapatır/açar, ama liste bir Yanıtlama-Adresi: başlığı ayarladığından iletiniz listeye yönlendirilir
+Birden çok alıcıyı yanıtlarken beni uyar
+Yanıtı birçok kişiye gönderirken gösterilen yineleyen uyarı ekranlarını kapatır/açar.
+Düzenleyici biçimi değiştirildiğinde ve içeriğin biçimini yitirmesi gerektiğinde sor
+Düzenleyici biçimi değiştirildiğinde ve içeriğin biçimini yitirmesi gerektiğinde yeniden karşınıza çıkan soru pencerelerini kapatır/etkinleştirir.
+Çok fazla Alıcı ve Bilgi alıcısına gönderildiğinde sor
+Çok fazla Alıcı ve Bilgi alıcısına gönderildiğinde karşınıza çıkan soru pencerelerini kapatır/etkinleştirir. “composer-many-to-cc-recips-num” eşiği tanımlar.
+Görüntülenen iletiyi yanıtlarken ya da ileti iletilirken ileti tarayıcısının kendiliğinden kapanması için plan.
+Çöp klasörlerinin çıkışta boşalt
+Tüm Çöp klasörlerini Evolutionʼdan çıkarken boşalt.
+Çıkışta çöpün boşaltılması için asgari gün
+Çıkışta çöpün boşaltılması için asgari geçmesi gereken zaman, gün olarak.
+En son Çöp Boşaltma işlemi yapıldığı zaman
+Çöp Boşaltma işleminin en son ne zaman yapıldığı, gün olarak, 1 Ocak 1970ʼden beri (Tarih başlangıcı).
+Hatanın durum çubuğunda gösterileceği zamanın saniye cinsinden miktarı.
+İletinin günlüklenmesi için düzey.
+Bu üç geçerli değere sahiptir. Hatalar için “0”. Uyarılar için “1”. Hata ayıklama iletileri için “2”.
+Özgün “Tarih” başlığı değerini göster.
+Özgün “Tarih” başlığını göster (zaman dilimi değişikse yerel zamanla). Aksi durumda “Tarih” başlığını her zaman kullanıcının yeğlediği biçimde ve yerel zaman dilimiyle göster.
+Etiketlerin Listesi ve onların ilişkilendirilen renkleri
+Evolutionʼun posta bileşeninin bildiği etiketlerin listesi. Liste renklerin HTML hex kodlamasını kullandığı ad:renk dizgilerini içerir.
+Gelen postaların gereksiz olup olmadığını denetle
+Gelen postalarda gereksiz sınaması uygula.
+Gereksiz klasörlerini çıkışta boşalt

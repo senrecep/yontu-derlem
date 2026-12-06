@@ -1,0 +1,1 @@
+Profil ve profile arama sayfası temel görünüm ögelerini oluştur

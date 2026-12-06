@@ -1,0 +1,1 @@
+Dump işleminde sıkıştırma formatını gzip olarak ayarla

@@ -1,0 +1,3 @@
+LG-5241: Log GPO letter code resend (#5682)
+
+**Why**: So that we can track how often a user interacts with the "Send another letter" link on the GPO letter code entry page.

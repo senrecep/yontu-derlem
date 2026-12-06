@@ -1,0 +1,1 @@
+Node.JS klasörü, içerisinden bulunan odev1 klasörü ve odev1 klasörüne istinaden ilgili README.md dosyası oluşturuldu.

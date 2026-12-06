@@ -1,0 +1,39 @@
+Güç Ayarları
+Güç Profili Seç
+Pil Tasarrufu
+Dengeli
+Yüksek Performans
+Ekranı kapat
+Uyku moduna geç
+Hazırda beklet
+Kapat
+Yeniden Başlat
+Oturumu Kapat
+Değişiklikleri Uygula
+Varsayılanlara Dön
+İptal
+Kapak kapatıldığında
+Güç düğmesine basıldığında
+Hiçbir şey yapma
+Bana sor
+Pil seviyesi kritik düzeye ulaştığında bilgisayar otomatik olarak hazırda bekletilir.
+Pil yüzde 20'nin altına düştüğünde güç tasarrufu otomatik olarak açılır.
+Ekran parlaklığını azaltmak pil ömrünü uzatır.
+Prize takılıyken
+Pille çalışırken
+Kalan süre hesaplanıyor…
+Tam dolmasına 1 saat 12 dakika kaldı
+Pil şarj olmuyor
+Güç profili değiştirilemedi. Lütfen yeniden deneyin.
+Hazırda bekletme bu sistemde desteklenmiyor.
+Ayarlar kaydedilemedi: yetersiz izin.
+Pil bilgisi okunamadı.
+Takas alanı yetersiz olduğundan hazırda bekletme kullanılamıyor.
+Başka bir uygulama uyku modunu engelliyor.
+Pil sağlığı: %87
+Pili korumak için şarjı %80'de durdur
+Uygulamaların uyku modunu engellemesine izin ver
+Ekranı karartmadan önce bekle
+Etkin olmadığında
+Hiçbir zaman
+5 dakika sonra

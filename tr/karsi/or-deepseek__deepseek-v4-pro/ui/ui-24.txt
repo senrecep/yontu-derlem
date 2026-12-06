@@ -1,0 +1,39 @@
+Eşitleme başlatılıyor...
+Tüm dosyalar güncel
+Duraklat
+Eşitlemeyi Durdur
+Şimdi Eşitle
+Ayarlar
+Eşitleme Kuyruğu
+Dosya Geçmişi
+Hesap
+Depolama Kullanımı
+Hata Ayıklama Günlüğü
+Yeniden Dene
+İptal
+Tümünü Seç
+Seçili Olanları Eşitle
+Bağlantıyı Kes
+Dosya ekleniyor...
+Yükleme hazırlanıyor
+İndirme tamamlandı
+Eşitleme çakışması oluştu
+Çakışmayı Çöz
+Hızlı Eşitleme
+Tam Eşitleme
+Boş alan yetersiz, eşitleme durduruldu
+Bağlantı zaman aşımına uğradı
+Sunucu yanıt vermiyor
+Hesap doğrulanamadı, yeniden oturum açın
+Dosya adı geçersiz
+Bu klasöre erişim izniniz yok
+Dosya siliniyor...
+Eşitleme duraklatıldı, devam etmek için tıklayın
+Son eşitleme: 3 dakika önce
+Ağ bağlantısı kesildi, bekleniyor...
+Yükleme hızı: 2.1 MB/s
+Kalan süre yaklaşık 10 dakika
+Çevrimdışı moddasınız
+Senkronizasyon raporunu görüntüle
+Yardım
+Hakkında

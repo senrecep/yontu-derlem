@@ -1,0 +1,41 @@
+Yeni klasör oluştur
+Seçili öğeleri panoya kopyalar
+Bu dosya zaten var. Üzerine yazmak istiyor musunuz?
+Yeniden adlandır
+Gizli dosyaları göster
+Bir üst klasöre çık
+Yeterli disk alanı yok. En az 240 MB boş alan gerekiyor.
+Yapıştır
+Ada göre sırala
+Öğeleri taşımak için sürükleyip bırakın
+Kalıcı olarak sil
+Bu klasöre yazma izniniz yok.
+Özellikler
+Yeni sekmede aç
+Yol olarak kopyala
+Arşivi buraya ayıkla
+Silme işlemi geri alınamaz. Devam edilsin mi?
+Tümünü seç
+Kalan boş alan hesaplanıyor…
+Bağlantı oluştur
+Değiştirilme tarihine göre sırala
+Hedef klasör kaynak klasörün içinde olamaz.
+Sık kullanılanlara ekle
+Ağ bağlantısı kesildi. Uzak klasöre erişilemiyor.
+Önizlemeyi aç
+Seçimi temizle
+Dosya adı boş olamaz.
+Kes
+Geri dönüşüm kutusuna taşı
+Klasör adı şu karakterleri içeremez: \ / : * ? " < > |
+Yenile
+Aramak için en az iki karakter yazın
+ZIP olarak sıkıştır
+Boyuta göre sırala
+Dosya başka bir program tarafından kullanılıyor.
+Konuma git
+Öğeler hazırlanıyor, lütfen bekleyin…
+Görünümü ayrıntılı liste olarak değiştir
+Bu işlem için yönetici izni gerekiyor.
+Bağlantıyı kes
+Kopyalama tamamlanamadı: 3 öğe atlandı.

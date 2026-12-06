@@ -1,0 +1,4 @@
+bug fix , php error loglarında undefined variable notice görüldü, düzeltildi
+
+bug fix , php error loglarında undefined variable notice görüldü,
+düzeltildi

@@ -1,0 +1,1 @@
+Takvim modelinde tutulan karar bilgilerini kaldır

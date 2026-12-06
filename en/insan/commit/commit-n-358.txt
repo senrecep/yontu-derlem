@@ -1,0 +1,4 @@
+Delete old branch workflow that is no longer used (#1025)
+
+GitHub now natively supports the deleting of branches from a repo's
+settings screen so this workflow is not needed.

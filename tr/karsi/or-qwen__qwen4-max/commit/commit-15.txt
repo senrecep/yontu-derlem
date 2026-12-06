@@ -1,0 +1,8 @@
+fix(log): parola alanını maskeleyerek kaydet
+
+Loglara yazılan istek gövdelerinde parola alanı düz metin olarak
+görünüyordu; bu durum kimlik bilgilerinin log dosyalarına ve log
+toplama sistemlerine sızmasına yol açıyordu.
+
+Artık parola alanı loglanmadan önce maskeleniyor. Diğer alanların
+log çıktısı değişmedi.

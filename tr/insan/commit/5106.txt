@@ -1,0 +1,1 @@
+[feature]-[481]-[semver:minor]-Scrum dokümantasyonuna eklemeler yapıldı.

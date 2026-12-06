@@ -1,0 +1,1 @@
+Kullanıcı kaydolduğunda adını Firestore de güncelle

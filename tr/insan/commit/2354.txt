@@ -1,0 +1,1 @@
+Dinamik değer seçimi için view düzenlemelerini yap

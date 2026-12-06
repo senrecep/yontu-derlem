@@ -1,0 +1,4 @@
+lint kurallarını sıkılaştır ve uyarıları gider
+
+Lint yapılandırması daha katı hale getirildi; bu değişiklikle
+ortaya çıkan uyarılar temizlendi.

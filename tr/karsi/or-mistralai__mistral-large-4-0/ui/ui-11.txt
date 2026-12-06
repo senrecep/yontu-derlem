@@ -1,0 +1,35 @@
+Wi-Fi
+Ethernet
+VPN
+Proxy
+Özel DNS
+Ağ sıfırlama
+Ağ durumu
+Bağlı değil
+Bağlanıyor...
+Bağlandı
+Ağ adı (SSID)
+Şifre
+IP ayarı: Otomatik (DHCP)
+IP ayarı: Statik
+IP adresi
+Alt ağ maskesi
+Varsayılan ağ geçidi
+DNS sunucusu
+Ağı unut
+Bağlantıyı kes
+Bağlan
+Vazgeç
+Kaydet
+Manuel
+Otomatik algılama
+VPN yapılandırması ekle
+Ağ bulunamadı
+Şifre yanlış, lütfen kontrol edin
+Bağlantı zaman aşımına uğradı
+IP çakışması algılandı
+DNS çözümleme hatası
+Sertifika doğrulanamadı
+Proxy sunucusuna ulaşılamadı
+5 GHz bandını tercih edin
+Yönlendiriciye yaklaşarak sinyali güçlendirin

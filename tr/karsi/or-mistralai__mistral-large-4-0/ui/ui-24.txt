@@ -1,0 +1,38 @@
+Şimdi eşitle
+Eşitlemeyi duraklat
+Devam et
+Yeniden dene
+Ayarlar
+Klasörü aç
+Çevrimdışı kullanılabilir yap
+İndir
+Karşıya yükle
+Paylaş
+Eşitleme durumu
+Son işlemler
+Bekleyen değişiklikler
+Çakışmaları çöz
+Bant genişliği
+Bildirimleri sessize al
+Oturumu kapat
+Tüm dosyalar güncel
+Bağlantı bekleniyor
+Bu klasör henüz eşitlenmedi
+Değişiklikler kaydediliyor
+Eşitleniyor… %42
+12 dosya kaldı
+Son eşitleme: az önce
+Çevrimdışı moddasınız; bağlantı kurulunca otomatik devam edecek
+Bağlantı kurulamadı. İnternet bağlantınızı denetleyin.
+Sunucu yanıt vermiyor (hata 503). Daha sonra yeniden denenecek.
+Oturumunuzun süresi doldu, yeniden giriş yapın.
+Yetersiz alan: bu işlem için 2,4 GB boş yer gerekiyor.
+Dosya boyutu sınırı aşıldı (en fazla 5 GB).
+Eşitleme çakışması: dosya iki konumda da değiştirilmiş.
+Dosya kullanımda olduğu için güncellenemedi.
+Yükleme kuyruğu duraklatıldı
+Yalnızca değişen bloklar aktarılıyor
+Son 24 saatte 1.234 dosya eşitlendi
+Depolama alanının %87'si dolu
+Silinen öğeler 30 gün içinde geri yüklenebilir
+Güvenli bağlantı kuruldu

@@ -1,0 +1,57 @@
+Dosyayı aç
+Son kullanılanları aç
+Kaydet
+Farklı kaydet
+Yazdır
+Yazdırma önizlemesi
+Kapat
+Çıkış
+Yakınlaştır
+Uzaklaştır
+Sayfaya sığdır
+Genişliğe sığdır
+Gerçek boyut
+Döndür
+Saat yönünde döndür
+Sayfayı sola çevir
+Metin seç
+El aracı
+Yer imleri
+Küçük resimler
+Arama
+Sonrakini bul
+Öncekini bul
+Yorum ekle
+Vurgula
+Not ekle
+İmza ekle
+Formu doldur
+Tam ekran
+Sunum modu
+Koyu tema
+Belge özellikleri
+Güvenlik ayarları
+Parolayı kaldır
+Metni kopyala
+Görüntüyü kopyala
+Bağlantıyı aç
+Sayfaya git
+İlk sayfa
+Son sayfa
+Dosya bulunamadı veya taşınmış olabilir.
+Bu PDF açılamıyor. Dosya bozuk olabilir.
+Parola yanlış. Yeniden deneyin.
+Bu belge parola korumalı.
+Yazdırma bu belgede devre dışı.
+Kopyalama bu belgede engelli.
+Arama sonucu bulunamadı.
+Sayfa numarası geçersiz.
+Kaydetme başarısız. Disk dolu olabilir.
+Belge salt okunur olarak açıldı.
+İmza doğrulanamadı.
+Bağlantı hedefi bulunamadı.
+Form alanı boş bırakılamaz.
+Seçili metin panoya kopyalandı.
+Belge başarıyla kaydedildi.
+Yazdırma iptal edildi.
+Bu işlem geri alınamaz.

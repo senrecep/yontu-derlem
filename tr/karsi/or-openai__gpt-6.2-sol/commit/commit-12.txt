@@ -1,0 +1,1 @@
+Mobil görünümde menü düğmesinin tıklanmama sorununu gider

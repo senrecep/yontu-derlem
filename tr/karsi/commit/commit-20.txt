@@ -1,0 +1,11 @@
+Türkçe karakterli dosya adlarının indirilmesi düzeltildi
+
+Content-Disposition başlığındaki dosya adı doğrudan, kodlanmadan
+yazılıyordu. HTTP başlıkları yalnızca ASCII karakterleri güvenle
+taşıyabildiği için "ç, ğ, ı, ö, ş, ü" gibi karakterler içeren dosya
+adları başlığı geçersiz hale getiriyordu. Bu yüzden sunucu hata
+dönüyor ya da tarayıcı dosyayı bozuk veya yanlış bir adla indiriyordu.
+
+Dosya adı artık RFC 5987'ye uygun olarak filename* parametresiyle
+UTF-8 ve yüzde kodlamasıyla gönderiliyor. Eski istemciler için
+filename parametresinde ASCII'ye çevrilmiş bir yedek ad da ekleniyor.

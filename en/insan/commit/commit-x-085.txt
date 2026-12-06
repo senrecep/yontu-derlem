@@ -1,0 +1,3 @@
+fix: throw when passing unconnected contentNode
+
+This was already not working and would give you problems, now we explicitly mention why it fails by throwing an error

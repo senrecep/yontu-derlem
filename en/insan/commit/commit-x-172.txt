@@ -1,0 +1,7 @@
+[INTERNAL] Fix tests
+
+- Ensure latest terser version
+  (Related to 4789c2079a460447171dbbf4627ae6d0b56f9e6c)
+- Mock Date methods to get a stable timestamp result
+  Note: mocking a processor isn't easily possible as the @ui5/project
+  builder is using its own @ui5/builder dependency.

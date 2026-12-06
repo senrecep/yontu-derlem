@@ -1,0 +1,3 @@
+veriler15.h düzeltildi
+
+Gereksiz Boşluklar Silindi

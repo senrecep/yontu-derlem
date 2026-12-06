@@ -1,0 +1,3 @@
+Yeni yükleme sayfası oluşturuldu, tasarımda güncelleme
+
+Image modelindeki sorun düzeltildi

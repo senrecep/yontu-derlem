@@ -1,0 +1,5 @@
+ADR EKS - add r5a.xlarge fallback
+
+We didn't consider r5a range before, but in the comparison
+it stacks up v. well:
+https://docs.google.com/spreadsheets/d/1JpZudxmGkP-JNpOs36hipFPbWGCCkaCmi9pP_Rc9yng/edit#gid=383355774

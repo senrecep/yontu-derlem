@@ -1,0 +1,4 @@
+ICarImage refactor edildi.
+CarImageManager, CarManager dto çekerken notracking eklendi.
+
+CarDetailDto çekerken resimler ImagePaths arrayına eklendi.

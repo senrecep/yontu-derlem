@@ -1,0 +1,40 @@
+Bir dosyayı küçük resim olarak gösterirken hız fedakarlığı olacak. “Her zaman” ayarlanmışsa, klasör uzak sunucuda dahi olsa her zaman küçük resim olacaktır. Eğer “yalnızca yerel” ayarlanmışsa, yalnızca yerel dosya sistemlerinde küçük resim gösterilecektir. Eğer “hiç” seçilmişse, yalnızca genel simge kullanılacak, küçük resimler gösterilmeyecektir. Bu, adın ne önerildiğine bakılmaksızın, tüm önizlenebilir dosya türleri için geçerlidir.
+Örneklenecek olan resmin azami büyüklüğü
+Bu boyuttan (megabayt olarak) büyük olan resimler örneklenmeyecek. Bu seçeneğin amacı yüklenmesi uzun zaman alacak veya çok bellek kullanacak büyük görüntülerin örneklenmesini önlemektir.
+Öntanımlı sıralama düzeni
+Simge görünümünde öntanımlı sıralama düzeni. Olası değerler “name”, “size”, “type”, “mtime”, “atime” ve “starred”.
+Yeni pencerelerde ters sıralama düzeni
+Eğer seçiliyse, yeni pencerelerdeki dosyalar ters sırayla dizilecekler. Yani, eğer ad ile sıralanırlarsa, dosyalar “a”dan “z”ye sıralama yerine, “z”den “a”ya sıralanacak; eğer boyuta göre sıralanırsa, artan boyut yerine azalan boyutta sıralanacak.
+Öntanımlı klasör görüntüleyici
+Bir klasör ziyaret edildiğinde, ilgili klasör için başka bir görünüm seçmediğiniz takdirde, bu görüntüleyici kullanılacaktır. Seçilebilir değerler “liste görünümü” ve “simge görünümü”.
+Gizli dosyaların gösterilmesi
+Bu anahtar onaylanmadığı için gözardı edildi. Bunun yerine “org.gtk.Settings.FileChooser” konumundaki “show-hidden” anahtarı kullanılacak.
+Arama sırasında hangi görüntüleyici kullanılmalı
+Aranırken Nautilus bu ayardaki görünüm türüne geçecek.
+Sürükle ve bırak işlemi sırasında fare ile üzerine gelinen klasörün belli bir zamanaşımından sonra açılıp açılmayacağı
+Eğer bu seçiliyse, bir sürükle ve bırak işlemi gerçekleştirilirken fareyle üstüne gelinen klasör belli bir zaman aşımından sonra kendiliğinden açılacaktır.
+Yeni deneysel görünümleri etkinleştir
+En son GTK+ parçacıklarıyla yeni deneysel görünümler kullan. Bu, geribildirim vermeye ve onların geleceğini şekillendirmeye yardımcı olur.
+Yeni bir pencere/sekme açılırken tam metin aramanın öntanımlı olarak etkin olup olmayacağı
+Doğru ise, Nautilus adın yanı sıra dosya içeriklerini de eşleyecektir. Bu, öntanımlı aktif durumu açıp kapatır. Bu, yine de arama penceresinde geçersiz kılınabilir
+Dosya sıkıştırması için öntanımlı biçim
+Dosyalar sıkıştırılırken seçilecek biçim.
+Simgelerin üzerindeki olası yazılar
+Simge görünümünde simgenin altındaki başlıkların bir listesi. Gösterilen başlıkların sayısı, yakınlaştırma düzeyine göre değişecektir. Bazı olası değerler: “size” (boyut), “type” (type), “date_modified” (düzenleme tarihi), “owner” (sahip), “group” (küme), “permissions” (izinler) ve “mime_type” (mime türü).
+Öntanımlı simge görünümü yaklaştırma düzeyi
+Metin Kısaltma Sınırı
+Çok uzun dosya adlarının yaklaştırma düzeyine bağlı olarak nasıl kısaltılacağını belirten biz dizge. Listedeki girişlerin her biri “Yaklaştırma Düzeyi:Tamsayı” biçimindedir. Belirtilen her yaklaştırma düzeyine göre, eğer girilen tamsayı 0’dan büyükse dosya adı girilen satır sayısını geçmeyecektir. Eğer tamsayı 0 ya da daha küçükse, belirtilen yaklaştırma düzeyinde hiçbir sınır uygulanmaz. Hiçbir yakınlaştırma düzeyi belirtilmeksizin girilen, “Tamsayı” biçimindeki öntanımlı bir girdiye de izin verilir. Bu, diğer tüm yaklaştırma düzeyleri için satır sınırını belirtir. Örnekler: 0 — her zaman uzun dosya adlarını göster; 3 — eğer dosya adı üç satırı geçiyorsa kısalt; smallest:5, smaller:4,0 — yaklaştırma düzeyi “smallest” için eğer beş satırı geçerse dosya adını kısalt. “smaller” yaklaştırma düzeyi için eğer satır sayısı 4’ü geçerse dosya adını kısalt. Diğer yaklaştırma düzeyleri için dosya adlarını kısaltma. Kullanılabilir yaklaştırma düzeyleri: small, standard, large (küçük, standart, büyük)
+Öntanımlı liste görünümü yaklaştırma düzeyi
+Liste görünümünde görünür olan sütunlar
+Liste görünümünde sütun sırası
+Ağaç görünümünü kullan
+Liste görünümünde katmanlı liste yerine ağaç görünümü kullanılsın.
+Pencerenin ilk boyutu
+Uygulama penceresinin ilk genişliğini ve yüksekliğini içeren bir veri kümesi.
+Gezinme penceresi boyutunun büyültülüp büyültülmeyeceği
+Gezinme penceresi boyutunun ön tanımlı olarak büyültülmüş olup olmayacağı.
+Yan panelin genişliği
+Yeni pencerelerdeki yan panelin genişliği.
+Yeni pencerelerde konum çubuğunu göster
+Eğer seçiliyse, yeni açılan pencerelerin konum çubukları görünür halde olur.
+Yeni pencerelerde yan paneli göster

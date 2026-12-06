@@ -1,0 +1,36 @@
+Geçişler
+Geçiş Ekle
+Geçişi Kaldır
+Önizle
+Önizlemeyi Durdur
+Tüm Slaytlara Uygula
+Yalnızca Seçili Slaytlara Uygula
+Geçiş Yok
+Solma
+İtme
+Silme
+Bölünme
+Yakınlaştırma
+Efekt Seçenekleri
+Geçiş Yönü
+Soldan
+Sağdan
+Yukarıdan
+Aşağıdan
+Geçiş Süresi
+Geçiş Sesi
+Ses Yok
+Sonraki Slayda Geç
+Tıklatıldığında
+Belirtilen Süre Sonunda
+Geçiş Ayarlarını Sıfırla
+Geçişi görmek için Önizle’yi seçin.
+Birden çok slayt seçerek aynı geçişi hepsine uygulayabilirsiniz.
+Daha yavaş bir geçiş için süreyi artırın.
+Geçiş, seçili slayt ekrana gelirken oynatılır.
+Bu efekt için yön seçilemez.
+Geçiş eklemek için önce bir slayt seçin.
+Geçiş süresi sıfırdan büyük olmalıdır.
+Geçiş sesi dosyası bulunamadı.
+Geçiş önizlemesi başlatılamadı.
+Bu geçiş, sununun dosya biçimi tarafından desteklenmiyor.

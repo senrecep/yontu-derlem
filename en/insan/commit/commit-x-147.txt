@@ -1,0 +1,6 @@
+fix(event): Set to null e.distance on API call
+
+Without an implicit user's action, the event's distance
+value should be set to null
+
+Ref #64

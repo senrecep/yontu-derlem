@@ -1,0 +1,39 @@
+Ekran görüntüsü al
+Pencere yakala
+Tam ekran
+Seçili alan
+Serbest seçim
+Kaydet
+Panoya kopyala
+Paylaş
+İptal
+Onayla
+Araç çubuğunu gizle
+Gecikme: 3 saniye
+İmleci dahil et
+Kenarlık ekle
+Açıklama ekle
+Ok çiz
+Metin ekle
+Şekil çiz
+Bulanıklaştır
+Vurgula
+Adım numarası ekle
+Geri al
+Yinele
+Yakalama modu
+Dosya adı
+Konum seç
+PNG olarak kaydet
+JPG olarak kaydet
+Kalite: Yüksek
+Otomatik olarak panoya kopyala
+Klasöre kaydet
+Hata: Depolama alanı yetersiz, başka bir konum seçin
+İpucu: Kısayol tuşu ile anında yakalama yapabilirsiniz
+Hata: Ekran görüntüsü alınamadı, lütfen tekrar deneyin
+İpucu: Yakalamadan önce gecikme süresini ayarlayabilirsiniz
+Hata: Dosya kaydedilemedi, yazma izinlerini kontrol edin
+İpucu: Serbest seçim aracı ile yalnızca istediğiniz alanı seçebilirsiniz
+Uyarı: Çıktı klasörü bulunamadı, varsayılan konuma kaydediliyor
+İpucu: ESC tuşuna basarak yakalama işlemini iptal edebilirsiniz

@@ -1,0 +1,1 @@
+ADD, Yeni gündem oluşturma gündem tipi Diğer seçeneği ile yapıldı. rref #5668

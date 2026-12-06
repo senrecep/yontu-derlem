@@ -1,0 +1,1 @@
+topluluk portali, QE kurulumu-slurm dosyalari eklendi, ic sayfalara referans eklendi

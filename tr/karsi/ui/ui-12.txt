@@ -1,0 +1,38 @@
+Bul ve Değiştir
+Bul:
+Şununla değiştir:
+Sonrakini Bul
+Öncekini Bul
+Değiştir
+Tümünü Değiştir
+Kapat
+Büyük/küçük harf duyarlı
+Yalnızca tam sözcükler
+Normal ifade kullan
+Seçim içinde ara
+Sona gelince başa dön
+Aranacak metni yazın
+Yeni metni yazın
+Aranan metin bulunamadı.
+Geçersiz normal ifade: kapatılmamış parantez.
+Arama metni boş olamaz.
+12 eşleşme değiştirildi.
+Eşleşme yok
+3 / 15 eşleşme
+Belgenin sonuna ulaşıldı, baştan devam ediliyor.
+Düzen > Bul ve Değiştir…
+Düzen > Sonrakini Bul
+Düzen > Tüm Dosyalarda Ara…
+Son aramalar
+Arama geçmişini temizle
+Büyük/küçük harfi koru
+Tümünü değiştirmek geri alınabilir: Ctrl+Z
+Belge salt okunur olduğu için değiştirme yapılamadı.
+Değiştirme işlemi iptal edildi.
+Tüm eşleşmeleri seç
+Gelişmiş seçenekleri göster
+Gelişmiş seçenekleri gizle
+Yakalama gruplarına $1, $2 ile başvurabilirsiniz.
+Arama çok uzun sürdü ve durduruldu.
+Dosya kaydedilmeden önce değişiklikler uygulanamaz.
+Bulunan sonucu vurgula

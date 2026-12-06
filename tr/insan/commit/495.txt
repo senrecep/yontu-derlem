@@ -1,0 +1,4 @@
+Eklenen servisler auto load için konfig dosyasına eklendi
+
+Eklenen 'Authentication' , 'Login', ve 'Session' modülleri için yazılan
+servis class'ları auto load 'a eklendi

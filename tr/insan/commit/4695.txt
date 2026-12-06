@@ -1,0 +1,5 @@
+Vites Tipi, Yakıt Tipi, Beygir Gücü, Araç Adı gibi alanlar back-end tarafında oluşturuldu ve varolan methodlara entegre edildi. Controller'i oluşturuldu.
+
+--FrontEnd--
+Genel olarak ana tema turuncu renge çevrildi.
+CarCard Comp. tasarımı Vites Tipi, Araç Adı ve Yaıt Tipini gösterecek şekilde düzeltildi ve tasarımı değiştirildi.

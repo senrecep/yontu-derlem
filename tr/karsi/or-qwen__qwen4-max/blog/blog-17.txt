@@ -1,0 +1,13 @@
+Üç yıldır kullandığım bir kütüphanenin dokümantasyonunda küçücük bir hata vardı. Her karşılaştığımda içimden "bir gün düzeltirim" der, sonra sekmeyi kapatırdım. O bir gün geçen salı geldi.
+
+Aslında kod yazmaya hiç niyetim yoktu. Sadece örnek kullanımda yanlış parametre adı geçiyordu ve ben o hataya düşüp yarım saatimi kaybetmiştim. Sinirle "fork" düğmesine tıkladım. Sonra elim ayağım birbirine dolaştı: ya yanlış bir şey yaparsam? Ya herkes bana gülerse? CONTRIBUTING dosyasını üç kez okudum, sanki içinde "acemi kabul edilmez" yazan gizli bir madde arıyormuşum gibi.
+
+Branch adı ne olsun? On dakika bunu düşündüğümü söylemek utanç verici ama gerçek. Commit mesajını da İngilizce gramer açısından iki kez kontrol ettim. Sonunda gönderdim.
+
+Pull request'i açtığım an kalbim tuhaf bir şekilde hızlandı. Bir cümlelik değişiklik için. Alt tarafı bir kelime.
+
+Ertesi sabah bildirimi gördüm. Projenin sahibi, yüzü bile görünmeyen bir profil fotoğrafıyla, "Good catch, thanks!" yazmıştı. Hepsi bu. Üç kelime ve bir ünlem. Ama ben o bildirimin ekran görüntüsünü alıp arkadaşıma attım, "bak" diye.
+
+Şimdi anlıyorum ki açık kaynak, dâhilerin birbirine kod attığı uzak bir gezegen değilmiş. Çoğunlukla benim gibi, bir hataya sinirlenip yarım saatini kaybetmiş insanlarmış. Ve o kapıyı açmak için kimseden izin almak gerekmiyormuş; sadece biraz utanmayı göze almak yeterliymiş.
+
+Sizin de aylardır açık duran böyle bir sekmeniz varsa, kapatmayın.

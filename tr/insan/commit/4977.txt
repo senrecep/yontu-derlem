@@ -1,0 +1,3 @@
+hız dönüşümü eklendi
+
+bir süre sonra zero crossing hatası veriyor.

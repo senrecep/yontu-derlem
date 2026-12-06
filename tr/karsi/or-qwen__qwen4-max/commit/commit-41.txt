@@ -1,0 +1,1 @@
+fix(bildirim): e-posta konu satırlarını kısalt

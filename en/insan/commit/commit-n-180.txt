@@ -1,0 +1,5 @@
+Convert candidate terms md page into html page
+
+- This was done in order to add back link
+
+- Refactor URL's into translations so that it's easier for us to audit and check they all still work in future

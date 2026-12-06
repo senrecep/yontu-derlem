@@ -1,0 +1,40 @@
+Fatura Oluştur
+Kaydet
+Kaydet ve Yazdır
+İptal
+Sil
+Yeni Fatura
+Fatura Ara
+Müşteri Seç
+Ürün Ekle
+Satır Sil
+KDV Hesapla
+İskonto Uygula
+Önizleme
+PDF Olarak Kaydet
+E-posta Gönder
+Yazdır
+Kopyala
+Düzenle
+Onayla
+Taslak Olarak Kaydet
+Fatura numarası boş bırakılamaz.
+Müşteri seçilmeden fatura kaydedilemez.
+En az bir kalem ekleyin.
+Birim fiyat sıfırdan büyük olmalıdır.
+Miktar geçersiz.
+KDV oranı tanımlı değil.
+Vade tarihi fatura tarihinden önce olamaz.
+Bu fatura numarası zaten kullanılıyor.
+Kayıt sırasında bir hata oluştu.
+Bağlantı kurulamadı. Yeniden deneyin.
+Silmek istediğinizden emin misiniz?
+Onaylanan fatura düzenlenemez.
+İskonto tutarı satır toplamını aşamaz.
+E-posta adresi geçersiz.
+Yazıcı bulunamadı.
+Faturayı müşteriye göndermek için tıklayın.
+Seçili satırı listeden kaldırır.
+KDV dahil tutarı otomatik hesaplar.
+Fatura önizlemesini yeni pencerede açar.
+Değişiklikleri kaydetmeden çıkar.

@@ -1,0 +1,4 @@
+Avoid setup functions for multiple service tests
+
+The test setup is still short but the origin of the end results is
+clearer due to the proximity of the numbers it's calculated from.

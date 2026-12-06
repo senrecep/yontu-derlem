@@ -1,0 +1,1 @@
+Çatı limiti ve hedef tanımı sekmelerine form değişiklik uyarıları eklendi.

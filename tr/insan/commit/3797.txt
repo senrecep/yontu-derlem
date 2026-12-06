@@ -1,0 +1,1 @@
+ADD: Akademik faaliyet bpmn diagram eklendi. model duzeltmeleri yapildi.

@@ -1,0 +1,8 @@
+Make `terraform workspace delete` more explicit
+
+* Explain what we're doing
+* Select a different workspace before deleting
+
+Terraform won't allow you to delete the current
+workspace, so you have to select a different one
+first.

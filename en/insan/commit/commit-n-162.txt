@@ -1,0 +1,5 @@
+Fix delete review app workflow
+
+Error: Missing environment variable "IMAGE_TAG"
+
+It must be present, but can be any value since we're only destroying

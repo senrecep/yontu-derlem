@@ -1,0 +1,1 @@
+Farklı paketler ve farklı paketler icinde farklı sınıflar olusturularak ornek yapıldı.

@@ -1,0 +1,47 @@
+Sıkıştır
+Çıkar
+Arşiv oluştur
+Arşive ekle
+Arşivden sil
+Yeniden adlandır
+Parola belirle
+Parolayı kaldır
+Tümünü seç
+Seçimi kaldır
+Gözat
+Hedef klasör
+Kaynak dosyalar
+Sıkıştırma düzeyi
+Hızlı
+Normal
+En iyi
+Solid arşiv
+Dosyaları böl
+Birim boyutu
+Kendiliğinden açılan arşiv
+Yorum ekle
+Arşivi sına
+Bütünlük denetimi
+Onarım
+Günlüğü göster
+Ayrıntılar
+İptal
+Duraklat
+Sürdür
+Kapat
+Üzerine yaz
+Atla
+Tümüne uygula
+Yedek oluştur
+Orijinali koru
+Dosya bulunamadı
+Arşiv bozuk
+Parola yanlış
+Yetersiz disk alanı
+İşlem iptal edildi
+Hedef yazılabilir değil
+Aynı adlı dosya var
+Sıkıştırma tamamlandı
+Çıkarma başarısız
+Bağlantı kesildi
+Lütfen bir dosya seçin

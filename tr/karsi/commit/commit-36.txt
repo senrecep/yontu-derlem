@@ -1,0 +1,6 @@
+Sepette indirim kodunun birden fazla uygulanması engellendi
+
+Sepet sayfasında aynı indirim kodu tekrar gönderildiğinde indirim
+ikinci kez hesaplanıyordu. Kodu uygulamadan önce sepette zaten
+etkin olup olmadığı kontrol ediliyor. Kod zaten uygulanmışsa
+indirim yeniden hesaplanmıyor ve kullanıcıya uyarı gösteriliyor.

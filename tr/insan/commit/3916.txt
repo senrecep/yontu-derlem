@@ -1,0 +1,1 @@
+kps servisine wrapper eklendi. check tckn metodu zatoservice class parcasi haline getirildi

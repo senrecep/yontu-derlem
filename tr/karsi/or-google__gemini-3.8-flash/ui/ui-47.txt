@@ -1,0 +1,35 @@
+Yeni Yazı Tipi Yükle
+Etkinleştir
+Devre Dışı Bırak
+Yazı tipini sistemden tamamen kaldır
+Koleksiyon Oluştur
+Yazı tipi dosyası bozuk veya desteklenmiyor.
+Önizleme Metnini Düzenle
+Glif Tablosunu Görüntüle
+Önizleme boyutunu ayarlamak için kaydırın.
+Çift Yazı Tiplerini Tara
+Bu yazı tipini tüm uygulamalarda kullanılabilir hale getir.
+Seçili yazı tipleri başarıyla dışa aktarıldı.
+Dosya yüklenemedi: Desteklenmeyen biçim (.ttf veya .otf gereklidir).
+Sistem Yazı Tiplerini Gizle
+Favorilere Ekle
+Lisans ve Telif Hakkı Bilgileri
+Yazı Tipi Ailesine Göre Grupla
+Aynı isimde bir yazı tipi zaten yüklü.
+Eksik karakterleri denetle
+Google Fonts ile Eşitle
+Arama filtrelerini temizle
+Yazı tipi önbelleği temizlenirken bir hata oluştu.
+Ağırlık ve Genişlik Değerleri
+Yalnızca Web Yazı Tiplerini Göster
+Tüm Koleksiyonu Etkinleştir
+Yazı tipini kaldırmak için yönetici izni gerekiyor.
+Son Eklenenler
+Özel Koleksiyondan Çıkar
+Etiketleri Yönet
+Yazı tipi başarıyla etkinleştirildi.
+Özel Önizleme Metni Girin
+Otomatik Etkinleştirmeyi Başlat
+Sunucuyla bağlantı kurulamadı, indirme işlemi başarısız.
+Biçim: OpenType PostScript
+Seçili Aileyi Dışa Aktar

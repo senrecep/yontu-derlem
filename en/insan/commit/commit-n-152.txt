@@ -1,0 +1,8 @@
+Update create-cluster runbook wrt. cluster sizes
+
+related to http://github.com/ministryofjustice/cloud-platform-infrastructure/pull/449
+
+Update our runbook for creating a test cluster to
+reflect the changes made to the script, which
+enable different (EC2 instance) sizes of test 
+cluster.

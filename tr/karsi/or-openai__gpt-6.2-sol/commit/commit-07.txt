@@ -1,0 +1,3 @@
+Bağımlılıkları güncelle
+
+Bağımlılık sürümlerini güncelle ve bir kütüphaneyi yeni ana sürümüne yükselt.

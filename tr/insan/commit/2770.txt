@@ -1,0 +1,3 @@
+dosya bağlantısı güncellendi
+
+intellisense ve emmet içeriğine ait dosya hatası düzeltildi.

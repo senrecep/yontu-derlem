@@ -1,0 +1,1 @@
+sass doc için hata giderme

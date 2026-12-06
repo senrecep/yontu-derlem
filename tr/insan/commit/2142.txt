@@ -1,0 +1,3 @@
+Update doc/development/sso.md
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

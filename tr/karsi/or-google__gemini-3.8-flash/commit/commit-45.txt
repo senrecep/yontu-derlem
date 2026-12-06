@@ -1,0 +1,1 @@
+ci: yavaş testler ayrı bir CI işine taşındı

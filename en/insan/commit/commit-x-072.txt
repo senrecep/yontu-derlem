@@ -1,0 +1,4 @@
+pkg/mycnf: add support for opaque configurations
+
+Users are now able to include opaque `my.cnf` contents by
+adding a special ConfigMap key `_include`.

@@ -1,0 +1,37 @@
+Oynat
+Duraklat
+Durdur
+Sonraki parça
+Önceki parça
+Karıştır
+Tekrarla: Kapalı
+Tekrarla: Tümü
+Tekrarla: Bu parça
+Sesi kapat
+Sesi aç
+Ses düzeyi
+Çalma listesine ekle
+Sıradakilere ekle
+Şimdi çalınıyor
+10 saniye ileri sar
+10 saniye geri sar
+Oynatmak için boşluk tuşuna basın
+Parçayı karıştırmak için çift tıklayın
+Ses düzeyini ayarlamak için kaydırın
+Bu parça çalınamıyor.
+Dosya bulunamadı ya da taşınmış olabilir.
+Desteklenmeyen dosya biçimi.
+Bağlantı kesildi. Yeniden deneniyor…
+Ses aygıtı bulunamadı.
+Çalma listesi yüklenemedi.
+Akış arabelleğe alınırken bir hata oluştu.
+Bu içerik bölgenizde kullanılamıyor.
+Oturumunuzun süresi doldu. Lütfen yeniden giriş yapın.
+Dosya bozuk görünüyor ve açılamadı.
+Çalma hızı
+Ekolayzer
+Uyku zamanlayıcısı
+Şarkı sözlerini göster
+Parça bilgilerini düzenle
+Kitaplıktan kaldır
+Yeniden dene

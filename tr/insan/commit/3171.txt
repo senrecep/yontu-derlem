@@ -1,0 +1,3 @@
+Update readme.md
+
+Unicode sistemine neden ihtiyaç duyuldu kısmı ve unicode ile ilgili küçük bir kod bulmacası ekledim.

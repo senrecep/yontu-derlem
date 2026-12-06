@@ -1,0 +1,3 @@
+kayıplar eklendi eklenmeye devam edecek
+
+This reverts commit 27d215e2ea93676ff214b5af2842a42a38cdf198.

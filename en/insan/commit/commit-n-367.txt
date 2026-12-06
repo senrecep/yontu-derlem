@@ -1,0 +1,4 @@
+Define variation slug that captures all possible variation content
+
+We don't know which of the optional fields are used by a variation so
+capture all of them and generate a slug.

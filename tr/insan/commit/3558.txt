@@ -1,0 +1,1 @@
+default route türkçeye çevirildi, seçili language list item düzenlendi

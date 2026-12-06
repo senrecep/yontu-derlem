@@ -1,0 +1,1 @@
+İş akışının datası fixtures dizinine eklendi, iş akışına yeni adımlar eklendi

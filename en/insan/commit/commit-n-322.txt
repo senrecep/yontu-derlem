@@ -1,0 +1,3 @@
+Temporarily skip the mortgage performance tests on staging
+
+This small change temporarily disables our mortgage performance tests on staging while we try to troubleshoot the strange intermittent failures we’re seeing on Jenkins.

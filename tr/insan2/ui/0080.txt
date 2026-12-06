@@ -1,0 +1,40 @@
+Güvenli olarak bağlanamıyor, çünkü SSL iletişim kuralı devre dışı bırakıldı.
+Güvenli olarak bağlanamıyor, çünkü site SSL iletişim kuralının eski ve güvensiz sürümünü kullanıyor.
+Geçersiz bir sertifika aldınız. Lütfen sunucu yöneticisiyle iletişime geçin veya karşı tarafa e-posta yazarak bu bilgiyi verin: Sertifkanız, sertifika makamının verdiği başka bir sertifikayla aynı seri numarasını taşıyor. Lütfen benzersiz seri numaraya sahip yeni bir sertifika edinin.
+Güvenli iletişim kurulamadı. Karşı taraf yüksek düzeyde şifrelemeyi desteklemiyor.
+Güvenli iletişim kurulamadı. Karşı taraf şu an desteklenmeyen yüksek düzey şifreleme istiyor.
+Karşı tarafla güvenli iletişim kurulamadı: Ortak bir şifreleme çözüm yolu yok.
+Kimlik doğrulama için gereken sertifika veya anahtar bulunamadı.
+Karşı tarafla güvenli iletişim kurulamadı: Karşı tarafın sertifikası reddedildi.
+Sunucu istemcide kötü veri ile karşılaştı.
+İstemci sunucuda kötü veri ile karşılaştı.
+Desteklenmeyen sertifika türü.
+Karşı taraf desteklenmeyen bir güvenlik iletişim kuralı kullanıyor.
+İstemci doğrulaması başarısız oldu: Anahtar veritabanındaki özel anahtar, sertifika veritabanındaki genel anahtarla eşleşmiyor.
+Karşı tarafla güvenli iletişim kurulamadı: Çağrılan alan adı ile sunucunun sertifikası eşleşmiyor.
+Tanınmayan SSL hata kodu.
+Karşı taraf sadece, yerel olarak devre dışı olan SSL 2 sürümünü destekliyor.
+SSL geçersiz ileti doğrulama kodu içeren bir kayıt aldı.
+SSL eşi, geçersiz bir ileti doğrulama kodu bildiriyor.
+SSL eşi sertifikanızı doğrulayamıyor.
+SSL eşi sertifikanızı hükümsüz olduğu gerekçesiyle reddetti.
+SSL eşi sertifikanızı süresinin dolduğu gerekçesiyle reddetti.
+Bağlanılamıyor: SSL devre dışı.
+Bağlanılamıyor: SSL eşi diğer bir FORTEZZA alan adında.
+Bilinmeyen bir SSL şifreleme takımı istendi.
+Bu programda hiçbir şifreleme takımı yok ve devrede değil.
+SSL yanlış blok dolgusu olan bir kayıt aldı.
+SSL izin verilen uzunluğu aşan bir kayıt aldı.
+SSL izin verilen uzunluğu aşan bir kayıt göndermeye kalktı.
+SSL kusurlu bir karşılaşama iletisi aldı.
+SSL kusurlu bir istemci karşılama iletisi aldı.
+SSL kusurlu bir sunucu karşılama iletisi aldı.
+SSL kusurlu bir sertifika karşılama iletisi aldı.
+SSL kusurlu bir sunucu anahtar değişimi karşılama iletisi aldı.
+SSL kusurlu bir Sertifika İsteği karşılama iletisi aldı.
+SSL, hasarlı bir Server Hello Done el sıkışma iletisi aldı.
+SSL kusurlu bir Sertifika Doğrulaması karşılaşama iletisi aldı.
+SSL kusurlu bir istemci anahtar değişimi karşılama iletisi aldı.
+SSL kusurlu bir bitiş karşılama iletisi aldı.
+SSL kusurlu bir şifreleme değişim kaydı aldı.
+SSL kusurlu bir uyarı kaydı aldı.

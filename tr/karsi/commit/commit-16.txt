@@ -1,0 +1,5 @@
+Dockerfile küçültüldü, imaj boyutu yarı yarıya azaldı
+
+Gereksiz katmanlar ve bağımlılıklar kaldırılarak Dockerfile sadeleştirildi.
+Bu sayede imaj boyutu yaklaşık yarıya indi. Build ve dağıtım süreleri de
+kısaldı.

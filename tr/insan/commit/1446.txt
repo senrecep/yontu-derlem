@@ -1,0 +1,3 @@
+print kodu silindi
+
+print kodu silindi

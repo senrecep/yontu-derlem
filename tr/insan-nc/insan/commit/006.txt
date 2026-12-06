@@ -1,0 +1,1 @@
+Grafik ekran baglantisina vnc icerigi eklendi. MATLAB kilavuzu guncellendi

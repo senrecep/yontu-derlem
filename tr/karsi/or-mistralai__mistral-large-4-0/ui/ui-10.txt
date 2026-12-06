@@ -1,0 +1,66 @@
+Yeni Fatura
+Kaydet
+Kaydet ve Kapat
+İptal
+Sil
+Yazdır
+PDF İndir
+E-posta Gönder
+E-Fatura Oluştur
+E-Arşiv Fatura
+Önizleme
+Ara
+Filtreler
+Filtreleri Temizle
+Dışa Aktar
+Excel'e Aktar
+CSV'ye Aktar
+Tarih Aralığı Seç
+Müşteri Seç
+Fatura No
+Fatura Tarihi
+Vade Tarihi
+Vade Gün Sayısı
+Para Birimi
+KDV Oranı
+Ara Toplam
+KDV Tutarı
+Genel Toplam
+Ödenecek Tutar
+Kalan Bakiye
+Kalem Ekle
+Kalemi Sil
+Not Ekle
+Ek Dosya Ekle
+Taslak Olarak Kaydet
+Onaya Gönder
+Onayla
+Reddet
+Ödeme Al
+Kapat
+Yeni fatura oluşturur
+Seçili faturayı kalıcı olarak siler
+Bu işlem geri alınamaz, devam edilsin mi
+Fatura numarası boş bırakılamaz
+Fatura numarası zaten kullanılıyor
+Müşteri seçimi zorunludur
+Vade tarihi fatura tarihinden önce olamaz
+KDV oranı 0 ile 100 arasında olmalıdır
+En az bir kalem eklemelisiniz
+Miktar sıfırdan büyük olmalıdır
+Birim fiyat negatif olamaz
+İskonto yüzdesi 0 ile 100 arasında olmalıdır
+Toplam tutar kalemlerle uyuşmuyor
+Vergi kimlik numarası geçersiz görünüyor
+Vergi dairesi seçiniz
+Ağ bağlantısı kesildi, değişiklikler kaydedilemedi
+Oturumunuz sona erdi, yeniden giriş yapınız
+Fatura başarıyla kaydedildi
+E-posta gönderilemedi, SMTP ayarlarını kontrol ediniz
+Yazdırma kuyruğa eklendi
+Bu müşteri için ödenmemiş fatura var, yine de oluşturulsun mu
+Döviz kuru otomatik güncellendi
+Fatura başarıyla e-fatura sistemine gönderildi
+Stok yetersiz, kalem kaydedilemedi
+Kaydediliyor
+Yükleniyor

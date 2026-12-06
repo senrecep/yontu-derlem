@@ -1,0 +1,1 @@
+Data ile ilgili işlemlerin bazıları Datamanager.js altına taşındı, profil sayfası üzerinde çalışılıyor

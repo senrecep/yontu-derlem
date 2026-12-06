@@ -1,0 +1,6 @@
+set webauthn_credential.logged_in_at on user login
+
+this requires the admin app to send us a webauthn_credential_id on login
+so we can update the correct key. Note that this will be not present
+until admin is deploy - then once after admin is deployed, it'll still
+be null if the login attempt was unsuccessful.

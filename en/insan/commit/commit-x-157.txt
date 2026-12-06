@@ -1,0 +1,10 @@
+Augment `Description`s of Refaster rule matches (#255)
+
+By emitting a website link, if available, and reporting the matching Refaster
+rule in the description's message rather than the check name. Additionally, it
+is now possible to provide a custom explanatory text, to assign a custom
+severity to Refaster rules, and to override the severity of matches for all
+Refaster rules by passing `-Xep:Refaster:[SEVERITY]`.
+
+Violations of Refaster rules defined in this repository now include a link to
+the rule's documentation, hosted on https://error-prone.picnic.tech.

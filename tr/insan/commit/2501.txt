@@ -1,0 +1,3 @@
+Küçük bir düzeltme.
+
+Kaldırılan değişken @ts-ignore tagı ile geri eklendi.

@@ -1,0 +1,3 @@
+Eski API sürümü için kullanımdan kaldırma uyarısı ekle
+
+Eski API sürümünü kullananlara sürümün kullanımdan kaldırılacağını bildir.

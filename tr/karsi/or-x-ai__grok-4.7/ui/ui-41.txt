@@ -1,0 +1,73 @@
+Kitaplığım
+Tüm Kitaplar
+Okunuyor
+Bitirilenler
+Favoriler
+Koleksiyonlar
+Son Eklenenler
+Yazarlar
+Seriler
+Etiketler
+Kitap Ekle
+Dosya İçe Aktar
+Klasörden Tara
+Kitaplığı Yenile
+Sırala
+Ada Göre
+Yazara Göre
+Eklenme Tarihine Göre
+Son Okunana Göre
+İlerlemeye Göre
+Artan
+Azalan
+Ara
+Kitap, yazar veya etiket ara
+Görünüm
+Izgara
+Liste
+Kapak Boyutu
+Küçük
+Orta
+Büyük
+Seç
+Tümünü Seç
+Seçimi Kaldır
+Okumaya Devam Et
+Baştan Başla
+Ayrıntılar
+Kapak Değiştir
+Bilgileri Düzenle
+Koleksiyona Ekle
+Favorilere Ekle
+Favorilerden Çıkar
+Okundu Olarak İşaretle
+Okunmadı Olarak İşaretle
+İlerlemeyi Sıfırla
+Dışa Aktar
+Paylaş
+Sil
+Kitabı Sil
+Seçilenleri Sil
+Bu işlem geri alınamaz.
+Silinsin mi?
+İptal
+Onayla
+Kapat
+Kitap bulunamadı.
+Aramanızla eşleşen kitap yok.
+Kitaplık boş.
+Henüz kitap eklemediniz.
+Dosya açılamadı.
+Desteklenmeyen biçim.
+Dosya bozuk veya eksik.
+İçe aktarma tamamlanamadı.
+Aynı kitap zaten var.
+Kapak yüklenemedi.
+Depolama alanı yetersiz.
+Bağlantı kesildi.
+Senkronizasyon başarısız.
+Değişiklikler kaydedilemedi.
+Koleksiyon adı boş olamaz.
+Lütfen bir kitap seçin.
+İşlem tamamlandı.
+Kaydedildi.

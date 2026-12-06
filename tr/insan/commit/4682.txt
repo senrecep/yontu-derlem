@@ -1,0 +1,3 @@
+CustomerUpdateSelfWithForm'da validasyon düzenlemesi yapıldı.
+Payment'de JSON Convert hatasına sebep olan input type düzeltildi.
+CarListByParametersPage'da Marka ya da Renk seçilmeden filtrelemeye basılmaz hale getirildi.

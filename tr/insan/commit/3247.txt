@@ -1,0 +1,1 @@
+Rename php-dosyasi-olusturma.md to readme.md

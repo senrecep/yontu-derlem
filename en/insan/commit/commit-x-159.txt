@@ -1,0 +1,4 @@
+Accommodate rapid website development on the `website` branch (#287)
+
+By (a) deploying from that branch and (b) temporarily disabling external link
+checking.

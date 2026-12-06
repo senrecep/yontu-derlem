@@ -1,0 +1,4 @@
+Reduce startup time by loading plugins lazily
+
+Load plugins on first use instead of during startup. Measured startup
+time dropped from [before] to [after].

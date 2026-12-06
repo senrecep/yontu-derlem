@@ -1,0 +1,3 @@
+refactor(tests): delete the `tests` directory which is managed elsewhere
+
+The tests are actually located in the root directory `test` now.

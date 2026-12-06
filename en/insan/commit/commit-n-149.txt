@@ -1,0 +1,9 @@
+Add a `make tools-shell` step, deleting cluster
+
+Running the destroy script inside a shell on the tools image is
+safer, because it provides a separate, dedicated kubernetes
+context for the `kubectl` commands.
+
+This means, if the user switches context in another terminal
+window, they won't accidentally be running commands targeting
+the wrong cluster (if their delete process is still running)

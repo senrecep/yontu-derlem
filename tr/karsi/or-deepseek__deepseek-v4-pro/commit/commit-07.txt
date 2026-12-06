@@ -1,0 +1,3 @@
+bağımlılıklar güncellendi
+
+Bir kütüphanenin ana sürümü değişti.

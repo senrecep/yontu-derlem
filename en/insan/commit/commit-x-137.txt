@@ -1,0 +1,6 @@
+chore(ci): Drop node 12 from the matrix (#2639)
+
+As the Node 12 EOL(Apr. 30, 2022), drop from the CI matrix.
+Add v17 instead.
+
+Fix #2638

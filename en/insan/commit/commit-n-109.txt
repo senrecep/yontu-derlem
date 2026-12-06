@@ -1,0 +1,3 @@
+refactor(recycle): remove older recycle-node ruby script
+
+This was replaced by an extention to the [cli](https://github.com/ministryofjustice/cloud-platform-cli/tree/main/pkg/recycle) command that performs the same function. As we're no longer using this script it feels like clutter to keep it around.

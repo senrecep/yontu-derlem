@@ -1,0 +1,1 @@
+AngularUI; Kira başlangıç tarihi, kira bitiş tarihinden büyük olmaması küçük olmaması için html attribute eklendi.

@@ -1,0 +1,3 @@
+Exclude open api files from rubocop
+
+This is due to the open api being on ruby version 2.7.5 and the app being on 3.1

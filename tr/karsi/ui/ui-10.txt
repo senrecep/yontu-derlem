@@ -1,0 +1,36 @@
+Yeni Fatura
+Faturayı Kaydet
+Taslak Olarak Sakla
+Dosya
+Düzenle
+Görünüm
+Yazdır
+E-Fatura Olarak Gönder
+Müşteri seçmek için listeden bir cari hesap arayın.
+Fatura numarası boş bırakılamaz.
+Satır Ekle
+Satırı Sil
+Vazgeç
+Vergi kimlik numarası 10 haneli olmalıdır.
+İndirim oranını yüzde olarak girin, örneğin 15.
+Para Birimi
+Döviz Kurunu Güncelle
+Seçilen tarih kapalı bir döneme ait; fatura kaydedilemedi.
+Ara Toplam
+KDV Tutarı
+Genel Toplam
+Ödeme vadesini gün olarak belirtebilirsiniz.
+Stokta yeterli miktar bulunmuyor.
+Faturayı İptal Et
+Bu faturayı silmek istediğinizden emin misiniz?
+PDF Olarak Dışa Aktar
+Ayarlar
+Yardım
+Birim fiyat sıfırdan büyük olmalıdır.
+Açıklama alanına en fazla 250 karakter yazabilirsiniz.
+Tevkifat Uygula
+Sunucuya bağlanılamadı; lütfen internet bağlantınızı kontrol edin.
+Önceki Faturalar
+Ctrl+S ile faturayı hızlıca kaydedebilirsiniz.
+Bu fatura numarası daha önce kullanılmış.
+Kapat

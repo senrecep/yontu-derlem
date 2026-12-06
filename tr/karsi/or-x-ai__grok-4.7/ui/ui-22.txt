@@ -1,0 +1,39 @@
+Tercihler
+Görünüm
+Yazı tipi
+Yazı tipi boyutu
+Satır aralığı
+Arka plan rengi
+Metin rengi
+Şeffaflık
+İmleç şekli
+İmleci yanıp söndür
+Kaydırma çubuğunu göster
+Sekmeleri etkinleştir
+Kopyala
+Yapıştır
+Seçimi otomatik kopyala
+Uygula
+İptal
+Tamam
+Kapat
+Varsayılanlara sıfırla
+Profili kaydet
+Profili sil
+Yeni profil
+Kabuk yolu
+Başlangıç dizini
+Pencere boyutu
+Kısayol tuşları
+Bildirimleri aç
+Sesli uyarı
+Geçersiz yazı tipi boyutu.
+Kabuk yolu bulunamadı.
+Ayarlar kaydedilemedi.
+Bu profil silinsin mi?
+Değişiklikler uygulanmadı.
+Renk değeri geçersiz.
+Kısayol zaten kullanımda.
+Yazı tipi yüklenemedi.
+Tercihler kaydedildi.
+Bağlantı koptu, yeniden deneniyor.

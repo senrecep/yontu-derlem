@@ -1,0 +1,3 @@
+CALISIR_DURUMDA
+
+empty blok senkroniasyonu çalışır durumda.

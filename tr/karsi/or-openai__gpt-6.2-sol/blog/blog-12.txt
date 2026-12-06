@@ -1,0 +1,7 @@
+Pazartesi sabahı, alışveriş listesi uygulamamda sildiğim bir domatesin birkaç saniye sonra geri geldiğini fark ettim. Önce yanlış yere bastığımı sandım. Bir daha sildim. Domates yine oradaydı. Kahvem daha soğumamıştı ve ben bu işi öğlene kadar halledeceğimden emindim.
+
+Çarşamba akşamı hâlâ aynı domatesle uğraşıyordum. Veritabanına baktım, silme işlemini baştan yazdım, hatta bir ara tarayıcıyı suçladım. En sinir bozucu kısmı, hatanın her seferinde ortaya çıkmamasıydı. Ekran kaydı alıp bir arkadaşıma göndereceğim zaman uygulama uslu uslu çalışıyordu. Kaydı kapatıp mutfağa su almaya gidiyordum, döndüğümde domates yerindeydi. O noktada markete gidip gerçekten domates alasım bile kalmamıştı.
+
+Perşembe günü, ne yaptığımı görmek için ekran kaydını açık bırakıp bu kez bilerek mutfağa gittim. Kaydı izlerken ilk defa şunu fark ettim: Ben su almaya kalkmadan hemen önce başka bir sekmeye geçiyordum. Geri döndüğümde uygulama listeyi yeniden istiyordu. İlk istek bazen o kadar geç dönüyordu ki silme işleminden sonraya kalıyor, eski listeyi ekrana geri yazıyordu. Veritabanında domates çoktan silinmişti. Ben üç gündür yanlış yere bakıyordum.
+
+Eski yanıtları yok sayacak küçük bir değişiklik yaptım. Sonra domatesi sildim, başka sekmeye geçtim ve su almaya gittim. Döndüğümde liste boştu. Bir süre öylece baktım. Hemen birine anlatmak istedim ama “domates artık geri gelmiyor” mesajının bende yarattığı sevinci kimsenin tam anlayamayacağına karar verdim. Akşam markete uğradım. Domates aldım mı? Tabii ki unuttum.

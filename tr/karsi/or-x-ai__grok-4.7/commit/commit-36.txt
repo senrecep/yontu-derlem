@@ -1,0 +1,3 @@
+fix: sepet sayfasında indirim kodunun iki kez uygulanmasını engelle
+
+Aynı indirim kodu sepete ikinci kez eklendiğinde yeniden uygulanıyordu. Kodun yalnızca bir kez geçerli olmasını sağlayarak mükerrer indirimi önle.

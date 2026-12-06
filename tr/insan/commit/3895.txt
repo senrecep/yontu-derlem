@@ -1,0 +1,5 @@
+Program içerisinde ders etkinliklerinin çakışması an aza indirildi
+
+Bir programın içerisindeki aynı döneme ait olan derslerin
+çakışmalarını en aza indirmek amacıyla Solver'a 'SPREAD' constraint'i
+eklendi.

@@ -1,0 +1,40 @@
+Lütfen bir adres defteri türü seçin.
+Veri kaynağı herhangi bir tablo içermemektedir. Yine de bunu adres veri kaynağı olarak kurmak ister misiniz?
+Evolution'da herhangi bir GroupWise hesabınızın olmadığı görülüyor. Yine de bunu bir adres veri kaynağı olarak kurmak ister misiniz?
+Adresler
+Adres Veri Kaynağı Oluştur
+Bağlantı kurulamadı.
+Lütfen veri kaynağı için yapılandırılmış olan ayarları kontrol ediniz.
+Adres Verisi - Alan Ataması
+Şu anda herhangi atanmış alan yok. Bu atamayı şu anda yapmak zorunda değilsiniz, daha sonra istediğiniz bir anda aşağıdaki menüyü kullanarak atama yapabilirsiniz: "Dosya - Şablon - Adres Defteri Kaynağı ..."
+Veritabanı Alanı
+Grup Ögesi Sihirbazı
+Tablo Ögesi Sihirbazı
+Liste Kutusu Sihirbazı
+Açılır Kutu Sihirbazı
+Veri kaynağına bağlantı kurulamadı.
+(Tarih)
+(Zaman)
+Seçilen alan içerikleri açılır kutuda gösterilecektir.
+Bağlantı kurulan alanlar özdeş ise seçilen alanın içerik listesi, liste kutusunda gösterilecektir.
+Veritabanı alanında açılır kutu değeri saklayabilir veya göstermek için kullanabilirsiniz.
+Seçenek grubunun değerlerini veritabanında saklayabilirsiniz ya da sonraki bir eylem için kullanabilirsiniz.
+Mevcut alanlar
+Alanı göster
+Sağ tarafta, form veri kaynağındaki ilgili bütün tabloları göreceksiniz. Listeye kaynak oluşturacak verilerin alınacağı tabloyu seçiniz:
+Kontrol
+Bu adres defteri tanımlamasını geçerli belgeye katıştır.
+Konum
+Gözat...
+Bu adres defterini bütün %PRODUCTNAME 'deki modüller için erişilebilir yap.
+Adres defteri adı
+Başka bir veri kaynağı bu isme sahip. Bir bütün içinde veri kaynağı isimleri benzersiz olmak zorundadır, bu sebeple başka bir isim seçin.
+Varsayılan olarak bir seçenek alanı seçilsin mi?
+Evet, takip eden:
+Hayır, belirli özel bir alan seçilmeyecek.
+Adres verilerinin şablonlarınızda yer alabilmesi için , %PRODUCTNAME hangi alanda doğru bilginin bulunduğunu bilmek ister. Örneğin e-posta adreslerini "EMail", "E-Mail" veya "EM" gibi birbirinden çok farklı alan isimleri kullanarak saklamış olabilirsiniz. Alttaki düğmeye bastığınızda ,veri kaynağının alan atamasını yapabileceğiniz bir başka pencere açılacaktır.
+Buradan içerikle eşleşen alanları seçebilirsiniz, böylece değer görüntü alanından gösterilececektir.
+Değer Tablosundan Alana
+Liste Tablosundan Alana
+Seçili alanlar
+Tablo ögesi

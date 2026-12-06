@@ -1,0 +1,1 @@
+flex ayarları imprt edilip satır hatası düzeltildi

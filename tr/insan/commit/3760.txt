@@ -1,0 +1,1 @@
+Yeni donem oluşturma iş akışı testi develop branchindeki base.csv göre düzenlendi

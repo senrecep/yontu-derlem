@@ -1,0 +1,38 @@
+Diski biçimlendirmek tüm verileri kalıcı olarak siler.
+Bölümü silmek istediğinize emin misiniz?
+Disk yazmaya karşı korumalı.
+Bağlantı kesildi, lütfen kabloları kontrol edin.
+Yeni birim oluşturma sihirbazı başlatılıyor...
+Sürücü harfi değiştir.
+Birim küçültülemiyor, yeterli boş alan yok.
+Diskte bozuk kesimler tespit edildi.
+İşlem başarıyla tamamlandı.
+Çıkarılabilir medya takıldı.
+Güvenli kaldırma başarısız, disk kullanımda.
+Lütfen yedekleme yapmadan devam etmeyin.
+MBR ve GPT dönüşümü sırasında disk temizlenir.
+Bu işlem geri alınamaz.
+Sistem ayrılmış bölümü silinemez.
+Tanınmayan dosya sistemi.
+Diski çevrimiçi yap.
+Yansıtma eklemek için dinamik diske dönüştürün.
+Başka bir disk yönetim aracı tarafından kilitlenmiş.
+Bölüm tablosu bozuk, onarılmalı.
+Hızlı biçimlendirme yeterli olacak mı?
+Disk temizleme güvenli veri silme yapmaz.
+Dinamik disk temel diske dönüştürülüyor...
+Disk kapasitesi aşıldı.
+İşlem sırasında bilgisayarı kapatmayın.
+Tüm bölümler silinecek.
+Birim genişletme başarısız, bitişik boş alan yok.
+Sürücü harfi kullanımda, farklı bir harf seçin.
+SMART durumu uyarı veriyor, diski değiştirin.
+Salt okunur dosya sistemi, yazma işlemi engellendi.
+Disk başlatma gerekiyor.
+Bölüm etiketi çok uzun.
+Aygıt hazır değil.
+Bu sürücüde Windows yüklü, silerken dikkatli olun.
+Disk yönetimi konsolu yeniden başlatılsın mı?
+İstenen işlem için yönetici izni gerekli.
+Çevrimdışı disk durumu, çevrimiçi yapmayı deneyin.
+USB aygıtı tanınmadı.

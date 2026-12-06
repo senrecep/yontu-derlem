@@ -1,0 +1,3 @@
+Add configure_job method to BigQuery job tasks (#3098)
+
+This allows to configure job with any parameters, not only the ones exposed via properties.

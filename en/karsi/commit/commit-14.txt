@@ -1,0 +1,7 @@
+Fix duplicate discount code application on cart page
+
+Applying a discount code could add it to the cart twice. This could
+happen if the apply action was triggered more than once, for example
+by a double-click or a resubmitted request. Now the cart checks
+whether the code is already applied and rejects the duplicate, so
+each discount counts only once.

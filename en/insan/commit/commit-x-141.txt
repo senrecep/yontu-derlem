@@ -1,0 +1,5 @@
+fix: failing tests by code updates
+
+- Fixed codes still using offset.
+- Fixed some expectations as "snap" is now applied based on nearest panel, not current panel.
+- Fixed PanelManager tests, as now Panel receives Viewport instance in constructor.

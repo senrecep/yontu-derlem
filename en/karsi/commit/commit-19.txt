@@ -1,0 +1,5 @@
+Resize oversized images on upload
+
+Photos wider or taller than 4000 pixels are now scaled down before they
+are saved, keeping the original aspect ratio. This keeps stored files
+smaller and avoids slow loading from very large images.

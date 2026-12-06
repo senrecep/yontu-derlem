@@ -1,0 +1,1 @@
+öğrenci silindiğinde kurs  bilgisini database'den silme özelliği eklendi

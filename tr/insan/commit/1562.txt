@@ -1,0 +1,1 @@
+CourseBadge a etiketi yerine span etiketi ile değiştirildi

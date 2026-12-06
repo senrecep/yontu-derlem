@@ -1,0 +1,5 @@
+Refactor remote SAML logout user lookup (#5716)
+
+**Why:** We weren't testing this case explicitly and in the course of
+writing said test this refactor in the concern seemed cleaner than the
+original.

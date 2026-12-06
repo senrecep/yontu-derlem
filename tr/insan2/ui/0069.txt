@@ -1,0 +1,40 @@
+Parola...
+Seçilen kitaplık için bir parola atar veya düzenler.
+İçe aktar...
+Mevcut listeye eklemek istediğiniz %PRODUCTNAME Basic kitaplığının konumunu belirleyin ve Aç tuşuna tıklayın.
+Dışa aktar...
+Var olan modül veya iletişim pencerelerini listeler.
+Değişken
+Değer
+Tür
+Basic kitaplığını dışa aktar
+Eklenti olarak dışa aktar
+BASIC kitaplığı olarak dışa aktar
+Satıra Git
+Satır numarası:
+Başvuru olarak ekle (salt-okunur)
+Seçili kitaplığı salt okunur bir dosya olarak ekler. Kitaplık %PRODUCTNAME'i her başlatışınızda tekrar yüklenir.
+Mevcut kitaplıkları değiştir
+Geçerli kütüphane ile aynı isme sahip olan kitaplığı değiştirir.
+Seçenekler
+Eklemek istediğiniz kütüphanenin adını veya konumunu girin. Ayrıca kütüphaneyi listeden de seçebilirsiniz.
+Konum:
+Düzenlemek istediğiniz makro kitaplıklarını içeren uygulama veya belgeyi seçin.
+Kitaplık:
+Kesme Noktalarını Yönet
+Belirtilen satır numarasında yeni bir kesme noktası oluşturur.
+Seçilen kesme noktasını siler.
+Yeni bir kesme noktası için satır numarası girin ve Yeni'ye tıklayın.
+Kesme noktası etkili olmadan önce gerçekleştirilecek döngü sayısını belirtin.
+Geçiş sayacı:
+Kesme noktaları
+Kullanıcı Arayüz Dillerini Yönetin: [$1]
+Varolan diller:
+Eğer kullanıcı için yerelleştirilmiş bir arayüz yoksa varsayılan dil kullanılır. Ayrıca varsayılan dilin bütün dizileri kopyalanıp yeni diller eklenebilir.
+Ekle...
+Öntanımlı
+Modül:
+Mevcut uygulama ve açık olan belge için var olan makro kitaplıklarını listeler.
+Makro kütüphanelerinizi yönetmenizi sağlar.
+Yeni bir makro açar veya seçilen makroyu siler.
+Ad:

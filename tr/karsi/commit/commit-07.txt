@@ -1,0 +1,6 @@
+Bağımlılıkları güncelle ve kütüphanenin ana sürümünü yükselt
+
+Proje bağımlılıkları güncel sürümlerine yükseltildi. Bir kütüphane
+yeni bir ana sürüme geçirildi. Bu sürüm geriye dönük uyumsuz
+değişiklikler içerebileceğinden ilgili kullanımlar buna göre
+güncellendi.

@@ -1,0 +1,3 @@
+Register sayfasına başlandı
+
+Login sayfasına register, logIn metodları eklendi

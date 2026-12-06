@@ -1,0 +1,6 @@
+perf(harita): harita bileşenine geç yükleme ekle
+
+Harita bileşeni ilk yüklemede eşzamanlı olarak yüklendiği için
+ana iş parçacığını blokluyor ve sayfa donuyordu. Bileşen artık
+yalnızca ihtiyaç duyulduğunda, ayrı bir parça halinde yükleniyor;
+böylece ilk açılış akıcı hale geldi.

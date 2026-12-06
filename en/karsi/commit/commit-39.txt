@@ -1,0 +1,6 @@
+Move test fixtures into a shared directory
+
+Collect the test fixtures that were spread across several test folders
+into one shared fixtures directory. Update the imports and file paths
+to use the new location. This removes duplicate fixtures and lets all
+test suites use the same data.

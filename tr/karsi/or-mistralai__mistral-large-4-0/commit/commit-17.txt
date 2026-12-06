@@ -1,0 +1,1 @@
+API yanıtlarına istek kimliği başlığı eklendi

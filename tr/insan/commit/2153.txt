@@ -1,0 +1,3 @@
+Update app/views/patron/query_stores/_filter.html.erb
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

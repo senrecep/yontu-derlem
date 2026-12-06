@@ -1,0 +1,1 @@
+fix: code review, dosya listnode yukleme degistirildi rref #5686

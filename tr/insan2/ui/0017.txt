@@ -1,0 +1,40 @@
+Evolutionʼdan çıkarken Gereksiz klasörlerini boşalt.
+Çıkışta çöpün boşaltılma aralığı için asgari gün
+Çıkışta çöpün boşaltılma aralığı için asgari geçmesi gereken zaman, gün olarak.
+Önemsizleri Boşaltʼın son çalıştığı zaman
+Önemsiz iletilerin Boşaltıldığı son tarih, gün olarak 1 Ocak 1970ʼden beri (Tarih başlangıcı).
+Gereksiz bağı için öntanımlı eklentisi
+Bu öntanımlı gereksiz eklentisidir, birden çok etkin eklenti olsa bile. Eğer öntanımlı listelenen eklenti kapalı ise, diğer geçerli eklentileri yedek olarak kullanmaz.
+Gönderen e-postasının adres defterinde aranmasına karar verir
+Gönderen e-postasının adres defterinde aranmasına karar verir. Eğer bulunursa, spam olmamalı. Kendiliğinden tamamlama için imlenmiş defterler içinde arar. Eğer uzaktaki adres defterleri (LDAP gibi) kendiliğinden tamamlama için imlenmişse yavaş olabilir.
+Gereksiz süzmesi için yalnızca yerel adres defterindeki adreslere bakılmasını belirler
+Bu seçenek lookupaddress anahtarı ile ilgilidir ve bilinen bağlantılardan gönderilen postaları gereksiz süzmesinde dışta tutmak için yerel adres defterine bakılmasını belirtmede kullanılır.
+Gereksiz denetimi için özel başlıkların kullanılmasını belirler
+Gereksiz denetimi için özel başlıkların kullanılmasını belirler. Eğer bu seçenek etkin ise ve başlıklara değinilmişse, gereksiz denetim hızını arttıracaktır.
+Gereksiz denetimi yapılırken kullanılacak özel başlıklar.
+Gereksiz denetimi yapılırken kullanılacak özel başlıklar. Liste ögeleri “başlıkadı=değer” biçiminde dizgilerdir.
+Öntanımlı hesabın UID satırı.
+Dizin kaydet
+Posta bileşeni dosyası kaydetmek için dizin.
+Düzenleyici yükleme/ek dizini
+Düzenleyiciye dosyaları yükleme/ekleme için dizin.
+Açılışta yeni iletileri denetle
+Evolution başlatıldığında yeni iletilerin denetlenip denetlenmeyeceği. Giden kutusundaki iletileri gönderme işlemini de içerir.
+Tüm etkin hesaplardaki yeni iletileri denetle
+Evolution başlatıldığında, “İletileri her X dakika denetle” seçeneğinden bağımsız olarak tüm etkin hesaplardaki iletilerin denetlenip denetlenmeyeceği. Bu seçenek yalnızca “send_recv_on_start” seçeneği ile birlikte kullanılır.
+Sunucu eşzamanlandırma aralığı
+Uzaktaki posta sunucusu ile yerel değişikliklerin hangi sıklıkta eşzamanlandırılacağını denetler. Aralık en az 30 saniye olmalıdır.
+Sanal dizinlerde silmeye izin ver
+Sanal dizinlerde Silmeye izin verir, yani Dizin→Sil sanal dizinlerce de çağrılabilir olacaktır, silme sanal dizin içinde tüm dizinlerde ve tüm silinmiş iletilerde yapılır, yalnızca sanal dizine ait silinmiş iletilerde değil.
+Tema renklerini HTML biçiminde miras al
+Etkinse arkaplan, metin ve bağlantı için tema renkleri sonuç HTML biçimli iletide gönderilir.
+Bu Bilgisayarda klasörleri için Arşiv dizini.
+Bu Bilgisayarda dizinindeyken İletiler|Arşivler... özelliği için kullanılacak Arşiv dizini.
+Yapılacaklar çubuğunun ana pencerede görünmesi
+Yapılacaklar çubuğunun ana pencerede görünüp görünmeyeceğini tutar.
+Yapılacaklar çubuğunun ana penceredeki genişliği
+Ana pencere için Yapılacaklar çubuğunun genişliğini tutar.
+Yapılacaklar çubuğunun alt pencerede görünmesi
+Yapılacaklar çubuğunun alt pencerelerde görünüp görünmemesini tutar.
+Yapılacaklar çubuğunun alt pencerede genişliği
+Yapılacaklar çubuğunun alt pencereler için genişliğini tutar.

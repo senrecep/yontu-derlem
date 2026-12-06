@@ -1,0 +1,3 @@
+Yeni Güncelleme
+
+Resimler figures klasöründen çekildi.

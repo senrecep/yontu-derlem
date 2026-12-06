@@ -1,0 +1,36 @@
+Ağ ve İnternet
+Wi-Fi’yi aç
+Wi-Fi’yi kapat
+Kullanılabilir ağları göster
+Bilinen ağları yönet
+Ağ ekle
+Bağlan
+Bağlantıyı kes
+Bu ağı unut
+Ağ özellikleri
+Uçak modu
+Mobil erişim noktası
+Ethernet
+VPN bağlantısı ekle
+Proxy ayarları
+Veri kullanımı
+Ağ tanılamasını başlat
+Ağ ayarlarını sıfırla
+Değişiklikleri kaydet
+İptal
+Ağ parolasını girin.
+Parolayı göster
+Bu ağa otomatik olarak bağlan
+Bağlantı kuruldu.
+Bağlanılıyor…
+Ağlar aranıyor…
+Kullanılabilir Wi-Fi ağı bulunamadı.
+Ağa bağlanılamadı. Parolayı kontrol edip tekrar deneyin.
+İnternet erişimi yok.
+Ethernet kablosunun takılı olduğundan emin olun.
+Bu ağı kullanmak için oturum açmanız gerekiyor.
+Veri kotanız varsa bu bağlantıyı tarifeli olarak ayarlayın.
+IP adresi alınamadı. Lütfen tekrar deneyin.
+VPN bağlantısı kurulamadı. Sunucu adresini kontrol edin.
+Proxy ayarları kaydedilemedi.
+Bu ağı unutursanız yeniden bağlanmak için parolayı tekrar girmeniz gerekir.

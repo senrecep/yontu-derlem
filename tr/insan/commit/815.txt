@@ -1,0 +1,1 @@
+overflow hataları için hata ayıklama eklendi

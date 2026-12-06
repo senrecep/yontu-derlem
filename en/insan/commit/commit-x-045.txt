@@ -1,0 +1,11 @@
+add make_direct_map to memory estimation (#38)
+
+As a reminder a direct map, allows to efficiently call reconstruct on faiss ivf indices
+What it does it maintain a mapping between embedding id and its position in the
+list of embeddings of each cluster (ie embedding id -> (cluster id, cluster offset)
+
+it uses 8 * nb_vectors to maintain a direct map (one int for the cluster id, one int for the cluster offset)
+
+as a side node, it is possible to maintain a direct map manually and to use reconstruct_with_offset with faiss
+search_and_reconstruct also allows avoiding maintaining a direct map for the use case of
+reconstructing the result embeddings of the search method

@@ -1,0 +1,13 @@
+WinSCP uygulaması, Windows platformu için dosya aktarım protokollerini kullanarak yerel bir bilgisayar ile uzak sunucular arasında dosya kopyalamanıza yardımcı olur. Bu uygulamayı bilgisayarınıza indirmek, kurmak ve sonrasında dosyalarınızı transfer etmek için aşağıdaki adımları izleyiniz.
+
+2. `.exe` uzantılı dosyayı bilgisayarınıza yüklemek için aşağıdaki ekran görüntülerinde verilen adımları izleyiniz. `.exe` dosyasının bilgisayarınızda değişiklik yapmasına izin verdikten sonra tüm kullanıcılar için kurulsun kipini seçiniz.
+
+Sonrasında Lisans Anlaşması'nı onaylayınız. Bir sonraki menüde Kurulum Türü ekranı sizi karşılayacaktır. Önerilen Tipik Kurulum seçeneğini işaretleyiniz.
+
+Bir sonraki adımda İlk Kullanıcı Ayarları ekranı görüntülenecektir. Kurulum yönergesi kullanım kolaylığı açısından `Commander` ile devam edecektir. Sizler isterseniz diğer seçenek ile de devam edebilirsiniz.
+
+Her türlü ayarlamayı tamamladıktan sonra `Kur` sekmesine tıklayarak bu uygulamayı bilgisayarımıza yüklemiş olacağız.
+
+3. Bu adımda yüklemiş olduğumuz WinSCP uygulamasıyla nasıl dosya transferi yapılacağını göstereceğiz. Uygulamayı açtıktan sonra aşağıdaki şekilde gösterildiği gibi sizi Oturum Aç menüsü karşılayacaktır. Sunucu adı, size verilen TRUBA kullanıcı adınız ve şifrenizi girdikten sonra oturum açabilirsiniz.
+
+Oturum açılınca sizi iki taraflı bir sayfa karşılayacaktır. Bu sayfanın sol tarafında kendi lokal bilgisayarınızdaki dizinler, sağ tarafında ise TRUBA'da size sağlanan ev dizini ve klasörler mevcuttur. Herhangi bir taraftan diğer bir tarafa dosya transferi yapmak için dosyaları bir taraftan diğer tarafa mouse ya da touch pad yardımıyla sürükleyip yapabilirsiniz. Ayrıca yukarıdaki menü yardımıyla dosyalarınızı silebilir ve tekrardan düzenleyebilirsiniz (yeniden klasör, dosya oluşturma vb.).

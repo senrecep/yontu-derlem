@@ -1,0 +1,4 @@
+Action yoksa authentication kontrol yapılmayacak
+
+Action yoksa authentication kontrol yapılmaması için kontrol bloğu
+koyuldu

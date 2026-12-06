@@ -1,0 +1,6 @@
+Dispatch send jobs for memcache clients to workers.
+
+memcache_socket::on_writable overrides the default implementation
+to dispatch the send job to an idle worker, if possible.
+
+This reduces the reactor thread's CPU usage.

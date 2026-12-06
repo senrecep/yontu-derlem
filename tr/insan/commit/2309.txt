@@ -1,0 +1,3 @@
+Minor change
+
+Müfredat ekleme formundaki inputlarında yer değişikliği yapıldı

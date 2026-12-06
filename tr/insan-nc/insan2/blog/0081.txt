@@ -1,0 +1,21 @@
+.Net ortamında veriye erişim modeli olarak kullanabileceğimiz iki seçenek vardır; Bağlantılı (Connected) ve Bağlantısız (Disconnected) Ortam.
+
+Bağlantısız veri erişim modelinde ise, genellikle DataTable classını kullanırız. Bu yazımda, bu iki class'ı benzer şartlar altında yarıştıracağız ve hangisinin veriyi daha hızlı getirdiğine karar vereceğiz.
+
+Kaynak kodlara baktığınızda görebileceğiniz gibi, proje tek form'dan oluşuyor. Formun Load event'inde, AdventureWorks2008R2 veritabanına bağlantı açılıyor ve PR_TABLO_LISTESI procedure'ü çalıştırılıyor.
+
+Gördüğünüz gibi, procedure'ün yaptığı çok fazla birşey yok. Pek fazla bilinmeyen ve dökümante edilmemiş sp_msForEachTable sistem prosedür'ünü kullanarak veritabanında bulunan her tablonun ismini ve satır sayısını döndürüyor.
+
+Bu sistem prosedür'ünün nasıl kullanıldığını başka bir yazıda anlatmayı planlıyorum. (Eminim BilgeAdam'daki öğrencilerim bu prosedür'ü hatırlayacaklardır)
+
+Form'un Load eventinin devamında, prosedür'den dönen liste (tablo isimleri ve satır sayıları) lvTablolar ismindeki ListView component'ine dolduruluyor.
+
+Yarış Başlasın Butonunun Click event'inde, yeni bir Thread nesnesini YarisBaslasin() methodunu çalıştıracak şekilde oluşturuyoruz ve başlatıyoruz.
+
+YarisBaslasin() methodunu Arayüz'den (User Interface : UI) ayrı bir thread'den başlatarak, test süresince formda oluşacak kilitlenmeleri önlemiş olduk.
+
+Bu methodlarda TekrarAdet defa (cmbTekrarAdet kontrolünden geliyor) SqlConnection açılıyor, ListView'da seçili tabloya SELECT çekiliyor ve dönen kayıtların üzerinde tek tek geziliyor.
+
+Son olarak, DataTable ve DataReader nesnelerinde bu işlemlerin ne kadar sürdüğü karşılaştırılıyor ve sonuç ekranın altındaki bir label'da gösteriliyor.
+
+Süre ölçmek, ADO.NET Connected ve Disconnected Environment'ı karşılaştırmak için tek başına kullanılacak bir yöntem değil. Fakat en azından bir fikir verebilir.

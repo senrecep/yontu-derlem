@@ -1,0 +1,5 @@
+"status_other" CSS sınıfı duyurular için yeniden eklendi.
+
+"status_other" CSS sınıfı duyurular için yeniden eklendi.
+TD ve TH imleçleri "table_main" kapsamasına alındı.
+"table_news" bölmesinin SCROLLBAR özelliği kapatıldı.

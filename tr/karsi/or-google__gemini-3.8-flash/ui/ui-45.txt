@@ -1,0 +1,35 @@
+Klavye Düzeni Ayarları
+Yeni Düzen Ekle
+Seçili Düzeni Kaldır
+Varsayılan Olarak Ayarla
+Yukarı Taşı
+Aşağı Taşı
+Klavye Önizlemesi
+Giriş Yöntemi Değiştirme Kısayolu
+Tüm pencereler için aynı giriş yöntemini kullan
+Her uygulama için ayrı bir düzen hatırla
+Gelişmiş Tuş Eşleme
+Caps Lock tuşunu Ctrl olarak kullan
+Sayısal tuş takımı davranışını özelleştir
+Uygula
+İptal
+Tamam
+Varsayılanlara Sıfırla
+En az bir klavye düzeni listede kalmalıdır.
+Bu tuş kombinasyonu zaten başka bir işlem için kullanılıyor.
+Seçilen klavye düzeni dosyası yüklenemedi.
+Kullanımda olan birincil düzen silinemez.
+Özel klavye düzeni başarıyla içe aktarıldı.
+Klavye düzenleri arasında geçiş yapmak için kısayol belirleyin.
+Tuş atamalarını ekranda görüntülemek için tıklayın.
+Türkçe Q
+Türkçe F
+İngilizce (ABD)
+Genişletilmiş Türkçe
+Ölü tuşları ve aksanlı karakterleri etkinleştir
+Donanım klavye türünü otomatik algıla
+Fiziksel klavyeniz algılanamadı; varsayılan düzen uygulanıyor.
+Giriş yöntemi hizmeti yanıt vermiyor, lütfen ayarları yeniden başlatın.
+Ekran Klavyesini Başlat
+İki tuşa aynı anda basıldığında geçişi yoksay
+Değişikliklerin geçerli olması için oturumu kapatıp açmanız gerekebilir.

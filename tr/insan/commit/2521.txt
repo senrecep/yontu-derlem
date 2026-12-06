@@ -1,0 +1,3 @@
+Küçük bir değişiklik daha :100:
+
+<img> kullanımı, next/image altından gelen <Image> ile değiştirildi.

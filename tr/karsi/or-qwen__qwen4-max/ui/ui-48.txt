@@ -1,0 +1,39 @@
+Hakkında
+Lisans Bilgileri
+Sürüm bilgisi
+Kapat
+Tamam
+Panoya kopyala
+Lisans metnini kopyala
+Kaydet…
+Farklı Kaydet
+Yazdır
+Yeniden Yükle
+Güncellemeleri Denetle
+Üçüncü Taraf Bileşenleri
+Katkıda Bulunanlar
+Değişiklik Günlüğü
+Gizlilik Politikası
+Kaynak Kodunu Görüntüle
+Web Sitesini Aç
+Destek Bildirimi Gönder
+Sistem Bilgisi
+Lisansı Doğrula
+Etkinleştir
+Sıfırla
+İptal
+Uygula
+Tümünü Seç
+Lisans sözleşmesini görüntülemek için tıklayın
+Sürüm numarasını panoya kopyalar
+Bu bileşenin lisans koşullarını gösterir
+Değişikliklerin uygulanması için uygulamayı yeniden başlatın
+Lisans dosyası bulunamadı.
+Lisans anahtarı geçersiz veya süresi dolmuş.
+Lisans metni yüklenemedi; dosya bozuk olabilir.
+Panoya kopyalama başarısız oldu.
+Güncelleme sunucusuna bağlanılamadı, bağlantınızı denetleyin.
+Bu lisans başka bir cihazda kullanılıyor.
+Sistem bilgisi okunamadı: erişim izni yok.
+Sözleşmeyi kabul etmeden devam edemezsiniz.
+Bilinmeyen bir hata oluştu, ayrıntılar için günlüğe bakın.

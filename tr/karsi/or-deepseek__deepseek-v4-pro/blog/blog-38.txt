@@ -1,0 +1,5 @@
+Bir süredir evimi akıllandırma fikri aklımı kurcalıyordu. Geçen ay sonunda kolları sıvadım ve kendi ev otomasyonumu kurmaya başladım. İlk adım olarak birkaç akıllı ampul ve priz aldım. Kurulumu sandığımdan çok daha kolay oldu; hepsi telefon uygulaması üzerinden dakikalar içinde bağlandı. Sonra işi biraz daha ileri götürüp Raspberry Pi üzerine Home Assistant kurdum. Bu sayede farklı markaları bir arada yönetebilmeye başladım.
+
+En sevdiğim şey, senaryolar oluşturmak oldu. Örneğin, sabah alarmım çaldığında perdenin otomatik açılması ve kahve makinesinin çalışmaya başlaması gerçekten harika bir his. Akşamları ise "iyi geceler" dediğimde tüm ışıklar kapanıyor, kapı kilitleniyor ve termostat düşüyor. Hareket sensörleri sayesinde gece tuvalete kalktığımda loş bir ışık yanıyor, gözlerim kamaşmıyor.
+
+Tabii her şey güllük gülistanlık değil. Arada bağlantı sorunları veya uyumsuzluklar yaşayabiliyorum. Ama genel olarak hayatımı çok kolaylaştırdı ve enerji tasarrufu da cabası. Şimdi sırada sulama sistemini otomasyona bağlamak var. Bu işe girenlere tavsiyem: küçük başlayın, zamanla genişletin. Gerçekten çok keyifli bir uğraş.

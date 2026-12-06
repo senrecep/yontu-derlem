@@ -1,0 +1,3 @@
+LG-5262: Add logging to continue button on letter wait page (#5688)
+
+**Why**: So that we can track user progression through the flow.

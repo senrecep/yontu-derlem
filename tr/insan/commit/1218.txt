@@ -1,0 +1,1 @@
+constant sıralandı ve multi anahtar fonksiyonu eklendi ( henüz bitmedi)

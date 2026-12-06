@@ -1,0 +1,7 @@
+Replace Travis with Circle CI
+
+**Why**: Travis will soon no longer be supported/allowed at 18F.
+Circle CI is the service that has been approved.
+
+Note that this PR uses Circle CI 2.0. See docs here for Ruby projects:
+https://circleci.com/docs/2.0/language-ruby/

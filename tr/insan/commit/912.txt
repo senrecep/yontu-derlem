@@ -1,0 +1,1 @@
+test için butonlar dışındaki elementler kapatıldı

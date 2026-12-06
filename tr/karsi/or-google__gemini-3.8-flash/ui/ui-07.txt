@@ -1,0 +1,36 @@
+Başlık ekle
+Tüm gün
+Başlangıç tarihi seçin
+Bitiş saati, başlangıç saatinden önce olamaz.
+Konum veya video araması ekle
+Kaydet
+İptal
+Konukları davet et
+En az bir katılımcının e-posta adresini girin.
+Yinelenmez
+Her hafta aynı gün
+Özel yineleme sıklığı belirleyin.
+15 dakika önce bildir
+Başka bir bildirim ekle
+Takvim seçimi
+Renk etiketi
+Açıklama veya ek dosyalar ekleyin
+Çakışan bir etkinlik var, yine de kaydedilsin mi?
+Lütfen etkinlik için bir başlık belirleyin.
+Varsayılan görünürlük
+Meşgul olarak göster
+Uygun olarak göster
+Katılımcılar başkalarını davet edebilir
+Katılımcı listesini gizle
+Görüntülü görüşme bağlantısı oluştur
+Bağlantı panoya kopyalandı.
+Geçersiz bir saat aralığı girdiniz.
+Değişiklikler kaydedilmedi, çıkmak istiyor musunuz?
+Taslağı sil
+Saat dilimi ayarla
+Davetliler bu etkinliği kendi yerel saatlerinde görecektir.
+Dosya boyutu üst sınırı 25 MB'dir.
+Daha fazla seçenek
+Etkinlik oluşturulamadı, lütfen bağlantınızı kontrol edin.
+Hatırlatıcı türü seçin
+Tüm gün süren etkinlikler için saat aralığı seçilemez.

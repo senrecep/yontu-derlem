@@ -1,0 +1,1 @@
+ci: testlerin paralel çalışması için CI ayarlandı

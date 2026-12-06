@@ -1,0 +1,38 @@
+Yüksek kontrastı etkinleştir
+Erişilebilirlik ayarları kaydedilemedi. Lütfen yeniden deneyin.
+Ekran okuyucu uyumluluğu
+Hareketi azalt
+Odak çerçevesinin kalınlığını belirler; klavyeyle gezinirken seçili öğeyi vurgular.
+Yazı tipi boyutu
+Kontrast değeri geçersiz. 100 ile 200 arasında bir sayı girin.
+Altyazı tercihleri
+Varsayılan ayarlara geri dön
+Bu tarayıcı sesli betimlemeyi desteklemiyor.
+Klavye kısayollarını düzenle
+Bağlantıların altını çiz
+Renk körlüğü filtresi
+Değişiklikler yalnızca yeni açılan sekmelerde uygulanır.
+Konuşma hızını ayarla
+Ekran okuyucu algılanamadı. Lütfen bir ekran okuyucu yükleyip tekrar deneyin.
+Otomatik oynatılan medyayı duraklat
+Tam klavye erişimi
+İmleç yanıp sönme hızı
+Sekme sırası boş olamaz. En az bir öğe ekleyin.
+Büyüteç penceresini sabitle
+Animasyonları ve geçiş efektlerini en aza indirir.
+Sesli bildirimleri oku
+Ayarlar başka bir sekmede güncellendi. Sayfayı yenileyin.
+Odak göstergesini her zaman göster
+Yazı tipi yüklenemedi. Sistem yazı tipine geçilsin mi?
+Kontrast oranı erişilebilirlik eşiğinin altında.
+Altyazı yazı tipi
+Bu kısayol başka bir komutla çakışıyor.
+Atlama bağlantılarını göster
+Dokunma hedeflerini büyüt
+Parmağınızın altındaki öğenin adını okur ve ekranda vurgular.
+Profil içe aktarılamadı. Dosya bozuk olabilir.
+Ekran okuyucu sesi
+Uzun basma süresi
+Bu ayar yönetici tarafından kilitlendi.
+Önizlemeyi kapat
+Metin aralığını genişlet

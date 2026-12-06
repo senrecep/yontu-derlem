@@ -1,0 +1,57 @@
+Yedeklemeyi başlat
+Yedeklemeyi duraklat
+Devam et
+İptal
+Kapat
+Kaydet
+Geri yükle
+Ayarlar
+Hakkında
+Çıkış
+Yeni yedekleme görevi oluştur
+Görevi düzenle
+Görevi sil
+Klasör seç
+Hedef konumu değiştir
+Zamanlama ayarla
+Şimdi yedekle
+Son yedekleme: dün 14:32
+Son yedekleme: henüz yapılmadı
+Yedekleme tamamlandı: 1,2 GB aktarıldı
+İlerleme: %45 tamamlandı
+Geçerli klasör: C:\Kullanıcılar\Ayşe\Belgeler
+Hedef: D:\Yedekler\2024
+Dizin bulunamadı, lütfen geçerli bir konum seçin
+Disk alanı yetersiz: 8 GB boş alan gerekli, yalnızca 2,1 GB mevcut
+Yedekleme görevi zaman aşımına uğradı, yeniden deneniyor
+Ağ bağlantısı kesildi, yeniden bağlanılıyor
+Sunucuya ulaşılamıyor, proxy ayarlarınızı kontrol edin
+Şifreleme anahtarı eksik, lütfen ayarlardan anahtar girin
+Dosya kilitli olduğu için atlandı: Rapor_2024.docx
+Bu dosya başka bir işlem tarafından kullanılıyor
+Yedekleme klasörü salt okunur, yazma izni yok
+Geçersiz hedef yolu: yol çok uzun
+Arşiv bozuk görünüyor, bütünlük denetimi başarısız oldu
+Şifre yanlış, arşivi çözemedim
+Güncelleme indirilemedi, internet bağlantınızı kontrol edin
+Bu sürüm artık desteklenmiyor
+Sistem tepsisine indirildi
+Bildirimleri sessize al
+Her gün saat 02:00'de çalıştır
+Değişen dosyaları algıla
+Eski yedekleri otomatik sil
+En fazla 10 yedek sakla
+Günlük bültene abone ol
+Hataları günlüğe kaydet
+Ayrıntılı günlüğü görüntüle
+Yedekleme klasörünü aç
+Doğrulama tamamlandı, 0 hata bulundu
+Uyarı: 3 dosya atlandı
+Başarısız oldu, ayrıntılar için günlüğe bakın
+Geri yükleme tamamlandı, 245 dosya kurtarıldı
+Seçili öğeleri geri yükle
+Her şeyi orijinal konuma geri yükle
+Geri yükleme iptal edildi
+Lütfen en az bir öğe seçin
+Yedekleme kuyruğu boş
+Yedekleme duraklatıldı, devam etmek için 'Devam et'e tıklayın

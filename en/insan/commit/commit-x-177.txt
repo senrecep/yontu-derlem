@@ -1,0 +1,7 @@
+[INTERNAL] npm release: Add missing CHANGELOG file
+
+The CLI needs the changelog files of all modules to create a
+consolidated changelog.
+
+Since npm v7 the CHANGELOG file is not always published anymore.
+See: https://github.com/npm/npm-packlist/pull/61

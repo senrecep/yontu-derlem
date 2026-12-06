@@ -1,0 +1,3 @@
+dosya yükleme sınırını 10 MB'den 50 MB'ye çıkar
+
+Kullanıcıların daha büyük dosya yükleyebilmesi için üst sınır 10 megabayttan 50 megabayta yükseltildi.

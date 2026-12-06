@@ -1,0 +1,7 @@
+Add a route for continuing user authorization confirmation (#5735)
+
+* Add a route for continuing user authorization confirmation
+
+**Why**: Previously this action was handled by the completions controller. This added some not-obvious coupling between the two. As a result, changes to the completions controller update action can have unintended consequences. This commit separates them out to hopefully simplify things.
+
+There is some logic in the completions controller to support both actions that we can also remove, but we will need to wait until this code is fully deployed before we pull that out.

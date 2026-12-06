@@ -1,0 +1,7 @@
+Add FIG CSS classes, simplify template markup
+
+Adds a CSS class for each FIG section type to make them easy to target
+and cleans up the HTML markup. Also adds a horizontal rule above level 3
+subsections and adjusts some padding.
+
+See https://github.local/CFPB/1071-data-collection/issues/120

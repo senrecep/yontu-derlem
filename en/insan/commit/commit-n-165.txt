@@ -1,0 +1,5 @@
+Change form data type from boolean to string
+
+This was causing a bug with the checkbox not remaining checked if the form failed on validation.
+
+in the form object we use to_s

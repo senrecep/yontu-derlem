@@ -1,0 +1,1 @@
+ADD, ders etkinligi metin gosterimi eklendi, sinav etkinligi search fields eklendi

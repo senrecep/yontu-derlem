@@ -1,0 +1,40 @@
+Oynat
+Duraklat
+Durdur
+Sonraki parça
+Önceki parça
+Karıştır
+Tekrarla
+Sesi kapat
+Sesi aç
+Kuyruğa ekle
+Çalma listesine ekle
+Favorilere ekle
+Favorilerden çıkar
+Paylaş
+İndir
+Radyo başlat
+Sözleri göster
+Şarkı bilgisi
+Ekolayzır
+Uyku zamanlayıcısı
+Çapraz geçiş
+Kuyruğu temizle
+Çalma listesi oluştur
+Sanatçıya git
+Albüme git
+Dosyayı göster
+Oynatmayı başlatmak için dokunun
+Sonraki parçaya geç
+Önceki parçaya dön
+Karışık çalmayı aç veya kapat
+Tekrar modunu değiştir
+Ses düzeyini ayarla
+Şu an çalanı kuyruğun sonuna ekle
+Bu parça şu anda kullanılamıyor
+Ağ bağlantısı kesildi, yeniden deneyin
+Dosya biçimi desteklenmiyor
+Oynatma sırasında bir hata oluştu
+Çalma listesi yüklenemedi
+Parça bulunamadı
+Akış zaman aşımına uğradı

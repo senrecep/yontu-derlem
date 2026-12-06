@@ -1,0 +1,39 @@
+Hesap Ayarları
+Gelen Kutusu Sunucusu
+Giden Posta Sunucusu (SMTP)
+Bağlantı Noktası
+Kaydet
+İptal
+Uygula
+Varsayılanlara Dön
+Bağlantıyı Sına
+Hesap Ekle
+Hesabı Kaldır
+İmza Düzenle
+Okundu bilgisi isteğini her zaman yoksay
+Yeni ileti geldiğinde bildirim göster
+Silinen iletileri 30 gün sonra kalıcı olarak temizle
+İletileri düz metin olarak oluştur
+Gönderilmeden önce yazım denetimi yap
+Uzak içeriği otomatik olarak yükleme
+Şifrenizi kaydetmek için bu kutuyu işaretleyin.
+Sunucu adresi genellikle mail.alanadiniz.com biçimindedir.
+Bu seçenek açıkken ekler otomatik olarak indirilmez.
+İmzanız yanıt ve iletmelerde alıntının üstüne eklenir.
+Gecikmeli gönderim, iletiyi geri almanız için size birkaç saniye tanır.
+Sunucuya bağlanılamadı. Lütfen adresi ve bağlantı noktasını denetleyin.
+Kullanıcı adı veya şifre hatalı.
+Güvenli bağlantı kurulamadı: sertifika doğrulanamadı.
+Bu e-posta adresi zaten ekli bir hesaba ait.
+Ayarlar kaydedilemedi. Diskte yeterli alan olmayabilir.
+Bağlantı noktası 1 ile 65535 arasında bir sayı olmalıdır.
+İmza 10.000 karakterden uzun olamaz.
+Dosya
+Düzen
+Görünüm
+Araçlar
+Yardım
+Filtreleri Yönet…
+Klasör Eşitleme Seçenekleri…
+Yedekten Geri Yükle…
+Değişiklikler kaydedildi.

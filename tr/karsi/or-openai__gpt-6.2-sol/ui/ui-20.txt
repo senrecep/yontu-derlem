@@ -1,0 +1,35 @@
+Altyazı ayarları
+Altyazıyı aç
+Altyazıyı kapat
+Altyazı dili
+Otomatik altyazı
+Altyazı dosyası yükle
+Dosya seç
+Yazı tipi
+Yazı boyutu
+Yazı rengi
+Arka plan rengi
+Arka plan opaklığı
+Metin kenarlığı
+Altyazı konumu
+Alt orta
+Üst orta
+Altyazı zamanlaması
+Altyazıyı öne al
+Altyazıyı geciktir
+Zamanlamayı sıfırla
+Önizlemeyi göster
+Değişiklikleri uygula
+Varsayılanlara dön
+İptal
+Altyazıyı açmak veya kapatmak için C tuşuna basın.
+Altyazı erken görünüyorsa gecikmeyi artırın.
+Altyazının daha kolay okunması için arka plan opaklığını artırın.
+SRT veya VTT biçiminde bir dosya seçin.
+Altyazı dosyası açılamadı.
+Bu dosya biçimi desteklenmiyor.
+Altyazı dosyası boş.
+Altyazı zaman kodları okunamadı.
+Bu video için altyazı bulunamadı.
+Otomatik altyazı şu anda kullanılamıyor.
+Ayarlar kaydedilemedi. Lütfen tekrar deneyin.

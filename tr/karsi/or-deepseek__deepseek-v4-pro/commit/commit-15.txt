@@ -1,0 +1,3 @@
+Parola alanı artık loglarda maskeleniyor
+
+Önceden parola alanı loglara açık metin olarak yazılıyordu. Bu değişiklikle birlikte parola maskelenerek görüntüleniyor, böylece hassas verinin log çıktılarında görünmesi engelleniyor.

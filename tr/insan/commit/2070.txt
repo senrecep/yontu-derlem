@@ -1,0 +1,3 @@
+Test dizinlerinde düzenleme yap
+
+- lib/support altındaki modullerin testleri dizin yapısı korunarak test/support altına taşındı.

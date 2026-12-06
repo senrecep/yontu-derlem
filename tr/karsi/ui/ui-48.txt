@@ -1,0 +1,37 @@
+Hakkında
+Lisans
+Tamam
+Kapat
+İptal
+Lisansı Görüntüle
+Lisans Sözleşmesini Kabul Ediyorum
+Kabul Etmiyorum
+Sürüm Bilgilerini Kopyala
+Güncellemeleri Denetle
+Yardım > Hakkında
+Yardım > Lisans Bilgileri
+Üçüncü Taraf Bileşenler
+Katkıda Bulunanlar
+Gizlilik Politikası
+Web Sitesini Ziyaret Et
+Sürüm bilgilerini panoya kopyalar
+Lisans metnini ayrı bir pencerede açar
+Yeni bir sürüm olup olmadığını denetler
+Kullanılan açık kaynak kitaplıklarının listesini gösterir
+Lisans dosyası bulunamadı.
+Lisans anahtarı geçersiz. Lütfen yeniden deneyin.
+Lisansınızın süresi doldu.
+Sürüm bilgileri panoya kopyalanamadı.
+Güncelleme sunucusuna bağlanılamadı.
+Lisans doğrulanırken beklenmeyen bir hata oluştu.
+Lisans Anahtarını Gir
+Lisansı Etkinleştir
+Lisansı Devre Dışı Bırak
+Etkinleştirme başarılı oldu. Teşekkür ederiz!
+Bu ürün lisanslıdır: Değerlendirme Sürümü
+Kalan deneme süresi: 14 gün
+Tüm hakları saklıdır.
+Sürüm 2.4.1 (Derleme 1187)
+Devam etmek için lisans sözleşmesini kabul etmelisiniz.
+Lisans metnini yazdır
+Lisans Metnini Kaydet…

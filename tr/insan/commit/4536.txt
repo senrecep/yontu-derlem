@@ -1,0 +1,91 @@
+⚗️ Functionality testing added (#19)
+
+* 🚀 New gitbook integration structure (#17)
+
+* 👨‍🔬 Test template added
+
+* ⚗️ Test scripts created
+
+* ✨ More functionality
+
+* 🚀 New gitbook integration structure
+
+* 🤏 Petty fix
+
+* ⚗️ Circle CI setup (#18)
+
+* Add .circleci/config.yml
+
+* 👨‍🔬 Circle CI initialization
+
+* ➕
+
+* 👷‍♂️ Circle CI tag controller added
+
+https://circleci.com/blog/continuously-deploying-python-packages-to-pypi-with-circleci/
+
+* 🔨 Circle CI testing configuration
+
+https://circleci.com/blog/continuously-deploying-python-packages-to-pypi-with-circleci/
+
+* 👨‍🔧
+
+* 💦 Old CI configuration deleted
+
+* 🚀 YEmojify
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 🔨 PYPI configuration added
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 🚧 Functionality test template created
+
+* 👨‍🔬 More complex testing added
+
+* 👨‍🔧
+
+* 💦 Pytest removed
+
+* 👨‍🔧
+
+* 🐞 Name error fixed
+
+* 🐞 TypeError fixed
+
+* 👨‍🔧
+
+* 👨‍🔧
+
+* 👨‍🔧 Wiki to Lib
+
+* ✨
+
+* ⚗️ Test yapısı tamamen kuruldu

@@ -1,0 +1,1 @@
+java 102 de bulunan java generics konusu ve alt dallarinin konulari yazildi.

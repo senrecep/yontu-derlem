@@ -1,0 +1,7 @@
+Add a step to delete prometheus_operator first
+
+This avoids issues where OPA gets deleted before
+prometheus_operator, which causes the deletion to
+fail (since it works by creating a deletion job
+in the cluster, which can't happen if OPA is not
+responding to the admissions webhook).

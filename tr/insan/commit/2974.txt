@@ -1,0 +1,1 @@
+Rename dosya-ve-dizin-tasima-isimlendirme.md to readme.md

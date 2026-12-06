@@ -1,0 +1,3 @@
+fix(harita): donma sorununu önlemek için geç yükleme eklendi
+
+Harita bileşeni yüklenirken yaşanan sayfa donmasını engellemek amacıyla bileşene geç yükleme (lazy loading) uygulandı.

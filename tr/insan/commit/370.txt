@@ -1,0 +1,3 @@
+module ve action isimleri view hidden'larına yazdırıldı
+
+module ve action isimleri view hidden'larına yazdırıldı

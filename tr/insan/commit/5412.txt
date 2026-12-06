@@ -1,0 +1,3 @@
+bilgisayar.html dosyası oluşturuldu
+
+bilgisayar.html içerisine header içerisine a etiketinden oluşan nav kısmı, section içerisine kitaplar için h3,img ve p etiketiyle oluşturulan 1.article ve bazı kitapların içindekiler kısmını ul>li etiketi ile  2.article kısmı oluşturuldu. Daha sonra da footer kısmı oluşturuldu

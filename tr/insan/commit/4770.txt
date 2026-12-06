@@ -1,0 +1,2 @@
+Kisiler sayfasinda degisiklik yapildi. Default profil resmi Gimp'te
+hazirlanarak eklendi.

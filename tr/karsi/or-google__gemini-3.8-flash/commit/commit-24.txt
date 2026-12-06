@@ -1,0 +1,3 @@
+fix: Fatura PDF'indeki vergi yuvarlama hatasını düzelt
+
+Hata, ay sonu muhasebe mutabakat kontrolleri sırasında sistemdeki toplam tutar ile oluşturulan PDF üzerindeki vergi dökümünün kuruş bazında uyuşmaması üzerine tespit edildi. Yapılan incelemede, ara vergi kalemlerinin erken yuvarlanmasından kaynaklı 1 kuruşluk sapma olduğu belirlendi; hesaplama mantığı nihai toplam üzerinden yuvarlama yapacak şekilde güncellendi.

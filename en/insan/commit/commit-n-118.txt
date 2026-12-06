@@ -1,0 +1,5 @@
+Remove ignore variable from loop
+
+After running the gocritic tool it identified that we don't need to explicitly ignore this variable.
+
+There is an argument that we should be explicit about the ignore so am happy for suggestions.

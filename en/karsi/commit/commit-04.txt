@@ -1,0 +1,15 @@
+Fix date field shifting by one day due to time zone conversion
+
+Date-only values (e.g. "2026-03-15") were parsed with the JavaScript
+Date constructor, which treats ISO date-only strings as midnight UTC.
+When those values were then formatted or read back using local-time
+methods, users in time zones west of UTC saw the previous day. For
+example, 2026-03-15T00:00:00Z is 2026-03-14 at 19:00 in UTC-5. On save,
+the shifted local date was serialized again, so the off-by-one error
+could also be written back and build up over repeated edits.
+
+Treat date-only fields as calendar dates, not points in time. Parse the
+year, month and day components directly into a local date, and
+serialize them back as a plain YYYY-MM-DD string without going through
+toISOString(). This keeps the displayed and stored values the same
+whatever the user's time zone is.

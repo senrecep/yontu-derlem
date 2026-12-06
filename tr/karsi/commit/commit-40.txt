@@ -1,0 +1,16 @@
+CSV dışa aktarımında sütun sırası değiştirildi
+
+Dışa aktarılan CSV dosyalarındaki sütunlar artık yeni bir sırayla
+yazılıyor. Sütun adları ve içerikleri aynı kaldı, değişen yalnızca
+sıraları.
+
+UYARI: Bu değişiklik geriye dönük uyumlu değildir. Dışa aktarılan
+CSV dosyalarını sütun konumuna (indeks) göre okuyan betikler,
+içe aktarma araçları, tablo formülleri ve entegrasyonlar artık
+yanlış verileri okuyabilir. Bu dosyaları kullanıyorsanız:
+
+- Sütunları konumlarına göre değil, başlık satırındaki adlarına
+  göre okuyacak şekilde güncelleyin.
+- Sabit sütun sırasına dayanan eşlemeleri ve doğrulama kurallarını
+  gözden geçirin.
+- Otomatik içe aktarma süreçlerini yeni çıktıyla test edin.

@@ -1,0 +1,40 @@
+Araç çubuğunda İmzala ve Şifrele düğmelerinin her zaman gösterilip gösterilmeyeceği
+“Evet”e ayarlanmışsa, PGP veya S/MIME için İmzala ve Şifrele düğmeleri düzenleyicinin araç çubuğunda her zaman gösterilir. Değilse yalnızca kullanıldıkları zaman gösterilirler.
+Alıntılanmış metni yanıtlarda sar
+“Evet”e ayarlanmışsa yanıtlardaki alıntı metinler sarılacak.
+Düz metni önceden biçimlendirilmiş yapıştır
+Seçildiğinde, düz metin düzenleyici gövdesine önceden biçimlendirilmiş paragraf olarak yapıştırılır. Seçilmediğinde, olağan paragraf olarak yapıştırılır.
+Yanıt tanıtımındaki UTC zamanı yerel zamana dönüştür
+İletideki zaman UTC ise yanıt tanıtımındaki zamanın yerel zamana dönüştürülüp dönüştürülmeyeceği.
+Yanıt jeneriğinde kullanıcı tarih biçimini kullan
+Yanıt bilgilerindeki tarihin kullanıcı tarih biçiminde gösterilmesi. Belirlenmezse, başlık değerini özgün iletiden gösterir.
+Yanıtlanan iletileri okundu olarak imle
+İleti yanıtlanırken veya yanıtlandı olarak imlenirken aynı zamanda okundu olarak imle.
+Düz Metin oluşturucusunun Önceden Biçimlendirilmiş paragraf kipinde başlatılıp başlatılmayacağı
+Doğru olarak belirlendiğinde yeni Düz Metin iletileri önceden seçilmiş Önceden Biçimlendirilmiş paragraf kipine sahip olacaktır. Yanlış olarak belirlendiğinde Olağan paragraf kipi kullanılacaktır.
+Content-Disposition:inline ileti başlığı ipucuna uyulup uyulmayacağı
+Content-Disposition: inlineʼla eklerin kendiliğinden gösterimini engellemek için “hayır”a ayarlayın.
+Sürükle bırak işlemi için dosya biçimini kaydet
+“mbox” ya da “pdf” olabilir.
+Resim canlandırmalarını göster
+HTML e-postalardaki canlandırmalı resimleri etkinleştir. Birçok kullanıcı canlandırma resimleri can sıkıcı bulur ve durgun resmi yeğler.
+Yazarken arama özelliğini etkinleştir ya da kapat
+Klasör adlarının etkileşimli aranabilmesi için kenar çubuğu arama özelliğini etkinleştir.
+Sihirli boşluk tuşunu etkinleştir ya da kapat
+Boşluk çubuğu tuşunun ileti ön izleme, ileti listesi ve klasörlerde kaydırmakta kullanılması için bunu etkinleştirin.
+Tüm klasörler için benzer ileti listesi görünümü ayarı kullanmak için etkinleştir
+Tüm klasörler için benzer ileti listesi görünümü ayarı kullanmak için etkinleştir.
+Tüm klasörlerde aynı arama ayarlarını kullanmak için etkinleştir
+Bu, yalnızca 'global-view-setting' ile birlikteyken dikkate alınır.
+İletilerdeki alıntıları “Ön İzle”de imle
+İletilerdeki alıntıları “Ön İzle”de imle.
+Metin vurgulama rengi
+Metin vurgulama rengi.
+İmleç kipini etkinleştir/kapat
+İmleç kipini etkinleştir, bu sayede postalarınızı okurken imleci görebilirsiniz.
+İletiler gösterilirken kullanılacak öntanımlı karakter kümesi
+İletiler yazılırken kullanılacak öntanımlı karakter kümesi.
+HTML iletileri için resimleri HTTP üzerinden kendiliğinden yükle
+Eksik uzak içerik hakkında bildirim göster
+İleti ön izlemesi, indirme kullanıcı veya site için izinli değilken uzak içerik yüklemesi gerektiren içerik gösterdiğinde ön izleme bölmesinin üstünde bunula ilgili bildirim göster.
+Canlandırmaları Göster

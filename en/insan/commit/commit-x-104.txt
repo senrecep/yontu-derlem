@@ -1,0 +1,4 @@
+Support extension handlers with a callback
+
+After the refactoring of AceJump, the current approach is not synchronous anymore.
+So, it's needed to explicitly notify IdeaVim that the motion was finished and IdeaVim can continue the execution

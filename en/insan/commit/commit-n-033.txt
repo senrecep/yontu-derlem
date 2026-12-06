@@ -1,0 +1,3 @@
+Use $ prefix for scope
+
+The `$scope` variable should represent an HTMLElement, so apply the same `$` prefix we use elsewhere when a variable represents an element.

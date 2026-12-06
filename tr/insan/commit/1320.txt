@@ -1,0 +1,6 @@
+"em -swap- px" dönüştürücü fonksiyonları tamamen çıkartıldı.
+
+"em -swap- px" dönüştürücü fonksiyonları tamamen çıkartıldı.
+"error: function (error)" fonksiyonu içinde yeniden boyutlandırma kodu
+eklendi.
+Bunun yerine HTML dosyadan değer çeken kod betiği eklendi.

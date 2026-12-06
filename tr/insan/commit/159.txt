@@ -1,0 +1,6 @@
+send.2 çevirisi ve gitignore dosyaları eklendi.
+Çeviri için Fatih Koçer'e teşekkür ederiz.
+Closes GH-4.
+
+2. bölümdeki tüm dosyalarda etiket değişikliği yapıldı.
+(BİLDİRİM alanında literallayout yerine funcsynopsis kullanılmaya başlandı.)

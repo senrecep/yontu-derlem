@@ -1,0 +1,23 @@
+Bu makalenin kodlarına Github üzerinde polatengin hesabımda yer alan CSharp Binary Search Tree aracılığıyla erişebilirsiniz.
+
+Bu makale de gene email üzerinden aldığım bir soruyu cevaplayacağım.
+
+Soru, C# ile Binary Search Tree örneği nasıl geliştirebilirim?
+
+Tree (Ağaç) yapıları ile, birbirleri arasında Parent-Child ilişkisi bulunan veriler modellenebiliyor.
+
+Hatta Root (Kök) öğe bile, gerekirse birden fazla olabilir.
+
+Binary Tree (genellikle İkili Ağaç olarak Türkçeleştirilir) yapıları ise, Root (Kök) olarak tek bir elemana sahip olan ve her dalında en fazla 2 öğe bulunabilen özel bir Tree (Ağaç) veri modelidir.
+
+Binary Search Tree yapıları, Binary Tree yapılarının özelleşmiş bir halidir.
+
+Root (Kök) olarak gene tek bir node'a sahiptir, her node, kendisine bağlı en fazla 2 node'a sahip olabilir.
+
+Bu noktaya kadar Binary Tree yapıları ile aynı özelliklere sahip, farklı olarak, node'lara bağlanan child node'ların içerdiği değerler, parent node'un kendi değerinden küçükse soldaki, büyük veya eşitse sağdaki node'a kaydedilir.
+
+Böylece, Tree (Ağaç) yapısı üzerinde yapılacak aramalar çok hızlı sonuçlanacaktır.
+
+Tree (Ağaç) yapısının Degree (Derece) değeri kaç ise, o kadar adımda aranan değere ulaşılabilir.
+
+Yukarıdaki örnekte, 50 değerine 1 adımda, 72 değerine 2 adımda, 23 değerine 3 adımda, 67 değerine 4 adımda ulaşılabilecektir.

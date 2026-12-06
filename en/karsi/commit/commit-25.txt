@@ -1,0 +1,17 @@
+Fix race condition allowing two workers to claim the same job
+
+Workers claimed jobs in two separate steps: first a SELECT to find the
+oldest job with status 'pending', then an UPDATE to set its status to
+'running' and record the worker ID. Nothing locked the row between those
+two statements. When two workers polled at about the same time, both
+could read the same pending job before either had updated it. Each then
+issued its own UPDATE, and both believed they owned the job, so it ran
+twice. For jobs that aren't idempotent, such as sending emails or
+charging payments, this caused duplicate side effects.
+
+Claiming is now a single atomic operation. The SELECT uses
+FOR UPDATE SKIP LOCKED inside the same transaction as the UPDATE. A
+worker locks the row it selects, and other workers skip locked rows
+and move on to the next pending job instead of waiting or reading stale
+state. The UPDATE also checks that the status is still 'pending', and
+the claim counts as successful only if exactly one row was affected.

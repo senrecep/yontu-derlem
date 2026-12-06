@@ -1,0 +1,6 @@
+Define when to run functional tests in spec files (#7243)
+
+We currently specify which functional test specs to run in GitHub
+Actions with a list in the GHA workflow YAML. This list has become
+a pain to maintain, so we're switching to specifying which tests to
+run in which environments directly in the spec files themselves.

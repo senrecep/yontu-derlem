@@ -1,0 +1,40 @@
+Evrensel Erişilebilirlik (PDF/UA)
+PDF/UA (ISO 14289) özelliklerinin ihtiyaçlarına uyan ve evrensel erişilebilirlik ile uyumlu bir PDF dosyası oluşturur.
+Genel
+Anahattı dışa aktar
+Writer belgelerinin yer imlerini PDF yer imleri olarak dışa aktarmak için seçer. Yer imleri; tüm anahat paragraflar (Araçlar - Bölüm Numaralandırma) için ve kaynak belgede köprüler atadığınız içindekiler tablosu girdilerinin tümü için oluşturulur.
+Yer tutucuları dışa aktar
+Yorumları PDF dipnotu olarak
+Writer ve Calc belgelerinin yorumlarını PDF ek açıklamaları olarak dışa aktarmak için seçer.
+Otomatik eklenmiş boş sayfaları dışa aktar
+Açık ise, otomatik olarak eklenen boş sayfalar pdf dosyasına aktarılmış olur. Bu, eğer pdf dosyalarını çift taraflı basıyorsanız en iyi seçenektir. Örneğin: Bir kitapta bir bölüm paragrafının biçemi her zaman tek numaralı bir sayfayla başlıyacak şekilde ayarlanır. Önceki bölüm tek numaralı bir sayfada sonlanır. %PRODUCTNAME araya bir çift numaralı boş sayfa sokar. Bu seçenek bahsi geçen çift numaralı sayfaların basılıp basılmayacağını denetler.
+Referans XObjects kullan
+Gizli sayfaları dışa aktar
+Not sayfalarını dışa aktar
+Sadece not sayfalarını dışa aktar
+Bütün sayfayı dışa aktar
+Yapı
+Anahatları hedef isim olarak dışa aktar
+Mevcut dosyayı PDF biçiminde dışa aktarır.
+Belge başvurularını PDF hedeflerine dönüştür
+Diğer ODF dosyalarına başvuru içeren URL'leri aynı isimli PDF dosyalarına başvuruya dönüştürmek için bu onay kutusunu işaretleyin. Başvuru URL'lerindeki .odt, .odp, .ods, .odg, ve .odm uzantıları .pdf uzantısına dönüştürülür.
+Dosya sistemine ilişkili adresleri dışa aktar
+URL'leri, dosya sistemindeki ilgili URL'ler olarak diğer belgelere aktarmak için bu onay kutusunu etkinleştirin. Yardım'daki "ilgili bağlantılara" e bakın.
+Varsayılan kip
+PDF belgenizden diğer belgelere verilen bağlantılar işletim sisteminizin belirttiği gibi işlenir.
+PDF okuyucu uygulaması ile aç
+Çapraz belge bağlantıları PDF okuma uygulamasıyla açılırlar. Bunun için PDF okuma uygulamasının köprüde belirtilen dosya türünü işleyebilmesi gerekir.
+İnternet tarayıcısı ile aç
+Çapraz belge bağlantıları internet tarayıcısıyla açılır. İnternet tarayıcısının köprüde belirtilen dosya türünü işleyebilmesi gerekir.
+Çapraz-belge bağlantıları
+PDF Seçenekleri
+Dışa Aktar
+Başlangıç Görünümü
+Kullanıcı Arayüzü
+Bağlantılar
+Güvenlik
+Sayısal İmzalar
+Parola Belirle…
+Parola gireceğiniz bir iletişim penceresi açmak için tıklayın.
+Açma Parolası Belirle
+PDF belgesi şifrelenmiş olacak

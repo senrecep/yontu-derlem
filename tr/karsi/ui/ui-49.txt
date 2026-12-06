@@ -1,0 +1,38 @@
+Aboneliğimi Yönet
+Planı Değiştir
+Ödeme yönteminiz reddedildi. Lütfen kart bilgilerinizi kontrol edin.
+Faturalar
+Bir sonraki ödeme tarihiniz 15 Ocak 2027.
+Aboneliği İptal Et
+İptal ettiğinizde dönem sonuna kadar erişiminiz devam eder.
+Kart Ekle
+Bu kartın son kullanma tarihi geçmiş.
+Hesap Ayarları
+Yıllık plana geçerek %20 tasarruf edin.
+Değişiklikleri Kaydet
+Kupon kodu geçersiz veya süresi dolmuş.
+Ödeme Geçmişi
+Varsayılan ödeme yönteminizi buradan güncelleyebilirsiniz.
+Faturayı İndir
+Sunucuya bağlanılamadı. Lütfen daha sonra tekrar deneyin.
+Abonelik Ayrıntıları
+Planınızı yükseltirseniz fark tutarı hemen tahsil edilir.
+Vazgeç
+Bu alan boş bırakılamaz.
+Fatura Adresi
+Otomatik yenilemeyi kapatmak için anahtarı devre dışı bırakın.
+Aboneliği Yeniden Başlat
+Ödeme işlenirken bir hata oluştu.
+Kullanım Özeti
+Fatura e-postaları bu adrese gönderilir.
+Kartı Kaldır
+Varsayılan ödeme yöntemi silinemez.
+Destek ile İletişime Geç
+Deneme süreniz 3 gün içinde sona erecek.
+Onayla ve Öde
+Geçerli bir vergi numarası girin.
+Bildirim Tercihleri
+Plan değişikliği bir sonraki fatura döneminde geçerli olur.
+Kupon Uygula
+Bu işlem için yetkiniz bulunmuyor.
+Çıkış Yap

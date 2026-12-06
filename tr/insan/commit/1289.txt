@@ -1,0 +1,4 @@
+"table_plugin" sınıfı kaldırıldı.
+
+"table_weather" üzerinde iyileştirmeler yapıldı.
+"table_plugin" sınıfı kaldırıldı.

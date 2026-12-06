@@ -1,0 +1,5 @@
+Remove temporary routes for SP redirects (#5679)
+
+**Why**: Because they exist only as a stopgap for mid-deploy routing, they are no longer needed as of RC169.
+
+Previously: #5662

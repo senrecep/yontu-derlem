@@ -1,0 +1,1 @@
+fix bap etkinlik basvurulari listeleme menude yeniden gorunur hale geldi, revizyon talebi eksik is akisi izini eklendi

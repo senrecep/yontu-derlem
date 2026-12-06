@@ -1,0 +1,3 @@
+Update main.qml
+
+yeni verilere erişim eklendi

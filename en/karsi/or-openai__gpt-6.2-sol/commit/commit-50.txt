@@ -1,0 +1,4 @@
+Ignore node_modules in the file watcher
+
+Watching the large dependency tree under node_modules kept the file
+watcher at 100% CPU. Skip this directory to avoid the unnecessary work.

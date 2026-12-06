@@ -1,0 +1,9 @@
+Geçen yıl bir akşam, kullandığım küçük bir açık kaynak araca bakarken README dosyasında eski bir bağlantı gördüm. Link kırılmıştı. Haftalardır o projeyi takip ediyor, issue'ları okuyor, bir gün ben de katkı yaparım diyordum. O gün bahanem kalmadı. Değişiklik küçüktü ama benim için büyüktü.
+
+Önce contributing rehberini baştan sona okudum. Forkladım, dal açtım, sadece o satırı düzelttim. Commit mesajını üç kez yazıp sildim. Pull request açıklamasında ne diyeceğimi bilemedim. Kısa tuttum: kırık bağlantıyı güncelledim, diye. Gönderirken elim titredi. Ya yanlış dala commit attıysam? Ya üslubum kaba geldiyse?
+
+Ertesi sabah bir yorum gelmişti. Bakımcı teşekkür etti, küçük bir biçim önerisi verdi. Düzelttim, yeniden gönderdim. Birkaç saat sonra değişiklik birleşti. Profilimde yeşil kare belirdiğinde kahvemi soğutmuşum, fark etmedim bile. O an anladım: kapı sanıldığı kadar yüksek değil.
+
+İlk katkımdan sonra topluluğa daha rahat yazmaya başladım. Sorular sordum, başkalarının pull request'lerine nazik yorumlar bıraktım. Reddedilen bir önerim de oldu. Kırılmadım. Gerekçeyi okudum, öğrendim. Açık kaynakta mükemmel olmak değil, dinlemek ve tekrar denemek önemliymiş.
+
+Bugün yeni başlayan birine tek bir şey söylerim. Büyük bir özellik bekleme. Kırık bir link, eksik bir örnek, netleşmeyen bir cümle yeter. Nazik ol, rehberi oku, küçük başla. Benim ilk katkım bir satırdı. O satır bana ait olma hissini ve devam etme cesaretini verdi.

@@ -1,0 +1,35 @@
+Yeni yazı tipi yüklemek için buraya sürükleyin
+Seçili yazı tiplerini kaldır
+Hata: Yazı tipi dosyası bulunamadı.
+Dosya
+Düzen
+Görünüm
+Yardım
+Yazı tipi önizleme
+Tümünü seç
+Seçimi temizle
+Yükle
+Kaldır
+İptal
+Onayla
+Hata: Geçersiz yazı tipi biçimi.
+Hata: İzin reddedildi.
+Bu yazı tipi zaten yüklü.
+Lütfen bir yazı tipi seçin.
+Yazı tipi başarıyla yüklendi.
+Yazı tipi kaldırıldı.
+Yenile
+Ayarlar
+Hakkında
+Çıkış
+Filtrele
+Ada göre sırala
+Türe göre sırala
+Büyük önizleme
+Hızlı önizleme
+Yazı tipi ayrıntıları
+Sürüm
+Lisans
+Tasarımcı
+Klasörden yazı tipi ekle
+Sistem yazı tipleri

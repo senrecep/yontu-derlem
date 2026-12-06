@@ -1,0 +1,5 @@
+Add a runbook for deleting live-0 namespaces
+
+This runbook explains how to use the live-0-delete-script branch
+of the environments repo to delete a live-0 namespace and its
+associated AWS resources.

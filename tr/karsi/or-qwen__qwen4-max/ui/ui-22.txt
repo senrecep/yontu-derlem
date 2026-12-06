@@ -1,0 +1,38 @@
+Tamam
+Varsayılanlara Dön
+Yeni Profil Oluştur…
+Yazı tipi bulunamadı; yerine sistemin sabit genişlikli yazı tipi kullanılacak.
+Sekmeyi Yeni Pencereye Taşı
+Kaydırma çubuğunu yalnızca fare terminalin üzerine geldiğinde gösterir.
+Renk Paletini İçe Aktar
+Geçmiş satır sayısı 0 ile 1000000 arasında bir değer olmalıdır.
+Kısayolları Özelleştir
+Seçilen metin otomatik olarak panoya kopyalanır.
+Profil Olarak Kaydet
+Kabuk başlatılamadı (çıkış kodu %d). Komut yolunu Tercihler > Terminal bölümünden denetleyin.
+Şeffaflık
+Pencere başlığında çalışan komutun adı gösterilir.
+Tümünü Seç
+Bu profil varsayılan olarak ayarlanmış; silmek için önce başka bir profili varsayılan yapın.
+İmleç yanıp sönme hızı
+Değişiklikler kaydedilemedi: yapılandırma dosyası salt okunur.
+Gelişmiş
+Yazı tipi boyutunu değiştirmek için Ctrl tuşunu basılı tutup fare tekerleğini çevirin.
+Bağlantıyı Kopyala
+Renk paleti dosyası okunamadı: dosya biçimi tanınmıyor.
+Sekme çubuğunu gizle
+Bu kısayol başka bir eylemle çakışıyor: %s
+Uyarı sesini kapat
+Oturum beklenmedik şekilde sonlandı. Yeniden başlatmak ister misiniz?
+Kaydırma Geçmişi
+Terminal boyutunu pencereye göre ayarla
+Uzak bağlantı zaman aşımına uğradı; ağ ayarlarınızı denetleyip yeniden deneyin.
+Çıkış Kodunu Göster
+Kalın yazı tiplerini parlak renklerle göster
+Profil adı boş bırakılamaz.
+Ekran okuyucu uyumluluğunu etkinleştirir; bazı çizim kısayolları devre dışı kalabilir.
+Pencere kenar boşluğu
+Kaydedilmemiş değişiklikler var. Yine de kapatılsın mı?
+Satır sonlarında otomatik kaydır
+Yapılandırma içe aktarıldı, ancak %d kısayol atanamadı.
+Görünüm

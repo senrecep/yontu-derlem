@@ -1,0 +1,1 @@
+register validator node'u eklendi

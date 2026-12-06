@@ -1,0 +1,37 @@
+Kişiyi düzenle
+Kaydet
+İptal
+Değişiklikleri kaydet
+Ad
+Soyad
+Görünen ad
+Telefon numarası
+E-posta adresi
+Şirket
+Unvan
+Doğum günü
+Adres
+Notlar
+Fotoğraf ekle
+Fotoğrafı değiştir
+Fotoğrafı kaldır
+Telefon numarası ekle
+E-posta adresi ekle
+Alan ekle
+Alanı kaldır
+Etiketi değiştir
+Kişiyi sil
+Cep telefonu
+İş telefonu
+Ev telefonu
+Özel etiket
+Aramalarda görünecek adı yazın.
+Numarayı ülke koduyla birlikte girin.
+Bu notlar yalnızca size görünür.
+En az bir ad veya telefon numarası girin.
+Geçerli bir e-posta adresi girin.
+Bu numara zaten bu kişiye ekli.
+Fotoğraf yüklenemedi. Tekrar deneyin.
+Değişiklikler kaydedilemedi. Tekrar deneyin.
+Kaydedilmemiş değişiklikleriniz var.
+Değişiklikleri kaydetmeden çık

@@ -1,0 +1,40 @@
+Aboneliği Yönet
+Planı Değiştir
+Ödeme Yöntemini Güncelle
+Aboneliği Duraklat
+Aboneliği Sürdür
+Aboneliği İptal Et
+İptal Talebini Geri Al
+Otomatik Yenilemeyi Kapat
+Faturayı İndir
+Ödeme Geçmişi
+Kart Ekle
+Kartı Kaldır
+Varsayılan Kart Yap
+Kupon Kodu Uygula
+Yıllık Ödemeye Geç
+Aylık Ödemeye Geç
+Fatura Bilgilerini Düzenle
+Vergi Numarası Ekle
+Ödeme Bildirimleri
+Kullanım ve Limitler
+Plan Karşılaştırması
+Kalan Süreyi Görüntüle
+Bir sonraki ödeme, kayıtlı kartınızdan dönem başında otomatik olarak çekilir.
+Kartınızı kaldırmadan önce yeni bir ödeme yöntemi ekleyin.
+Deneme süreniz 3 gün içinde sona eriyor.
+İptal ederseniz erişiminiz mevcut dönemin sonunda kapanır.
+Duraklatma süresince faturalandırma yapılmaz, verileriniz saklanır.
+Plan değişikliği bir sonraki fatura döneminde yürürlüğe girer.
+Bu kupon yalnızca yeni aboneliklerde geçerlidir.
+Kart bilgileri doğrulanamadı, lütfen kontrol edip yeniden deneyin.
+Ödeme alınamadı; bankanız işlemi reddetti.
+Yetersiz bakiye. Farklı bir kartla deneyin.
+Kartın son kullanma tarihi geçmiş.
+Bu kart başka bir abonelikte varsayılan olarak kullanılıyor.
+Geçersiz IBAN. Lütfen 26 karakter girin.
+Fatura adresi boş bırakılamaz.
+Kupon kodunun süresi dolmuş.
+Bu işlem için yetkiniz yok, hesap yöneticinizle iletişime geçin.
+Bağlantı zaman aşımına uğradı. Sayfayı yenileyip tekrar deneyin.
+Devam etmek için bir ödeme yöntemi seçin.

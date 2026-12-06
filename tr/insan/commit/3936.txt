@@ -1,0 +1,1 @@
+sebep kodlari fixtures altina alindi, pep8 fix, zorunlu alan eklendi

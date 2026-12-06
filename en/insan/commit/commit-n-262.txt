@@ -1,0 +1,3 @@
+Update Node.js to v14 (#5786)
+
+**Why**: So that we're aligned with production assets toolchain, and so that we're not using a version which is end-of-life as of the end of April 2022.

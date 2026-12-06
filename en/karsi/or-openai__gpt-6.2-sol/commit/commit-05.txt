@@ -1,0 +1,3 @@
+Debounce search requests
+
+Wait briefly after typing stops before sending a search request instead of sending one on every keystroke.

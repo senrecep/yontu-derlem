@@ -1,0 +1,1 @@
+Yönetmelikleri veritabanına aktarmak için task oluştur

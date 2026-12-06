@@ -1,0 +1,4 @@
+Convert variable rate setup function to fixture
+
+This is consistent with how we do setup for most tests. Using a
+specific name should discourage arbitrary extension in future.

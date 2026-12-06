@@ -1,0 +1,3 @@
+Request location permission only when the map opens
+
+Avoid interrupting startup with a permission prompt. Asking when the map opens makes it clear why the app needs location access.

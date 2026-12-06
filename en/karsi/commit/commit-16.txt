@@ -1,0 +1,5 @@
+Add resource requests and limits to Kubernetes deployment
+
+Set CPU and memory requests and limits on the deployment's containers.
+This keeps pods from using more than their share of node resources and
+gives the scheduler what it needs to place them.

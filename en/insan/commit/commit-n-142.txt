@@ -1,0 +1,7 @@
+Add a note that process might not work as expected
+
+I went through this process on our live prometheus, but the
+deleted metrics names still appear in the dropdown list at
+https://prometheus.cloud-platform.service.justice.gov.uk/graph
+
+So, I'm not sure if this process actually works.

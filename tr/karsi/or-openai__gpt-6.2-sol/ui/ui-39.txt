@@ -1,0 +1,36 @@
+Ekran görüntüsü al
+Tam ekran
+Pencereyi yakala
+Alan seç
+Kaydırarak yakala
+Yakalamayı başlat
+Gecikmeli yakalama
+Gecikme süresi
+İptal
+Önizlemeyi aç
+Panoya kopyala
+Farklı kaydet
+Yakalama klasörünü aç
+Dosya biçimi
+Dosya adını değiştir
+İmleci dahil et
+Pencere gölgesini dahil et
+Bildirimleri yakalama sırasında gizle
+Yakalama sesini kapat
+Klavye kısayolları
+Kısayolu değiştir
+Varsayılan ayarları geri yükle
+Alan seçmek için tıklayıp sürükleyin.
+Seçimi taşımak için seçili alanın içinden sürükleyin.
+Yakalamak istediğiniz pencereye tıklayın.
+Seçimi onaylamak için Enter tuşuna basın.
+Yakalamayı iptal etmek için Esc tuşuna basın.
+Ekran görüntüsü panoya kopyalandı.
+Ekran görüntüsü kaydedildi.
+Ekran görüntüsü alınamadı. Yeniden deneyin.
+Ekran kaydı izni verilmedi.
+Seçili pencere artık açık değil.
+Dosya kaydedilemedi. Klasör izinlerini denetleyin.
+Diskte yeterli boş alan yok.
+Bu kısayol başka bir işlem için kullanılıyor.
+Bu sayfada kaydırarak yakalama kullanılamıyor.

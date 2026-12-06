@@ -1,0 +1,40 @@
+Yeni Kaynak Ekle
+Kaynak Ekle
+Kaydet
+İptal
+Geri
+Kaynağı Doğrula
+Akışı Ekle
+Otomatik Yenile
+Kaynakları Yönet
+Kategorileri Düzenle
+Dışa Aktar
+İçe Aktar
+Ayarlar
+Kaynak adı
+Web sitesi adresi
+RSS / Atom akışı URL'si
+Kategori seçin
+Açıklama (isteğe bağlı)
+Otomatik güncelleme sıklığı
+Her 15 dakikada bir
+Saatlik
+Günlük
+Bildirimleri aç
+Bu kaynağı favorilere ekle
+Kaynak adresini buraya yapıştırın
+Örnek: https://ornek.com/haberler.xml
+URL'yi kopyalayıp buraya yapıştırın
+Doğrulama genellikle 10-30 saniye sürer
+Bu alan boş bırakılamaz
+Geçersiz URL formatı
+Bu kaynak zaten listenizde var
+Bağlantı kurulamadı, internet bağlantınızı kontrol edin
+Sunucu yanıt vermiyor (zaman aşımı)
+Bu akış geçerli bir RSS/Atom akışı değil
+Kaynak adı en fazla 60 karakter olabilir
+Bu kaynak SSL sertifikası kullanmıyor, devam etmek istediğinize emin misiniz?
+Kaynak başarıyla eklendi
+Kaynak doğrulanamadı, adresi kontrol edip tekrar deneyin
+Erişim engellendi (403)
+Akış boş görünüyor, kaynakta henüz içerik olmayabilir

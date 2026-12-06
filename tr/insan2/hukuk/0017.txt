@@ -1,0 +1,13 @@
+Tüzel kişi tarafından Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliği uyarınca lisans başvurusu kapsamında talep edilen bağlantı noktasının dağıtım şirketi tarafından uygun görülmesi veya dağıtım şirketinin alternatif bağlantı noktası teklifinin tüzel kişi tarafından kabul edilmesi durumunda, tüzel kişiye lisansının verilmesini takiben, bağlantı ve/veya sistem kullanım anlaşmasına esas olmak üzere, Ek-1'de yer alan veriler ile dağıtım sistemine bağlanacak tesis ve/veya teçhizata ilişkin bilgiler tüzel kişi tarafından dağıtım şirketine sunulur.
+
+Üretim faaliyeti gösteren tüzel kişi; dağıtım sistemine bağlanacak tesis ve/veya teçhizatının, sistemdeki tesis ve/veya teçhizata, bu Yönetmeliğe, bağlantı ve/veya sistem kullanım anlaşmaları ile 27/12/2008 tarihli ve 27093 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğine uygun olduğunu aşağıdaki usul ve esaslar çerçevesinde dağıtım şirketine bildirir.
+
+Bağlantı ve/veya sistem kullanım anlaşması çerçevesinde üretim faaliyeti gösteren tüzel kişi tarafından hazırlanan nihai uyum raporunun dağıtım şirketine sunulduğu tarihten itibaren otuz gün içerisinde dağıtım şirketi, üretim faaliyeti gösteren tüzel kişinin bağlantı ve/veya sistem kullanım anlaşması gerekliliklerini yerine getirip getirmediği hakkındaki değerlendirmesini tamamlayarak üretim faaliyeti gösteren tüzel kişiye bildirir.
+
+Dağıtım şirketinin değerlendirme yazısında; üretim faaliyeti gösteren tüzel kişinin yükümlülüklerini yerine getirdiğinin tespiti halinde, dağıtım sistemine fiziki bağlantının yapılacağı tarih de üretim faaliyeti gösteren tüzel kişiye bildirilir. Değerlendirme yazısı kapsamında bağlantıya onay verilmediği takdirde, buna esas olan gerekçeler üretim faaliyeti gösteren tüzel kişiye bildirilir ve eksikliklerin giderilmesi için ek süre verilir.
+
+Dağıtım şirketi; dağıtım sistemine bağlı olarak üretim faaliyeti gösteren tüzel kişiye ait, tesis ve/veya teçhizatın çalışmasını izleme hakkına sahiptir.
+
+Dağıtım sistemine bağlı bir tesis ve/veya teçhizat üzerinde ve/veya bunların ayarlarında herhangi bir değişiklik teklifi, dağıtım sisteminin bütünlüğü ve diğer kullanıcıların tesis ve/veya teçhizatı üzerindeki etkilerinin incelenebilmesi için üretim faaliyeti gösteren tüzel kişi tarafından yeterli bir süre önceden dağıtım şirketine bildirilir. Dağıtım şirketi, dağıtım sisteminin bütünlüğünü olumsuz yönde etkileme ihtimali olan değişikliklerin yapılmasını kabul etmeyebilir.
+
+Üretim tesislerine ilişkin tasarım ve performans şartları, TEİAŞ’ın bir dağıtım barasına veya dağıtım sistemine bağlı ünitelerin uyması gereken teknik ve tasarım kriterlerini kapsar.

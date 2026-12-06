@@ -1,0 +1,35 @@
+Yeni Soru Ekle
+Taslağı Kaydet
+Önizleme
+Anketi Yayınla
+Soru metni boş bırakılamaz.
+Çoktan Seçmeli
+Katılımcıların bu soruyu atlamasını engellemek için zorunlu kılın.
+Mantıksal Atlama Kuralı Ekle
+Lütfen en az iki seçenek ekleyin.
+Açık Uçlu Metin
+Yeni Sayfa Ekle
+Seçenekleri Rastgele Sırala
+Derecelendirme Ölçeği
+Değişiklikler kaydedilemedi, lütfen bağlantınızı kontrol edin.
+Soruyu Çoğalt
+En fazla on seçenek ekleyebilirsiniz.
+Tasarım ve Tema Ayarları
+Yanıtlayanlar için ilerleme çubuğunu göster
+Dosya Yükleme Alanı
+Soruyu Sil
+Geçersiz mantık kuralı: Soru kendi kendine yönlendirilemez.
+Matris Tablosu
+Sürükleyip bırakarak soruların yerini değiştirebilirsiniz.
+Yanıt Sayısını Sınırla
+Yayınlamadan önce belirtilen hataları giderin.
+Tarih ve Saat Seçici
+"Diğer" seçeneği ekle
+Açıklama metni eklemek için buraya tıklayın.
+Puanlama ve Doğru Yanıt Tanımla
+Bu alanın doldurulması zorunludur.
+Özel Teşekkür Sayfası
+Maksimum karakter sınırını aştınız.
+Yanıtları E-posta ile Bildir
+Açılır Menü
+Paylaşım Bağlantısını Kopyala

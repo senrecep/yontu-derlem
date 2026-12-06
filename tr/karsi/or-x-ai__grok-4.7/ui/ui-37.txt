@@ -1,0 +1,39 @@
+Para Transferi
+Alıcı Hesap
+IBAN
+Tutar
+Açıklama
+Devam Et
+İptal
+Onayla
+Geri Dön
+Kayıtlı Alıcılar
+Yeni Alıcı Ekle
+Hızlı Transfer
+Hesaplarım Arası
+EFT
+Havale
+FAST
+Alıcı adını girin
+IBAN numarasını yazın
+Tutarı girin
+İsteğe bağlı açıklama ekleyin
+Geçersiz IBAN
+Tutar sıfırdan büyük olmalıdır
+Yetersiz bakiye
+Alıcı bilgisi eksik
+İşlem limiti aşıldı
+Lütfen bir hesap seçin
+Transfer tamamlandı
+Onayınız bekleniyor
+Günlük limitiniz doldu
+Bu IBAN kayıtlı değil
+Açıklama çok uzun
+Şimdi Gönder
+Taslak Kaydet
+Alıcıyı Kaydet
+Son Transferler
+Sık Kullanılanlar
+Para birimi seçin
+Komisyon bilgisi alınamadı
+Bağlantı hatası, tekrar deneyin

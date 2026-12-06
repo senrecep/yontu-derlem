@@ -1,0 +1,4 @@
+fix shape reading for numpy format (#33)
+
+readline is not supported by pyarrow
+I'm not sure how this worked before

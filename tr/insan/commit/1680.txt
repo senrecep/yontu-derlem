@@ -1,0 +1,1 @@
+element isim hatası ve BEM hatası giderildi

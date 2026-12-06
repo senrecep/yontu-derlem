@@ -1,0 +1,40 @@
+Yalnızca HTTPS modu
+Açık
+Kapalı
+Geçici olarak kapalı
+Mümkün olduğunda Firefox tarayıcınızın güvenli bağlantıya geçmesini istiyorsanız bu site için Yalnızca HTTPS modunu açın.
+Sayfa düzgün çalışmazsa bu site için Yalnızca HTTPS modunu kapatarak siteyi güvensiz HTTP ile yüklemeyi deneyebilirsiniz.
+HTTP bağlantısı yükseltilemedi.
+Siteler arası çerezler
+Bu siteler, siz bu sitedeyken siteler diğer sitelerdeki çerezleri ve site verilerini kullanabilir.
+Daha fazla bilgi al
+Değişikliklerin uygulanması için bu sayfayı tazelemeniz gerekebilir.
+Çerezleri ve site verilerini temizle…
+Bu siteye güvenli bir şekilde bağlanmadınız.
+Bu siteye güvenli bir şekilde bağlandınız.
+Sertifika sahibi:
+Mozilla bu sertifika yayıncısını tanımıyor. İşletim sisteminiz üzerinden veya sistem yöneticiniz tarafından eklenmiş olabilir. Daha fazla bilgi al
+Ayrıcalığı kaldır
+Bu siteye bağlantınız size özel değil. Gönderdiğiniz bilgiler (parolalar, mesajlar, kredi kartı bilgileri vb.) başkaları tarafından görülebilir.
+Bu sayfaya yazdığınız hesap bilgileri güvende değildir ve saldırganlar tarafından ele geçirilebilir.
+Bu siteye bağlatnınız zayıf bir şifreleme kullanıyor ve size özel değil.
+Başkaları bilgilerinizi görebilir veya web sitesinin davranışını değiştirebilir.
+Firefox bu sayfanın güvenli olmayan kısımlarını engelledi. Daha fazla bilgi al
+Bağlantınız size özel değil ve bu siteyle paylaştığınız bilgiler başkaları tarafından görülebilir.
+Bu sitede güvenli olmayan içerikler (resimler vb.) var. Daha fazla bilgi al
+Firefox bazı içerikleri engellemiş olmasına rağmen bu sayfada hâlâ güvenli olmayan içerikler (örn. resimler) var. Daha fazla bilgi al
+Bu web sitesinde güvenli olmayan içerikler var (örn. betikler) ve siteye olan bağlantınız gizli değil.
+Bu siteyle paylaştığınız bilgiler (örn. parolalar, mesajlar, kredi kartı bilgileri vb.) başkaları tarafından görülebilir.
+Korumayı şimdilik devre dışı bırak
+Korumayı etkinleştir
+Daha fazla bilgi
+Küçült
+Ekranı kapla
+Geri küçült
+Kapat
+OYNATILIYOR
+SESSİZ
+OTOMATİK OYNATMA ENGELLENDİ
+GÖRÜNTÜ İÇİNDE GÖRÜNTÜ
+SEKMENİN SESİNİ KAPAT
+SEKMENİN SESİNİ AÇ

@@ -1,0 +1,2 @@
+Öneriler tablosundaki meslek bilgisi iş ilanları tablosundan alınıp
+meslekler tablosundan çekildi.

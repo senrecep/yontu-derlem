@@ -1,0 +1,1 @@
+silme işlemi yapildiğinda kapanmama sorunu giderildi

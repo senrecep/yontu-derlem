@@ -1,0 +1,1 @@
+fix: rapor ekranında boş veri geldiğinde oluşan çökmeyi düzelt

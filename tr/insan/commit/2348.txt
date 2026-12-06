@@ -1,0 +1,3 @@
+Update app/models/curriculum.rb
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

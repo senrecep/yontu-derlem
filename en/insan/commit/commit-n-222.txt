@@ -1,0 +1,5 @@
+Implement open and closed status
+
+These will replace the published status and are generated dynamically, depending on if there are vacancies or not.
+
+For this piece of work we are only updating the UI.

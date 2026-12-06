@@ -1,0 +1,1 @@
+foc_method kısmı çalişiyor. ee_pmsm_drive daki kontrolcüyü direk koyup P ve I değerlerini değiştirdim.

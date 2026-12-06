@@ -1,0 +1,1 @@
+gereksiz mixin kaldırıldı ve sassDoc eklendi

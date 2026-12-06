@@ -1,0 +1,5 @@
+Kullanıcı silindiğinde ilişkili dosyaları da sil
+
+Bir kullanıcı silindiğinde ona ait dosyalar artık sistemde kalmıyor.
+Silme işlemi sırasında kullanıcıya ait tüm dosyalar da kaldırılıyor.
+Böylece sahipsiz dosyalar birikmiyor ve gereksiz yer kaplamıyor.

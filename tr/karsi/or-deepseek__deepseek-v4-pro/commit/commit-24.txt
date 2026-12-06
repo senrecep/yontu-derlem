@@ -1,0 +1,3 @@
+Fatura PDF'indeki vergi tutarı yuvarlama hatasını düzelt
+
+Hata, muhasebe biriminin rutin fatura kontrolü sırasında, PDF üzerinde gösterilen vergi tutarının sistemde hesaplanan değerle uyuşmaması sonucu tespit edildi. Yuvarlama algoritmasının yanlış ondalık basamak kullandığı ve özellikle kuruşlu vergi tutarlarında hatalı yuvarlama yaptığı belirlendi. Bankacılık standartlarına uygun yuvarlama yöntemi uygulanarak sorun giderildi.

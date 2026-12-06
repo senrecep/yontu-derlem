@@ -1,0 +1,37 @@
+Arşivi Aç
+Dosya Ekle
+Klasör Ekle
+Buraya Çıkar
+Farklı Klasöre Çıkar…
+Sıkıştırma düzeyini seçin: hızlı dosyayı küçültmez ama zamandan kazandırır.
+Arşiv açılamadı. Dosya bozuk ya da desteklenmeyen bir biçimde olabilir.
+İptal
+Tamam
+Parola Belirle…
+Arşivi parolayla korumak için bu kutuyu işaretleyin.
+Girdiğiniz parola yanlış. Lütfen yeniden deneyin.
+Seçili Öğeleri Sil
+Arşivi Test Et
+Diskte yeterli boş alan yok. En az 2,4 GB gerekiyor.
+Var olan dosyaların üzerine yazılsın mı?
+Tümüne Evet
+Tümüne Hayır
+Atla
+Dosya adlarını Türkçe karakterlerle korumak için UTF-8 kodlamasını kullanın.
+Hedef klasöre yazma izniniz yok.
+Birimlere Böl…
+Birim boyutu: büyük dosyaları e-posta ya da taşınabilir disk için parçalara ayırır.
+Arşivin bir parçası eksik. Tüm birimlerin aynı klasörde olduğundan emin olun.
+Kendiliğinden Açılan Arşiv Oluştur
+Sağlama toplamı uyuşmuyor; dosya aktarım sırasında zarar görmüş olabilir.
+Ayarlar
+Yardım
+Hakkında
+Arşivden çıkarılan dosyaları tamamlandığında klasörde göster.
+Bu dosya türü sıkıştırmayla pek küçülmez.
+İşlem kullanıcı tarafından durduruldu.
+Yeniden Dene
+Arşiv Yorumunu Düzenle
+Dosya adı çok uzun ya da geçersiz karakterler içeriyor.
+Sürükleyip bırakarak arşive dosya ekleyebilirsiniz.
+Kapat

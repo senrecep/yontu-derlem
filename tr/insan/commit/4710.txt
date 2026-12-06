@@ -1,0 +1,5 @@
+Tasarımla ilgili çalışmalar yapıldı.
+Kiralama sayfasında, seçilen müşterinin tablo satırı renklendirildi.
+"", müşteri seçilmeden, kira tarihi ve kira bitiş tarihi seçilmeden kirala butonuna tıklanırsa toast ile kullanıcıya uyarı eklendi.
+Ödeme ekranına kart modeli eklendi.
+Kira listesinde, tarih formatı pipe kullanılarak gün ay yıl saat dakika cinsnden formatlandı.

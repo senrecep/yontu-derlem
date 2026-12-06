@@ -1,0 +1,5 @@
+Resolve bullet errors for eager loading
+
+The Rails upgrade also brought an upadte to bullet, which identified a
+set of ActiveRecord queries we could be eager loading with. These have
+now been updated to include the relevant resources.

@@ -1,0 +1,1 @@
+Anasayfa tasarımı yapıldı ama tamamlanmadı, youtube videlarını oynatma özelliği eklendi, drawer menu eklendi bottom bar eklendi

@@ -1,0 +1,1 @@
+Registration documents js kısmını partial yap

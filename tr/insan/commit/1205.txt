@@ -1,0 +1,1 @@
+balance nesnesi API kitaplığından çıkartılmadan önceki son yedek

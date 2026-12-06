@@ -1,0 +1,28 @@
+Updated to v2.000
+
+— Added 3 lighter weights with matching italics #1
+SemiLight — Special for the dark background. It’s a slightly more thin version of Regular.
+Light — Will perform best on HiDpi in more big sizes.
+ExtraLight — If you want to go even thinner. Recommended for presentation mode.
+— Added Variable format for more precise weight tuning.
+— Project migrated from FontLab to Glyphs. Source in UFO provided.
+— *ML comment ligatures are vertically misaligned #77
+— Ligatures in a glob pattern look inconsistent #88
+— Zero - hinting the dot #104
+— Big space above text in OneNote #210
+— Corrected hinting #218 #235 #239 #252
+— Monospaced detection errors  #227 #230
+— Wrong interpretation in "<||> |>" #234
+— Reworked % ‰ #236
+— Missing some Powerline symbols #240
+— Disable `>-` ligature when followed by `<` (`>-<`) #251
+— Add the Latin Capital Letter Sharp S (U+1E9E) #262
+— Added superior & inferior numbers ⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉
+— Fine tuning of capital, ascender & descender metrics
+— Raised the bar in `f` to work better in context of the line
+— More spacing tuning in arrow ligatures
+— Corrections in  -<  -<<  <— <!—
+— More pronounced bar in Ħ Ŧ ћ ħ đ ŧ
+— Correct u+02C9 placement
+— Corrected placement of Ogonek in Uogonek
+— Corrections in Vietnamese diacritics

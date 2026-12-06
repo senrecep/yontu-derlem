@@ -1,0 +1,1 @@
+Birim kısaltmalarını ve parent'ları güncelle

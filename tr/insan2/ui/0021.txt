@@ -1,0 +1,40 @@
+Kime/İlgi/Saklı İlgi alanlarındaki adresleri sıkıştır
+Kime/İlgi/Saklı İlgi alanlarındaki adresleri addresscount içide belirtilen sayıdaki adresin gösterileceği biçimde sıkıştır.
+Kime/İlgi/Saklı İlgi içerisinde gösterilecek adreslerin sayısı
+Bu ön tanımlı ileti listesi görünümünde gösterilecek olan adreslerin sayısını belirtir, bu sayıdan sonrakiler “...” olarak gösterilir.
+Ad olduğunda ileti ön izlemenin başlık bölümünde postaları göster
+Yanlış olarak belirlenirse, To/Cc/Bcc gibi başlıklarda hem ad hem de e-posta bölümleri olan posta adresleri yalnızca ad bölümleriyle gösterilecek; e-posta aslen değil, adıyla tıklanabilir olarak gösterilecek.
+İleti listesini Konu tabanlı olarak dallandır
+Eğer iletiler In-Reply-To ya da References başlığı içermiyorlarsa, dallandırmada konuların kullanılması.
+Dal açıklık durumu için öntanımlı değer
+Bu ayar ileti dallarının öntanımlı olarak açık mı toplu mu duracağını belirtir. Evolutionʼın yeniden başlatılması gerekmektedir.
+Dalların daldaki en son iletiye göre sıralanması
+Bu ayar dalların iletinin tarihi yerine son iletinin son dala göre sıralanmasını belirler. Evolution’un yeniden başlatılması gerekmektedir.
+Dal çocuklarının her zaman artan biçimde sıralanıp sıralanmayacağı
+Bu ayar dalların çocuklarının dal kök düzeyiyle aynı sıralamayı kullanmak yerine her zaman artan biçimde sıralanıp sıralanmayacağını belirler.
+Konuşma düzeyinin sıkıştırılması
+Düz konuşmaların konuşma düzeylerini sıkıştırmak için doğru olarak belirle, düzeyi çok derin yapma.
+Hesapları klasör ağacında alfabetik olarak sırala
+E-posta görünümünde hesapların klasör ağacında nasıl sıralanacağını söyler. Etkinleştirildiğinde, Bu Bilgisayarda ve Arama dizinlerinde hariç alfabetik sıralanırlar, diğer durumda kullanıcının verdiği bir sırayla sıralanırlar
+Süzme eylemlerini günlükle
+Belirtilen günlük dosyasına süzme eylemlerini günlükle.
+Süzme eylemlerinin yazılacağı günlük dosyası
+Ayarlanmamışsa, veya “stdout”sa günlük yazımı dosyadansa stdout’a yapılır.
+Süzüldükten sonra Giden Kutusunu temizle
+Süzüldüğünde Giden Kutusunun temizlenip temizlenmeyeceği. Giden Kutusunun temizliği yalnızca herhangi bir “İlet” süzme olayı olursa ve son çalışmanın yaklaşık bir dakika sonrasında olacaktır.
+Öntanımlı yönlendirme biçemi
+Öntanımlı yanıt biçemi
+İlet ve yanıtla öznitelik dil etiketi, enUS gibi. Boş dizge kullanıcı arayüzüyle aynı dili kullan anlamına gelir.
+Tuş hızlandırıcı kullanırken gönderimde sor (Ctrl+Enter)
+Kullanıcı tuş hızlandırıcı ile gönderim yaparken doğrulama için sor.
+Boş konu için sor
+Kullanıcı Konu olmadan ileti göndermeye çalıştığında sor.
+Çöp boşaltılırken sor
+Klasör boşaltılmaya çalışıldığında kullanıcıya sor.
+Kullanıcı temizlediğinde sor
+Klasör temizlenmeye çalışıldığında kullanıcıya sor.
+Kullanıcı Gereksiz Temizleme çağırdığında sor
+Gereksiz klasörünü temizlemeye çalıştığında kullanıcıya sor.
+Gönderilen, kaydedilmiş posta adreslerinde yok ise epostayı göndermeden önce kullanıcıya sor
+E-posta adresleri olarak girilmemiş alıcılara ileti yollamak istediğinizde yeniden karşınıza çıkan soru pencerelerini kapatır/etkinleştirir
+Kullanıcı yalnızca Gizli Bilgi doldurduğunda sor

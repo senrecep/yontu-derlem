@@ -1,0 +1,1 @@
+Telefon numarasını kullanıcı üzerinden al.

@@ -1,0 +1,7 @@
+storage/s3: don't fail early if there are any auto-fetch errors during session init (#254)
+
+If GetBucketRegion request fails, inform the caller, delegate error handling to command execution.
+
+Updates #237
+Fixes #251
+Fixes #252

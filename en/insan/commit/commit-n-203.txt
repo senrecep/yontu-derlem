@@ -1,0 +1,5 @@
+Change campaign_name to engineers_teach_physics
+
+When you set the engineers_teach_physics filter to true it returns all courses in that campaign.
+
+When you set the engineers_teach_physics to false it returns all courses, including those in the ETP campaign.

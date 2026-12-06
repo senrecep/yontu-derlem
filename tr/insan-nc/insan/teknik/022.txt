@@ -1,0 +1,27 @@
+TRUBA altyapısında bir Spark kümesini bağımsız modda çalıştırabilir ve çalıştırdığınız kümeye iş gönderebilirsiniz.
+
+Güncel Spark versiyonunu web sitesinden indirin. Bu belgede aşağıdaki versiyonlar kullanılmıştır:
+
+Spark master ve worker düğümleri için log dizinlerini düzenlemek gereklidir.
+
+`spark-env.sh` dosyasını düzenleyerek dosyanın sonuna şu satırı ekleyin:
+
+`/truba/home/$USER/spark/sbin/start-worker.sh` dosyasının worker düğümlerinin arka planda çalışacak şekilde düzenlenmesi gerekmektedir. İstediğiniz düzenleyiciyi kullanarak dosyanın sonuna şu satırı ekleyin:
+
+TRUBA altyapısında Anaconda kullanarak yarattığınız sanal ortama PySpark yükleyebilirsiniz.
+
+Conda kullanarak sanal ortam yaratın ve yarattığınız ortamı aktifleştirin.
+
+Not: İstediğiniz zaman sanal ortamı kaldırıp baştan başlayabilirsiniz.
+
+İşi kuyruğa gönderin ve gönderdiğiniz işin durumunu kontrol edin:
+
+Master düğüm nodelist'teki ilk node'da çalışacaktır (örn. hamsi88). Bu node'u iş çalışmaya başladıktan sonra `spark-test-hamsi.out` dosyasından öğrenebilirsiniz. Master düğüm arayüzüne erişmek isterseniz 8080 portu için levrek1 arayüz sunucusu üzerinden ssh tüneli oluşturabilirsiniz.
+
+Yerel bilgisayar web tarayıcınızda http://localhost:8080 üzerinden master düğüm arayüzüne bağlanabilirsiniz.
+
+Spark kümesi başlatmak için kullanılan betik dosyası bir Spark uygulaması kümede çalıştırılmak üzere düzenlenebilir.
+
+İşi kuyruğa gönderin ve gönderdiğiniz işin durumunu kontrol edin.
+
+`spark-submit` ile Spark kümesine uygulama çalıştırdığınızda her bir worker düğümünde çalışacak executor'lar için varsayılan hafıza değerini `--executor-memory` opsiyonunu kullanarak değiştirebilirsiniz.

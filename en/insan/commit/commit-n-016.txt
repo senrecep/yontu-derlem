@@ -1,0 +1,9 @@
+Fall back to `other` if a plural form is missing
+
+If a service currently has a character count inside an element with a non-English `lang` tag and tried to use the current implementation, the Character Count may throw an error and not update the count message when the user has a certain number of characters remaining.
+
+This is because we are only providing default translations for the `one` and `other` plural forms (the only forms required in English).
+
+But if the character count was in a `cy-GB` locale for example it would expect plural forms for `two`, `few` and `many`, and when the user got down to 6-2 characters remaining an error would be thrown and the count message would not be updated.
+
+In order to preserve the existing behaviour, falling back to `other` is a reasonable thing to do, even if it may lead to incorrect plural forms being used in some cases.

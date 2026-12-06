@@ -1,0 +1,40 @@
+Çizelge
+Gezgin
+Bağlayıcı
+Değiştir
+Çizim
+Denetimler
+Yardım
+Bu konu ile ilgili yardım kurulmadı.
+Hızlı Başlatıcıyı Kapat
+Belge Aç...
+Şablondan...
+%PRODUCTNAME 'i sistem açılırken yükle
+Hızlı başlatıcıyı iptal et
+Dosya
+Başlangıç merkezi
+Son Belgeler
+Belge dış verilere bir veya birden çok bağlantı içeriyor. Belgeyi değiştirmek ve bütün bağlantıları en güncel veri ile güncellemek ister misiniz?
+Güvenlik nedenleriyle bu köprü çalıştırılamaz. Belirtilen adres açılmayacak.
+Güvenlik Uyarısı
+Kaydetmek mevcut tüm imzaları silecektir. Belgeyi kaydetmeye devam etmek istiyor musunuz?
+Belge imzalanmadan önce kaydedilmiş olmalıdır. Belgeyi kaydetmek istiyor musunuz?
+Bu, sunucu üzerinde çıkış yapıldıktan sonra yapılan tüm işlemleri yok sayacaktır. Devam etmek istiyor musunuz?
+Bu belgenin sayısal imzalanması için OpenDocument biçiminde kaydedilmesi gereklidir.
+(İmzalanmış)
+(Gömülü belge)
+- Hiçbiri -
+Tüm dosyalar
+PDF dosyaları
+Bağlantı Resmi
+Bileşen yöntemi %1 bulunamadı. Lütfen yöntem adını kontrol edin.
+Görüntü dosyası açılamadı
+Görüntü dosyası okunamadı
+Bilinmeyen resim biçimi
+Grafik dosyasının bu sürümü desteklenmiyor
+Görüntü süzgeci bulunamadı
+Bu eylem kayıt değişikliklerin kaydını tutma kipinden çıkaracaktır. Değişikliklerle ilgili bütün bilgi kaybedilecektir. Değişikliklerin kaydının tutulması kipinden çıkılsın mı?
+Yanlış parola
+OpenPGP anahtarına güvenilmiyor, bozulmuş veya şifreleme hatasına neden oluyor. Lütfen tekrar deneyin.
+(Asgari 1 karakter)
+(Parolayı boş bırakabilirsiniz)

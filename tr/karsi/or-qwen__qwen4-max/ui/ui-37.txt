@@ -1,0 +1,41 @@
+Gönder
+İptal
+Devam Et
+Alıcı Seç
+Hesaplarım
+Kayıtlı Alıcılar
+Son İşlemler
+Transfer Geçmişi
+Şablonlarım
+Yeni Alıcı Ekle
+IBAN numarasını TR ile başlayacak şekilde 26 hane olarak girin.
+Alıcının adını ve soyadını banka kayıtlarındaki gibi yazın.
+Açıklama alanı en fazla 100 karakter olabilir.
+Tutarı kuruşlara kadar nokta ile ayırarak yazın.
+Bu alıcıyı daha hızlı transfer için kaydedebilirsiniz.
+Hafta sonu yapılan EFT işlemleri ilk iş günü gerçekleştirilir.
+FAST ile 7/24 anında transfer yapabilirsiniz.
+Günlük transfer limitinizi Ayarlar bölümünden görüntüleyebilirsiniz.
+Onay Kodu Gönder
+Kodu Yeniden Gönder
+Tekrar Dene
+Vazgeç
+Alıcıyı Kaydet
+Dekontu Paylaş
+Dekontu İndir
+Transferi Onayla
+Yetersiz bakiye. Lütfen tutarı düşürün veya başka bir hesap seçin.
+Geçersiz IBAN. Lütfen numarayı kontrol edip yeniden girin.
+Gönderen ve alıcı hesap aynı olamaz.
+Bu işlem için günlük transfer limitiniz aşıldı.
+Girdiğiniz onay kodu hatalı. 2 deneme hakkınız kaldı.
+Onay kodunun süresi doldu. Yeni kod talep edin.
+Bağlantı kurulamadı. İnternet bağlantınızı kontrol edin.
+Alıcı banka şu anda yanıt vermiyor. Lütfen daha sonra tekrar deneyin.
+Tutar 0,00 TL'den büyük olmalıdır.
+Zorunlu alanları doldurmadan devam edemezsiniz.
+İşlem güvenli bulunmadığı için durduruldu. Müşteri hizmetlerini arayın.
+Bu alıcı için tanımlı bir hesap bulunamadı.
+Oturum süreniz doldu. Güvenliğiniz için yeniden giriş yapın.
+Transferiniz başarıyla gerçekleştirildi.
+İşleminiz sıraya alındı, tamamlandığında bildirim alacaksınız.

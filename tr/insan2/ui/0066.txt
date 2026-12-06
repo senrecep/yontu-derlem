@@ -1,0 +1,40 @@
+..den Makrolar listesinde seçili modülün içerdiği makroları listeler.
+Varolan Makrolar İçinde:
+Makrolarını açma veya kaydedebileceğiniz kütüphane ve modülleri listeler. Belgeyi belli bir makro ile kaydetmek için, belgeyi açın ve bu iletişim penceresini açın.
+Makrodan
+Makroları içine kaydet
+Seçilen makronun adını gösterir. Bir makro adı oluşturmak ya da değiştirmek için, buraya bir ad giriniz.
+Makro adı
+Ata...
+Seçili makroyu bir menü komutu, araç çubuğu veya olaya bağlayabildiğiniz Özelleştir iletişim penceresini açar.
+Düzenle
+%PRODUCTNAME Basic düzenleyiciyi başlatır ve düzenleme için seçilen makro veya iletişimi açar.
+Sil
+Yeni bir makro veya yeni bir modül oluşturur ya da seçilen makroyu veya seçilen modülü siler.
+Yeni
+Yeni bir kitaplık oluşturur.
+Düzenleyici...
+Var olaran makro modüllerini, iletişim pencerelerini ve kütüphaneleri ekleyebileceğiniz, düzenleyebileceğiniz ve onları silebileceğiniz Makro Düzenleyicisi iletişim penceresini açar.
+Kaydedilen makroyu yeni bir kitaplığa kaydeder.
+Kaydedilen makroyu yeni bir modüle kaydeder.
+Makroları düzenlemek için bir iletişim penceresi açar.
+Kesme Noktalarını Yönet...
+Kesme noktaları için seçenekleri belirtir.
+Etkin
+Mevcut kesme noktasını etkinleştirir veya geçersiz hale getirir.
+Özellikler...
+Varsayılan Kullanıcı Arayüz Dilini Belirleyin
+Varsayılan dil:
+Kullanılabilir diller:
+Varsayılan kullanıcı arayüzü dilini belirlemek için dil seçin. Bütün geçerli diziler, seçilmiş dil için kaynak oluşturmaya atanacaktır.
+Eklemek için dilleri seçin. Bu diller için kaynak kütüphanede oluşturulacak. Geçerli varsayılan kullanıcı arayüzü dizileri varsayılan olarak bu yeni kaynağa kopyalanacak.
+Kullanıcı Arayüzü Dilleri Ekle
+Dil Kaynaklarını Sil
+Seçili dil(ler)in kaynaklarını silmek istiyor musunuz?
+Seçili dil(ler)in kaynaklarını silmek üzeresiniz. Bu dil(ler)in tüm arayüz karakter dizileri silinecektir.
+Pencere:
+Seçili olan öğeyi veya öğeleri onaylama sonrasında siler.
+Seçtiğiniz kitaplığı düzenleyebilmeniz için %PRODUCTNAME Basic düzenleyicisini açar.
+Yeni...
+Düzenleyiciyi açar ve yeni bir modül oluşturur.
+Seçili olan öğeyi veya öğeleri onaylama olmaksızın siler.

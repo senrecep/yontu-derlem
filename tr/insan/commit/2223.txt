@@ -1,0 +1,1 @@
+erb-lint'i geçici olarak marcandre/erb-lint#rubocop_v1'den kullan

@@ -1,0 +1,5 @@
+Add temporary alert functionality for all pages (#260)
+
+This can be turned on by specifying the alert message in _config.yml and
+turned off by setting the `temporary_alert` configuration value to
+`false`.

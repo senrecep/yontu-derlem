@@ -1,0 +1,3 @@
+Remove preOffsetComputation hook
+
+Cached intended column is invalidated and recalculated if the caret has moved (intentionally or outside IdeaVim's control)

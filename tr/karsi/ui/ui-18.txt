@@ -1,0 +1,40 @@
+Dosya Aç
+Son Açılan Belgeler
+Farklı Kaydet...
+Yazdır
+Belgeyi Kapat
+Yakınlaştır
+Uzaklaştır
+Sayfaya Sığdır
+Genişliğe Sığdır
+Gerçek Boyut
+Sayfayı Saat Yönünde Döndür
+Sayfayı Saat Yönünün Tersine Döndür
+Önceki Sayfa
+Sonraki Sayfa
+Sayfaya Git...
+Belgede Ara
+Sonrakini Bul
+Öncekini Bul
+Metni Vurgula
+Not Ekle
+Yer İmlerini Göster
+Küçük Resimleri Göster
+Tam Ekran Modu
+Gece Modu
+Belge Özellikleri
+Tercihler
+Yardım
+Hakkında
+Kenar çubuğunu açmak veya kapatmak için tıklayın
+Arama yapmak için Ctrl+F tuşlarına basın
+Sayfa numarasını girin ve Enter tuşuna basın
+Bu belge parola korumalıdır. Lütfen parolayı girin.
+Girdiğiniz parola yanlış. Lütfen tekrar deneyin.
+Dosya açılamadı. Dosya bozuk veya desteklenmeyen bir biçimde olabilir.
+Belge yazdırılamadı. Yazıcı bağlantısını kontrol edin.
+Aranan metin bulunamadı.
+Geçersiz sayfa numarası. Lütfen 1 ile belgedeki sayfa sayısı arasında bir değer girin.
+Değişiklikler kaydedilemedi. Diskte yeterli alan olmayabilir.
+Bu belgede metin seçimi sahibi tarafından kısıtlanmıştır.
+Yazı tipi yüklenemedi; bazı karakterler doğru görüntülenmeyebilir.

@@ -1,0 +1,3 @@
+test(config): remove the requirement to create a new client
+
+This already exists in the TestMain function and doesn't need repeating.

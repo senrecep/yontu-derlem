@@ -1,0 +1,37 @@
+Yazdır
+İptal
+Yazıcı seçin
+Kopya sayısı
+Tüm sayfalar
+Yalnızca geçerli sayfa
+Özel aralık
+Sayfa aralığını girin (ör. 1-5, 8, 11-13)
+Yazıcı bulunamadı. Bağlantıyı denetleyip yeniden deneyin.
+Önizlemeyi göster
+Yönlendirme
+Dikey
+Yatay
+Kâğıt boyutu
+Kenar boşlukları
+Dar
+Normal
+Geniş
+Harmanla
+Her iki yüze yazdır
+Uzun kenardan çevir
+Kısa kenardan çevir
+Renkli
+Siyah beyaz
+Ölçek
+Sayfaya sığdır
+Sayfa aralığı geçersiz. Lütfen belgedeki sayfa sayısını aşmayan bir değer girin.
+Kopya sayısı 1 ile 999 arasında olmalıdır.
+Yazıcı çevrimdışı.
+Kâğıt sıkıştı. Yazıcıyı denetleyin.
+Toner azaldı.
+Yazıcı özellikleri
+Dosyaya yazdır
+Arka plan renklerini ve görüntüleri yazdır
+Belge yazdırma kuyruğuna gönderildi.
+Yazdırma işi başarısız oldu. Ayrıntılar için yazıcı kuyruğunu açın.
+Varsayılan ayarlara dön

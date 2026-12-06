@@ -1,0 +1,3 @@
+wattpadonerileri.html dosyası olusturuldu
+
+header icerisine a etiketi ile nav, kısmı, section içerisine ilk başta p etiketi ile paragraf ve saha sonrasında da ul>li>h3, img ve p etiketiyle birlikte article kısmı oluşturuldu

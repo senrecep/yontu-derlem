@@ -1,0 +1,6 @@
+CSS üzerinde iyileştirmeler...
+
+Yazıtipi ailesi değiştirildi.
+DIV sayısı azaltıldı.
+Hava durumu bölmesi tamamlandı.
+Zaman akışı çizelgesi şablonu oluşturuldu.

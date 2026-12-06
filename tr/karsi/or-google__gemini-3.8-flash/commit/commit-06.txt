@@ -1,0 +1,5 @@
+düzelt: saat dilimi kaynaklı tarih kayması giderildi
+
+Tarih verisi yerel saat diliminden UTC formatına dönüştürülürken (özellikle 00:00 saatinde) saat dilimi farkı (offset) hesaba katılmadığı için tarih değeri önceki güne sarkıyordu. 
+
+Tarih bilgisinin saat diliminden bağımsız olarak ele alınması ve yerel saat farkı kaynaklı sapmaların engellenmesi sağlanarak bu hata çözüldü.

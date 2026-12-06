@@ -1,0 +1,3 @@
+Capitalize "L" where login.gov starts a sentence
+
+As far as I understand, and according to https://design.login.gov/content/ the "l" for login.gov should be capitalized. I updated this under these two sections "What is login.gov?" and "Why is `YOUR APPLICATION` using login.gov?"

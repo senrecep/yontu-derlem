@@ -1,0 +1,3 @@
+Parola sıfırlama bağlantısını tek kullanımlık yap
+
+Parola başarıyla sıfırlandığında bağlantıyı geçersiz kıl ve tekrar kullanılmasını önle.

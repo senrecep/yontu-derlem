@@ -1,0 +1,1 @@
+Webpacker'ın ve web-console'un edge sürümlerini kullan

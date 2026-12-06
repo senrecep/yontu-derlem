@@ -1,0 +1,1 @@
+Çatı limiti listesine kampanya adı alanı eklendi.

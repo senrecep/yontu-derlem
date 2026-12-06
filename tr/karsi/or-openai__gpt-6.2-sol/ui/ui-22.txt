@@ -1,0 +1,37 @@
+Genel
+Görünüm
+Profiller
+Klavye Kısayolları
+Yeni Profil
+Profili Çoğalt
+Profili Sil
+Varsayılan Olarak Ayarla
+Profil Ayarlarını Dışa Aktar…
+Profil Ayarlarını İçe Aktar…
+Uygula
+İptal
+Varsayılanlara Dön
+Yazı Tipi Seç…
+Yazı Boyutu
+Renk Paleti
+Arka Plan Opaklığı
+İmleç Biçimi
+İmleç Yanıp Sönsün
+Pencere Boyutunu Hatırla
+Yeni Sekmeyi Geçerli Dizinde Aç
+Seçili Metni Otomatik Olarak Kopyala
+Birden Çok Satır Yapıştırmadan Önce Onay İste
+Kaydırma Geçmişi
+Kaydırma Geçmişini Sınırla
+Terminal Zilini Sessize Al
+Bu profil yeni sekme ve pencerelerde kullanılır.
+Opaklığı azalttığınızda terminalin arkasındaki pencereler görünür.
+Sınırsız kaydırma geçmişi daha fazla bellek kullanabilir.
+Kısayolu değiştirmek için yeni tuş bileşimine basın.
+Kısayol atamasını iptal etmek için Esc tuşuna basın.
+Bu kısayol zaten başka bir işleme atanmış.
+Profil adı boş olamaz.
+Aynı adda bir profil zaten var.
+Ayarlar kaydedilemedi.
+Seçilen dosya geçerli bir profil içermiyor.
+Varsayılan profil silinemez.

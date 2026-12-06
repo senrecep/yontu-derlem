@@ -1,0 +1,37 @@
+SU2 Stanford Üniversitesinde ortaya çıkmış, Sabit kanat hava aracı üreticileri ile birlikte açık kaynak olarak geliştirilmesi ivmelendirilmiş bir Hesaplamalı Akışkanlar Dinamiği (HAD) yazılımıdır. Dolayısı ile, aşağıdaki analiz koşulları için oldukça iyi bir seçenektir. Bu kılavuz da bu akışlar için gerekli teorik ve pratik bilgiyi vermeyi amaçlamaktadır.
+
+Tarihsel olarak SU2 sıkıştırılabilir akışlar için geliştirilmiştir. Dolayısı ile yazılımın en güçlü olduğu taraf sıkıştırılabilir akışlardır.
+
+Sabit kanatlı uçak geliştirme hedefine uygun olarak Adjoint temelli bir optimizasyon algoritmasına sahiptir.
+
+Hem ağdalı hem de ağdasız akışlar için çözücüleri mevcuttur.
+
+Aşağıdaki özellikler ise zaman içerisinde eklenmiş olup, daha az olgun kabul edilebilir:
+
+Herhangi bir akışkan bir maddenin korunumu, üç adet momentum korunumu, bir enerji korunumu denklemi ile bu denklem parametrelerini birbirine bağlayan bir hâl denklemi (state equation) ile ifade edilebilir. İlk beş denklem diferansiyel veya integral formunda ifade edilebilir. Biz ilk beş denklemi yüzey normalleri ve tanjantları yönüne indirgersek dört denkleme indirgeyebilir ve integral formunda şu şekilde ifade edebiliriz.
+
+Denklemin sağ tarafında bulunan terim kaynak terimi olarak geçer. Sırası ile maddenin korunumu için sıfır, momentumun korunumu için kuvvetler ve son denklem olan enerjinin korunumu için ise enerji enerji kaynağını ifade eder.
+
+Bu terimler arasında momentum kaynak terimi ayrı bir önem arz eder. Ağdalılık etkisi içeren kayma gerilmeleri ile yerçekimi terimleri burada ifade edilir. Momentum kaynak terimlerinin 0 olması durumunda ortaya çıkan denklem seti Euler denklemleri iken, bu terimin eklenmesi ile Navier-Stoke denklemleri elde edilir.
+
+Denklemim sol tarafında yer alan terimler, korunum değerlerini (İng Conservative variables) içerir. SU2 içerisinde daima korunum değerleri ile işlem yapılır. Gerektiğinde yoğunluk (`\rho`), hızlar ve basınçlar bu değerlerden hesaplanır.
+
+Akı, `F` her ağ yüzeyi üzerinde normal ve tanjant yönlerindeki değerler ile hesaplanmaktadır.
+
+Bu denklemlerim üzerine bir de hâl denklemi eklenmelidir. Zira enerji ve entalpi terimleri (`e_{tot}`, `h_{tot}`) açıldığında sıcaklık da ortaya çıkarak bir bilinmeyen daha ortaya çıkarır. Basınç, yoğunluk ve sıcaklığın birbirine termodinamik olarak bağlıdır ve bir hal denklemi ile ifade edilebilir. SU2 ideal gaz denklemlerini varsayılan olarak kullanır. Ayrıca farklı gerçek gaz modelleri de kullanılmaktadır.
+
+Sıkıştırılabilir akışlar için genel HAD yazılımları şu alt birimlerden oluşur:
+
+Ana denklem sağ tarafı 0 olacak şekilde düzenlenir. Böylece denklem setleri bir ağdasız akım ve de ağdalılığı sağlayan kaynak terimlere ayrılır.
+
+Sıkıştırılabilir Ağdasız Akı hesaplama yöntemleri, viskozitenin etkin olup olmamasından bağımsız olarak çözülmektedir.
+
+Ağdalı akışlar, türbülanslı akışları içerecek şekilde türbülans modellerinin uygulanması ile modellenmektedir.
+
+Sıkıştırılamaz akışlar için de çözücüler eklenmeye başlanmıştır. Bu modeller daha yeni tarihli olarak SU2 çözücüsüne eklenmektedir. Sıkıştırılamaz akışlarda kaynak terimi her zaman bulunmaktadır.
+
+Akı hesaplamaları sonlu hacim tabanlı HAD çözücüleri için en önemli kısımlardan birisidir. Öncelikle, sıkıştırılabilir akışlarda yerel şok dalgalarından dolayı çözüm süreksiz olabilir. Bu sebeple, gradyenlerin sürekliliğini varsayan sayısal yöntemlerin kullanılması zordur. Bu özellikle ikinci derece çözücülerde ortaya çıkmaktadır. Süreksizliklerin göz önüne alındığı çözücü yöntemlerinin kullanılması gerekmektedir.
+
+SU2 çözücüsü sıkıştırılabilir akışlar için iki ana aileye ait çözücüleri kullanmaktadır.
+
+Merkezi çözücüler, aslında gradyen temelli çözücülerdir. Dolayısı ile hesaplama yükü göreli olarak azdır. İkinci derecede çözücülerde şok gibi yüksek gradyenlerin bulunduğu bölgelerde bu tür çözücülerin yakınsayabilmesi için yapay yayınım terimlerine ihtiyaç vardır. Bu sebeple kullanım alanları sınırlı olmamakla birlikte her akış bölgesinde aynı hassasiyete sahip değildirler.

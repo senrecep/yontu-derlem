@@ -1,0 +1,3 @@
+Add translations for hard-coded English labels (#5932)
+
+**Why**: So that a user navigating the site in a language other than English can read the content in their preferred language.

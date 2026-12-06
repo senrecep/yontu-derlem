@@ -1,0 +1,3 @@
+print kodu yorumlandı
+
+print kodu yorumlandı

@@ -1,0 +1,40 @@
+Kırpma aracı
+Dosya bulunamadı
+Fırça boyutunu değiştirmek için Alt tuşuna basılı tutup sürükleyin
+Kaydet
+Geri Al
+Düzen
+Dosya biçimi desteklenmiyor
+Yeni katman oluştur
+Katman opaklığını ayarlamak için kaydırıcıyı sürükleyin
+Serbest dönüştürme moduna girmek için Ctrl + T
+Parlaklık/Kontrast
+İşlem tamamlanamadı
+Yakınlaştırma aracı
+Seçimi tersine çevir
+Katman kilitli olduğu için düzenlenemez
+Filtre galerisi
+Kırmızı göz düzeltme aracıyla kırmızı gözleri giderin
+Çıkış
+Tümünü seç
+Görüntüyü ekrana sığdır
+Hizalama kılavuzlarını göster
+Geçersiz bir değer girildi
+Renk seçmek için damlalık aracını kullanın
+Otomatik kaydetme başarısız oldu
+Fırça aracı
+Metin eklemek için tıklayın
+Dosya boyutu çok büyük, lütfen yeniden boyutlandırın
+Katman maskesi ekle
+Son işlemi geri almak için Ctrl + Z
+Görüntü
+Degrade aracıyla sürükleyerek degrade oluşturun
+Bellek yetersiz
+İptal
+Dışa aktar
+Bu dosya türü desteklenmiyor
+Tamam
+Kopyala
+Yapıştır
+Uygula
+Yeni belge

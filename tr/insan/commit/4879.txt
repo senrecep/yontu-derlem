@@ -1,0 +1,8 @@
+İş ilanları varlığı için ekleme, silme, güncelleme ve seçme işlemleri
+yapıldı.
+Isilanlari.py - Ekleme, silme güncelleme veritabanı bağlantısı ve
+fonksiyonları eklendi.
+Server.py - Fonksiyonları kullanan @app.route bağlantıları yazıldı.
+Html dosyaları - Ekleme ve arama işlemi ilanlar sayfasına atıldı.Diğer
+işlemler için yeni bir sayfa oluşturuldu ve güncelleme ile silme
+işlemleri o sayfada gerçeklendi.

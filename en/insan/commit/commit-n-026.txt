@@ -1,0 +1,12 @@
+Add polyfill for `String.prototype.trim`
+
+In bc843a3 (#2840) we introduced a new `normaliseString` helper method [1] which relies on `String.prototype.trim` [2], which is not supported in IE8 or IE9 [3]
+
+This causes a script error when going to any page in the review app (in IE8) which contains a component that accepts config via data attributes.
+
+Add a polyfill for String.prototype.trim based on the polyfill that used to be on MDN [4] (before they removed content relating to IE8), adapted to match the format used for the existing polyfills.
+
+[1]: https://github.com/alphagov/govuk-frontend/blob/cf7b06ceb19236a9afeb5399158b35391219cf99/src/govuk/common.mjs#L152
+[2]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/trim
+[3]: https://caniuse.com/mdn-javascript_builtins_string_trim
+[4]: https://github.com/mdn/content/blob/cf607d68522cd35ee7670782d3ee3a361eaef2e4/files/en-us/web/javascript/reference/global_objects/string/trim/index.md#polyfill

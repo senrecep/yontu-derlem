@@ -1,0 +1,3 @@
+perf: sipariş tablosuna indeks ekle, rapor sorgusunu hızlandır
+
+Sipariş tablosuna rapor sorgusunun kullandığı sütunlar için indeks eklendi. İndeks sayesinde rapor sorgusu daha az satır tarayıp daha hızlı tamamlanıyor.

@@ -1,0 +1,5 @@
+Member3.rst dosyasına açıklama eklendi
+	-Sirket tablosu detaylıca açıklandı
+	-Dil tablosu detaylıca açıklandı
+	-Lokasyon tablosu detaylıca açıklandı
+	-Database resimleri eklendi

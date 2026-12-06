@@ -1,0 +1,3 @@
+Kitap Ekle Temize Çekildi
+
+"Kitap Ekle" sayfası tasarım olarak neredeyse tamamen temize çekildi.

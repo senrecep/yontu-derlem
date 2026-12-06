@@ -1,0 +1,39 @@
+Kaydet
+Sunucu yanıt vermiyor; ağ bağlantınızı denetleyip yeniden deneyin.
+Hesaplar
+İletileri sunucuda bırakır, yerel kopyaları silmez.
+Hesap Ekle
+Kullanıcı adı veya parola hatalı.
+Görünüm
+Bağlantıyı Sına
+Bu e-posta adresi zaten başka bir hesapta kullanılıyor.
+Çevrimdışı Çalış
+Yeni mesajları otomatik olarak denetle
+Sertifika doğrulanamadı. Yine de devam etmek istiyor musunuz?
+Varsayılanlara Dön
+Bildirim sesi seçilmedi.
+İmzalar
+Gönderilen ileti kopyalarını bu klasörde sakla
+Geçersiz sunucu adresi. Örnek: posta.ornek.com
+İptal
+Bağlantı noktası 1 ile 65535 arasında bir sayı olmalıdır.
+Bu hesabı varsayılan gönderen olarak kullan
+Filtreler
+Değişiklikleri kaydetmeden çıkmak istediğinizden emin misiniz?
+Sertifika Ayrıntılarını Göster
+Göndermeden önce yazım denetimi yap
+Ayarlar kaydedilemedi. Diskte yeterli boş alan olmayabilir.
+Yeniden Bağlan
+Önizleme bölmesini kapatmak için çift tıklayın.
+Güvenlik
+Hesabı Kaldır
+İmza metni 500 karakteri aşamaz.
+Gelişmiş
+İleti listesindeki tarih biçimini değiştirir.
+Sunucu ayarlarını içe aktar
+Zorunlu alan boş bırakılamaz.
+Oturumu Kapat
+Yerel klasörler sıkıştırılıyor, lütfen bekleyin.
+Yardım
+Güvenli bağlantı (TLS) kullan
+Hesap adı zaten var; farklı bir ad girin.

@@ -1,0 +1,1 @@
+Çatı limiti kazanım sıklığı default anlık olacak şekilde değiştirildi.

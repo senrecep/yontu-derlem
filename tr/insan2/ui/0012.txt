@@ -1,0 +1,40 @@
+Tüm “%s” dosya türlerini şununla aç
+Ekle
+Öntanımlı olarak ayarla
+Klasör adları “/” karakteri bulunduramaz.
+“.” adlı bir klasör olamaz.
+“..” adlı bir klasör olamaz.
+Klasör adı çok uzun.
+Adı “.” ile başlayan klasörler gizlidir.
+Oluştur
+Klasör adı
+Yeni Klasör
+Sekmeyi kapat
+Hedef “%s” klasörünü simgesel bağlantı ile yer değiştirmeye çalışıyorsunuz.
+Hedef klasörlerin içeriklerinin silinmesinden kaçınmak için buna izin verilmiyor.
+Lütfen simgesel bağlantıyı yeniden adlandırın yada atla düğmesine basın.
+“%s” klasörü birleştirilsin mi?
+Birleştirme işlemi klasörde kopyalanan dosyalarla çakışan dosyaların üzerine yazılacağı zaman onay için soracak.
+“%s” içinde aynı adı taşıyan daha eski bir klasör var.
+“%s” içinde aynı adı taşıyan daha yeni bir klasör var.
+“%s” içinde aynı adı taşıyan başka bir klasör var.
+“%s” klasörü değiştirilsin mi?
+Yerine koymak klasörün içerisindeki tüm dosyaların silinmesine neden olacak.
+“%s” dosyası değiştirilsin mi?
+Yerine koymak, var olan içeriğin üzerine yazılmasına neden olacak.
+“%s” içinde aynı adı taşıyan daha eski bir dosya var.
+“%s” içinde aynı adı taşıyan daha yeni bir dosya var.
+“%s” içinde aynı adı taşıyan başka bir dosya var.
+Özgün klasör
+İçerik:
+Özgün dosya
+Boyut:
+Tür:
+Son değiştirme:
+Şununla birleştir
+Şununla yer değiştir
+Klasörü Birleştir
+Dosya ve Klasör çakışması
+Dosya çakışması
+Parola korumalı arşivler henüz desteklenmiyor. Bu liste, arşivi açabilen uygulamaları içerir.
+Bilgisayar

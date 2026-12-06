@@ -1,0 +1,8 @@
+Veritabanı havuz boyutunu ortam değişkeninden oku
+
+Havuz boyutu artık koda gömülü sabit bir değer yerine DB_POOL_SIZE
+ortam değişkeninden alınıyor. Değişken tanımlı değilse önceki davranışı
+koruyan varsayılan değer kullanılıyor.
+
+Böylece havuz boyutu, kod değişikliği ve yeniden derleme gerektirmeden
+ortama göre (geliştirme, test, üretim) ayarlanabiliyor.

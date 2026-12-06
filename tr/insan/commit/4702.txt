@@ -1,0 +1,13 @@
+--WebAPI--
+ICustomerCreditCardService, müşterilerin kredi kartlarını kayıt etmek için eklendi ve gerekli managerde kodlar yazıldı.
+CustomerCreditCardsController oluşturuldu ve kodları yazıldı.
+
+IRentalService'e rentalId'ye göre müşteri idsini getiren metod yazıldı.
+CarManager'e ekstra olarak Findeks numarası kaydı için alan eklendi.
+Payment entity'sinde bulunan kart alanları silindi.
+
+--AngularUI--
+CarAddWithForm componentine kredi skoru alanı eklendi.
+Payment komponentinin tasarımı düzeltidli, kayıtlı kredi kartları listelendi. Kredi kartına tıklayınca gerekli alanlara bind etme işlemi yapıldı. Kredi Kartı kayıt sorusu için modal eklendi.
+
+Kart için dto'lar eklendi.

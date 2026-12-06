@@ -1,0 +1,3 @@
+refactor(git-checker): remove length checker action
+
+This fails to be useful IMHO - it fails all PR commits if a single commit exceeds a length requirement, making a PR messy and appear incorrect. I say we remove it and look at off the shelf products to enforce compliance

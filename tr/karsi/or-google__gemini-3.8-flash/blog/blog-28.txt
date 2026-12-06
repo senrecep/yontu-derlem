@@ -1,0 +1,7 @@
+Sürekli ziyaret ettiğim bir web sitesinde beni inanılmaz derecede rahatsız eden bir alan vardı. Reklam engelleyiciler tam yakalayamıyordu, hazır çözümler de içime sinmiyordu. Bir akşam çayımı alıp bilgisayarın başına geçtim ve "Neden kendi tarayıcı eklentimi yapmıyorum ki?" dedim.
+
+Dürüst olmak gerekirse gözümde çok büyütmüştüm. Sanki sıfırdan bir işletim sistemi yazacakmışım gibi karmaşık bir süreç bekliyordum. Ama işin içine girince aslında her şeyin bildiğimiz HTML, CSS ve birazcık JavaScript’ten ibaret olduğunu gördüm. Tabii tüm parçaları birbirine bağlayan o meşhur `manifest.json` dosyasıyla ilk başta biraz bakıştık, birkaç izin hatası yüzünden ufak çaplı bir kriz yaşadım ama pes etmedim.
+
+Geliştirici modunu açıp yazdığım o minik klasörü tarayıcıya yüklediğim anı hiç unutamıyorum. Sağ üst köşede kendi tasarladığım o minicik ikon belirdi. Tıkladım ve sayfadaki o sinir bozucu kutu bir anda yok oldu! 
+
+O an hissettiğim tatmin duygusunu tarif etmem zor. Başkalarının yaptığı araçlara bağımlı kalmak yerine, dijital dünyamı kendi ellerimle şekillendirmek harika bir özgürlük hissi verdi. Eğer aklınızda en ufak bir fikir bile varsa hemen deneyin; tarayıcınızın kontrolünü elinize almak müthiş bir his.

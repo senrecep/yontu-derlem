@@ -1,0 +1,5 @@
+Improve cybozu::hash_map implementation.
+
+hash_map now uses a forward list of pointers instead of
+std::vector for better performance.  This also fixes
+a memory corruption bug along with server-side locking.

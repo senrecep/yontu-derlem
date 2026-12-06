@@ -1,0 +1,1 @@
+ERB Lint ofanslarını düzelt

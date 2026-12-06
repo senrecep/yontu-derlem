@@ -1,0 +1,5 @@
+Türkçe karakter içeren dosya adlarının indirilme sorunu düzeltildi
+
+İndirme işlemi sırasında HTTP yanıtındaki 'Content-Disposition' başlığında dosya adlarının UTF-8 formatında kodlanmaması (URL encoding eksikliği), ASCII standardı dışındaki Türkçe karakterlerin (ç, ğ, ı, ö, ş, ü) sunucu veya tarayıcı tarafından geçersiz/bozuk olarak algılanmasına ve isteğin başarısız olmasına yol açıyordu.
+
+Dosya adı parametresi RFC 5987 standardına uygun şekilde 'filename*=' direktifiyle UTF-8 olarak kodlanarak sorun giderildi.

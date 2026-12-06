@@ -1,0 +1,17 @@
+Search Engine Optimization (Arama Motoru Optimizasyonu), internette yayınlanan her site için çok önemlidir. Günümüzde sitelerin trafiklerinin büyük oranı arama motorlarından gelmektedir. Web sitelerinin arama sonuçlarında daha iyi yer edinmeleri alacakları trafik açısından gittikçe daha önemli hale gelmektedir.
+
+Web sitenizin SEO-Uyumluluğunu Google Analytics ile kolaylıkla ölçebilirsiniz.
+
+Yukarıdaki kodlar sayesinde Page sınıfının Keyword ve Description özelliklerine programatik olarak erişmek mümkündür.
+
+ASP.NET 4.0 URL Yönlendirme (URL Routing) ile ilgili detaylı bir yazıyı yakında yayınlayacağım.
+
+Web uygulamalarımızda, belli durumlarda akışı başka bir sayfaya yönlendirmek sıklıkla yaptığımız birşeydir. ASP.NET ile genellikle Response.Redirect() method'unu kullanırız. Aslında Response.Redirect() method'unun yaptığı şey, browser'a HTTP 302 (Temporary Redirect - Geçici Yönlendirme) sonucu döndürmektir. Böylece browser yönlendirmek istenen sayfadan akışa devam eder.
+
+Arama motorlarının sayfaları indexlemeye yarayan crawler uygulamaları, bir sayfadan diğerine geçici olarak yönlendirme olduğunu gördüğünde (HTTP 302 mesajı) akışa yeni sayfadan devam etmez. Bu da sitenizde bulunmasına rağmen indexlenmeyen sayfalar oluşmasına yol açar.
+
+ASP.NET 4.0 ile birlikte Response.RedirectPermanent() method'u geliyor. Bu method çağırıldığında, browser'a HTTP 302 mesajı yerine HTTP 301 (Moved Permanently - Kalıcı Olarak Taşındı) mesajı döndürür. Crawler'lar, HTTP 301 mesajı gördüklerinde akışa yeni sayfadan devam ettikleri için, web sitesinin tamamı indexlenecektir.
+
+ASP.NET MVC ile kullanılmak üzere Response.RedirectToRoutePermanent() methodu geliyor.
+
+Sonuç olarak, ASP.NET 4.0 Arama Motoru Dostu ( SEO - Friendly ) uygulama yazmayı kolaylaştıran araçlara sahip olarak geliyor.

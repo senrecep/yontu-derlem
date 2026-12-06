@@ -1,0 +1,1 @@
+ADD, derslik_ogretim_elemani_arama is akisina gore yeni permissionlar eklenip ilgili role e eklendi. rref #5389

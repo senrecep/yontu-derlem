@@ -1,0 +1,4 @@
+Change terraform tfvars to json
+
+As json is a standard format, it allows us to query the values outside
+of terraform using jq for example

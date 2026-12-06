@@ -1,0 +1,4 @@
+use alt_text rather than name for email template
+
+this requires bumping utils. (it doesn't technically rqeuire it, but
+otherwise we'd run the risk of getting confused by variable names)

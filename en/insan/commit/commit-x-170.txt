@@ -1,0 +1,4 @@
+[INTERNAL] Make next specVersion 3.0 instead of 2.7
+
+It's likely to include a breaking change and it's easier to understand
+that one needs UI5 Tooling v3 to use specVersion 3.0.

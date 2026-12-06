@@ -1,0 +1,5 @@
+Remove candidates redirect from support interface
+
+Fix broken feature test, now the support user will have to click
+on the candidate and then on its first application (which is a link
+using the application form first and last name)

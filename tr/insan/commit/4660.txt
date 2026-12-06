@@ -1,0 +1,7 @@
+Ödeme sayfası sadece giriş yapılmışsa açılır hale getirildi.
+BrandAddWithForm componentine validation detayı eklendi.
+CarAddWithForm componentine " " ".
+ColorAddWithForm componentine " " ".
+Payment componenti reactive form türüne çevrildi.
+Kart ekleme modalin soru sorması, kişinin kayıtlı kartları arasında yoksa sorulacak şekilde düzeltildi, validation detayı eklendi.
+RentalNewPage componentinde kiralama işleminin tamamlanması için giriş yapılma zorunluluğu eklendi.

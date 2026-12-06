@@ -1,0 +1,6 @@
+Link footer timestamps to GitHub history of page (#842)
+
+The recent IA change moved every page of the website into the /docs/pages/
+directory with the exception of one-off special pages like the homepage
+and the how-to page. Those live in /docs/special-pages/ and have a
+`collection_name` property created by netlify cms indicating their specialness.

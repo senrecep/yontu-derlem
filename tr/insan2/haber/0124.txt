@@ -1,0 +1,3 @@
+Android ve İOS mobil işletim sistemi bulunan cep telefonlarına yüklenebilen, Lookout Security&Antivirus isimli güvenlik firmasının geliştirdiği Lock Cam uygulaması, yüklendiği telefonda üç defa hatalı şifre girişi yapıldığında çalışıyor. Uygulama çalıştığı anda, cep telefonunun ön kamerasından aldığı görüntüyü daha önceden belirttiğiniz bir cep telefonuna gönderiyor. Ayrıca uygulamanın sitesi Lookout.com'a girerek, cep telefonunuzun yerini öğrenebiliyorsunuz.
+
+Uygulama şu anda Google Play ve iTunesten ücretsiz olarak indirilerek kullanılabiliyor. Daha fazla detay ve korunma isteyenler, aylık $2,99 ücretle diğer ayrıcalıklara da sahip olabiliyor. Uygulamayla birlikte antivürüs yazılımına da sahip olmuş oluyorsunuz.

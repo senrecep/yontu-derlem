@@ -1,0 +1,4 @@
+Add instructions for installing onto the bastion
+
+It may be useful to install docker and tmux on the
+bastion host, from time to time.

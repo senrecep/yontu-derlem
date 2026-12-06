@@ -1,0 +1,40 @@
+Aboneliğimi Yönet
+Ödemelerim
+Fatura Geçmişi
+Plan Değiştir
+Otomatik Yenileme Açık
+Kart Bilgilerimi Güncelle
+Yeni Ödeme Yöntemi Ekle
+Varsayılan Kart Olarak Ayarla
+Aboneliği İptal Et
+İptali Onayla
+Vazgeç
+Kaydet
+Ödemeyi Tamamla
+Tekrar Dene
+Devam Et
+Geri Dön
+Kupon Kodu Uygula
+Faturayı İndir
+Destekle İletişime Geç
+Planları Karşılaştır
+Yıllık Plana Geç
+Ücretsiz Denemeye Başla
+Yenileme Tarihi: 15 Mart 2025
+Fatura No: INV-2025-0042
+Fatura adresinize gönderildi
+Kart kaydedilsin mi?
+Otomatik yenileme kapalıysa erişim süre bitiminde kesilir
+Yıllık abonelikte %25 tasarruf sağlarsınız
+3D Secure doğrulaması tamamlanamadı
+Kartta yeterli bakiye bulunamadı
+Ödeme alınırken beklenmedik bir hata oluştu, lütfen tekrar deneyin
+Girdiğiniz kart numarası geçersiz görünüyor
+Son kullanma tarihi geçmiş bir kart girdiniz
+CVV kodu hatalı
+Kupon kodu geçersiz ya da süresi dolmuş
+Oturum süreniz doldu, yeniden giriş yapın
+Bu işlem geri alınamaz, emin misiniz?
+Aboneliğiniz başarıyla iptal edildi
+Erişiminiz 30 gün daha devam edecek
+Vergi numarası bu fatura için zorunludur

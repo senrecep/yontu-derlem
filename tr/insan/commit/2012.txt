@@ -1,0 +1,14 @@
+Style/FormatStringToken ofansını düzelt
+
+Style/FormatStringToken kuralı için Rubocop'ta "template" biçimini
+seçmişiz, default "annotated" idi.  Nedeni şuydu: Default "annotated"
+biçiminde `%<name>s` gibi sonda bir `s` bulunuyor, "template"de ise
+basitçe `%{name}` diyebiliyoruz.
+
+Fakat bu düzeltmelerde olduğu gibi uzunluk işin içine girdiğinde
+`%<number>4d` yerine `%4{number}` kullanmak gerekiyor ve format stringte
+"bu numeriktir" bilgisi (sondaki `d`) yok.  Bu bilginin kaybolmasının
+herhangi bir yan etkisini görmedim ama bu durum default'un neden
+"annotated" olduğunu da açıklıyor.  Kuralı (şimdilik) default'a çekelim
+demiyorum ama gelecekte belki böyle yapabiliriz.  Biraz daha incelemem
+lazım.

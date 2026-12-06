@@ -1,0 +1,3 @@
+message queue login, logout ve sayfa isteği servisleri yazıldı
+
+message queue login, logout ve sayfa isteği servisleri yazıldı

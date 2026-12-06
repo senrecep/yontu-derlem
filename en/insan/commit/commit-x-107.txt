@@ -1,0 +1,5 @@
+[VIM-1357] Invoke shell filter commands with proper path and argument handling
+
+Also moves the filter command out of a write action, and under a cancellable modal progress dialog. Any errors are substituted into the text, as per Vim.
+
+Fixes #VIM-1357

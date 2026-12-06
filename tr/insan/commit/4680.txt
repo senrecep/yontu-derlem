@@ -1,0 +1,7 @@
+--Angular--
+Araç güncellemesinde varsayılan bilgileri sayfa açılışında gösterebilmek için dto modeli kullanıldı.
+Araç detaylarına Findeks Skoru eklendi.
+Araç güncellemeye findeks skoru güncelleme ve validation kontrolü eklendi.
+
+--Back-End--
+CarDetailDtolar için findeks skoruda eklendi.

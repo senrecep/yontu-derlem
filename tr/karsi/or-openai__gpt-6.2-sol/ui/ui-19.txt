@@ -1,0 +1,36 @@
+Formülü Düzenle
+Hata Denetimi
+Formül eşittir işaretiyle başlamalıdır.
+Başvurulan hücre silinmiş olabilir.
+Hatayı Yoksay
+Formülü Değerlendir
+Sıfıra bölme işlemi yapılamaz.
+Bu işlev için çok az bağımsız değişken girildi.
+Açılan her parantez için bir kapanış parantezi ekleyin.
+Hata Ayrıntılarını Göster
+Döngüsel başvuru algılandı.
+Formül, hesaplamak için kendi sonucuna ihtiyaç duyuyor.
+İşlev Ekle
+İşlev adı tanınmadı.
+İşlev adının doğru yazıldığını kontrol edin.
+Önceki Hataya Git
+Sonraki Hataya Git
+Aranan değer belirtilen aralıkta bulunamadı.
+Formülü Kopyala
+Formülü Metin Olarak Sakla
+İşlev bir sayı bekliyor, ancak metin girildi.
+Geçersiz hücre aralığı.
+Başvurulan Sayfaya Git
+Başvurulan çalışma sayfası bulunamadı.
+Formüldeki çift tırnakların eşleştiğini kontrol edin.
+Otomatik Hesaplama
+Şimdi Yeniden Hesapla
+Sonuç, desteklenen sayı aralığının dışında.
+Tarih değeri tanınmadı.
+Yerel ayarlarınıza uygun bağımsız değişken ayırıcısını kullanın.
+Önerilen Düzeltmeyi Uygula
+Formül sonucu, dolu hücreler nedeniyle bitişik hücrelere yayılamıyor.
+Engelleyen Hücreleri Göster
+Formülleri Göster
+Yoksayılan Hataları Yeniden Denetle
+Formül kaydedilemedi. Sözdizimini kontrol edip yeniden deneyin.

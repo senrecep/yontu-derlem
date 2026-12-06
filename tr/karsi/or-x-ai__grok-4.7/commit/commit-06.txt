@@ -1,0 +1,3 @@
+fix: tarih alanının saat dilimi nedeniyle bir gün kaymasını düzelt
+
+Tarih, saat dilimi bilgisi olmadan UTC olarak yorumlanıyordu. Yerel saat diliminde gece yarısına yakın değerler bir önceki güne düşüyor ve alan bir gün eksik görünüyordu. Tarih artık yerel saat dilimine göre ayrıştırılıp kaydediliyor.

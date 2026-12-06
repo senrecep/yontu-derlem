@@ -1,0 +1,7 @@
+Safeguard Button from instantiation without element
+
+This'll be necessary to ensure proper access to data-attribute
+configuration, in case consuming code initialises the component
+on their own without checking that the element they pass is an actual
+element (for ex. passing through the result of `document.querySelector`
+on a page without the targeted element)

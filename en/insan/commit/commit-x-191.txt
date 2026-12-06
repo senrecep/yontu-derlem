@@ -1,0 +1,3 @@
+Make it possible to specify how many nodes to consider during search
+
+Also made a bunch of speed optimizations since now you don't have to return all items to Python

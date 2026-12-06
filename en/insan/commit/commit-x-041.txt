@@ -1,0 +1,3 @@
+Only use console.log & console.error
+
+This commit also contains a refactor which relies on the fact that console.* methods are "autobinded".

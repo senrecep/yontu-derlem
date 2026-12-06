@@ -1,0 +1,1 @@
+gereksiz satirlar kaldirildi ve getAll özelliği tek bir fonksiyona eklendi

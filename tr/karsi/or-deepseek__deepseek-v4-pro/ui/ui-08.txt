@@ -1,0 +1,35 @@
+Ana parolanızı girin
+Parolanızı unuttunuz mu?
+Parmak izinizle giriş yapın
+Yüz tanıma ile doğrula
+Geçersiz ana parola
+Çok fazla hatalı giriş yaptınız
+Hesabınız güvenlik nedeniyle kilitlendi
+Oturum süreniz doldu, lütfen tekrar giriş yapın
+Erişim engellendi
+Güvenlik anahtarınızı güncelleyin
+Parola en az 12 karakterden oluşmalı
+Bu parola daha önce kullanılmış
+Dikkat: Şüpheli giriş denemesi algılandı
+Cihazınız güvenlik riski taşıyor
+Uygulama güncellemesi gerekli
+Bağlantınız güvenli değil
+Şifre oluşturucuyu kullan
+Otomatik kilitleme süresi
+Güvenlik ayarları
+Cihaz yönetimi
+Yardım ve destek
+Gizlilik politikası
+Çıkış yap
+Kilit ekranına dön
+Ayarları sıfırla
+Tamam
+İptal
+Yeniden dene
+Kapat
+Biyometriyi etkinleştir
+Acil durum erişimi
+Tüm oturumları kapat
+Parola ipucu: Doğum tarihinizi kullanmayın
+Şifre kasanız kilitli
+Uyarı: Birisi parolanızı görmeye çalışıyor olabilir

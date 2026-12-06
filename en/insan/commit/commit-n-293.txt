@@ -1,0 +1,3 @@
+Install style guide and copy to dest.
+
+This adds an npm install step to running the site, as well as copying the style guide built assets to the destination folder when building the site.

@@ -1,0 +1,6 @@
+Use matcher-combinator pretty printing for "actual" in test result
+
+Using a custom tag resulted in problems in cider because of this
+change:
+
+https://github.com/clojure-emacs/cider-nrepl/commit/dff71aade8a8e73b0350f9ecb0f4a36cfb568d85

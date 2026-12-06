@@ -1,0 +1,3 @@
+Stok Takibi Formu Kodları Oluşturuldu.
+
+Stok ekleme, Stok silme, Stok güncelleme, Stok içerisinde arama, Stok Listeleme ve bir takım iyileştirmeler yapıldı.

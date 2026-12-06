@@ -1,0 +1,3 @@
+readme.md dosyasi detaylandirildi.
+
+Mantiksal operatörler konusunun readme.md dosyasi basitleştirilerek anlaşılabilirliği artırıldı.

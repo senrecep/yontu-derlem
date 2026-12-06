@@ -1,0 +1,2 @@
+Yeni kişiler ve Şirketler database'e eklendi
+ - server.py dosyasındaki yazım yanlışı düzeltildi

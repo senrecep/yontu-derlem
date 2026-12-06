@@ -1,0 +1,3 @@
+Simplify .travis.yml installation and fix node version to 8.3.0
+
+8.3.0 is the latest version test by the latest version of nodegit

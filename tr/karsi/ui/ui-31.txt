@@ -1,0 +1,39 @@
+Alarm ekle
+Alarmı sil
+Erteleme süresi
+Kapat
+Tekrarla
+Her gün
+Hafta içi
+Hafta sonu
+Alarm sesi seç
+Titreşim
+Alarm adı
+Kaydet
+Vazgeç
+Alarmınız 7 saat 15 dakika sonra çalacak.
+Bu saat için zaten bir alarm var.
+Alarm kaydedilemedi. Lütfen tekrar deneyin.
+Yalnızca bir kez
+Kademeli ses artışı
+Alarm çalarken ekranı kaydırarak kapatın.
+Bildirim izni verilmediği için alarmlar çalmayabilir.
+Tüm alarmları kapat
+Ertele
+Zamanlayıcıyı başlat
+Duraklat
+Devam et
+Sıfırla
+Süre eklemek için +1 dk düğmesine dokunun.
+Lütfen sıfırdan büyük bir süre girin.
+Süre 99 saati aşamaz.
+Süre doldu!
+Hazır zamanlayıcılar
+Zamanlayıcıyı adlandır
+Zamanlayıcı sesi
+Zamanlayıcıyı sil
+Kalan süre
+Pil tasarrufu modu zamanlayıcıyı geciktirebilir.
+Ses dosyası bulunamadı, varsayılan ses kullanılacak.
+Ayarlar
+Sessiz moddayken de çal

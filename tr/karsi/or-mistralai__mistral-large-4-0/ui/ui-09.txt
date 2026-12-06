@@ -1,0 +1,36 @@
+Dosya
+Düzenle
+Görüntü
+Katman
+Filtre
+Yardım
+Kaydet
+Farklı Kaydet...
+Dışa Aktar...
+Geri Al
+Yinele
+Kes
+Kopyala
+Yapıştır
+Seçimi tersine çevir
+Yakınlaştır
+Uzaklaştır
+Ekrana sığdır
+%100 gerçek boyut
+Kırp: köşelerden sürükleyerek alanı belirleyin
+Fırça boyutu
+Opaklık
+Sertlik
+Ön plan rengini seç
+Yeni katman
+Katmanı indir
+Katmanı birleştir
+Filtreyi önizle
+Uygula
+İptal
+Dosya açılamadı: desteklenmeyen format.
+Yeterli disk alanı yok, dışa aktarılamadı.
+Bellek yetersiz; bazı katmanları kapatıp deneyin.
+Seçim boş: önce bir alan seçin.
+Bu işlem geri alınamaz. Devam edilsin mi?
+Dışa aktarma tamamlandı: /Resimler/son.jpg

@@ -1,0 +1,51 @@
+Ödemeyi Tamamla
+Kart bilgilerinizi girin
+Kargo adresi
+Fatura adresi
+Fatura adresim kargo adresimle aynı
+Kart numarası
+Son kullanma tarihi
+Güvenlik kodu
+Kart üzerindeki isim
+Taksit seçenekleri
+Tek çekim
+3 taksit
+6 taksit
+9 taksit
+Kupon kodu
+Kuponu uygula
+Geçersiz kupon kodu
+Bu kuponun süresi dolmuş
+Sipariş özeti
+Ara toplam
+Kargo ücreti
+İndirim
+Ödenecek tutar
+Güvenli ödeme
+Ödeme işlemi başarısız oldu
+Kartınız reddedildi
+Yetersiz bakiye
+Lütfen kart numarasını kontrol edin
+CVV kodu hatalı
+Son kullanma tarihi geçmiş
+Zorunlu alanları doldurun
+3D Secure doğrulaması
+Bankanızın sayfasına yönlendiriliyorsunuz
+İşlem zaman aşımına uğradı
+Tekrar dene
+Vazgeç
+Geri dön
+Kaydet ve devam et
+Kartımı kaydet
+Kayıtlı kartlarım
+Yeni kart ekle
+Farklı bir kartla öde
+Havale / EFT
+Kapıda ödeme
+Bu ödeme yöntemi şu an kullanılamıyor
+Mesafeli satış sözleşmesini okudum ve kabul ediyorum
+Sözleşmeyi onaylamanız gerekiyor
+Kişisel verilerin korunması
+Siparişi iptal et
+Ödeme alındı
+Siparişiniz oluşturuluyor

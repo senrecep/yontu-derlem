@@ -1,0 +1,1 @@
+Plugin'lerdeki Ruby versiyon bağımlılığını kaldır

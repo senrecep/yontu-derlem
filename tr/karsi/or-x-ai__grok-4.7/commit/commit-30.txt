@@ -1,0 +1,1 @@
+Rapor ekranında boş veri olduğunda oluşan çökme düzeltildi.

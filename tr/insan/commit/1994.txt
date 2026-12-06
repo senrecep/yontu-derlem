@@ -1,0 +1,3 @@
+Update plugins/tenant/omu/db/units/src/det.yml
+
+Co-Authored-By: Begüm Topyıldız <begum@uzem.omu.edu.tr>

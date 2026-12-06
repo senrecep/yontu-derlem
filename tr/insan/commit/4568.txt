@@ -1,0 +1,3 @@
+🐞 Hata giderildi
+
+Push sırasında dizin içindeki dosyalarda meydana gelen hatalar giderildi

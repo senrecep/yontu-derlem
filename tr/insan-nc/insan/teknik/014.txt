@@ -1,0 +1,19 @@
+PyTorch, Windows, Linux ve macOS için mevcuttur. Conda ve pip gibi paket yöneticileri kullanılarak kurulabilir veya doğrudan kaynaktan derlenebilir. Uygun kurulum adımları sisteme, tercih edilen kurulum yöntemine, mevcut CUDA sürümüne ve programlama diline bağlıdır. Her kombinasyonun adımlarına web sitesinde şu bağlantıdan erişilebilir: https://pytorch.org/get-started/locally/
+
+Şekildeki ilk beş satır, kullanıcının kurulum yapılandırmasını seçmesi içindir ve son satır, paketi kurmak için çağrılacak komutu gösterir. Yukarıdaki örnekte PyTorch, GPU var olmayan bir Linux sistemine kurulacaktır. Biz bu örnekte pip kullanıyoruz ve Python arayüzü ile kuracağız. Bunu yapmak için bir terminal açalım ve aşağıdaki komutu uygulayalım.
+
+PyTorch'u Conda sanal ortam arayüzü aracılığıyla TRUBA'ya kurmanızı öneririz. Conda özelleştirilebilir ve kolayca değiştirilebilir Python ortamları oluşturmanıza izin verir.
+
+Aşağıdaki web sayfasında: https://www.anaconda.com/products/individual "Anaconda Installers" bölümündeki sayfanın en altına gidin ve "64-Bit (x86) Installer" bağlantısını kopyalayın.
+
+TRUBA'da, yukarıda kopyalanan bağlantıyı kullanarak `wget` komutunu kullanarak yükleyici komut dosyasını indirin.
+
+Komut dosyasını başarıyla indirdikten sonra, `bash` komutunu kullanarak onu çalıştırın:
+
+Kurulumu sonlandırmak için bağlantıyı kesmek ve tekrar bağlanmak gerekecektir.
+
+Web sitesinden, PyTorch'u Conda kullanarak kurmak için uygun komutu kullanın. Biz bu öğretici dokümanı hazırlarken yazarken, CPU sürümünü yükleme komutu şu şekildeydi:
+
+PyTorch'u Conda kullanarak TRUBA'ya kurduysanız, o zaman Conda'yı başlatmanız ve SLURM komut dosyalarınızın başında PyTorch'un kurulu olduğu ortamı yüklemeniz gerekir. Örneğin, bu SLURM betiği, PyTorch kullanan pyt_example.py adlı python betiğini çalıştıracaktır.
+
+Bu, Conda'nın varsayılan konuma kurulduğunu ve PyTorch'un kurulu olduğu ortamın `pyt_env` olarak adlandırıldığını varsayar.

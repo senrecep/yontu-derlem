@@ -1,0 +1,3 @@
+this feels more like a warning than error
+
+Since this happens during retrying, a warning seems to be more suitable.

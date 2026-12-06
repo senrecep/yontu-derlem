@@ -1,0 +1,3 @@
+Remove 'unsafe-inline' from the CSP (#5844)
+
+**Why**: It was added to provide backwards compatibility for browsers that don't support nonces in the CSP. That browser share has shrunk over the years to the point where it should be safe to close this gap in our CSP.

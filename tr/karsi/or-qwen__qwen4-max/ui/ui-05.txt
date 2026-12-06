@@ -1,0 +1,38 @@
+Oynat
+Dosya açılamadı: desteklenmeyen ses biçimi.
+Sesi kapat
+Çalma listesine ekle
+10 saniye ileri sar
+İnternet bağlantısı kesildi, oynatma durduruldu.
+Duraklat
+Şarkı sözlerini göster
+Karıştırmayı aç
+Bu şarkı bölgenizde kullanılamıyor.
+Sonraki parça
+Sıraya al
+Oynatmak veya duraklatmak için boşluk tuşuna basın
+Ses çıkış aygıtı bulunamadı. Kulaklığınızı kontrol edin.
+Önceki parça
+Yeni çalma listesi oluştur
+Tekrarla: tüm liste
+Çalma listesi yüklenemedi. Yeniden deneyin.
+Tekrar dene
+Albümü göster
+Sesi ayarlamak için kaydırıcıyı sürükleyin
+Depolama alanı yetersiz, indirme tamamlanamadı.
+Durdur
+Sanatçıya git
+Bu parçayı beğen
+Oturumunuz sona erdi. Lütfen yeniden giriş yapın.
+10 saniye geri sar
+Dosyayı klasörde göster
+Çalma hızını değiştir
+Sunucuya bağlanılamadı. Lütfen daha sonra tekrar deneyin.
+İndir
+Sıradaki parçaları görmek için çalma kuyruğunu açın
+Dosya bozuk veya eksik indirilmiş.
+Çalma listesinden kaldır
+Tek parçayı tekrarla
+Bilinmeyen bir hata oluştu (hata kodu: 4032).
+Bu dosyayı oynatma izniniz yok.
+Konum çubuğunda istediğiniz noktaya tıklayarak şarkıda ilerleyin

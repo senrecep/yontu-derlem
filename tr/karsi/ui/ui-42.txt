@@ -1,0 +1,39 @@
+Yeni Form Oluştur
+Form başlığı girin
+Başlıksız form
+Soru Ekle
+Bu alan zorunludur.
+Kısa yanıt
+Paragraf
+Çoktan seçmeli
+Onay kutuları
+Açılır liste
+Doğrusal ölçek
+Tarih
+Saat
+Soruyu çoğalt
+Soruyu sil
+Seçenek ekle
+"Diğer" seçeneğini ekle
+Yanıtlayanlar yalnızca bir seçenek işaretleyebilir.
+En az iki seçenek eklemelisiniz.
+Bölüm ekle
+Görsel ekle
+Önizle
+Taslak olarak kaydet
+Değişiklikler kaydedildi
+Kaydedilemedi. Bağlantınızı kontrol edip tekrar deneyin.
+Yayınla
+Bağlantıyı kopyala
+Bağlantı panoya kopyalandı
+Form yayınlanmadan önce en az bir soru içermelidir.
+Ayarlar
+Yanıtları topla
+Yanıtlayanların e-posta adreslerini kaydet
+Kişi başına bir yanıtla sınırla
+Soruları sürükleyerek yeniden sıralayabilirsiniz.
+Ölçek değerleri 0 ile 10 arasında olmalıdır.
+Geri al
+Bu soruyu silmek istediğinizden emin misiniz?
+Dosya boyutu 10 MB'ı geçemez.
+Formu kapat

@@ -1,0 +1,4 @@
+refactor: kullanıcı rolleri tablosunu yeniden adlandır
+
+Kullanıcı rolleri tablosunun adı güncellendi ve bu şema değişikliğini
+uygulayan göç (migration) dosyası eklendi.

@@ -1,0 +1,3 @@
+Derslik zaman planları için exportlar eklendi
+
+rref #5365

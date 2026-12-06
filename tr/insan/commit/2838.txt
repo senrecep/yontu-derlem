@@ -1,0 +1,1 @@
+Isolation(Izolasyon) kısmı ek bilgiler ve tanımlar eklenerek zenginleştirildi.

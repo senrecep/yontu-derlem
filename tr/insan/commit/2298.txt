@@ -1,0 +1,1 @@
+.gz uzantılı dosyaları git-lfs takibine al

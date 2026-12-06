@@ -1,0 +1,8 @@
+Don't create zendesk ticket if broadcast service is in trial mode
+
+Broadcast services in trial mode can create "stubbed" broadcast messages.
+
+We should not create a ticket or raise an incident when these message
+types are created.
+
+Signed-off-by: Richard Baker <richard.baker@digital.cabinet-office.gov.uk>

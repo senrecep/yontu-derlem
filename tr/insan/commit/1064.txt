@@ -1,0 +1,1 @@
+node online ve offline durumlarını atayacak fonksiyon tanımlandı

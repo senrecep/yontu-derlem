@@ -1,0 +1,1 @@
+Rapor kontrolüne dönem raporu kontrolü ve bap_rapor.csv dosyasına her proje için bir rapor eklendi.

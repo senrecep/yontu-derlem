@@ -1,0 +1,3 @@
+Küçük bir güncelleme ✨
+
+Socket erken yanıt verdiği için progress bar 100% olmadan şarkı geçiyordu. Bu durum fixlendi. 🥳

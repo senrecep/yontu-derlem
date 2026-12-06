@@ -1,0 +1,5 @@
+Geçen ay bodrumda tozlanan eski masaüstü bilgisayarımı bulduğumda aklıma harika bir fikir geldi. Yıllardır "buna bir gün bakarız" deyip kenara attığım o makine, aslında evim için harika bir sunucu olabilirdi.
+
+Önce hard diski tamamen temizledim, eski dosyalarımı yedekledim, sonra Ubuntu Server kurdum. Kurulum sandığımdan çok daha kolay oldu; internetten bulduğum birkaç detaylı rehber sayesinde akşamdan sabaha kadar sistemi ayağa kaldırdım. Şimdi o eski kasa, evdeki tüm cihazların fotoğraflarını ve belgelerini depoluyor, kendi film arşivimi barındırıyor ve hatta küçük kişisel web sitemi de host ediyor.
+
+Elektrik faturasına etkisi neredeyse fark edilmiyor bile, çünkü zaten az güç tüketiyor. Eski bir makinayı çöpe atmak yerine ona yepyeni bir hayat vermek inanılmaz keyifli hissettiriyor. Üstelik "benim kendi bulutum" dediğimde duyduğum o gurur paha biçilmez. Eğer sizin de evde kullanılmayan eski bir bilgisayarınız varsa, sakın atmayın; onu evinizin sessiz ama sadık kalbi yapabilirsiniz.

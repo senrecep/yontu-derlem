@@ -1,0 +1,40 @@
+İstisnalar
+Site adresi
+Engelle
+Oturum boyunca izin ver
+İzin ver
+Web sitesi
+Durum
+Siteyi sil
+Tüm siteleri sil
+Vazgeç
+Değişiklikleri kaydet
+Tüm web siteler için varsayılan:
+Web sitesi ara
+Ses ve videoya izin ver
+Sesi engelle
+Ses ve videoyu engelle
+Her zaman sor
+Geçersiz sunucu adı girildi
+Lütfen geçerli bir sunucu adı girin
+İstisnalar - İçerik Engelleme
+Aşağıdaki web sitelerinde içerik engellemeyi kapattınız.
+Gelişmiş İzlenme Koruması İstisnaları
+Aşağıdaki web sitelerinde korumaları kapattınız.
+İstisnalar - Çerezler ve Site Verileri
+Hangi web sitelerinin çerezleri ve site verilerini her zaman kullanabileceğini veya hiç kullanmayacağını belirleyebilirsiniz. Yönetmek istediğiniz sitenin tam adresini yazıp “Engelle”, “Oturum boyunca izin ver” veya “İzin ver”e tıklayın.
+İzin Verilen Siteler - Açılır Pencereler
+Hangi sitelerin açılır pencere açabileceğini belirleyebilirsiniz. İzin vermek istediğiniz sitenin tam adresini yazdıktan sonra İzin ver’e tıklayın.
+İstisnalar - Kayıtlı Hesaplar
+Aşağıdaki sitelere giriş bilgileri kaydedilmeyecek
+İzin Verilen Siteler - Eklenti Yükleme
+Hangi sitelerin eklenti yükleyebileceğini belirleyebilirsiniz. İzin vermek istediğiniz sitenin tam adresini yazdıktan sonra İzin ver’e tıklayın.
+İstisnalar - Otomatik Oynat
+Hangi sitelerin her zaman sesli medyaları otomatik oynatabileceğini veya asla oynatamayacağını belirleyebilirsiniz. Yönetmek istediğiniz sitenin tam adresini yazdıktan sonra “Engelle” veya “İzin ver”e tıklayın.
+Ayarlar - Otomatik Oynat
+Varsayılan otomatik oynatma ayarlarınıza uymasını istemediğiniz siteleri buradan yönetebilirsiniz.
+Ayarlar - Bildirim İzinleri
+Aşağıdaki web siteleri size bildirim gönderme isteğinde bulundu. Hangi web sitelerine bildirim gönderme izni vereceğinizi seçebilirsiniz. Ayrıca yeni bildirim gönderme isteklerini tamamen engelleyebilirsiniz.
+Bildirim gönderme isteklerini sormadan engelle
+Yukarıdaki listede bulunmayan hiçbir web sitesi size bildirim gönderme isteğinde bulunamayacaktır. Bildirimleri engellerseniz bazı site özellikleri çalışmayabilir.
+Ayarlar - Konum İzinleri

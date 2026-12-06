@@ -1,0 +1,17 @@
+Fix bugs while converting `StreamMessage` to `InputStream` (#4271)
+
+**Related Bug Issue** #4268 
+
+### Motivation:
+We found some bugs on `StreamMessageInputStream`
+1. If `httpDataConverter` returns `HttpData.empty()`, `StreamMessageInputStreamSubscriber` should request the next element to the upstream to produce bytes but currently doesn't request any element
+2. `StreamMessageInputStream` could call `subscriber.request()` even if `byteBufsInputStream` has enough data
+
+
+### Modifications:
+- If `httpDataConverter` returns `HttpData.empty()`, `StreamMessageInputStreamSubscriber` requests the next element to the upstream
+- `StreamMessageInputStream` calls `subscriber.request()` only when `byteBufsInputStream` has not enough data
+
+### Result:
+- Fix two bugs on `StreamMessageInputStream`
+- ✅ Close #4268 issue

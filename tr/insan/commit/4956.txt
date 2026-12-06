@@ -1,0 +1,3 @@
+24V deneniyor
+
+kontrolcüye 24 bataryaya 500 verince iq +60 ile -60 arasında dalgalanıyor. hız ve pozisyon referans-feedback uyumları değişmedi

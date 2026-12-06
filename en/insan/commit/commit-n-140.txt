@@ -1,0 +1,8 @@
+Convert times to iso8601(ish) format
+
+We should use a consistent format for all mentions
+of time, and this is the format we use everywhere
+else.
+
+This isn't strictly iso8601, but it's close, and
+it's easier for humans to read.

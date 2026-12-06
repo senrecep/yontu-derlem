@@ -1,0 +1,7 @@
+Tüm Form tag'ını kullanan sayfalarda boyutlandırma işlemi yapıldı.
+Model Validation işleminde kullanılan validation kontrolü düzeltildi.
+Navbarda bulunan kullanıcı işlemleri bölümü NavbarInUser componentine aktarıldı ve tasarımı değiştirildi.
+Kirala Listesi sayfasında ödemenin yapılıp yapılmadığını gösteren alan eklendi.
+CustomerUpdateSelfWithForm Componentine validation eklendi.
+LoginWithModal ve LoginComponent'de bulunan id benzerliği düzeltidli.
+Bootstrap'ın w-md-50 kullanımına izin vermemesi sebebiyle widthme.css eklendi.

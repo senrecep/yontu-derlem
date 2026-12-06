@@ -1,0 +1,3 @@
+Fix #3967 - Remove maven-jsf-plugin
+
+- Remove isRTL method in impls (from now on it is contained in base class)

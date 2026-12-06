@@ -1,0 +1,35 @@
+Şimdi Yedekle
+Hedef sürücüyü seçin
+Hata: Hedef diskte yeterli boş alan yok.
+Dosyalar taranıyor ve boyut hesaplanıyor...
+Yedekleme Geçmişi
+İptal Et
+Harici sürücünün bağlantısını kontrol edip tekrar deneyin.
+Yedekleme planı başarıyla oluşturuldu.
+Zamanlanmış Görevler
+Geri Yükle
+Hata: Kaynak dosyaya erişim izni reddedildi.
+Değişiklikleri Kaydet
+Veriler AES-256 algoritması ile şifreleniyor...
+Bulut Depolama Ayarları
+Ağ bağlantısı koptu; yedekleme işlemi duraklatıldı.
+Yalnızca Değişen Dosyaları Dahil Et
+İlerlemeyi Arka Planda Sürdür
+Hata: Belirtilen arşiv şifresi hatalı.
+Dosya Filtreleri ve İstisnalar
+Boş klasörler otomatik olarak yedeklemeye dahil edilmez.
+Veri bütünlüğü doğrulanıyor, lütfen bekleyin...
+Yeni Yedekleme Profili Ekle
+Hata: Hedef dizin yolu bulunamadı veya silinmiş.
+Klasör Seç...
+Tam Sistem İmajı Oluştur
+Yedekleme başarıyla tamamlandı.
+Otomatik Yedeklemeyi Etkinleştir
+Uyarı: Bazı kilitli dosyalar yedeklenemedi.
+Son İşlem Raporunu Görüntüle
+Şifreleme Parolası Belirle
+Hata: Arşiv dosyası bozuk veya eksik indirilmiş.
+Yedeklemeyi Duraklat
+Dosyaları Farklı Bir Konuma Çıkar
+Sıkıştırma seviyesini belirleyin
+E-posta ile Bildir

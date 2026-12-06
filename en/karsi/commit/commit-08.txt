@@ -1,0 +1,5 @@
+Remove unused helper functions
+
+Delete helper functions that are no longer referenced anywhere in the
+codebase. This reduces dead code and makes the module easier to
+maintain. No functional changes.

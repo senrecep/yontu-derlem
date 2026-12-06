@@ -1,0 +1,5 @@
+Güncelleme yapıldı. (v1.2)(17.09.2021)
+
+-- Visual Studio Code editöründe kullandığım ayarlar ve eklentiler alanı oluşturuldu ve içerikleri eklendi.
+-- Yeni oluşturulan alan için başlık resimleri eklendi.
+-- Küçük düzenlemeler yapıldı.

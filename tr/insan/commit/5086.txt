@@ -1,0 +1,3 @@
+ogrencivekitapkarsilastirma
+
+öğrenci no ve kart id veri tabanında varmı karşılaştırma ve Kitap tablosunda barkod ,isbn ve demirbas no veri tabanında  var mı yokmu karşılastırma

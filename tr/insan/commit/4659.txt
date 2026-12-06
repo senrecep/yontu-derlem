@@ -1,0 +1,21 @@
+--WebApi & Back-End--
+CarCreditScores controller'i eklendi.
+
+CarCreditScoreService, araçların kredi skorunu depolamak için oluşturuldu ve oluşturma, araç id'sine göre skor getirme metodları yazıldı.
+CustomerCreditScoreService müşterinin kredi skorunu hesaplamak için oluşturuldu ve içerisine temel bir random hesaplama kodu eklendi.
+Yukarıda yazılan 2 servicenin managerleri yazıldı.
+
+UserService'e mail'e göre sadece isim ve soy isim getiren dto metodu eklendi.
+RentalManager'e rental oluşturulurken araç kredisini ve müşteri kredi puanını kontrol eden logic eklendi.
+CarCreditScoreAddDtoValidator, araç kredi skoru eklerken validate kontrolü için eklendi.
+
+JwtHelper'da constructor'da bulunan expiration hesaplama kodu, token oluşturma methoduna yazıldı.
+
+--AngularUI--
+Register componenti yazıldı ve test edildi.
+Navbar'da giriş yapıldıysa isim soy isim, giriş yapılmadıysa "Giriş Yap-Kayıt Ol" butonları gösterildi.
+LoginGuard, giriş yapılmadan sayfalara erişimi engellemek için yazıldı.
+Authorization Interceptor, her http request'inin içine jwt token kodunu gömmesi için oluşturuldu.
+RememberMe servisi, maili kaydetmek amacıyla oluşturuldu.
+UserService, giriş yapılan maile bağlı isim ve soy isim çekmek için oluşturuldu.
+Guard ve interceptor app.module'e eklendi.

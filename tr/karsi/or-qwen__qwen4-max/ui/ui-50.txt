@@ -1,0 +1,40 @@
+Kaynak ekle
+Vazgeç
+Kaydet
+Doğrula ve devam et
+Besleme adresi
+Panodan yapıştır
+Adresi buraya yazın ya da sürükleyip bırakın
+Adresi yapıştırmak için alana basılı tutun
+Kategori seç
+Yeni kategori oluştur
+Etiket ekle
+Görünen adı düzenle
+Güncelleme sıklığı
+Her 15 dakikada bir
+Saatte bir
+Yalnızca elle yenile
+Yeni haberlerde bildir
+Tam metni çevrimdışı indir
+Görselleri önbelleğe al
+Kimlik doğrulama kullan
+Kullanıcı adı
+Parola
+Gelişmiş ayarları göster
+OPML dosyasından içe aktar
+Bağlantıyı kopyala
+Sıralamayı değiştirmek için kaynağı sürükleyin
+Kaynağı listeden kaldır
+Yine de ekle
+Bu adres geçerli bir besleme değil.
+Kaynak başlığı boş bırakılamaz.
+Bu kaynak listenizde zaten mevcut.
+Sunucuya bağlanılamadı, ağ bağlantınızı denetleyin.
+Sunucu çok fazla istek gönderdiğinizi bildiriyor, biraz bekleyin.
+Sertifika doğrulanamadı, bu kaynağa güvenmek istiyor musunuz?
+Ücretsiz planda en fazla 20 kaynak ekleyebilirsiniz.
+Sık yenileme pil tüketimini artırır.
+Dosya okunamadı, geçerli bir OPML dosyası seçin.
+Ayrıntılar için günlüğe bakın
+Kaynak doğrulanıyor, pencereyi kapatmayın.
+Bu kaynak son 24 saatte güncellenmemiş, yine de ekleyebilirsiniz.

@@ -1,0 +1,4 @@
+fix(log): parola alanını loglarda maskele
+
+Parola alanı loglarda açık metin olarak yazılıyordu; artık
+maskelenerek (örn. ****) loglanıyor.

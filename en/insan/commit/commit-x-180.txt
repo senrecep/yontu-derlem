@@ -1,0 +1,7 @@
+[FIX] nonReadRequests middleware: Use native response API
+
+Using the native "statusCode" property instead of the express method to
+set the status code to allow using the middleware with a different server
+framework or as a native Node.js server handler.
+
+This also aligns with other existing middleware that set the statusCode.

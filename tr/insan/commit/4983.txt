@@ -1,0 +1,1 @@
+init dosyası sadeleştirildi. motor dönüyor ama iabc çok garip bi şekil çiziyor. iq çok kötü

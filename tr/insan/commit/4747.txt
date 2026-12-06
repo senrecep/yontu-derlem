@@ -1,0 +1,5 @@
+Market Otomasyon Dökümantasyonu v1.1
+
+Dosyalar klasörlere aktarıldı.
+Github, Trello linkleri Dokümantasyona eklendi.
+Üyeler Dokümantasyona eklendi.

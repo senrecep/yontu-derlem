@@ -1,0 +1,6 @@
+Read database pool size from environment variable
+
+Replace the hardcoded connection pool size with a value read from the
+DB_POOL_SIZE environment variable. If the variable is not set, the
+previous default is used. Pool size can now be tuned per environment
+without changing code.

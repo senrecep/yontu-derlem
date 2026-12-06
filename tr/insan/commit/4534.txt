@@ -1,0 +1,4 @@
+🐞 Link sorunları düzeltildi
+
+- Path'lerde oluşan sorunlar giderildi
+- Default path ayarlandı

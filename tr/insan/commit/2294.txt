@@ -1,0 +1,1 @@
+Sensitive modülüne içeriği decrypt etmek için yöntem ekle

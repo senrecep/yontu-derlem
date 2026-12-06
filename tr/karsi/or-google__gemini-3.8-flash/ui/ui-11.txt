@@ -1,0 +1,35 @@
+Ağ ve İnternet
+Kullanılabilir Wi-Fi Ağları
+Bağlan
+Bağlantıyı Kes
+Bu Ağı Unut
+Ağ parolası yanlış, lütfen tekrar deneyin.
+IP adresi otomatik olarak alınıyor...
+IP yapılandırması başarısız oldu.
+Gelişmiş Ağ Ayarları
+Proxy Sunucusu Kullan
+DNS sunucusu yanıt vermiyor.
+Donanım (MAC) Adresi
+Kapsama alanındayken otomatik bağlan
+Ölçümlü Ağ Olarak Ayarla
+Ölçümlü bağlantı etkinleştirildiğinde arka plan veri kullanımı sınırlandırılır.
+Kişisel Erişim Noktası
+Uçak Modu
+Ethernet kablosu takılı değil.
+Ağ Tanılama Aracı
+Ağ sorunlarını giderin ve bağlantı kararlılığını test edin.
+Yeni VPN Bağlantısı Ekle
+VPN bağlantısı beklenmedik bir şekilde sonlandı.
+Ağ bağdaştırıcısını sıfırla
+Bu işlem tüm ağ ayarlarını varsayılan fabrika ayarlarına döndürür.
+Ağ Güvenlik Anahtarı
+Gizli bir ağa bağlan
+Ağ zaman aşımına uğradı, sinyal seviyesini kontrol edin.
+Statik IP Yapılandırması
+Geçersiz alt ağ maskesi değeri girdiniz.
+Değişiklikleri Kaydet
+İptal
+Ağ listesini yenile
+Güvenli (WPA3-Kişisel)
+Bağlı, internet erişimi yok
+Veri Kullanım Sınırı Belirle

@@ -1,0 +1,4 @@
+Replace Travis CI tests with GitHub Actions
+
+Adds two jobs -- one for unit tests and one for browser tests piped
+through sauce labs.

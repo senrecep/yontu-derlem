@@ -1,0 +1,41 @@
+Yazdır
+Yazdırma işlemi iptal edildi
+Yazıcı çevrimdışı
+Kağıt tepsisi boş
+Mürekkep seviyesi düşük
+Toner bitmek üzere
+Yazıcı hazır
+Belge kuyruğa eklendi
+Yazdırma duraklatıldı
+Yazdırma sürdürüldü
+Bağlantı kurulamadı
+Sürücü yüklenemedi
+Ayarları kaydet
+Varsayılanlara dön
+Özellikler
+Yazıcı tercihleri
+Kağıt boyutu
+Yönlendirme
+Renkli yazdır
+Siyah beyaz yazdır
+Çift taraflı yazdır
+Kopya sayısı
+Yazdırma kalitesi
+Taslak
+Normal
+Yüksek
+Sayfa aralığı
+Tüm sayfalar
+Geçerli sayfa
+Seçili sayfalar
+Yazıcı bulunamadı
+Sürücü güncel değil
+Kağıt sıkışması algılandı
+Kapağı kapatın ve yeniden deneyin
+Yazdırma işi başarısız oldu
+Ağ yazıcısına erişilemiyor
+Yetkilendirme gerekli
+Kuyruğu temizle
+Test sayfası yazdır
+Yazıcı durumunu göster
+Son yazdırılan belge

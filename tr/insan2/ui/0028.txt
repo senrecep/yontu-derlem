@@ -1,0 +1,40 @@
+Yıldız
+Eğer dosya yıldızlanmışsa gösterir.
+Çöpe Atılma Tarihi
+Dosyanın Çöpe taşındığı tarih
+Özgün Konum
+Dosyanın çöpe taşınmadan önceki özgün yeri
+İlişki
+Aramada ilgiye göre sıralama
+Arşiv adları “/” içeremez.
+“.” adlı bir arşiv olamaz.
+“..” adlı bir arşiv olamaz.
+Arşiv adı çok uzun.
+Adı “.” ile başlayan arşivler gizlidir.
+Buraya Taşı
+Buraya Kopyala
+Buraya Bağla
+İptal
+“%s” içeriklerini görmek için yeterli yetkiniz yok.
+“%s” bulunamadı. Son zamanda silinmiş olabilir.
+Bu konum gösterilemedi.
+“%s” kümesini değiştirmek için yeterli yetkiniz yok.
+Küme değiştirilemedi.
+Dosya sahibi değiştirilemedi.
+Erişim hakları değiştirilemedi.
+“%s” adı bu konumda daha önceden kullanılmış. Lütfen başka bir ad kullanın.
+Bu konumda “%s” bulunamadı. Henüz silinmiş veya taşınmış olabilir mi?
+“%s” adını değiştirmek için yeterli yetkiniz yok.
+“/” karakteri kullanıldığından “%s” adı geçersiz. Lütfen başka bir ad kullanın.
+“%s” adı geçerli değil. Lütfen başka bir ad kullanın.
+“%s” adı çok uzun. Lütfen başka bir ad kullanın.
+Öge yeniden adlandırılamadı.
+Bu dosya bağlanamaz
+Bu dosya ayrılamaz
+Bu dosya çıkartılamaz
+Bu dosya başlatılamaz
+Bu dosya durdurulamaz
+Dosya adlarında taksim işareti kullanılamaz
+Üst düzey dosyalar yeniden adlandırılamıyor
+Dosya bulunamadı
+Yıldızlı

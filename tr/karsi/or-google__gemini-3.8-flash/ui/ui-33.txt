@@ -1,0 +1,35 @@
+Metin girin veya yapıştırın
+Çevir
+Dilleri Değiştir
+Konuşmak için dokunun
+Çeviri Geçmişi
+İnternet bağlantısı yok, lütfen ağınızı kontrol edin.
+Panoya Kopyala
+Metin panoya kopyalandı
+Favorilere Ekle
+Sesli Dinle
+Algılanan Dil
+Çevrimdışı Diller
+Kamera ile Çevir
+Kamerayı çevirmek istediğiniz metne doğrultun
+Mikrofon erişim izni reddedildi
+Metni Temizle
+Çeviri başarısız oldu, lütfen tekrar deneyin.
+Karşılıklı Konuşma Modu
+Geçmişi Temizle
+Bu dili çevrimdışı kullanım için indir
+Dil paketi başarıyla indirildi
+Karakter sınırına ulaşıldı (Maks. 5000)
+Kaydedilen Çeviriler
+Belge Yükle
+Desteklenmeyen dosya biçimi
+Telaffuz Hızı
+Anında Çeviri
+Otomatik Algıla
+Ses tanınamadı, lütfen tekrar deneyin.
+Paylaş
+Yeniden Dene
+Karanlık Tema
+Aramak için bir kelime yazın
+Metin çok uzun, lütfen kısaltın
+Geri Bildirim Gönder

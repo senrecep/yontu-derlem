@@ -1,0 +1,5 @@
+Handle word tokenizer behavior difference in Rouge1 Summarizer [resolves: #69]
+
+  BERTTokenizer splits word suffixes as seperate tokens which is not the case for
+SimpleTokenizer causing a difference on the list of tokens generated. In return
+ROUGE1 score per sentences differs.

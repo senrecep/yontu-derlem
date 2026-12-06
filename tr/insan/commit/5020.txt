@@ -1,0 +1,3 @@
+Bug Düzeltmesi *Önemli*
+
+"Info" isim değişikliğinden kaynaklanan bug düzeltmesi

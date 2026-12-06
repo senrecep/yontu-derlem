@@ -1,0 +1,36 @@
+Kasanız kilitli
+Ana parolanızı girin
+Kilidi aç
+Şimdi kilitle
+Parolayı göster
+Parolayı gizle
+Parolamı unuttum
+Biyometriyle kilidi aç
+Biyometrik doğrulama başarısız oldu. Ana parolanızı girin.
+Caps Lock açık
+Ana parola yanlış. Yeniden deneyin.
+Çok fazla deneme yaptınız. Biraz bekleyip yeniden deneyin.
+Otomatik kilit
+Hareketsizlikte kilitle
+Uygulamadan çıkınca kilitle
+Güvenlik ayarları
+Kilit ekranına dön
+Tüm kasaları kilitle
+Panoya kopyalanan parola 30 saniye sonra silinir.
+Parolayı panodan sil
+Pano temizlendi
+Pano temizlenemedi. Parolayı panodan elle silin.
+Zayıf parola
+Bu parolayı birden fazla hesapta kullanıyorsunuz.
+Bu parola bilinen bir veri sızıntısında yer alıyor.
+Parolayı değiştir
+Güçlü parola oluştur
+Uyarının ayrıntılarını gör
+Daha sonra hatırlat
+Uyarıyı kapat
+Eşitleme duraklatıldı
+İnternet bağlantınızı kontrol edip yeniden deneyin.
+Çevrimdışı devam et
+Kasa açılamadı. Yeniden deneyin.
+Kasanız hareketsizlik nedeniyle kilitlendi.
+Oturumu kapat

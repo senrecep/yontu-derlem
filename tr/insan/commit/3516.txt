@@ -1,0 +1,1 @@
+delaer director sayfalrında tag container removable kaldırıldı

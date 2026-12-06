@@ -1,0 +1,3 @@
+Remove duplicate tests
+
+These tests are now redundant as we are removing the apply_again_with_three_choices feature flag. Therefore the feature will always be active.

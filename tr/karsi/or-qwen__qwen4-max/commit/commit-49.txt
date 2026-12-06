@@ -1,0 +1,1 @@
+Excel içe aktarmada boş satırları atla

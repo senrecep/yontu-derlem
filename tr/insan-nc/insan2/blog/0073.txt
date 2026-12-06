@@ -1,0 +1,23 @@
+Bu makalenin kodlarına Github üzerinde polatengin hesabımda yer alan Password Strength Meter aracılığıyla erişebilirsiniz.
+
+Bu makalede 'Bir Angular projesinin üyelik formunda şifrenin yeteri kadar güçlü girildiğinden nasıl emin olabilirim?' sorusunu cevaplayacağız.
+
+Önce bir Angular projesi oluşturacağız, Bootstrap 4 ile stillendireceğimiz üyelik formu yapacağız ve şifre giriş alanının altına, girilen şifrenin güçlülük derecesine göre kırmızıdan-yeşile doğru hareket eden bir bar ekleyeceğiz.
+
+Angular CLI, projeyi oluşturduktan sonra npm aracılığıya gerekli tüm dependency'leri download edecek.
+
+Yukarıdaki kodlarda bootstrap'in stillerini kullanarak bir üyelik formu oluşturduk. Şifre giriş alanının altında .strength-meter css class'ına sahip olan div, şifrenin ne kadar güçlü olduğunu göstereceğimiz alan olacak.
+
+Son olarak, button elementine yazdığımız (click) attribute'ü, button'a tıklandığında çalıştırılacak Typescript method'unun ismini içermeli!
+
+Böylece ekranda ihtiyaç duyduğumuz tüm css'leri de yazmış olduk.
+
+Öncelikle form elemanlarının değerlerini alabilmek için fullName, email ve password değişkenlerini string olarak tanımlıyoruz.
+
+Ayrıca Kaydol butonuna tıklandığında yapılacak işleri yazacağımız signup() methodunu da tanımlıyoruz.
+
+Şifre alanında keyup event'i tetiklendikçe (yani şifre belirlenirken) çağırılan updateMeter() methodunda şifrenin karmaşıklık seviyesini hesaplayacağımız kodları yazıyoruz.
+
+Şifrenin karmaşıklık seviyesini belirlemek için internetten yardım aldım, stackoverflow'daki çeşitli örnek kodları inceledim ve birkaç tanesini birleştirerek bu makaledeki kodu yazdım. Sizler kendiniz de bir kod geliştirebilir veya benim yaptığım gibi hazır yazılmışlardan faydalanabilirsiniz ;)
+
+Bu makalenin kodlarına Github üzerinde polatengin hesabımda yer alan Password-Strength-Meter aracılığıyla erişebilirsiniz.

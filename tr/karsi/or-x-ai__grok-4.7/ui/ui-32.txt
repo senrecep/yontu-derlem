@@ -1,0 +1,41 @@
+Görevi aç
+Durumu güncelle
+Son tarihi değiştir
+Sorumlu ata
+Etiket ekle
+Alt görev oluştur
+Yorum yaz
+Dosya ekle
+Görevi kopyala
+Görevi taşı
+Arşivle
+Sil
+Önceliği yükselt
+Önceliği düşür
+Başlangıç tarihini ayarla
+Tahmini süreyi gir
+Gerçekleşen süreyi kaydet
+Bağımlılık ekle
+İzleyici ekle
+Bildirimleri kapat
+Kartı sabitle
+Panoda göster
+Liste görünümüne geç
+Filtrele
+Sırala
+Ara
+Değişiklikleri kaydet
+Vazgeç
+Geri al
+Bu görev başka bir kullanıcı tarafından düzenleniyor.
+Son tarih geçmiş.
+Zorunlu alanlar boş bırakılamaz.
+Dosya boyutu sınırı aşıldı.
+Bu işlemi yapma yetkiniz yok.
+Görev bulunamadı.
+Bağlantı kurulamadı. Yeniden deneyin.
+Kayıt sırasında bir hata oluştu.
+Açıklama en fazla 2000 karakter olabilir.
+Bu etiket zaten ekli.
+Sorumlu seçilmeden görev başlatılamaz.
+Silinen görevler 30 gün içinde geri yüklenebilir.

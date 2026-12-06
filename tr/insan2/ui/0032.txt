@@ -1,0 +1,40 @@
+Boş Dosya Oluşturmayı Geri Al
+Boş Dosya Oluşturmayı Yinele
+Yeni bir klasör oluştur: “%s”
+Klasör Oluşturmayı Geri Al
+Klasör Oluşturmayı Yinele
+Şablondan yeni bir “%s” dosyası oluştur
+Şablondan Oluşturmayı Geri Al
+Şablondan Oluşturmayı Yinele
+Yeniden Adlandırmayı Geri Al
+Yeniden Adlandırmayı Yinele
+%d dosyayı topluca yeniden adlandır
+%d dosyanın yıldızını kaldır
+Yıldızlamayı Geri Al
+Yıldızlamayı Yinele
+Yıldızı Kaldırmayı Geri Al
+Yıldızı Kaldırmayı Yinele
+%d ögeyi çöpe taşı
+Çöpü Geri Al
+Çöpü Yinele
+“%s” içesine konulu ögelerin özgün izinlerini geri yükle
+“%s” içerisine konulu ögelerin izinlerini ayarla
+İzinleri Değiştirmeyi Geri Al
+İzinleri Değiştirmeyi Yinele
+Özgün izinlerini geri yükle: “%s”
+Küme Değiştirmeyi Geri Al
+Küme Değiştirmeyi Yinele
+Sahibini Değiştirmeyi Geri Al
+Sahibini Değiştirmeyi Yinele
+Çıkarmayı Geri Al
+Çıkarmayı Yinele
+Çıkarılan %d dosyayı sil
+Sıkıştırmayı Geri Al
+Sıkıştırmayı Yinele
+“%s”in özgün konumu bulunamadı
+Öge çöpten geri getirilemedi
+Ses CD’si
+Ses DVD’si
+Video DVD’si
+Video CD’si
+Süper Video CD

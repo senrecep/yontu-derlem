@@ -1,0 +1,1 @@
+ImageDetails sayfasına data değiştiğinde güncelleme özelliği

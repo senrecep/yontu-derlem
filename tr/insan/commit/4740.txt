@@ -1,0 +1,3 @@
+Visual Studio Veritabanı Bağlantısı Yapıldı. Kullanıcı Girişleri Yapıldı.
+
+Sql Server Bağlantısı Kuruldu. Yönetici ve Personel Girişleri Yapıldı.

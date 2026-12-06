@@ -1,0 +1,6 @@
+web: add `testUtils` alias to gradle plugin (#1165)
+
+This will allow to use the dependency like this:
+`compose.web.testUtils`
+
+Co-authored-by: Oleksandr Karpovich <oleksandr.karpovich@jetbrains.com>

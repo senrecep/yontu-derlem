@@ -1,0 +1,4 @@
+auth olmadığında gidilen login sayfası yeni login sayfası olarak servis içinde değiştirildi
+
+auth olmadığında gidilen login sayfası yeni login sayfası olarak servis
+içinde değiştirildi

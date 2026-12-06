@@ -1,0 +1,41 @@
+Düzen ekle
+Düzeni kaldır
+Varsayılan olarak ayarla
+Yukarı taşı
+Aşağı taşı
+Önizlemeyi göster
+Değişiklikleri uygula
+Vazgeç
+Yardım
+Düzenler
+Gelişmiş seçenekler
+Kısayol tuşları
+Dili algıla
+Düzen dosyasını içe aktar
+Düzeni dışa aktar
+Tümünü sıfırla
+Türkçe Q
+Türkçe F
+İngilizce (AB)
+Düzen düzenleyiciyi aç
+Düzenler arası geçiş için kısayol seçin
+Ölü tuşları etkinleştir
+Sağ Alt tuşunu üçüncü düzey seçici olarak kullan
+Caps Lock davranışını değiştir
+Düzen değişikliğinde bildirim göster
+Bu düzeni yalnızca bu uygulamada kullan
+Değişiklikler yeniden oturum açtıktan sonra geçerli olur
+Seçili düzeni test etmek için buraya yazın
+Klavye düzeni yüklenemedi. Dosya bozuk olabilir.
+Bu düzen zaten listede var.
+En az bir düzen yüklü olmalıdır.
+Kısayol başka bir işlev tarafından kullanılıyor.
+Desteklenmeyen dosya biçimi. Yalnızca .klc ve .json dosyaları içe aktarılabilir.
+Düzen dosyası bulunamadı: %1
+Geçersiz tuş ataması: bilinmeyen tuş kodu.
+Yönetici izni gerekiyor. Devam etmek için parolanızı girin.
+Değişiklikler kaydedilemedi. Diskte yeterli alan yok.
+Kaydedilmemiş değişiklikler var. Yine de kapatmak istiyor musunuz?
+Düzen sırası güncelleniyor, lütfen bekleyin…
+Uyarı: Bu kısayol sistem kısayoluyla çakışıyor.
+Düzen başarıyla içe aktarıldı.

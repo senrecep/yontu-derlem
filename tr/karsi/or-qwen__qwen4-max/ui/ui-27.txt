@@ -1,0 +1,39 @@
+Güç Ayarları
+Uyku Moduna Geç
+Ekranı Kapat
+Pil Tasarrufu
+Dengeli
+Yüksek Performans
+Bilgisayar ne kadar süre sonra uykuya geçsin?
+Ekran parlaklığını otomatik ayarla
+Kapağı kapattığımda
+Hiçbir şey yapma
+Uykuya geç
+Hazırda beklet
+Bilgisayarı kapat
+Güç düğmesine basıldığında
+Pilde çalışırken ekranı 5 dakika sonra kapat
+Prize takılıyken ekranı 15 dakika sonra kapat
+Kritik pil düzeyi
+Pil seviyesi %5'in altına düştüğünde hazırda beklet
+Kritik pil eylemini değiştirmek için yönetici izni gerekiyor.
+Uyku modu bu cihazda desteklenmiyor.
+Güç profili kaydedilemedi. Lütfen yeniden deneyin.
+Değişiklikleri Uygula
+Varsayılanlara Dön
+İptal
+Uyku zamanlayıcısı etkin değil; bilgisayarınız açık kalacak.
+Bu ayar pil ömrünü kısaltabilir.
+Harici bir güç kaynağı bulunamadı.
+Pil durumu okunamıyor. Donanım sürücünüzü denetleyin.
+Uykudan uyandırma parola istesin
+Ağ bağlantısı uykuda korunur
+USB aygıtlarının bilgisayarı uyandırmasına izin ver
+Ekran koruyucu başlamadan önce beklenecek süre
+Gelişmiş Güç Seçenekleri
+Güç kullanımını göster
+Pil sağlığı raporu
+Şimdi hazırda beklet
+Hazırda bekletme için yeterli disk alanı yok.
+Bu profil sistem yöneticiniz tarafından kilitlenmiş.
+Ayarlar yeniden başlatmadan sonra etkinleşecek.

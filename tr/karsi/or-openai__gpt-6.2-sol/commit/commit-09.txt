@@ -1,0 +1,3 @@
+Arama isteklerine gecikme ekle
+
+Her tuş vuruşunda istek göndermek yerine, kullanıcı yazmayı bıraktıktan kısa bir süre sonra arama isteği gönder.

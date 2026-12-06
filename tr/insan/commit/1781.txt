@@ -1,0 +1,1 @@
+src içerisndeki css ignore edildi

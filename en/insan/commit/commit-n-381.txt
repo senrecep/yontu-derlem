@@ -1,0 +1,4 @@
+GG-597: Add class to top align block-label input
+
+* block label sets inputs such as radio buttons to be vertically centred.
+* this adds a class to align such inputs to the top of the field, for example where the button should align with a title, with explanatory text below.

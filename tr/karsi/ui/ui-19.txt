@@ -1,0 +1,35 @@
+Formülü Düzelt
+Hatayı Yoksay
+#SAYI/0! — Bir sayı sıfıra bölünemez.
+Formül Denetimi
+#AD? hatası: Formüldeki işlev adı tanınmadı.
+Hücre başvurusunun doğru yazıldığından emin olun.
+Hata Kontrolü Seçenekleri…
+#BAŞV! — Başvurulan hücre artık mevcut değil.
+Hesaplama Adımlarını Göster
+Döngüsel başvuru algılandı. Formül kendi hücresine başvuruyor.
+İpucu: Metin değerlerini tırnak işareti içine alın.
+#DEĞER! — Bağımsız değişken türü yanlış.
+Önceki Hataya Git
+Sonraki Hataya Git
+Bu formülde eksik bir parantez var. Otomatik olarak eklensin mi?
+Ayraçları Eşleştir
+#YOK — Aranan değer bulunamadı.
+İpucu: DÜŞEYARA için aralığın ilk sütununu kontrol edin.
+Formül çok uzun. En fazla 8192 karakter kullanılabilir.
+Etkilenen Hücreleri İzle
+Bağımlıları Göster
+#SAYI! — Sonuç geçerli sayı aralığının dışında.
+İşlev için gereken bağımsız değişken sayısı yetersiz.
+Hata Hakkında Yardım
+İpucu: Ondalık ayırıcı olarak virgül kullanın.
+#BOŞ! — Belirtilen aralıklar kesişmiyor.
+Hesaplamayı Yeniden Başlat
+Bu hücredeki formül komşu hücrelerle tutarsız.
+Formülü Komşularla Eşleştir
+Başka bir sayfaya başvuran bağlantı güncellenemedi.
+#TAŞMA! — Sonuç dizisi dolu hücrelerin üzerine yazılamaz.
+Engelleyen Hücreleri Seç
+İpucu: Hata ayrıntılarını görmek için hücrenin yanındaki uyarı simgesine tıklayın.
+Tarih değeri geçersiz. Lütfen GG.AA.YYYY biçimini kullanın.
+Tüm Hataları Temizle

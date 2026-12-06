@@ -1,0 +1,1 @@
+Dönemler için seed datası oluştur

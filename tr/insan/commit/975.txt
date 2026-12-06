@@ -1,0 +1,1 @@
+jsdoc ve yeniden isimlendirmeler

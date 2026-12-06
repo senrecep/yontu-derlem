@@ -1,0 +1,1 @@
+app ikonu değişti ve anasayfa yönlendirmeleri

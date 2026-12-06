@@ -1,0 +1,3 @@
+Kullanıcı rolleri tablosunu yeniden adlandır
+
+Tablo adı değişikliğini uygulamak için bir veritabanı göç dosyası ekle.

@@ -1,0 +1,40 @@
+Hesaplamanın türü: Tür=0 zaman aralığı, Tür=1 takvim yılları anlamına gelir.
+Eğer gün artık yıla aitse 1 (DOĞRU), aksi takdirde 0 (YANLIŞ) verir.
+İstenen yılda herhangi bir gün
+Girilen günün içinde bulunduğu ayda kaç gün olduğu döner
+İstenen ayda herhangi bir gün
+Verilen günün içinde bulunduğu yılda kaç gün olduğunu verir.
+Belirtilen günün içinde bulunduğu yıldaki hafta sayısını verir
+ROT13 algoritmasını kullanarak bir metni şifreler veya şifresini çözer
+Metin
+Şifrelenecek veya şifrelenmiş metin
+Sınırlama seçeneklerinin ücretlendirilmesi
+Temel varlıkların fiyatı/değeri
+Temel varlıkların yıllık değişkenliği
+Faiz oranı (sürekli birleştirilir)
+Yabancı faiz oran (sürekli birleştirilir)
+Vade seçeneğinin yıllara göre seçeneği
+uygulama ederi
+Seçeneğin uygulama ederi
+düşükbariyer
+En alt sınır (bir sınır olmaması için 0 olarak atayın)
+yüksekbariyer
+En üst sınır (üst sınır olmaması için 0 olarak atayın)
+tazminat
+Sınıra gelindiğinde vade sonunda ödenen para miktarı
+alım/satım
+Seçeneğin alım (c) mı satım (p) mı olduğunu tanımlayan dizi
+sürme/geri çekme
+Seçeneğin ileri sürme mi (i) yoksa geri çekme mi (o) olduğunu tanımlayan dizi
+bariyertürü
+Bariyerin sürekli mi (c) yoksa yalnızca sonda mı (e) gözlemlendiğini tanımlayan dizi
+yunanca
+İsteğe bağlı etken, eğer dışarıda bırakılırsa işlev yalnızca seçenek ederini görüntüler; eğer belirtilmişse işlev eder duyarlılıklarını (Yunan biçimi) girdi etkenlerinden birine gönderir; olası değerler ise şunlardır: (d)elta, (g)amma, (t)eta, v(e)ga, v(o)lga, v(a)nna, (r)o, ro(f)
+Bir dokunmanın/dokunmamanın fiyatlandırılma seçeneği
+En alt sınır (alt sınır olmaması için 0 olarak atayın)
+yabancı/yerli
+Seçeneğin ye(r)el (nakit veya hiç) veya ya(b)ancı (varlık veya hiç) para birimi kullanacağını belirleyen dizi
+Bir varlığın dS/S = mu dt + vol dW şeklinde ilerlediği kabul edilerek sınıra ulaşma olasılığı
+Temel varlıkların S fiyatı/değeri
+sapma
+dS/S = mu dt + vol dW formülündeki parametre mu

@@ -1,0 +1,1 @@
+MongoDBCompassSetup README.md oluşturuldu.

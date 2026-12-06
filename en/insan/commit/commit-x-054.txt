@@ -1,0 +1,5 @@
+Keep trying reconnecting to the jmx service after an exception
+
++ When a node get hammered, long GC pause may occur which will cause
+the connection to the jmx service to be dropped.
+Keep retrying every 1 sec to reconnect to the jmx service

@@ -1,0 +1,1 @@
+Atomicity(Bolunmezlik) ve Consistency(Tutarlılık) ek bilgiler eklendi.

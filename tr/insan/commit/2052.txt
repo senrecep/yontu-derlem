@@ -1,0 +1,3 @@
+Tasklerinde kullanılan yardımcı metodları rake_utils altına topla
+
+- ImportFromYml.parse metodu rake_utils'e taşındı ve kullanımı Support.create_entities_from_yaml olarak değiştirildi.

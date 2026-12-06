@@ -1,0 +1,1 @@
+Öğrencinin sınıfı yok ise yok mesajı eklendi

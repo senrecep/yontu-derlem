@@ -1,0 +1,40 @@
+Kullanım ve Geçmiş
+Çöpteki tüm ögeler boşaltılsın mı?
+Çöpteki tüm ögeler kalıcı olarak silinecek.
+Çöpü Boşalt
+Tüm geçici dosyalar silinsin mi?
+Tüm geçici dosyalar kalıcı olarak silinecek.
+Geçici Dosyaları Sil
+Çöpü ve Geçici Dosyaları Temizle
+Yazılım Kullanımı
+Sorun Bildirimi
+Teknik sorunları bize bildirmeniz, %s’i geliştirmemize yardımcı olmaktadır. Bu bildirimler, anonim olarak gönderilir ve kişisel verilerden arındırılmıştır.
+Gizlilik İlkesi
+Gizlilik
+Kişisel bilgilerinizi koruyun ve başkalarının ne görebileceğini denetleyin
+Ekran Kapanıyor
+30 saniye
+1 gün
+2 gün
+3 gün
+4 gün
+5 gün
+6 gün
+7 gün
+14 gün
+30 gün
+Daima
+Unutmayın ki geçmişiniz yeniden arayacaklarınızı kolay bulmanızı sağlar. Bu içerikler hiçbir zaman ağ üzerinde paylaşılmamaktadır.
+Son Kullanılanlar
+Geçmişi Tut
+Son Kullanılanları Temizle
+Ekran Kilidi, siz uzaktayken gizliliğinizi korur.
+Otomatik Ekran Kilidi
+Şu süre geçince ekranı kilitle:
+Bildirimleri Göster
+Çöp ve geçici dosyaların kendiliğinden temizlenmesi bilgisayarınızın gereksiz hassas bilgilerden arınmasına yardımcı olur.
+Çöpü kendiliğinden boşalt
+Geçici Dosyaları kendiliğinden temizle
+Sonra Temizle
+Çöpü Boşalt…
+Geçici Dosyaları Temizle…

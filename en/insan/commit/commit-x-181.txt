@@ -1,0 +1,6 @@
+[INTERNAL] package.json: Add author email adress
+
+Tools like npq [1] try to rate a packages trustworthiness based on the
+availability of information like the authors e-mail.
+
+[1]: https://github.com/lirantal/npq

@@ -1,0 +1,9 @@
+LG-2678: Update IAL guidance imagery (#128)
+
+* LG-2678: Update IAL guidance imagery
+
+**Why**: To include IAL2 and updated IAL1 flow diagrams
+**How**: Added updated image assets from assets repo
+**How**: Relocated importable SASS assets to _sass
+**How**: Imported SASS from css/main.scss
+**How**: Ignored .sass-cache/

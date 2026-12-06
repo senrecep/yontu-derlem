@@ -1,0 +1,3 @@
+Rename functions to indicate target motion
+
+I.e. line number (currently buffer, should be Vim logical line), current line, or relative to current line

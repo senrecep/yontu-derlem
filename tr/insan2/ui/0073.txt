@@ -1,0 +1,40 @@
+Tümü
+Güncelle
+Kapat ve Geri dön
+Görünür Düğmeler
+Araç Çubuğunu Özelleştir...
+Araç Çubuğunun Kilidini Kaldır
+Araç Çubuğunu Kilitle
+Bütün Araç Çubuklarını Kilitle
+Araç Çubuğu Konumunu Kilitle
+Araç Çubuğunu Kapat
+Kopyasını Farklı Kaydet...
+Belge Yok
+Listeyi Temizle
+Son kullanılan belgelerin listesini temizler. Bu işlem geri alınamaz.
+(Uzak)
+(Güvenli Kip)
+Yeniden Dene
+İlk Haline Getir
+Kullanıcı arayüzü yapılandırma verisi yüklenirken hata oluştu. Uygulama şimdi sonlandırılacak. Lütfen uygulamayı tekrar yükleyin.
+Kullanıcı arayüzü yapılandırma verisi yüklenirken hata oluştu. Uygulama şimdi sonlandırılacak. Lütfen uygulama için kullanıcı profilinizi kaldırıp tekrar deneyin.
+Kullanıcı arayüzü yapılandırma verisi yüklenirken hata oluştu. Uygulama şimdi sonlandırılacak. Önce uygulama için kullanıcı profilinizi kaldırın ya da uygulamayı tekrar yükleyin.
+Adsız
+Çoklu Diller
+Hiçbiri (İmla denetimi yapma)
+Varsayılan Dile Sıfırla
+Daha Fazla...
+Paragraf İçin Dil Belirle
+Metin Dili. Karakter veya paragraf dilini ayarlamak için sağ tıklayın
+Metin Kutusu
+Onay Kutusu
+Açılır Kutu
+Liste Kutusu
+Tarih Alanı
+Saat Alanı
+Sayısal Alan
+Para Birimi Alanı
+Maskelenmiş Alan
+Biçimlendirilmiş Alan
+İtme Düğmesi
+Seçenek Düğmesi

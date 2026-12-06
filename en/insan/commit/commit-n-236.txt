@@ -1,0 +1,3 @@
+Move the sign in page object
+
+This is to enable the page object method to be generated without explicitly defining it. It needs to be in the `Publish` or `Support` folder.

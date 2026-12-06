@@ -1,0 +1,6 @@
+Simplify completions screen
+
+This commit removes some unnecessary logic:
+
+- Removes ialmax method which was unused
+- Removes logic around whether the completions screen is required since now it is required in all contexts (ref: #5735)

@@ -1,0 +1,3 @@
+fix: başarısız işleri üç kez yeniden dene
+
+Başarısız olan işler artık otomatik olarak üç kez yeniden deneniyor.

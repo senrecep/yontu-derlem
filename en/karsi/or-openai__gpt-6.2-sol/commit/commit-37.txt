@@ -1,0 +1,3 @@
+Retry webhook delivery with exponential backoff
+
+Retry failed webhook deliveries with increasing delays between attempts.

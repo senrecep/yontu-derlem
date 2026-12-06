@@ -1,0 +1,6 @@
+feat(k8s): dağıtıma kaynak sınırları eklendi
+
+Deployment manifestindeki konteynerlere CPU ve bellek için
+requests/limits değerleri tanımlandı. Böylece podların düğüm
+kaynaklarını tüketmesi engelleniyor ve zamanlama daha öngörülebilir
+hale geliyor.

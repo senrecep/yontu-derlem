@@ -1,0 +1,7 @@
+Reduce scope of Netlify CMS OAuth permissions
+
+Netlify used to require access to all public and private repos in order
+to use their CMS. They have since added a config option to only require
+access to users' public repos.
+
+Fixes #420.

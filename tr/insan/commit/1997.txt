@@ -1,0 +1,1 @@
+DB dumplarını .gz formatında yeniden oluştur

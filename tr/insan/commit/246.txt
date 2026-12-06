@@ -1,0 +1,3 @@
+BetterXP Installer güncellendi
+
+BetterXP'in uygulamalar kısmında gözükmesi sağlandı.

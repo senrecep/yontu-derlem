@@ -1,0 +1,1 @@
+padding auto değerleri kaldırıldı

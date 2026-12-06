@@ -1,0 +1,1 @@
+sass-extras ile gelen fonksiyonlar kaldırıldı

@@ -1,0 +1,38 @@
+Yüksek kontrastı aç
+Yazı boyutunu büyüt
+Ekran okuyucuyu etkinleştir
+Klavye kısayolları
+Hareketi azalt
+Altyazıları göster
+Renk filtrelerini uygula
+Odak göstergesini güçlendir
+Sesli betimlemeyi aç
+Ayarlar kaydedilemedi, yeniden deneyin
+Bu tema seçili cihazda desteklenmiyor
+Yazı boyutu en küçük sınıra ulaştı
+Kontrast oranı erişilebilirlik standardının altında
+Ekran okuyucu bağlantısı kurulamadı
+Sekme ile sonraki öğeye geçin
+Menüyü ok tuşlarıyla gezinin
+Altyazı dilini seçin
+İşaret dili penceresini aç
+Bağlantıların altını çiz
+Animasyonları kapat
+İmleci büyüt
+Dokunma alanlarını genişlet
+Sistem sesini yükselt
+Tercihler sunucuya iletilemedi
+Ayarları varsayılana sıfırla
+Karanlık renk şemasına geç
+Metin aralığını artır
+Satır yüksekliğini ayarla
+Duyuru gecikmesi çok uzun
+Özellik bu tarayıcıda kullanılamıyor
+Kısayol başka bir işlemle çakışıyor
+Değişiklikleri kaydet
+Önizlemeyi kapat
+Yardım metnini sesli oku
+Kontrast denetimi tamamlanamadı
+Bir erişilebilirlik profili seçin
+Odak sırası kaydedilemedi
+Büyük metin modunu aç

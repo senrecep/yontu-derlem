@@ -1,0 +1,40 @@
+Notu Paylaş
+Paylaş
+Bağlantıyla Paylaş
+Bağlantıyı Kopyala
+E-posta ile Gönder
+Mesajla Gönder
+PDF Olarak Dışa Aktar
+Yazdır
+QR Kod Oluştur
+Daha Fazla Seçenek
+WhatsApp
+Telegram
+E-posta
+Mesajlar
+AirDrop
+Google Drive'a Kaydet
+Dropbox
+OneDrive
+Slack'te Paylaş
+Microsoft Teams
+X'te Paylaş
+Instagram Hikayesi
+Messenger
+SMS
+Bağlantı panoya kopyalandı
+Herkes bu notu görüntüleyebilir
+Yalnızca bağlantıya sahip olanlar görebilir
+Bağlantı 7 gün sonra otomatik olarak sona erer
+Şifre koruması ekle
+Yorum yapma izni ver
+Düzenleme izni ver
+İnternet bağlantısı bulunamadı, paylaşım saklanıp daha sonra denenecek
+Bağlantı oluşturulamadı, lütfen tekrar deneyin
+Bu not boş olduğu için paylaşılamıyor
+Dosya boyutu 25 MB sınırını aşıyor
+Günlük paylaşım sınırı (100) aşıldı, yarın tekrar deneyin
+Bağlantının süresi doldu, yeni bir bağlantı oluşturun
+E-posta adresi geçersiz görünüyor
+Alıcı bulunamadı, adresi kontrol edin
+Paylaşım reddedildi: bu not kilitli

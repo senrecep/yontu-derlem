@@ -1,0 +1,3 @@
+Giriş, kayıt tasarımları tamamlandı kodları üzerinde çalışılıyor
+
+React router eklendi

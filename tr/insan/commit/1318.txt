@@ -1,0 +1,5 @@
+th ve td değerleri üzerinde iyileştirmeler yapıldı.
+
+"overflow" değeri "hidden" olarak değiştirildi.
+th ve td değerleri üzerinde iyileştirmeler yapıldı.
+th ve td için genişlik değerleri tanımlandı.

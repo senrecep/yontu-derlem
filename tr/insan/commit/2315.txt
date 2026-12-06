@@ -1,0 +1,3 @@
+Görevlendirme ekranında birim seçim alanını iyileştir
+
+Fixes: #550

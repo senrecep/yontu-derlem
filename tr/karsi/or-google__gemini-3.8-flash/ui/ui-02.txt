@@ -1,0 +1,35 @@
+Yeni Klasör Oluştur
+Yeniden Adlandır
+Dosyayı buraya kopyala
+Kes
+Kalıcı olarak sil
+Bu dosyayı silmek istediğinizden emin misiniz?
+Hedef konumda aynı isimde bir dosya zaten var.
+Dosyayı Değiştir
+İşlemi Atla
+Geri Dönüşüm Kutusunu Boşalt
+Erişim engellendi: Bu işlem için yönetici izni gerekiyor.
+Yetersiz disk alanı; lütfen yer açıp tekrar deneyin.
+Arşivden Buraya Çıkart
+Zip olarak sıkıştır
+Dosya adı geçersiz karakterler içeremez.
+Gizli dosyaları ve klasörleri göster
+Özellikler
+Son değiştirilme tarihine göre sırala
+Dosya başka bir programda açık olduğu için eylem tamamlanamıyor.
+Arama yapmak için bir terim yazın...
+Tümünü Seç
+Seçimi Tersine Çevir
+Önizlemek için boşluk tuşuna basın.
+Dosya başarıyla taşındı.
+Hedef yol çok uzun olduğu için dosya açılamıyor.
+Hızlı Erişime Sabitle
+Paylaşım Bağlantısını Kopyala
+Salt Okunur Yap
+Dosya aktarımı duraklatıldı.
+Yeniden Dene
+İptal
+Klasör boş.
+Ağ konumuna bağlanılamadı.
+Yeni Sekmede Aç
+Sürücüyü Güvenle Kaldır

@@ -1,0 +1,3 @@
+Fotoğrafların ortalama rengini fotoğraf indirilmeden temsilen gösterme
+
+Genel iyileştirmeler

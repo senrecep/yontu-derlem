@@ -1,0 +1,14 @@
+Remove guid from yabeda metrics
+
+The guid changes all the time and this creates a high cardinality
+problem especially for the following metrics:
+
+* rails_db_runtime_seconds_bucket
+* rails_request_duration_seconds_bucket
+* rails_view_runtime_seconds_bucket
+
+There are currently more than 50000 time series of each of these
+metrics.
+
+Dropping the guid will reduce this number drastically. It has no value
+for monitoring.

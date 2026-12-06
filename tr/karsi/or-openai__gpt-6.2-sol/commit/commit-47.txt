@@ -1,0 +1,3 @@
+Aylık rapor e-postasının alıcılarını düzelt
+
+Gönderim sırasında aylık rapor için tanımlanan alıcı listesi yerine yanlış liste kullanılıyordu. E-posta artık doğru alıcı listesine gönderiliyor.

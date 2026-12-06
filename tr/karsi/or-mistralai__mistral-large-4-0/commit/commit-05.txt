@@ -1,0 +1,3 @@
+Önbellek süresini 5 dakikadan 1 saate çıkar
+
+Sunucu yükünü azaltmak ve veri tazeliğiyle performans arasındaki dengeyi korumak için önbellek geçerlilik süresi bir saate yükseltildi.

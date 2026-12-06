@@ -1,0 +1,11 @@
+deploy: fix deployment state change detection (poll instead of stream) #318
+
+* In `clever deploy` and `clever restart`, the events API stream is not longer used to detect deployment start/end #318
+  * Instead, we poll the deployments list
+  * This is polling is done with auto retry (in case of network failures), just like the events API stream
+* @clevercloud/client was updated to 6.0.0
+  * New event emitter based API for logs stream in `deploy`, `restart` and `logs`
+  * New event emitter based API for events stream in `activity` (with the follow option)
+  * Better error handling and error flow
+  * Exponential backoff on auto retry (in case of network failures)
+* No more baconjs, we rely on async/await and a few event emitter when needed

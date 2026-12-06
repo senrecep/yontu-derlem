@@ -1,0 +1,36 @@
+Kaynak ekle
+Kaynak adı veya adresiyle ara
+Bağlantıyı yapıştır
+Popüler kaynaklar
+Kategorilere göz at
+Haber sitesinin veya RSS akışının adresini girin.
+Önizle
+Bu kaynak zaten listenizde.
+Takip et
+Dil seç
+Aramanızla eşleşen kaynak bulunamadı.
+Kaynağın adını tam olarak bilmiyorsanız bir anahtar sözcükle arayın.
+Manuel olarak ekle
+Geçerli bir web adresi girin.
+Aramayı temizle
+Yerel haberler
+Bu adreste bir haber akışı bulunamadı.
+Kaynağı doğrula
+Son eklenenler
+Bir web sitesinde birden fazla akış varsa takip etmek istediğinizi seçin.
+Daha fazla sonuç göster
+Bağlantı zaman aşımına uğradı. Lütfen tekrar deneyin.
+Klasör seç
+Yeni klasör oluştur
+Kaynağı daha sonra başka bir klasöre taşıyabilirsiniz.
+RSS ve Atom akışları desteklenir.
+Geri dön
+Kaynağa şu anda ulaşılamıyor.
+Tüm diller
+Akış adresini kopyala
+Bu akış biçimi desteklenmiyor.
+Son yayınlanan haberleri göster
+İnternet bağlantınızı kontrol edin.
+Vazgeç
+Ekle ve kapat
+Kaynak listenize eklendi.

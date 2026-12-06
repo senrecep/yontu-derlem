@@ -1,0 +1,36 @@
+Genel
+Hesaplar
+Görünüm
+Bildirimler
+Gizlilik ve güvenlik
+Değişiklikleri kaydet
+İptal
+Varsayılan ayarları geri yükle
+Hesap ekle
+Hesabı kaldır
+Bağlantıyı sına
+Varsayılan gönderim hesabı
+Gelen posta sunucusu
+Giden posta sunucusu
+Bağlantı noktası
+Şifreli bağlantı kullan
+Yeni iletileri denetleme sıklığı
+Yalnızca Wi-Fi üzerinden eşitle
+Okundu bilgisi istekleri
+İmza düzenle
+Yanıtlarda imzayı kullan
+Göndermeyi geri alma süresi
+Yeni iletiler için ses çal
+Bildirimlerde ileti önizlemesini göster
+Tema
+Yazı boyutu
+Önizleme bölmesi
+Boş bırakırsanız hesap adresiniz kullanılır.
+Bu ayar yalnızca yeni iletiler için geçerlidir.
+Değişikliklerin uygulanması için uygulamayı yeniden başlatın.
+Sunucuya bağlanılamadı. İnternet bağlantınızı denetleyin.
+Kullanıcı adı veya parola hatalı.
+Bu e-posta adresi zaten ekli.
+Bağlantı noktası 1 ile 65535 arasında olmalıdır.
+Ayarlar kaydedilemedi. Lütfen yeniden deneyin.
+Kaydedilmemiş değişiklikleriniz var.

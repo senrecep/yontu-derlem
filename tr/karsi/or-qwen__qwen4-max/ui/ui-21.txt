@@ -1,0 +1,39 @@
+Yazdır
+Kağıt sıkışması: Arka kapağı açıp sıkışan sayfayı çıkarın.
+İptal
+Bu yazıcıyı varsayılan olarak ayarla
+Mürekkep az: Siyah kartuş %5'in altında.
+Duraklat
+Sayfa Yapısı...
+Yazıcı yanıt vermiyor; bağlantıyı denetleyip yeniden deneyin.
+Sürdür
+Yazdırma kuyruğundaki tüm belgeleri iptal eder.
+Tercihler...
+Kapak açık. Devam etmek için üst kapağı kapatın.
+Kuyruğu Temizle
+Çift taraflı yazdır (uzun kenardan çevir)
+Kağıt yok. Tepsiye A4 kağıt yükleyin.
+Baskı Önizleme
+Kağıt kaynağı: Otomatik seçim
+Seçilen kağıt boyutu tepsideki kağıtla uyuşmuyor.
+Yeniden Dene
+Sınama Sayfası Yazdır
+Toner bitti. Kartuşu değiştirin ve kapağı kapatın.
+Yazıcı Özellikleri
+Bu yazıcıyı paylaş
+Belge yazdırılamadı (hata 0x00000709).
+Gelişmiş...
+Sayfaları ters sırayla yazdırır.
+Yazıcıyı Çevrimdışı Kullan
+Yazıcı meşgul, işiniz sıraya alındı.
+Bakım
+Yazıcı kafasını hizala
+Sürücü yüklü değil veya bozuk; yeniden kurmanız gerekiyor.
+Bağlantı Noktaları
+Kalan iş: 3 (2. sayfa yazdırılıyor)
+Bağlantı kesildi. USB kablosunu denetleyin.
+Sürücüyü Güncelle
+Çift taraflı yazdırma birimi takılı değil.
+Uygula
+Yazıcı uykudan uyanıyor, lütfen bekleyin...
+Kapat

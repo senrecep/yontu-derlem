@@ -1,0 +1,5 @@
+Use virtual-style if the endpoint is known to has support (#102)
+
+Otherwise fallback to path-style bucket name resolving.
+
+Related: #92

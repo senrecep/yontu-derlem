@@ -1,0 +1,35 @@
+Varsayılan Ayarlara Sıfırla
+Yeni Profil Oluştur
+Arka Plan Saydamlığı
+Geçersiz renk kodu: Lütfen geçerli bir HEX değeri girin.
+Yazı Tipi ve Boyutu
+İmleç Yanıp Sönmesini Etkinleştir
+Bu kısayol tuşu başka bir eylem tarafından kullanılıyor.
+Seçildiğinde Otomatik Kopyala
+Sistem Temasını Kullan
+Değişiklikleri Uygula
+Kabuk Başlatma Komutu
+Profil adı boş bırakılamaz.
+Çıkışta Pencereyi Otomatik Kapat
+Kaydırma Çubuğu Konumu
+Özel palet dosyası içe aktarılırken bir hata oluştu.
+Terminal Çanını Sessize Al
+Renk Şeması
+Seçilen profili kalıcı olarak silmek istediğinize emin misiniz?
+Donanım İvmesini Etkinleştir
+Klavye Kısayolları
+İç Kenar Boşluğu
+Yapılandırma dosyası salt okunur olduğu için kaydedilemedi.
+Fare Olaylarını Terminale İlet
+Gözat...
+İmleç Şekli
+Belirtilen kabuk yolu bulunamadı veya çalıştırılamıyor.
+URL Bağlantılarını Tıklanabilir Yap
+Profili Dışa Aktar
+Satır Kaydırma Sınırı
+Sınırsız kaydırma geçmişi bellek kullanımını artırabilir.
+Başlangıç Dizini
+İptal
+Hızlı İşleme Modu
+Ön Tanımlı Boyut (Sütun x Satır)
+UTF-8 Kodlamasını Zorla

@@ -1,0 +1,1 @@
+[feature]-[456]-[semver:minor]-Diary güncellendi ve UI/UX Designer, Business Analyst, Documentation Specialist sunum dokümanı hazırlandı.

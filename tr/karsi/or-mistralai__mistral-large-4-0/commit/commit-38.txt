@@ -1,0 +1,1 @@
+Sağlık denetimi uç noktası artık veritabanını da kontrol ediyor

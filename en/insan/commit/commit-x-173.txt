@@ -1,0 +1,7 @@
+[FEATURE] MiddlewareUtil: Add getProject/getDependencies/resourceFactory API to interface (#547)
+
+Also pass "log" instance and "middlewareName" to custom middleware.
+
+New API and parameters are only available to custom middleware defining specVerson 3.0 and later.
+
+Based on RFC 0012 UI5 Tooling Extension API v3

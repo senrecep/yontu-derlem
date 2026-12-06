@@ -1,0 +1,17 @@
+Don't strip newlines from search index
+
+Stripping newlines like this means that text in headings gets
+erroneously combined with subsequent lines. For example, try this
+search:
+
+https://cfpb.github.io/design-system/search/?searchQuery=coherent
+
+This returns no results, incorrectly. Now try this one:
+
+https://cfpb.github.io/design-system/search/?searchQuery=reaching.coherent
+
+This search shouldn't work.
+
+This change removes the use of `strip_newlines`.
+
+Fixes el-camino#264.

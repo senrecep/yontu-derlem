@@ -1,0 +1,3 @@
+readme güncellendi
+
+VS Code başlığındaki içeriklerin görselleri güncellendi

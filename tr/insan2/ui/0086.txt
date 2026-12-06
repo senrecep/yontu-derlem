@@ -1,0 +1,40 @@
+Eski parola yanlış girildi. Lütfen yeniden deneyin.
+Bu sertifika takma adı zaten kullanılıyor.
+Eşin FORTEZZA zinciri has FORTEZZA olmayan sertifika içeriyor.
+Duyarlı bir anahtar ihtiyaç duyulan yuvaya taşınamıyor.
+Geçersiz birim adı.
+Geçersiz birim yolu veya dosya adı
+Modül eklenemedi
+Modül silinemedi
+Yeni hükümsüz anahtar listesinin tarihi hâlihazırdakinden daha yeni değil.
+Yeni CKL’nin yayıncısı şu anki CKL yayıncısından farklı. Geçerli listeyi silin.
+Bu sertifikanın Sertifika Makamının bu isimle sertifika oluşturmasına izin verilmiyor.
+Bu sertifikanın anahtar iptal listesi henüz geçerli değil.
+Bu sertifikanın sertifika iptal listesi henüz geçerli değil.
+İstenen sertifika bulunamadı.
+İmzalayanın sertifikası bulunamadı.
+Sertifika durum sunucusunun konumu geçersiz bir biçime sahip.
+OCSP yanıtı tamamen çözülemiyor; bilinmeyen bir türde.
+OCSP sunucusu beklenmeyen ya da geçersiz HTTP verisi aldı.
+OCSP sunucusu isteğin yarıda kesilmiş ya da düzgün olmayan biçimde olduğunu fark etti.
+OCSP sunucusu iç hata yaşadı.
+OCSP sunucusu daha sonra denenmesini öneriyor.
+OCSP sunucusu bu istekte imza gerektiğini söylüyor.
+OCSP sunucusu yetkisiz olduğu gerekçesiyle bu isteği geri çevirdi.
+OCSP sunucusu algılanamayan bir durumla karşılaştı.
+OCSP sunucusu sertifikayla ilgili durum bildirmiyor.
+Bu işlemi gerçekleştirmeden önce OCSP’yi devreye sokmalısınız.
+Bu işlemi gerçekleştirmeden önce OCSP’yi varsayılan yanıt verici olarak ayarlamalısınız.
+OCSP sunucusunun yanıtı bozuk ya da düzgün olmayan biçimde.
+OCSP yanıtını imzalayan, bu sertifikayla ilgili durum bildirmeye yetkili değil.
+OCSP yanıtı henüz geçerli değil (gelecekteki bir tarihe ait).
+OCSP yanıtı zamanı geçmiş bilgi içeriyor.
+İmzalanan iletide CMS ya da PKCS #7 özeti bulunamadı.
+CMS ya da PKCS #7 ileti türü desteklenmiyor.
+PKCS #11 birimi kaldırılamıyor çünkü hâlen kullanımda.
+ASN.1 verisi çözülemiyor. Belirtilen kalıp geçersizdi.
+Eşleşen CRL bulunamadı.
+Var olan bir sertifikayla aynı yayıncıya/seri numarasına sahip bir sertifikayı içe aktarmaya çalışıyorsunuz, ama bu sertifika aynı değil.
+NSS kapatılamadı. Nesneler hâlâ kullanımda.
+DER şifreli ileti kullanılmayan fazladan veri içeriyor.
+Desteklenmeyen oval eğri.

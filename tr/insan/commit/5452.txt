@@ -1,0 +1,3 @@
+Şifreleme yöntemi değişti
+
+BCRYPT'ten SHA256'ya geçildi

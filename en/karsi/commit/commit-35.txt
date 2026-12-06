@@ -1,0 +1,5 @@
+Persist sidebar collapsed state across sessions
+
+Save the sidebar's collapsed or expanded state when the user toggles it,
+and restore it on load. Users no longer have to collapse the sidebar
+again after every page refresh or new visit.

@@ -1,0 +1,4 @@
+Fix if homepage app not in Pardus apps
+
+the app in homepage if not in pardus apps
+then show repo apps view

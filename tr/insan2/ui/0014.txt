@@ -1,0 +1,40 @@
+Etki Alanı Yöneticisi Girişi
+Kurumsal girişleri kullanmak için bu bilgisayarın etki alanına kayıtlı olması gerekiyor. Lütfen ağ yöneticinizin etki alanı parolasını buraya girmesini sağlayın.
+Yönetici Adı
+Yönetici Parolası
+Parola Değiştir
+Yeni Parolayı Doğrula
+Yeni Parola
+Geçerli Parola
+Sonraki girişte kullanıcının parolasını değiştirmesine olanak tanı
+Kullanıcı Ekle…
+Değişikliklerin etkin olması için oturumunuzu yeniden başlatmanız gerekiyor
+Otomatik Giriş
+Parmak İziyle Giriş
+Kullanıcı Simgesi
+Son Giriş
+Kullanıcı Hesabını Kaldır…
+Kullanıcı hesaplarını yönet
+Kullanıcı verisini değiştirmek için kimlik doğrulama gerekiyor
+Yeni parolanın, eskisinden farklı olması gerekir.
+Bazı harf ve rakamları değiştirmeyi deneyin.
+Parolayı biraz daha değiştirmeyi deneyin.
+Kullanıcı adınızı içermeyen bir parola daha güçlü olacaktır.
+Adınızı içermeyen bir parola deneyin.
+Paroladaki bazı kelimelerden kaçınmayı deneyin.
+Yaygın kelimeler olmadan deneyin.
+Aynı kelimeleri kullanmadan deneyin.
+Daha çok sayı kullanmayı dene.
+Daha çok büyük harf kullanmayı dene.
+Daha çok küçük harf kullanmayı dene.
+Noktalama işaretleri gibi daha çok özel karakter kullanmayı dene.
+Harf, sayı ve noktalama işareti karışımları kullanmayı deneyin.
+Aynı karakterleri yinelemeden deneyin.
+Aynı cinsteki karakterleri yinelemeden deneyin: harfleri, sayıları ve noktalama işaretlerini karıştırmalısınız.
+1234 veya abcd gibi sıralamalardan kaçınarak deneyin.
+Parolanın daha uzun olması gerekiyor. Harf, sayı ve noktalama işareti karışımları kullanmayı deneyin.
+Büyük, küçük karakter karıştırın ve bir iki de sayı kullanın.
+Daha çok harf, sayı ve noktalama işareti kullanmak parolanızı daha güçlü yapacaktır.
+Kimlik doğrulama başarısız
+Yeni parola çok kısa
+Yeni parola çok basit

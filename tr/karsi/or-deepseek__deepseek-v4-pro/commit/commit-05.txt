@@ -1,0 +1,4 @@
+önbellek: süreyi 5 dakikadan 1 saate çıkar
+
+Daha az sıklıkta güncellenen veriler için önbellek geçerlilik süresi artırılarak
+gereksiz yeniden hesaplamaların önüne geçildi.

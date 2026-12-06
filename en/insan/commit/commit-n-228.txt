@@ -1,0 +1,3 @@
+Fix bug...
+
+Where clicking on the users tab which is cycle independent, was causing the cycle to change when going back onto another tab, e.g courses

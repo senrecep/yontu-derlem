@@ -1,0 +1,3 @@
+Önbellek süresini 5 dakikadan 1 saate çıkar
+
+Önbellek TTL değeri 300 saniyeden 3600 saniyeye yükseltildi. Böylece tekrarlanan istekler ve arka uç yükü azalırken yanıt süreleri kısalıyor. Karşılığında veriler en fazla bir saat eski olabilir; sık değişen veriler için bu süre kabul edilebilir bulundu.

@@ -1,0 +1,9 @@
+Add document for gPRC metrics with armeria-spring-boot (#4296)
+
+Motivation:
+
+This explanation is useful for users who want to collect gRPC metrics with spring-boot-armeria
+
+Result:
+
+- Closes #4197 

@@ -1,0 +1,27 @@
+Bu uygulama dökümanı, karmaşık süreçli veri analizi ihtiyacı bulunan araştırmacılara yardımcı olması amacıyla hazırlanmıştır. Sabancı Üniversitesi, Adebali Lab bünyesinde yürütülen çalışma kapsamında kullanılan iş akışı yöneticisi (snakemake), iş paketi yöneticisi (conda) örnek uygulamalarda kullanılmış ve TÜBİTAK-ULAKBİM'de TRUBA tarafından işletilen Yüksek Başarımlı Hesaplama (YBH) kümesi üzerinde çalışacak şekilde planlanmıştır.
+
+Toplam 6 adet uygulama eğitimi hazırlanmıştır. Bunlar, öncelikle bir YBH veri kümesine bir iş dosyası nasıl hazırlanır, iş nasıl gönderilir, durumu takip edilir, sonucu alınır göstermek için hazırlanmıştır (uygulama 1). Bir işte ardi ardına gelen (bağımlılığı olan) pek çok hesaplama bulunabilir. Bu iş dosyası nasıl hazırlanır, karşılaşılan problemler nelerdır göstermek için uygulama 2 hazırlanmıştır. Farklı proteinler (iş dosyaları) üzerinde bu hesaplamanın ölçeklenebilmesinde ki zorluklar uygulama 3'te gösterilmeye çalışılmıştır. Uygulama 4'te, iş akışı yöneticisine (snakemake) çok basit bir örnek verilerek giriş yapılmış, ortam tanıtılmıştır. Uygulama 5'te ise önceki sorunları gösterilen uygulamaların snakemake ile nasıl yapıldığı ve sorunlara nasıl çözüm getirildiği gösterilmiştir. Uygulama 6 ise büyük ölçekli veri analizinde snakemake getirdiği çözümler, fayda sağlayabilecek iyi pratik uygulamasından bahsedilmiştir.
+
+Her bir uygulama, örnek iş dosyası, konuyla ilgili bilgi, çalıştırılan komutlar ve çıktıları kapsamaktadır. Tüm bu bilgiler uygulama içerisinde yer alan github sayfasında yer almaktadır.
+
+Ayrıca, 16 Eylül, 2021 tarihinde detayları aşağıda linkte belirtilen sunumda bu uygulamalar gösterilmiştir.
+
+Bu uygulamada, TRUBA YBH kümesine basit bir iş dosyası hazırlanıp koşturulması sağlanacak, bir iş dosyasının olması gereken temel özelliklerinden bahsedilecektir.
+
+YBH, temel olarak kullanıcı arayüzü, iş planlayıcı (denetleyici) ve hesaplama uçları bileşenlerinden oluşmaktadır. Kullanıcının yapmak istediği hesaplama ise iş olarak adlandırılmaktadır.
+
+Kullanıcının YBH ile etkileşimi kullanıcı arayüzü (TRUBA için levrek1) sunucusu üzerinden olmaktadır. Yeni bir iş yollama, küme üzerinde hesaplama yapılan (koşturulan) işin durumu, devam eden işin sonlandırılması, ihtiyaç duyulan ortam (yazılım, kütüphane, araç) kurulması vb işler bu sunucu üzerinde yapılmaktadır.
+
+Kullanıcı bir iş yolladığında bu iş kullanıcı arayüzünde değil hesaplama uçlarında koşturulmaktadır. Hesaplama uçları kendi içerisinde gruplandırılır (örneğin aynı marka/model fiziksel sunucuların aynı grupta yer alması gibi) ve kullanıcı işini bu gruptan (iş dosyasında partition olarak ifade edilir, örn: mid2, barbun, long) birine yollar. İş dosyası hazırlarken kaç hesaplama ucu, kaç çekirdek, ne kadar bellek ve işin tahminen ortalama ne kadar süreceği gibi bilgilere bağlı olarak hesaplama uçları belirlenir ve hesaplamalar bu uçlar üzerindeki çekirdekler üzerinde yapılır. TRUBA’da sardalya, mercan, barbun vb ismindeki sunucular hesaplama uçlarıdır.
+
+İş planlayıcı (denetleyici) ise temelde kuyruk yönetim sistemlerinde olduğu gibi kullanıcının bilgileri, gönderdiği işin özellikleri ve kümenin durumu (hesaplama uçlarının kullanım yoğunluğu) gibi bilgilere göre kaynakları belirler ve hesabın bu kaynaklar üzerinde yapılmasını sağlar. TRUBA’da bunun için SLURM kullanılmaktadır.
+
+“Merhaba dünya”, yazdırmak yeni bir ortam/programalama dili öğrenildiğinde sıklıkla kullanılan bir örnektir. Bu uygulama için bir iş dosyası hazırlanacak ve küme üzerinde koşturularak hesaplama ucu üzerinde çalıştırılması sağlanacaktır. Bunun için temel olarak:
+
+İşin hangi hesaplama grubunda, kaç hesaplama ucu ve çekirdeği üzerinde, ne kadar tahmini süre çalışacağı tanımlanmalıdır.
+
+Kodun çalışması için ortamın hazırlanması (PATH, LIBRARY vb.) sağlanmalıdır.
+
+İşin çıktı (output) dosyasının yazılacağı dizin, koşturulan işin çıktı ve hata dosyalarının tutulması (log) gerekmektedir.
+
+Kullanıcı arayüzü sunucusu (levrek1), işlerin yönetimi ve yazılımların kurulması için ayrılmıştır. Burada işleri koşturmak, sunucu üzerinde ki kaynakları (cpu, ram) tüketeceğinden dolayı diğer kullanıcıların kümeyi kullanamaz haline getirme riski bulunmaktadir. Bu nedenle kullanıcı arayüzü üzerinde iş koşturmadan kaçınılmalıdır.

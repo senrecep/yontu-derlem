@@ -1,0 +1,1 @@
+DDL ve DML komutları hakkında bilgiler guncellendi ve yeni bilgiler eklendi.

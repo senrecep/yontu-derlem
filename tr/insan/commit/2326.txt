@@ -1,0 +1,1 @@
+Kesin ve geçici kayıt için event title ekle

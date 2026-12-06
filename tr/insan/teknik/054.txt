@@ -1,0 +1,47 @@
+Bu kavram sizlere kesinlikle yabancı değil, daha önceki kısımlarda defaatle kullanmış ve joker(wildcard) karakterlerinin az da olsa işlevini görmüştük. Bu kısımda da bu konu hakkında bilgi sahibi olacağız.
+
+Linux kullanımında işimizi konsoldan yürüteceğimiz zaman bir komutun tek seferde birden fazla nesneyi etkilemesini yani kapsamasını isteyebiliriz. Örneğin bir dizindeki dosyaların tamamını silmek istiyoruz diyelim; bu iş için aşağıdaki gibi tüm dosya adlarını komut satırına yazmak çok zahmetli ve gereksiz olacaktır.
+
+Yukarıdaki kullanımın yerine joker karakter(wildcard) desteğini kullanmak bizlere çok fazla avantaj sağlar. Ayrıca gördüğünüzde şaşırmayın, kimi kaynaklarda joker karakterler(wildcards) "globbing" olarak da adlandırılmaktadır.
+
+`` : Anlamı `` olan yere herhangi bir şey gelebileceğidir.
+
+Örneğin "dosya" ismiyle başlayan tüm belgeleri tek seferde silmek için komutu `rm dosya*` şeklinde kullanabilirim.
+
+Ayrıca bu yıldız (asterix)* işaretinin farklı kullanım şekilleri de var. Farklı kullanımların açıklaması ile devam edelim.
+
+Herhangi bir komutu, örneğin listeleme işlevinde olan `ls` komutunu `ls dosya*` şeklinde kullanırsak komut yıldız (asterix) `*` işaretinden önce yazmış olduğumuz "dosya" ismi ile başlayan tüm her şeyi kapsar.
+
+Aynı şekilde yıldız (asterix) * işaretinden sonra bir ifade belirtirsek de komut o ifade ile bitenleri kapsayacak şekilde çalışır.
+
+Karakterin kullanımına örnek olarak. Diyelim ki dizin içerisinde hem "index_page" hem de "index-page" şeklinde birbirine yakın yazılışlara sahip iki dosyamız var. Yani başlangıç ve bitiş isimleri aynı ancak aradaki işaretler farklı. İşte böyle bir durumda hem _ işaretini hem de - işaretini karşılayacak olan soru işareti ? joker karakterini kullanabiliriz.
+
+Çıktılarda da görüldüğü gibi ? karakteri dosya isimlerinin arasında yer alan - ve _ işaretini de karşılayarak `ls -l index?page` şeklindeki komut ile çıktıya her ikisini de basmış oldu.
+
+[] : ? karakterine benzer olmakla birlikte daha çok hedefe odaklı çalışır.
+
+[] karakterinin kullanımı, iki köşeli parantez arasına ulaşmak istediğiniz hedefteki ayırt edici karakterli yazmak üzerinedir.
+
+Örnek olması açısında "dosya" isimli belgelerden sadece sonunda 2,3,4 olanları kapsayacak bir komut olması için konsola `ls -l [234]` komutunu verdim.
+
+[Dd]osya[Aa]dı şeklinde bir belirtme; DosyaAdı, Dosyaadı, dosyaAdı, dosyaadı şeklindeki bütün isimleri kapsayacaktır. Bu sayede ilgili dosyalar için tüm küçük büyük harf kombinasyonu kolaylıkla sağlanmış olur.
+
+Ayrıca kullanım şekillerine çok fazla örnek verilebilir ancak burada birkaç örnek daha vererek keşfi size bırakıyorum.
+
+[0-9] : 0'dan 9'a kadar olan rakamları kapsar.
+
+[x-z] : x ile z değerleri arasındaki karakterlerle eşleşir.
+
+[!xyz] : Belirtilen karakterlerin dışındakileri diğer tüm karakterleri basar.
+
+[!x-z] : Verilen x ile z değeri arasındaki değerler haricindeki karakterler basar.
+
+Temel ve en çok başvurulan joker karakterler bu şekildedir. Sizler de joker karakterler sayesinde konsoldan çalışırken oldukça pratik şekilde işlemlerinizi yerine getirebilirsiniz. Konuyu daha iyi anlamak adına mutlaka ama mutlaka kendiniz de örnek denemeler yapın.
+
+Yalnızca okumak yetmez, öğrendiğiniz bilgilerin kalıcı olabilmesi için bolca alıştırma yapmalısınız. Doküman içerisindeki bilgileri pekiştirmek için aşağıdaki alıştırmalar ile başlayabilirsiniz. Elbette burada yer alan alıştırma faaliyetleri dışında, konuyu öğrendiğinizi hissede kadar kendiniz de bolca pratik yapmayı da ihmal etmeyin lütfen. Aksi halde öğrendiğiniz bilgiler kısa sürede unutulup gidecektir.
+
+Bulunduğunuz dizinde yer alan tüm dosyaları tek seferde hepsini kapsayacak şekilde bir başka konuma taşıyın.
+
+`/etc` dizini içerisindeki "a" ifadesi ile başlayan tüm her şeyi konsoldan listeleyin.
+
+`/etc ` dizini içerisindeki "a" ifadesi ile biten tüm her şeyi konsoldan listeleyin.

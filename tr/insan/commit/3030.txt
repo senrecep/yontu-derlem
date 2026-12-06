@@ -1,0 +1,4 @@
+README.md dosyası oluşturuldu.
+
+README.md dosyası oluşturuldu .
+Başlamadan ve Node.JS Nedir bölümlerine ait klasör isimleri düzenlendi.

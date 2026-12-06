@@ -1,0 +1,5 @@
+put nodes last instead
+
+should improve cache locality.
+
+unit test time went from 71 to 64s on my computer (likely understates benefits a bit)

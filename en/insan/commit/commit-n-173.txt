@@ -1,0 +1,3 @@
+Feature flag data migration mop up
+
+As we have now completed the feature flag clean up, this is a mop up to remove all overhanging data migrations, specs and lines referencing the service in `/lib/tasks/data.rake`

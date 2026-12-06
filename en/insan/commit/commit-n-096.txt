@@ -1,0 +1,3 @@
+test(cert-manager): add test for default certificate
+
+We currently test for the existence of a default certificate to allow wildcarding domains. This change moves it into the current Go ginkgo suite.

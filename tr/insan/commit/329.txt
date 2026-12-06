@@ -1,0 +1,3 @@
+Session expire olduğu zaman auth data silinmesi
+
+Session expire olduğu zaman auth data silinmesi için kod eklendi

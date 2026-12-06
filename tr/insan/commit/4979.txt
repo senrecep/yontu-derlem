@@ -1,0 +1,3 @@
+Rs değişti
+
+Rs değişince iq nun salınımı azaldı.

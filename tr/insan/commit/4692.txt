@@ -1,0 +1,17 @@
+Marka, Renk, Araç Oluşturma ve Güncelleme özellikleri eklendi.
+
+-WebAPI-
+IBrandService ve IColorService'e GetByName methodu eklendi. Add ve Update methodları Dto alacak şekilde düzeltildi.
+BrandAddDtoValidator refactor edildi.
+BrandUpdateDtoValidator oluşturuldu ve yazıldı.
+CarAddDtoValidator oluşturuldu.
+CarImageValidator refactor edildi.
+CarUpdateDtoValidator oluşturuldu.
+ColorAddDtoValidator oluşturuldu ve yazıldı.
+PaymentAddDtoValidator refactor edildi.
+RentalAddDtoValidator refactor edildi.
+
+BrandUpdateDto, CarAddDto, CarUpdateDto, ColorAddDto, ColorUpdateDto oluşturuldu.
+
+--AngularUI--
+Araç, Renk, Marka Oluşturma ve Güncelleme işlemleri yapıldı ve test edildi.

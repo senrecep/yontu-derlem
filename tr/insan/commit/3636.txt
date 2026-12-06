@@ -1,0 +1,1 @@
+fix, bap is akislari bak kategorisine tasindi. is paketi hazirlama menuden kaldirildi. rref #5682

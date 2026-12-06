@@ -1,0 +1,1 @@
+REMOVE Kadro modelinde, Personel modeline verilen onet_one relation kaldırıldı rrefs #5274

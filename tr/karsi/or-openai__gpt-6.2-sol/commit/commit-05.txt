@@ -1,0 +1,3 @@
+Önbellek süresini bir saate çıkar
+
+Önbellekteki verilerin geçerlilik süresini 5 dakikadan 1 saate yükselt.

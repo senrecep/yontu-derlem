@@ -1,0 +1,3 @@
+Belirli States için güncelleme
+
+Bazı statelerde component yapısına geçildiği için props gönderen değişiklikler yapıldı.

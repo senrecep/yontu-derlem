@@ -1,0 +1,5 @@
+chore(lint): kuralları sıkılaştır ve uyarıları gider
+
+Lint yapılandırmasındaki kurallar daha katı hale getirildi ve yeni
+kuralların tetiklediği uyarılar ilgili dosyalarda düzeltildi.
+Amaç, kod stilini tutarlı hale getirip sorunların erken yakalanması.

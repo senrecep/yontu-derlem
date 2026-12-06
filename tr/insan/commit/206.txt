@@ -1,0 +1,7 @@
+iso-8859-9 kullanımdan kalktığından
+kılavuz sayfalarını derleme yöntemi basitleşti.
+manpages-tr paketinin lisansı AGPL oldu.
+Yeni çeviriler eklendi.
+Kullanımdan kalkanlar silindi.
+Çeviriler güncellenmeye başlandı.
+docbook-5.0 dönüşümüne devam edildi.

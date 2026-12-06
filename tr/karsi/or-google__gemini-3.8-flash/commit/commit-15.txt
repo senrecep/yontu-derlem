@@ -1,0 +1,3 @@
+fix: loglardaki parola alanını maskele
+
+Log kayıtlarında açık metin olarak yazılan parola bilgileri güvenlik gerekçesiyle maskelendi. Hassas verilerin log dosyalarına sızması engellendi.

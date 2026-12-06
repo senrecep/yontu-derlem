@@ -1,0 +1,3 @@
+Kullanıcı silindiğinde dosyalarını da sil
+
+Kullanıcı silme işlemi, kullanıcıya ait tüm dosyaları da kaldırır.

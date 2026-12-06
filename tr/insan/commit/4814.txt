@@ -1,0 +1,4 @@
+Server.py dosyasinda kisiler kismi duzenlenerek guncelleme ve silme
+islemlerie uygun hale getirildi. Arama, silme ve guncelleme islemleri
+icin erekli yeni html sayfalari eklendi. kisiler.py dosyasi da bu
+islemler icin gerekli dogrultuda duzenlendi.

@@ -1,0 +1,4 @@
+Küçük bir güncelleme ✨
+
+Aktif olarak spotify üzerinden dinlediğim şarkı için animasyonlu progress bar, animasyonlu anlık dakika:saniye ve bitiş süresi eklendi.
+Aktif olarak çalışan programlar (aktivite) için, animasyonlu geçen süre eklendi. ✨

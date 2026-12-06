@@ -1,0 +1,5 @@
+Delete clock before terraform deployment
+
+There seems to be a bug in the cloudfoundry provider which causes clock
+to not be updated. Deleting it just before deployment will guarantee
+it's recreated properly.

@@ -1,0 +1,5 @@
+refactor(ödeme): eski ödeme modülünü kaldır ve yeni sağlayıcıya geç
+
+Mevcut ödeme altyapısının yetersiz API desteği, bakım zorlukları ve yüksek komisyon oranları nedeniyle eski modül sistemden tamamen kaldırıldı.
+
+Daha yüksek işlem başarı oranı, gelişmiş güvenlik standartları ve modern ödeme yöntemlerini desteklemesi amacıyla yeni ödeme sağlayıcısı entegre edildi. Bu değişiklikle birlikte ödeme akışı modernize edilerek son kullanıcı deneyimi iyileştirildi.

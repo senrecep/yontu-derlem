@@ -1,0 +1,1 @@
+tüm fonksiyonlar artık utilden çağırılıyor - optimize yapıldı

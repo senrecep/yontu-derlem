@@ -1,0 +1,1 @@
+"status_lesson" sınıf adı "status_other" olarak güncellendi.

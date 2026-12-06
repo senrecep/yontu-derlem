@@ -1,0 +1,5 @@
+Factor log_exceptions into a configuration parameter
+
+This simplifies away unnecessary propagation, cleans up argument lists.
+
+As far as I can tell, log_exceptions is True in all execution paths. It seems that 6dfe9af removed the last occasion of it being (spuriously) set to False.

@@ -1,0 +1,21 @@
+🎉 Reporlama yapısı kuruldu (#9)
+
+* 💦 Gereksizler kaldırıldı
+
+* 👨‍💻 Python için boşluk yapısına geçildi
+
+* 👨‍💻 Python için boşluk yapısına geçild
+
+* ➕Json yazna metodu eklendi
+
+* 🔨 Yapılandırma ayaraları yenilendi
+
+* 📦 Bağımlılıklar eklendi
+
+* 💦 Gereksizler kaldırıldı
+
+* 📜 Yönetim scriptleri yenilendi
+
+* 🎉 Reporlama yapısı kuruldu
+
+* 👨‍💻 Ufak formatlamalar

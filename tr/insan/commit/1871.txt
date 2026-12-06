@@ -1,0 +1,3 @@
+veriler6.h 
+
+veriler 6 yeniden yazıldı

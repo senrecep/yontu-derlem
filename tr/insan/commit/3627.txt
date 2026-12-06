@@ -1,0 +1,1 @@
+fix bap takvim testi proje turune gore takvim eklemeden kaynaklanan hata duzeltildi. rref #5642

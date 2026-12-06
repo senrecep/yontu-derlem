@@ -1,0 +1,1 @@
+ogrenci view kodici dokumantasyon duzeltmeleri, rref #5063, GH-156

@@ -1,0 +1,3 @@
+xi:include denemesi.
+kitaplık sayfası düzenlendi.
+rastgele id üretimi daha iyi engellendi.

@@ -1,0 +1,1 @@
+FIX saglik raporu is akislarinda yanlis override edlien delete methodu kaldirildi

@@ -1,0 +1,1 @@
+Rename fonksiyon-tanimlama-ve-kullanma.md to readme.md

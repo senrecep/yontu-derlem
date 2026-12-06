@@ -1,0 +1,5 @@
+Fix unread count in the notification badge
+
+The badge counted messages without checking whether they had been read,
+so marking a message as read didn't reduce the count. Count only unread
+messages.

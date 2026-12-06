@@ -1,0 +1,40 @@
+Ödemeye Geç
+Siparişi Tamamla
+Sepete Dön
+Teslimat Adresi
+Fatura Adresi
+Fatura adresim teslimat adresiyle aynı
+Yeni Adres Ekle
+Kart Numarası
+Son Kullanma Tarihi
+Güvenlik Kodu (CVV)
+Kart Üzerindeki İsim
+Kart numarası geçersiz, lütfen kontrol edip tekrar deneyin.
+Kartın son kullanma tarihi geçmiş.
+CVV kodu kartınızın arka yüzündeki 3 haneli sayıdır.
+Bu alan zorunludur.
+Kartımı sonraki alışverişlerim için kaydet
+Taksit Seçenekleri
+Tek Çekim
+Kargo Seçimi
+Standart Teslimat (3-5 iş günü)
+Hızlı Teslimat (1-2 iş günü)
+İndirim Kodu
+Uygula
+Girdiğiniz indirim kodu geçerli değil ya da süresi dolmuş.
+Ara Toplam
+Kargo Ücreti
+Ödenecek Tutar
+Mesafeli Satış Sözleşmesi'ni okudum ve kabul ediyorum.
+Devam etmek için sözleşmeyi onaylamanız gerekiyor.
+Ödeme işleminiz sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.
+Bankanız işlemi onaylamadı. Farklı bir kartla deneyebilirsiniz.
+3D Secure doğrulaması için bankanızın sayfasına yönlendiriliyorsunuz.
+Telefon numarası 10 haneli olmalıdır.
+Hediye paketi ekle
+Sipariş Notu
+Kapıda Ödeme
+Havale / EFT
+Ödemeniz 256 bit SSL sertifikasıyla korunmaktadır.
+Sepetinizdeki bazı ürünlerin stoku tükendi.
+Siparişiniz alındı, teşekkür ederiz!

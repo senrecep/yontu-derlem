@@ -1,0 +1,3 @@
+Parola sıfırlama bağlantısını tek kullanımlık yap
+
+Parola sıfırlama bağlantısı bir kez kullanıldıktan sonra geçersiz hale gelir.

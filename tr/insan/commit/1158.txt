@@ -1,0 +1,1 @@
+JoinTime değişkeni atandı

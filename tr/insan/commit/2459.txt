@@ -1,0 +1,1 @@
+gerekli yerlere authCheck eklendi

@@ -1,0 +1,35 @@
+Oynat
+Dosya bulunamadı
+Sonraki
+Duraklat
+Oynatma hatası oluştu
+Ses Aç
+Çalma Listesi
+İnternet bağlantısı yok
+Düzen
+Karıştır
+Desteklenmeyen dosya biçimi
+Ayarlar
+Tekrarla
+Parça Ekle
+Önceki
+Ses aygıtı hatası
+Yardım
+Ara
+Bellek yetersiz
+Oynatmayı başlat
+Durdur
+Liste boş
+Ses Kıs
+Görünüm
+Parça Çıkar
+Akış kesildi
+Tercihler
+Ses düzeyini değiştir
+Dosya
+Sunucuya bağlanılamadı
+Sessiz
+Rastgele oynatma
+Sonraki parçaya git
+Kaydet
+Geçersiz dosya yolu

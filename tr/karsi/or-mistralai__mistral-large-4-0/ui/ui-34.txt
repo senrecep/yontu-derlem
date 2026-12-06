@@ -1,0 +1,41 @@
+Sıkıştır
+Arşivi Aç
+Dosya Ekle
+Klasör Ekle
+Arşivi Test Et
+Bilgi
+Çıkış
+Dosya
+Düzenle
+Görünüm
+Araçlar
+Yardım
+Yeni Arşiv Oluştur
+Arşive Ekle
+Arşivden Çıkar
+Arşivi Görüntüle
+Seçili Dosyaları Sil
+Arşivi Parçalara Böl
+Şifre Ekle
+Sıkıştırma Düzeyi: En Yüksek
+Sıkıştırma Düzeyi: Normal
+Sıkıştırma Düzeyi: Hızlı
+Hedef klasörü seçin
+Arşiv adı:
+Biçim: ZIP
+Biçim: RAR
+Biçim: 7z
+Arşiv oluşturuluyor...
+Çıkarma işlemi tamamlandı
+İşlem başarıyla tamamlandı
+Hata: Disk alanı yetersiz
+Hata: Arşiv bozuk görünüyor
+Hata: Şifre hatalı
+Hata: Dosya bulunamadı
+Hata: Erişim reddedildi
+Uyarı: Bu işlem geri alınamaz, devam edilsin mi?
+Uyarı: Hedef klasör zaten var, üzerine yazılsın mı?
+İpucu: Dosyaları sürükleyip bırakarak arşive ekleyebilirsiniz
+İpucu: Arşive sağ tıklayıp "Buraya çıkar" seçeneğini kullanabilirsiniz
+İpucu: Ctrl+S ile arşivi hızlıca kaydedebilirsiniz
+Bulunamayan dosyalar atlandı

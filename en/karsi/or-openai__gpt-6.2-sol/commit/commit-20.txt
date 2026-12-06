@@ -1,0 +1,5 @@
+Fix memory leak in WebSocket handler
+
+The handler retained per-connection resources after sockets closed,
+causing memory usage to grow as connections came and went. Release
+those resources when the connection closes.

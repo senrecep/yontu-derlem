@@ -1,0 +1,1 @@
+FIX, mevcut teklif nesnesi bap_teklif.csv dosyasından kaldırıldı. rref #5686

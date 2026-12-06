@@ -1,0 +1,1 @@
+Renklerde ufak güncelleme, ana ekrana geçerken navigation.navigate yerine navigation.reset

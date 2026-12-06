@@ -1,0 +1,5 @@
+Simplify deploy-secondary job dependencies
+
+It depends on deploy-plan for ordering
+
+Replaced IMAGE_TAG with github.sha since it's the same for main pipeline

@@ -1,0 +1,1 @@
+Blog ozelligi eklendi, stillerde degisiklik yapildi, columnlar duzenlendi, footer duzenlendi, forktan ihtiyac olmayan kisimlar cikarildi.

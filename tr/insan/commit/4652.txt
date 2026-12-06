@@ -1,0 +1,1 @@
+Payment işlemi için daha önce rentalId'ye ödenip ödenmediğini kontrol eden business logic yazıldı. Front-end kısmında da uyarı amaçlı aynı işlevi sağlayan bir method yazıldı ve front-endde uygulandı.

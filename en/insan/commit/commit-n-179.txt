@@ -1,0 +1,3 @@
+Remove back links for now
+
+This needs more thought due to infinite back loops if you, for example click on cookies then terms and keep clicking back

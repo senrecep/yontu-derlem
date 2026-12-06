@@ -1,0 +1,1 @@
+API ile ilgili controller ler controller/api paketine taşındı, Image serve için controller oluşturuldu

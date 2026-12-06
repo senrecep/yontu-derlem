@@ -1,0 +1,3 @@
+Configure and fix Rubocop redundant disabling/enabling (#5711)
+
+**Why**: Because the inline configuration should only be used in cases where we're expecting a cop failure to otherwise occur.

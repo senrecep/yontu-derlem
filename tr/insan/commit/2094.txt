@@ -1,0 +1,1 @@
+Highchart için TR haritasının meta datalarını ekle

@@ -1,0 +1,6 @@
+[INTERNAL] Move TaskUtil class to ui5-project, inject taskRepository in tests
+
+See https://github.com/SAP/ui5-project/pull/465
+
+This should ensure that ui5-builder tests do not use tasks from a
+different version of ui5-builder.

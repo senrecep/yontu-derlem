@@ -1,0 +1,3 @@
+fix(sepet): indirim kodunun mükerrer uygulanması engellendi
+
+Sepet sayfasında aynı indirim kodunun iki kez uygulanarak toplam tutardan birden fazla indirim düşülmesine neden olan hata düzeltildi. Kodun daha önce uygulanıp uygulanmadığını denetleyen kontrol eklendi.

@@ -1,0 +1,4 @@
+Updated to v2.002
+
+— Changed license from Apache 2.0. to SIL 1.1.
+— Corrected Extra Light weight name in metadata #274

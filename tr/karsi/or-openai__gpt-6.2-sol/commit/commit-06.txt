@@ -1,0 +1,5 @@
+Tarih alanındaki bir günlük kaymayı düzelt
+
+Tarih alanı saat dilimine göre dönüştürülürken gün sınırı
+aşılabiliyor ve tarih bir gün kaymış görünüyordu. Tarih
+değeri artık saat dilimi dönüşümü uygulanmadan korunuyor.

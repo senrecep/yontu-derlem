@@ -1,0 +1,41 @@
+Bul ve Değiştir
+Sonrakini Bul
+Öncekini Bul
+Değiştir
+Tümünü Değiştir
+Kapat
+Büyük/küçük harfe duyarlı
+Yalnızca tam sözcükler
+Düzenli ifade kullan
+Kaçış dizilerini yorumla (\n, \t)
+Belge sonunda başa dön
+Aranacak metni buraya yazın; aramayı başlatmak için Enter'a basın.
+Değiştirme metnini boş bırakırsanız eşleşmeler silinir.
+Aranacak metin alanı boş bırakılamaz.
+Geçersiz düzenli ifade: kapatılmamış parantez.
+Belge salt okunur olduğu için değiştirme yapılamıyor.
+Eşleşme bulunamadı.
+Belgenin sonuna ulaşıldı, arama baştan sürdürülüyor.
+Seçim çok büyük; arama yalnızca ilk 100.000 karakterde yapılacak.
+Arama geçmişini temizle
+Geçmişten seç
+Seçim içinde ara
+Tüm belgede ara
+Yukarı doğru
+Aşağı doğru
+Eşleşmeleri vurgula
+Sonuçları alt panelde listele
+Sonucu panoya kopyala
+Değişiklikleri geri al
+%d eşleşme değiştirildi.
+Bulunan: %d / %d
+“%s” için sonuç bulunamadı.
+Arama zaman aşımına uğradı, lütfen deseni sadeleştirin.
+Değiştirme işlemi için yeterli bellek yok.
+Bu işlem geri alınamaz. Yine de devam edilsin mi?
+Arama sırasında belge değişti, sonuçlar güncel olmayabilir.
+Düzenli ifadelerde değiştirme metni $1, $2 gibi grup başvuruları içerebilir.
+Yalnızca seçili metinde arama yapmak için önce bir bölge seçin.
+Ayarları varsayılana döndür
+Aramayı iptal et
+Yardım

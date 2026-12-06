@@ -1,0 +1,4 @@
+[INTERNAL] serveResources: Remove treeify dependency
+
+Dependency was already removed from UI5 CLI and tracing will be
+re-worked anyways. This serves too-little purpose.

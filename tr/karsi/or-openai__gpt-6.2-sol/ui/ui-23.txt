@@ -1,0 +1,36 @@
+Paylaş
+Bağlantıyı kopyala
+Kişi davet et
+Notun kopyasını gönder
+Paylaşımı yönet
+Erişimi olan kişiler
+Bağlantıyla erişim
+Yalnızca davet edilenler
+Bağlantıya sahip herkes
+Görüntüleyebilir
+Yorum yapabilir
+Düzenleyebilir
+E-posta adresi girin
+Birden fazla adresi virgülle ayırın.
+Davet mesajı ekle
+Daveti gönder
+Davet gönderildi.
+Davet henüz kabul edilmedi.
+Daveti yeniden gönder
+Daveti iptal et
+Bağlantı kopyalandı.
+Bağlantıyı kopyalayamadık. Tekrar deneyin.
+Bağlantıyı kapat
+Bu bağlantıyı kapatırsanız yalnızca davet edilen kişiler nota erişebilir.
+Paylaşım izinlerini değiştir
+Değişiklikleri kaydet
+İzinler güncellendi.
+Erişimi kaldır
+Bu kişinin nota erişimi kaldırılsın mı?
+Paylaşımı durdur
+Paylaşımı durdurursanız bu nota yalnızca siz erişebilirsiniz.
+Bu notu paylaşma izniniz yok.
+Geçerli bir e-posta adresi girin.
+Bu kişi zaten davet edilmiş.
+Davet gönderilemedi. Biraz sonra tekrar deneyin.
+İnternet bağlantınızı kontrol edip tekrar deneyin.

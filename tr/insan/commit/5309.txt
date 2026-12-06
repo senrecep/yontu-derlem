@@ -1,0 +1,1 @@
+[feature]-[484]-[semver:minor]-Backend developer sunumu eklendi

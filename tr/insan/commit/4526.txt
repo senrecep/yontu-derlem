@@ -1,0 +1,4 @@
+✨ Hata düzelmeleri ve geliştirme
+- 👨‍💻 Kodlar güzelleştirildi
+- 🧼 Gereksiz metotlar kaldırıldı
+- 👨‍🔧 Hatalı alanlar düzeltildi

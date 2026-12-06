@@ -1,0 +1,1 @@
+ADD, Datalar develop datalarıyla çalışmaya uygun hale getirildi.

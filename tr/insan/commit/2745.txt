@@ -1,0 +1,5 @@
+Update README.md
+
+belirli başlıkların düzeltilmesi.
+git status
+git diff

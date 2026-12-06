@@ -1,0 +1,14 @@
+MADDE 8 – İmza Yetkisinin Kullanımı
+(1) Bakanlık merkez ve taşra teşkilatı arasındaki her türlü resmî yazışmada imza yetkisi, Bakan onayı ile yürürlüğe konulan imza yetkileri yönergesinde belirlenen makamlar tarafından kullanılır.
+(2) Bakanlık birimleri arasındaki iç yazışmalarda, yazının içeriğine ve önemine göre ilgili birim amiri ya da onun belirleyeceği personel imza yetkisine sahiptir. Ancak, Bakanlık politikasını belirleyen, mali yükümlülük doğuran veya Bakan onayı gerektiren yazılarda imza yetkisi doğrudan ilgili üst amir tarafından kullanılır.
+(3) Birden fazla birimi ilgilendiren yazışmalarda, koordinasyonu sağlayan birim amiri, ilgili birimlerin görüşünü aldıktan sonra imza atar. Görüş alınan birimler yazıda paraf veya uygunluk işareti ile belirtilir.
+
+MADDE 9 – İmza Yetkisinin Devri ve Sınırları
+(1) İmza yetkisi, yetki devri yapan makamın sorumluluğu saklı kalmak kaydıyla, yazılı olarak ve belirli süre ve konuyla sınırlı şekilde alt kademelere devredilebilir. Yetki devrinde kapsam açıkça belirtilir.
+(2) İmza yetkisi devredilmiş olsa dahi, disiplin soruşturmalarına ilişkin yazılar, gizlilik dereceli belgeler, Bakanlık Makamına arz edilen yazılar ve hukuki taahhüt içeren konularda imza yetkisi münhasıran asıl yetkili makam tarafından kullanılır. Bu yetkiler hiçbir surette devredilemez.
+(3) Vekâlet durumunda vekil, asıl yetkili makamın tüm imza yetkilerini kullanır. Ancak vekil, yetki devri yapabilmek için asıl makamın yazılı onayını almak zorundadır.
+
+MADDE 10 – Elektronik Ortamda İmza Yetkisi
+(1) Bakanlık birimleri arasında elektronik ortamda yapılan iç yazışmalarda, güvenli elektronik imza kullanılması esastır. Güvenli elektronik imza ile atılan imzalar, el yazısı ile atılmış imza hükmündedir.
+(2) Elektronik ortamda imza yetkisi, 5070 sayılı Elektronik İmza Kanunu ve ilgili mevzuata uygun olarak, Bakanlıkça yetkilendirilmiş personel tarafından ve tanımlanmış yetki sınırları dahilinde kullanılır.
+(3) Elektronik imza araçlarının kullanımı ve muhafazası için gerekli idari ve teknik tedbirler, Bakanlık Bilgi İşlem Dairesi Başkanlığınca alınır.

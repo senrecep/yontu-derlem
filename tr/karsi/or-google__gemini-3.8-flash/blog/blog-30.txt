@@ -1,0 +1,5 @@
+Dün akşam hayatımın ilk teknik sunumunu yaptım ve dürüst olmak gerekirse sahneye çıkmadan önce kalbimin sesini kulaklarımda duyabiliyordum. Günlerdir hazırladığım o slaytlar, terminaldeki canlı kod demosu ve içimdeki "ya her şey çökerse" korkusu beni mahvetmişti. Mikroservis mimarisine geçiş sürecimizi anlatacaktım ama sanki ilk kez kod yazıyormuş gibi hissediyordum.
+
+İlk cümleyi kurarken sesimin titrediğini fark ettim. Fakat slaytlar ilerledikçe, dinleyicilerin gözlerindeki o odaklanmış ifadeyi ve başlarıyla beni onayladıklarını gördükçe gerginliğim yerini tatlı bir heyecana bıraktı. İşin en korkutucu kısmı olan canlı demo bile tek bir hata vermeden çalıştı; o an içimden derin bir "oh" çektim. 
+
+Sunum bitip soru-cevap kısmına geçtiğimizde, insanların anlattıklarımla gerçekten ilgilendiğini görmek tarif edilemez bir gurur verdi. Bütün o uykusuz gecelere, terleyen avuç içlerime değdi. Meğer teknik bir konuyu paylaşmak, onu tek başına çözmek kadar büyülü bir şeymiş. Şimdiden bir sonrakini ne zaman yapsam diye düşünmeye başladım bile.

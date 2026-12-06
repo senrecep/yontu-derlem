@@ -1,0 +1,5 @@
+#34 Use a different approach to retrieve datacenter name
+
+ - Older version of cassandra do not expose the jmx attribute "datacenter"
+   We are suppose to use the method getDatacenter which need to recieve as
+   parameter the public ip of the node

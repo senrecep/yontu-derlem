@@ -1,0 +1,46 @@
+Etkinlik oluştur
+Başlık ekle
+Konum
+Tüm gün
+Başlangıç tarihi
+Bitiş tarihi
+Saat dilimi seç
+Tekrarlama
+Asla
+Her gün
+Her hafta
+Her ay
+Her yıl
+Özel yineleme
+Katılımcı ekle
+Açıklama yaz
+Hatırlatıcı
+Bildirim yok
+10 dakika önce
+1 saat önce
+1 gün önce
+Renk seç
+Takvim
+Görünürlük
+Meşgul olarak işaretle
+Müsait olarak işaretle
+Kaydet
+İptal
+Taslak olarak kaydet
+Başlık boş bırakılamaz
+Bitiş, başlangıçtan önce olamaz
+Geçersiz e-posta adresi
+Etkinlik kaydedilemedi
+Bağlantı hatası, yeniden deneyin
+Bu saatte çakışan bir etkinlik var
+Konum bulunamadı
+En fazla 50 katılımcı eklenebilir
+Dosya eklenemedi
+Değişiklikleriniz kaybolacak
+Etkinliği sil
+Paylaş
+Video toplantısı ekle
+Zaman dilimi uyuşmuyor
+Zorunlu alanları doldurun
+Davet gönderildi
+Yinelenen etkinliği düzenle

@@ -1,0 +1,21 @@
+[feature]-[16]-[semver:minor]-Giriş Kısmı ve Index içinde hareket eklendi (#18)
+
+* [feature]-[8]-[semver:minor]-"Intern Dokuman Dosyası Oluşturldu"
+
+* [feature]-[8]-[semver:minor]-"Intern Dosyası  Oluşturuldu"
+
+* [feature]-[8]-[semver:minor]-"Intern Dosyası Oluşturuldu"
+
+* [feature]-[16]-[semver:minor]-"Giriş Kısmı ve Index içinde hareket eklendi"
+
+* [feature]-[16]-[semver:minor]-"Giriş Kısmı ve Index içinde hareket eklendi"
+
+* "Giriş ve içindekiler sayfası oluşturuldu. Farklı konu başlıkları için markdown doküman dosyaları oluşturuldu. Giriş sayfasındaki içindekiler içerğine link bağlantısı verilerek konu başlığına yönlendirildi."
+
+* "Konu başlıkları farklı doküman dosyalarına geçirildi. Giriş sayfasından link bağlantısı ile yönlendirme oluşturuldu."
+
+* "Markdown ve git doküman dosyları için içindekiler başlığı oluşturulup link bağlantıları verildi. Giriş kısmı içinde bulunan başlık altlarına gerekli açıklamalar yapıldı."
+
+* "Intern dosyası silindi. Yazım hataları giderildi. Giriş sayfasına içerik taşındı ve projeye katkıda bulunmak için gerekli  unsurlar belirtildi."
+
+* "Readme dosyası içerisindeki yazım hatası düzeltildi."

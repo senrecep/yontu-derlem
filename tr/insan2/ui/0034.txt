@@ -1,0 +1,40 @@
+dün
+IP Adresi
+Son kullanım
+Kablolu
+Seçenekler…
+Yeni bağlantı ekle
+Kablosuz erişim noktası açmak sizi %s bağlantısından koparacak.
+Kablosuz aygıtınız erişim noktası olarak etkinken internete erişmek mümkün olmaz.
+Kablosuz Erişim Noktasını Aç?
+Kablosuz erişim noktaları çoğunlukla ek İnternet bağlantısını kablosuz ağ üzerinden paylaşmakta kullanılır.
+Erişim noktası durdurulup tüm kullanıcıların bağlantısı kesilsin mi?
+Erişim Noktasını Durdur
+Sistem ilkeleri Erişim Noktası olarak kullanmayı yasaklıyor
+Kablosuz aygıt Erişim Noktası kipini desteklememektedir
+Seçilen ağlar için ağ ayrıntıları, parolalar ve her türlü özel yapılandırmalar kaybolacak.
+Unut
+Bilinen Wi-Fi Ağları
+Yapılandırma URL’si verilmediğinde vekil sunucu otomatik bulma kullanılır.
+Bu güvenli olmayan açık ağlarda önerilmez.
+Sağlayıcı
+HTTP Vekili
+HTTPS Vekili
+FTP Vekili
+Socks Makinesi
+Ana Bilgisayarları Yoksay
+HTTP vekil portu
+HTTPS vekil portu
+FTP vekil portu
+Socks vekil portu
+Yapılandırma URL’si
+Aygıtı kapat
+Ayarlanmamış
+VPN bağlantısını kapat
+Otomatik Bağlan
+ayrıntılar
+Parola
+Parolayı Göster
+kimlik
+Yalnızca otomatik (DHCP) adresleri
+Yalnızca yerel bağlantı

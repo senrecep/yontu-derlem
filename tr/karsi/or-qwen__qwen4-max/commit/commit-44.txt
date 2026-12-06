@@ -1,0 +1,6 @@
+fix(auth): parola sıfırlama bağlantısını tek kullanımlık yap
+
+Bağlantı kullanılıp parola başarıyla değiştirildiğinde ilgili sıfırlama
+anahtarı geçersiz kılınıyor. Aynı bağlantıyla ikinci bir deneme
+reddediliyor; böylece e-posta kutusu ya da tarayıcı geçmişi üzerinden
+ele geçirilmiş bir bağlantının yeniden kullanılması engelleniyor.

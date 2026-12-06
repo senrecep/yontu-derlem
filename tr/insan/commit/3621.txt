@@ -1,0 +1,1 @@
+ADD get_abstract_role_name metodu eklendi rrefs #5299, refs GH-235

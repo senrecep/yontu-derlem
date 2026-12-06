@@ -1,0 +1,11 @@
+Geçen hafta eski harici diskimi karıştırırken "final_v3_gercekten_son" adında bir klasör buldum. Daha açmadan yüzüm kızardı. İçinde, yedi yıl önce üniversitedeyken yazdığım bir yapılacaklar uygulaması vardı. O zamanlar bu projeyle ne kadar gurur duyduğumu hatırlıyorum. Arkadaşlarıma zorla gösterirdim, her yeni özellikte heyecandan uyuyamazdım.
+
+Kodu açar açmaz kahkahayı bastım. Tek bir dosyada iki bin satır, "a", "b", "temp2" gibi değişken isimleri ve her yere serpiştirilmiş yorum satırları: "Buna dokunma, neden çalıştığını bilmiyorum." Gerçekten de bilmiyormuşum, çünkü şimdi ben de anlamadım.
+
+Ama okudukça gülmem yerini başka bir şeye bıraktı. O karmaşanın içinde inatçı bir merak vardı. Hiçbir kütüphane kullanmadan tarih hesaplamalarını sıfırdan yazmaya çalışmışım. Yanlış yapmışım, evet, artık yılları hesaba bile katmamışım. Ama denemişim. Bugün olsa işi üç satırlık bir paketle geçiştirirdim ve muhtemelen hiçbir şey öğrenmezdim.
+
+Bir de commit mesajları var: "Nihayet çalıştı!!!", "neden olmuyor", "gece üç, pes etmiyorum." Bunları okurken o odayı, soğumuş çayı, ekranın ışığını hatırladım. Kod kötüydü ama o çocuk galiba bugünkü benden daha cesurdu. Hata yapmaktan korkmuyordu, çünkü hata yaptığını bilmiyordu.
+
+Projeyi düzeltmeyi düşündüm, sonra vazgeçtim. Olduğu gibi kalsın istedim. Eski bir işe bakmak bazen ne kadar ilerlediğini gösterirken neyi kaybettiğini de hatırlatıyor. Ben o merakın birazını geri istiyorum.
+
+Klasörü kapatmadan önce içine yeni bir dosya ekledim: "sevgili_gecmis_ben.txt". İçine tek bir cümle yazdım: "İyi ki bu kadar kötü kod yazmışsın."

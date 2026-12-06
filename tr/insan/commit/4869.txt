@@ -1,0 +1,3 @@
+Hobiler icin syntax hatasi duzeltildi
+	- server.py'de syntax hatasi duzeltildi
+	- hobiler icin default resim eklendi

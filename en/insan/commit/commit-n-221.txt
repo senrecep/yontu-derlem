@@ -1,0 +1,3 @@
+Tweak open and closed applications text
+
+This will replace the previous logic here (in the courses table). Now Applications will be open if a course has vacancies and closed if it doesn't.

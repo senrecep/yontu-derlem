@@ -1,0 +1,35 @@
+Başlat
+Rota önizlemesi
+Alternatif rotaları göster
+Durak ekle
+Ücretli yollardan kaçın
+Otoyolları hariç tut
+GPS sinyali aranıyor...
+Konumunuza erişilemiyor, lütfen izinleri kontrol edin
+En hızlı rota seçildi
+12 dakika kazandıran yeni bir rota bulundu
+Varış noktasına ulaşıldı
+Rota hesaplanamadı, lütfen tekrar deneyin
+Çevrimdışı harita kullanılıyor
+Sesli yönlendirmeyi kapat
+Güzergâh üzerindeki benzinlikleri ara
+Feribot kullanımına izin ver
+Rotayı tersine çevir
+Tahmini varış süresi
+Canlı trafik bilgisi güncellendi
+Ağ bağlantısı kesildi
+Rotadan çıkıldı, yeniden hesaplanıyor
+Başlangıç noktası seçin
+Yolculuğu sonlandır
+Yol durumunu bildir
+Hız sınırını aştınız
+Seçilen ulaşım türü için uygun yol bulunamadı
+Rotayı paylaş
+İleride yol çalışması var, sağ şeridi kullanın
+Pusulayı kalibre edin
+Favorilere ekle
+Toplu taşıma sefer saatleri güncel değil
+Kayıtlı rotalara göz at
+Yürüyüş modu için dokunun
+Daha az aktarmalı güzergâhları tercih et
+Geri bildirim gönder

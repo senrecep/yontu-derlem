@@ -1,0 +1,4 @@
+Add filename to flow descriptions (#145)
+
+Add filename to flow descriptions. Use the following format: <description> (<file>:<line>)
+Put a map with flow metadata (line, file, etc) in state instead of directly putting the formatted string.

@@ -1,0 +1,3 @@
+Return 404 for unknown user IDs
+
+Respond with 404 Not Found instead of 500 Internal Server Error when the requested user does not exist.

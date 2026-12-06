@@ -1,0 +1,11 @@
+Compiler optimizations
+
+Use -O3 and -msse2
+
+Taken from https://github.com/aaalgo/kgraph/blob/master/Makefile
+
+Running nosetests:
+
+Before:              113.462s
+With -O3:             99.893s
+With -O3 and -msse2:  89.678s (Roughly 25% faster)

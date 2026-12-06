@@ -1,0 +1,36 @@
+Bildirimleri aç
+Tümünü okundu işaretle
+Bildirimleri temizle
+Sessize al
+Sesi aç
+Ayarları kaydet
+Vazgeç
+Kapat
+Yeniden dene
+İzin ver
+Şimdi değil
+Bildirim ayarları
+Sessiz saatler
+Bildirim sesi seç
+Önizlemeyi gizle
+Masaüstü bildirimleri
+Uygulama içi bildirimler
+Grup bildirimleri
+Bahsetmeler
+Doğrudan mesajlar
+Titreşim
+Yeni mesajlarda bildirim gönder
+Bu sohbeti sessize almak için dokunun
+Okunmamış bildirimleri burada görün
+Kilit ekranında mesaj önizlemesi gösterilir
+Sessiz saatlerde yalnızca önemli bildirimler gelir
+Bildirim izni reddedildi
+Bildirimler yüklenemedi
+Ayarlar kaydedilemedi
+Sunucuya ulaşılamıyor
+Seçilen ses çalınamıyor
+Bildirim hizmeti şu an kullanılamıyor
+Bağlantı koptu, bildirimler gecikebilir
+İşlem zaman aşımına uğradı
+Bu işlem için bildirim izni gerekli
+Oturumunuz sona erdi, yeniden giriş yapın

@@ -1,0 +1,1 @@
+ogrenci_mezuniyet wf testi ve datasi base.csv degişikliğine göre düzenlendi. rref #5317, p80 #5317

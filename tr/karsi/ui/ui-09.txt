@@ -1,0 +1,36 @@
+Fırça
+Silgi
+Kırp
+Döndür
+Yatay Çevir
+Dikey Çevir
+Katmanı Çoğalt
+Katmanı Sil
+Geri Al
+Yinele
+Dosya > Farklı Kaydet…
+Düzen > Tuval Boyutu…
+Görüntü > Ayarlamalar > Parlaklık/Kontrast
+Filtre > Bulanıklaştır > Gauss Bulanıklığı
+Görünüm > Cetvelleri Göster
+Pencere > Katmanlar
+Fırça boyutunu değiştirmek için [ ve ] tuşlarını kullanın.
+Seçimi eklemek için Shift tuşunu basılı tutun.
+Oranları korumak için sürüklerken Shift tuşuna basın.
+Renk seçmek için görüntüye tıklayın.
+Kırpma alanını onaylamak için Enter tuşuna basın.
+Klon kaynağını belirlemek için Alt tuşuyla tıklayın.
+Yakınlaştırmak için Ctrl tuşunu basılı tutarak fare tekerleğini çevirin.
+Gizli katmanlar dışa aktarılmaz.
+Dosya açılamadı. Biçim desteklenmiyor olabilir.
+Değişiklikler kaydedilemedi. Diskte yeterli alan yok.
+Seçili katman kilitli. Düzenlemek için kilidi açın.
+Bu işlem için önce bir alan seçmelisiniz.
+Görüntü boyutu izin verilen sınırı aşıyor.
+Renk profili yüklenemedi; varsayılan profil kullanılacak.
+Filtre uygulanırken bir hata oluştu. Lütfen yeniden deneyin.
+Uygula
+İptal
+Sıfırla
+Dışa Aktar
+Kaydedilmemiş değişiklikler var. Çıkmadan önce kaydetmek ister misiniz?

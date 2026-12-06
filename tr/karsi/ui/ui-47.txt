@@ -1,0 +1,38 @@
+Yazı Tiplerini Yönet
+Yazı Tipi Yükle
+Seçili Yazı Tiplerini Kaldır
+Bu yazı tipi zaten yüklü.
+Ön izleme metnini buraya yazın
+Dosya Ekle
+Klasörden İçe Aktar
+Yazı tipi dosyası okunamadı.
+Koleksiyon Oluştur
+Koleksiyonu Yeniden Adlandır
+Sık Kullanılanlara Ekle
+Sık Kullanılanlardan Çıkar
+Yazı tiplerini sürükleyip bırakarak ekleyebilirsiniz.
+Desteklenmeyen dosya biçimi. Yalnızca TTF, OTF, WOFF ve WOFF2 kabul edilir.
+Yazı Tipi Boyutu
+Ağırlığa Göre Filtrele
+Tümünü Etkinleştir
+Tümünü Devre Dışı Bırak
+Bu yazı tipi şu anda bir uygulama tarafından kullanılıyor.
+Değişikliklerin geçerli olması için uygulamayı yeniden başlatın.
+Yinelenen Yazı Tiplerini Bul
+Glif Haritasını Göster
+Karakter kopyalamak için üzerine tıklayın.
+Yazı tipi kaldırılamadı. Yönetici izni gerekiyor.
+Ada Göre Sırala
+Eklenme Tarihine Göre Sırala
+Lisans Bilgilerini Görüntüle
+Bu yazı tipinin lisansı ticari kullanıma izin vermiyor.
+Ön İzleme Metnini Sıfırla
+Yazı tipi aile adı bulunamadı.
+Koyu Temayı Kullan
+Eşleşen yazı tipi bulunamadı.
+Arama yapmak için en az iki karakter girin.
+Dışa Aktar
+Yazı tipi önbelleği bozuk. Yeniden oluşturulsun mu?
+Önbelleği Temizle
+Yazı tipi dosyası taşınmış ya da silinmiş olabilir.
+Ayrıntıları Göster

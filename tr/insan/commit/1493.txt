@@ -1,0 +1,1 @@
+responsive iyileştirildi - tabloya border radius eklendi

@@ -1,0 +1,3 @@
+test(config): add kubernetes.Interface client generation
+
+This will allow us to perform calls on the API using the client-go package, rather than relying on kubectl and terratest. It makes things like calls for namespace names much easier.

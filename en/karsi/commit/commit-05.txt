@@ -1,0 +1,5 @@
+Debounce search input to avoid a request per keystroke
+
+The search box sent a request on every key press, which flooded the
+backend with requests for intermediate input. Requests are now sent only
+after the user pauses typing for a short delay.

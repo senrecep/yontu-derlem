@@ -1,0 +1,40 @@
+Formu kaydet
+Önizleme
+Yeni soru ekle
+Soruyu sil
+Zorunlu alan
+Seçenek ekle
+Şıkkı kaldır
+Sürükleyerek sırala
+Form ayarları
+Yanıtları görüntüle
+Bağlantıyı kopyala
+Formu yayınla
+Taslak olarak kaydet
+Geri al
+Yinele
+Soru metni boş bırakılamaz
+En az bir seçenek ekleyin
+Bu başlık zaten kullanılıyor
+Geçersiz e-posta biçimi
+Kaydetme başarısız oldu, yeniden deneyin
+Bağlantı kopyalandı
+Yayınlanan form düzenlenemez
+Soruyu çoğalt
+Bölüm ekle
+Sayfa sonu ekle
+Mantık kuralı oluştur
+Koşullu görünürlük
+Tema ve renkler
+Logo yükle
+Dosya boyutu 2 MB sınırını aşıyor
+Yalnızca PNG veya JPG yükleyebilirsiniz
+Anketi kapat
+Yanıt toplamayı durdur
+Son tarihi belirle
+Katılımcıya teşekkür mesajı
+İlerleme çubuğunu göster
+Birden fazla yanıtı engelle
+Bu alanı doldurmak zorunludur
+Seçenekler birbirinden farklı olmalıdır
+Değişiklikler kaydedilmedi

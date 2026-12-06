@@ -1,0 +1,3 @@
+fatura PDF'inde vergi tutarı yuvarlamasını düzelt
+
+Vergi tutarı, satır bazında yuvarlanıp sonra toplanıyordu; bu yüzden PDF'teki toplam, beklenen kuruştan sapıyordu. Hata, aynı faturanın ekrandaki tutarı ile PDF çıktısı karşılaştırılarak bulundu. Yuvarlama artık toplam üzerinden tek seferde yapılıyor.

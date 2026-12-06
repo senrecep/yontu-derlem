@@ -1,0 +1,6 @@
+Horizontally scroll code blocks
+
+We use `pre` elements for code blocks. When used on a fix page, hide
+their overflow behind a horizontal scrollbar.
+
+https://github.local/CFPB/1071-data-collection/issues/179

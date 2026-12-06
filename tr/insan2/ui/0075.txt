@@ -1,0 +1,24 @@
+Aldatıcı site
+Bu site bilgisayarınıza zarar verebilir
+Bu sitede zararlı programlar olabilir
+Bu sitede kötü amaçlı yazılımlar olabilir
+Bu sayfa, tehlikeli bir yazılım kurmanız ya da parolalarınız veya kredi kartı bilgileriniz gibi kişisel bilgilerinizi vermeniz için sizi kandırmaya çalışabilir. O yüzden Firefox bu sayfayı engelledi.
+Bu sayfa, bilgisayarınızdaki kişisel bilgilerinizi çalabilecek veya silebilecek kötü amaçlı yazılımlar kurmaya çalışabilir. O yüzden Firefox bu sayfayı engelledi.
+Bu sayfa, gezinti deneyiminizi zarara uğratacak (örn. giriş sayfanızı değiştirerek veya ziyaret ettiğiniz sitelerde daha fazla reklam göstererek) programlar kurmak üzere sizi kandırmaya çalışabilir. O yüzden Firefox bu sayfayı engelledi.
+Bu sayfa, bilgilerinizi (örn. fotoğraflar, parolalar, mesajlar ve kredi kartları) çalmayı veya silmeyi amaçlayan tehlikeli uygulamalar yüklemeye çalışabilir. O yüzden Firefox bu sayfayı engelledi.
+Tavsiyeler { $advisoryname } tarafından sağlanmaktadır.
+Geri dön
+Ayrıntıları göster
+{ $sitename } sitesinin aldatıcı site olduğu rapor edildi. Böyle olmadığını düşünüyorsanız bunu bildirin veya tehlikeyi göze alarak güvensiz olan bu siteyi ziyaret edin.
+{ $sitename } sitesinin aldatıcı site olduğu rapor edildi. Böyle olmadığını düşünüyorsanız bunu bildirin.
+www.antiphishing.org sitesinden aldatıcı siteler ve yemleme hakkında daha fazla bilgiye ulaşabilirsiniz. Firefox tarayıcısının yemleme ve zararlı yazılım koruması hakkında daha fazla bilgiye support.mozilla.org adresinden ulaşabilirsiniz.
+{ $sitename } sitesinin kötü amaçlı yazılımlara ev sahipliği yaptığı rapor edildi. Böyle olmadığını düşünüyorsanız bunu bildirin veya tehlikeyi göze alarak güvensiz olan bu siteyi ziyaret edin.
+{ $sitename } sitesinin kötü amaçlı yazılımlara ev sahipliği yaptığı rapor edildi. Böyle olmadığını düşünüyorsanız bunu bildirin.
+StopBadware.org adresinden virüsler ve diğer kötü amaçlı yazılımlar gibi zararlı web içerikleri hakkında bilgi alabilir, bilgisayarınızı onlardan korumayı öğrenebilirsiniz. support.mozilla.org adresinden Firefox yemleme ve kötü amaçlı yazılım koruması hakkında daha fazla bilgi alabilirsiniz.
+{ $sitename } sitesinin zararlı yazılım içerdiği rapor edildi. Tehlikeyi göze alıp güvensiz olan bu siteyi ziyaret edebilirsiniz.
+{ $sitename } sitesinin zararlı yazılım içerdiği rapor edildi.
+İstenmeyen Yazılım Politikası’ndan zararlı ve istenmeyen yazılımlar hakkında daha fazla bilgiye ulaşabilirsiniz. support.mozilla.org adresinden Firefox yemleme ve kötü amaçlı yazılım koruması hakkında daha fazla bilgi alabilirsiniz.
+{ $sitename } sitesinin potansiyel zararlı uygulama içerdiği rapor edildi. Tehlikeyi göze alarak güvensiz olan bu siteyi ziyaret edin.
+{ $sitename } sitesinin potansiyel zararlı uygulama içerdiği rapor edildi.
+Firefox tarayıcısının yemleme ve zararlı yazılım koruması hakkında daha fazla bilgiye support.mozilla.org adresinden ulaşabilirsiniz.
+Bu site aldatıcı değil…

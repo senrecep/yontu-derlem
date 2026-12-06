@@ -1,0 +1,1 @@
+FIX, görevlendirme iş akışındaki eksik izinler personel_isleri_1 kullanıcısına eklendi.

@@ -1,0 +1,40 @@
+Palet:
+Son Kullanılan Renkler
+Sil
+Özel Palet
+Renkler
+Eski Renk
+Onaltılık
+Etkin
+Yeni Renk
+Mavi
+Kırmızı
+Yeşil
+Seç
+Yeni
+Bir Renk Seç
+Alt çubuğun sol tarafında, bu iletişim kutusunda yaptığınız çalışmanın geçerli sonucu görülebilir.
+Alt çubuğun sağ tarafında, üst sekmesindeki Renkler'den özgün rengi göreceksiniz.
+Yeni bir renk seçmek için soldaki büyük renk alanını tıklayın. Bu seçici alanı kullanarak, rengin RGB veya HSB renk modellerinde gösterildiği gibi iki bileşenini değiştirebilirsiniz. Bunların, iletişim kutusunun sağ tarafındaki radyo düğmeleri ile seçilmeyen iki bileşen olduğunu unutmayın.
+Dikey renk bileşeni kaydırıcısı ile rengin her bileşenin değerini değiştirebilirsiniz.
+Kırmızı:
+Dikey renk kaydırıcısında değiştirilebilir Kırmızı bileşeni ve iki boyutlu renk seçici alanında Yeşil ve Mavi bileşenlerini ayarlar. İzin verilen değerler 0 ile 255 arasındadır.
+Yeşil:
+Dikey renk kaydırıcısında değiştirilebilir Yeşil bileşeni ve iki boyutlu renk seçici alanındaki Kırmızı ve Mavi bileşenleri ayarlar. İzin verilen değerler 0 ile 255 arasındadır.
+Mavi:
+Dikey renk kaydırıcısında değiştirilebilir Mavi bileşeni ve iki boyutlu renk seçici alanında Yeşil ve Kırmızı bileşenleri ayarlar. İzin verilen değerler 0 ile 255 arasındadır.
+Kırmızı renk değerini doğrudan belirleyin. 0 ile 255 arasında değerlere izin verilir.
+Yeşil renk değerini doğrudan belirleyin. 0 ile 255 arasında değerlere izin verilir.
+Mavi renk değerini doğrudan belirleyin. 0 ile 255 arasında değerlere izin verilir.
+Onaltılık sayı olarak ifade edilen RGB renk modelindeki renk değerini görüntüler ve ayarlar.
+Dikey renk kaydırıcısında değiştirilebilir Ton bileşenini ve iki boyutlu renk seçici alanında Doygunluk ve Parlaklık bileşenlerini ayarlar. Değerler 0 ile 359 arasındaki derece cinsinden ifade edilir.
+Doygunluk:
+Dikey renk kaydırıcısında değiştirilebilir Doygunluk bileşenini ve iki boyutlu renk seçici alanında Ton ve Parlaklık bileşenlerini ayarlar. Değerler yüzde olarak ifade edilir (0 - 100).
+Parlaklık:
+Dikey renk kaydırıcısında değiştirilebilir Parlaklık bileşenini ve iki boyutlu renk seçici alanında Ton ve Doygunluk bileşenlerini ayarlar. Değerler yüzde olarak ifade edilir (0 - 100).
+Tonu doğrudan HSB renk modelinde ayarlayın. Değerler 0'dan 359'a derece cinsinden ifade edilir.
+Doygunluğu HSB renk modelinde doğrudan ayarlayın. Değerler yüzde olarak ifade edilir (0 ila 100).
+Parlaklığı HSB renk modelinde doğrudan ayarlayın. Değerler yüzde olarak ifade edilir (0 ila 100).
+Cam Göbeği:
+Sarı:
+Anahtar:

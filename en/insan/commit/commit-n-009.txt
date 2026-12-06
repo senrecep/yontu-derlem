@@ -1,0 +1,3 @@
+Use CSS to reserve space rather than HTML
+
+Use a zero-width space at the end of the content to ensure there's content in the element so that the layout does not shift when JavaScript kicks in

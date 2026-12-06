@@ -1,0 +1,39 @@
+Hataları Denetle
+Formülü Onar
+Yeniden Hesapla
+Adım Adım Değerlendir
+Öncelleri İzle
+İzleyenleri Göster
+Döngüsel Başvuruyu Bul
+Hata Uyarılarını Yönet
+Hesaplama Seçenekleri
+Hata Denetimi Kuralları
+İzleme Penceresine Ekle
+Tümünü Yoksay
+Uyarıları Sessize Al
+Ayrıntıları Göster
+Kaynak Hücreye Git
+Kuralı Devre Dışı Bırak
+Formül çubuğunda hatalı bölümü vurgular
+Hatanın kaynağına gitmek için çift tıklayın
+Bu hücredeki formül döngüsel başvuru içeriyor.
+Sıfıra bölme hatası: bölen değerini denetleyin.
+Formülde tanınmayan bir işlev adı var.
+Başvurulan hücre silinmiş, formul güncellenemiyor.
+Bu aralıkta eşleşen değer bulunamadı.
+Beklenen tür sayı, verilen tür metin.
+Dizi boyutları uyuşmadığı için işlem tamamlanamadı.
+Formül çok uzun; en fazla 8192 karakter kullanılabilir.
+Parantezler eşleşmiyor, kapanış parantezi eksik.
+Bağımsız değişkenleri ayırmak için noktalı virgül kullanın.
+Bu ad tanımlı değil; Ad Yöneticisi'nden ekleyebilirsiniz.
+Döngüsel başvuru yüz yinelemeden sonra durduruldu.
+Hesaplama zaman aşımına uğradı, yeniden denensin mi?
+Bazı hücreler hesaplanamadı, sonuçlar eksik olabilir.
+Bağlı çalışma kitabı bulunamadı, dış başvurular güncellenemedi.
+DÜŞEYARA işlevi aranan değeri bulamadı.
+EĞERHATA ile bu hatayı gizlemek ister misiniz?
+Hata denetimi tamamlandı, sorun bulunamadı.
+Üç hücrede olası hata bulundu.
+Bu hücre metin olarak biçimlendirilmiş, formül hesaplanmıyor.
+Otomatik hesaplamayı etkinleştir

@@ -1,0 +1,1 @@
+ders_programi modellerinde yapilan degisiklik sonucu eski test datasi silindi. rref #5359

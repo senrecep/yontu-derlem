@@ -1,0 +1,1 @@
+ADD HITAPEkle class'ı ve buan bağlı metodlar eklendi rrefs #5036, GH-151

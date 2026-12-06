@@ -1,0 +1,1 @@
+ADD, ders programi icin ogretim elemani zaman plani modeli olusturuldu. rref #5359

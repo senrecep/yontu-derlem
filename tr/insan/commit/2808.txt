@@ -1,0 +1,3 @@
+Update readme.md
+
+compareTo metodu ile ilgili bir örnek verildi ve Mehmet Fatih Ercik'in medium yazısı linki eklendi.

@@ -1,0 +1,40 @@
+Periyodik dönemlerde faiz ödemesi yapan kağıdın ödemesini verir
+İskonto edilmiş kağıdın yıllık ödemesini verir
+Vadesinde faiz ödemesi yapan kağıdın yıllık ödemesini verir
+Bir hazine bonosunun senet eşiti gelirini getirir
+İndirim oranı
+Bir hazine bonosunun üzerinde yazılı değeri üzerinden, 100 birimlik fiyatini getirir
+Hazine bonosu gelirini getirir
+Üzerinde $100 yazılı herbir kıymetli kağıdın ilk donem için fiyatını getirir
+İlk kupon
+İlk kupon tarihi
+Kağıdın ilk dönem gelirini getirir
+Üzerinde $100 yazılı herbir kıymetli kağıdın son donem için tek fiyatını getiri
+Son faiz
+En son faiz oranı
+Kağıdın son dönem gelirini getirir
+Periyodik olmayan dönemler için ödemelerin içsel getiri oranını getirir
+Değerler
+Tarihler
+Tahmin
+Periyodik olmayan dönemler için, ödemelerin bugünkü net değerini getirir
+Tüm yatırım kağıtları için faiz oranını döndürür
+Hesap gününden sonraki ilk kupon tarihini getirir
+Kupon dönemi başından hesap günü de dahil gün sayısını getirir
+Hesap gününden bir sonraki kupon tarihine kadarki gün sayısını getirir
+Kupon dönemi başından hesap gününe kadarki gün sayısını getirir
+Hesap gününden önceki son kupon tarihini getirir
+Hesap günü ile vade tarihi arasindaki ödenecek kupon sayısını getirir
+Anaparanin seriler halinde bilesik faiz uygulandiktan sonraki gelecekteki degerini getirir
+Esas
+Başlıca
+Çizelge
+Belirli bir dönemdeki haftaların sayısını hesaplar
+Dönemin birinci günü
+Dönemin son günü
+Hesaplama türü: Tür=0 zaman aralığı, Tür=1 takvim haftası anlamına gelir.
+Verilen zaman aralığındaki ay sayısını hesaplar.
+Dönemin birinci günü.
+Dönemin son günü.
+Hesaplama tipi: Tip=0 iki tarih arasını ifade eder, Tip=1 takvim ayını ifade eder.
+Belirlenen bir zaman aralığındaki yılları hesaplar.

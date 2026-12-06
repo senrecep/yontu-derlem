@@ -1,0 +1,3 @@
+refactor(create-cluster): remove reference to the smoke-test dir
+
+It has been decided that we separate test from build and run the two individually.

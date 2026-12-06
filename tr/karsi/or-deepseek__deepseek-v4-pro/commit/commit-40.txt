@@ -1,0 +1,3 @@
+dışa aktarılan CSV dosyasında sütun sırası değişti
+
+Bu değişiklik, dışa aktarılan CSV dosyasındaki sütunların sıralamasını değiştirmektedir. Eski sütun sırasına bağımlı olan betikler, otomasyonlar veya harici araçlar artık beklendiği gibi çalışmayabilir. Lütfen bu dosyayı tüketen tüm entegrasyonları yeni sıralamaya göre güncelleyin.

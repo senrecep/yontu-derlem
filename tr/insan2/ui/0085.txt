@@ -1,0 +1,40 @@
+WebExtension’ların chrome.storage.managed aracılığıyla ulaşabileceği ilkeleri ayarla.
+Google Workspace’e erişim izni olan etki alanlarını tanımla.
+Otomatik uygulama güncellemesini aç veya kapat.
+Özel uygulama güncelleme URL’si ayarla.
+Destekleyen web siteleri için bütünleşik kimlik doğrulamasını yapılandır.
+Listelenen kaynaklardan kullanıcıya sormadan kullanılabilecek harici protokollerin listesini tanımla.
+Arka plan güncelleyicisini aç veya kapat.
+Eklenti yöneticisine (about:addons) erişimi engelle.
+about:config sayfasına erişimi engelle.
+about:profiles sayfasına erişimi engelle.
+about:support sayfasına erişimi engelle.
+Yer imleri araç çubuğunda, yer imleri menüsünde veya bunların içindeki belli bir klasörde yer imi oluştur.
+Kısıtlama portali desteğini aç veya kapat.
+Sertifika ekle veya yerleşik sertifikaları kullan.
+Web sitelerinin çerez ayarlamasına izin ver veya verme.
+Şifrelemeleri devre dışı bırak.
+Varsayılan indirme klasörünü ayarla.
+Tarayıcının güncellenmesini engelle.
+Dahili Firefox PDF göstericisi olan PDF.js’i devre dışı bırak.
+Varsayılan tarayıcı agent’ının herhangi bir işlem yapmasını önle. Yalnızca Windows için geçerlidir. Diğer platformlarda agent yoktur.
+Geliştirici araçlarına erişimi engelle.
+Yardım menüsünden geri bildirim göndermeye olanak sağlayan komutları (“Geri bildirim gönder” ve “Aldatıcı siteyi ihbar et”) devre dışı bırak.
+Firefox Hesabı tabanlı servisleri devre dışı bırak (Sync dahil).
+Firefox Screenshots özelliğini devre dışı bırak.
+Firefox tarayıcısının araştırma yürütmesini engelle.
+Unut düğmesine erişimi engelle.
+Arama ve form geçmişini hatırlama.
+True olarak ayarlanırsa ana parola oluşturulamaz.
+Kayıtlı hesaplardaki parolaların görüntülenmesine izin verme.
+Web sayfalarını Pocket’a kaydetme özelliğini devre dışı bırak.
+Gizli gezintiyi devre dışı bırak.
+Başka tarayıcılardaki verileri içe aktarmaya olanak veren menü komutunu devre dışı bırak.
+about:support sayfasındaki “Firefox tarayıcısını yenile” düğmesini devre dışı bırak.
+Güvenli kipte yeniden başlatma özelliğini devre dışı bırak. Not: Güvenli kipe girmek için kullanılan Shift tuşu, Windows'ta ancak Grup İlkesi ile devre dışı bırakılabilir.
+Kullanıcının belli güvenlik uyarılarını görmezden gelmesini engelle.
+Resimler için “Masaüstü arka planı olarak ayarla” menü komutunu devre dışı bırak.
+Tarayıcının sistem eklentilerini kurmasını ve güncellemesini engelle.
+Telemetri’yi kapat.
+Varsayılan olarak yer imleri araç çubuğunu göster.
+Varsayılan olarak menü çubuğunu göster.

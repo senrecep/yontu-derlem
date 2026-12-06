@@ -1,0 +1,40 @@
+Göstergenin grafiğin üzerine bindirilip bindirilmeyeceğini belirtir.
+Kapla
+Saat yönünde
+Dilim çizelgelerindeki parçaların yerleşimi için varsayılan yön saat yönünün tersidir. Saat yönüne onay kutusunun seçimiyle parçaların çizimi ters yöne çevrilir.
+Yönelim
+Dilim ve halka grafiklerinde başlama açısını ayarlamak için, çemberin etrafındaki küçük noktayı çember boyunca sürükleyin, veya çember üzerindeki herhangi bir noktaya tıklayın. Başlama açısı çizilecek ilk parçanın matematiksel açı pozisyonudur. 90 derece değeri ilk parçayı saat 12 yönünde çizer. 0 derece saat 3 pozisyonunda başlar.
+Başlama açısını 0 ve 359 derece arasında girin. Ayrıca görüntülenen değeri değiştirmek için oklara tıklatabilirsiniz.
+Başlangıç Açısı
+Gizli hücrelerin değerlerini dahil et
+Çizim Seçenekleri
+Bir veri aralığı seçin
+Veri aralığı:
+Çizelgenizde bulunmasını istediğiniz veri aralığını girin. Calc'da veri aralığını seçerken iletişimi küçültmek için, Veri aralığını seçin düğmesine tıklayın.
+Satırdaki veri serisi
+Verilerini seçilmiş aralıktaki birbirini takip eden satırlardan alan veri serileri: Dağılım çizelgeleri için, ilk veri serileri bütün veri serileri için x-değerlerini içerecektir. Bütün diğer veri serileri y-değerleri olarak kullanılır, her biri bir seri olarak değerlendirilir.
+Sütundaki veri serisi
+Verilerini seçilmiş aralıktaki birbirini takip eden sütunlardan alan veri serileri: Dağılım çizelgeleri için, ilk veri sütunu bütün veri serileri için x-değerlerini içerecektir. Bütün diğer veri sütunları y-değerleri olarak kullanılır, her biri bir sütun olarak değerlendirilir.
+İlk satır etiket olsun
+Sütunlardaki veri serileri için: Aralıktaki ilk satır veri serilerinin isimleri olarak kullanılır. Satırlardaki veri serileri için: Aralıktaki ilk satır kategoriler olarak kullanılır. Kalan satırlar veri serilerini ihtiva eder. Eğer bu onay kutusu işaretli değilse bütün satırlar veri serileri olur.
+İlk sütün etiket olsun
+Sütunlardaki veri serileri için: Aralıktaki ilk sütun veri serilerinin isimleri olarak kullanılır. Satırlardaki veri serileri için: Aralıktaki ilk sütun kategoriler olarak kullanılır. Kalan sütunlar veri serilerini ihtiva eder. Eğer bu onay kutusu işaretli değilse bütün sürunlar veri sütunları olur.
+Zaman temelli grafik
+Tablo Dizinini Başlat
+Tablo Dizinini Sonlandır
+Küçük ve büyük değerlerin eksende nerede görüntüleneceğini belirler. Seçili değilse matematiksel yön kullanılır.
+Logaritma ölçeği
+Eksenin logaritmik olarak altbölümlere ayrılmasını istediğinizi belirler.
+Otomatik
+Metin
+Tarih
+Bazı eksen tipleri için, ekseni biçimlenirirken metin veya tarih olarak veya türü otomatik olarak belirlemeyi seçebilirsiniz.
+En Az
+En fazla
+Eksenin başlangıcı için değer alt sınırını tanımlar.
+Eksenin sonu için değer üst sınırını tanımlar.
+Çözünürlük
+Günler
+Aylar
+Yıllar
+Ayırma duyarlılığının gün, ay veya yıl olarak aralık adımları olarak gösterilmesi ayarlanabilir.

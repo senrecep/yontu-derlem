@@ -1,0 +1,3 @@
+Fix erb linting errors
+
+There are a few erb linting errors which have crept into CI. This is the fix.

@@ -1,0 +1,37 @@
+Para Transferi
+Gönder
+İptal
+Onayla
+Kaydet
+Yeni Alıcı Ekle
+Alıcı Hesapları
+Sık Kullanılanlar
+Son İşlemler
+Gönderen Hesap Seç
+IBAN veya Hesap No
+Transfer Tutarı
+Açıklama (Opsiyonel)
+Anında Transfer
+Planlı Transfer
+Tekrarlayan Ödeme
+Döviz Cinsi Seç
+Tarih Seç
+Saat Seç
+Özet ve Onayla
+SMS ile Doğrula
+3D Secure Onayı Bekleniyor
+İşlem Ücreti: 0 TL
+Günlük Kalan Limit: 25.000 TL
+Minimum tutar: 10 TL
+Maksimum tutar: 50.000 TL
+Hata: Geçersiz IBAN. Lütfen 24 haneli IBAN girin.
+Hata: Yetersiz bakiye. Lütfen tutarı veya hesabı kontrol edin.
+Hata: Günlük transfer limitiniz aşıldı.
+Hata: Alıcı hesabı bulunamadı.
+Hata: Ağ bağlantısı kesildi. Lütfen tekrar deneyin.
+Hata: Oturumunuz sona erdi. Tekrar giriş yapın.
+İpucu: Alıcının adını IBAN ile eşleştirerek emin olun.
+İpucu: Sık kullandığınız hesapları "Sık Kullanılanlar"a ekleyin.
+İpucu: Planlı transferlerle ödemelerinizi otomatikleştirin.
+Uyarı: Bu işlem geri alınamaz. Devam etmek istediğinize emin misiniz?
+Başarılı: Transferiniz tamamlandı, alıcıya ulaştı.

@@ -1,0 +1,8 @@
+isilanlari.py dosyasında dış anahtar olarak alınan sirketname ile şirket
+tablosuna başvuruldu.  ON DELETE CASCADE ve ON UPDATE CASCADE komutları
+kullanılarak tablolar arası senkronizasyon sağlandı. server.py
+dosyasında isilanlari kısmı dış anahtara uygun hale getirilip
+düzenlendi. Isilanlari için isilanlari.html ve ilan_guncelleme.html
+dosyalarında seçim kutusu eklenerek dış anahtarla başvurulan şirket
+isimlerinin seçilmesi sağlandı. Ekleme, silme ve güncelleme işlemleri
+dış anahtar için test edildi.

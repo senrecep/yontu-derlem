@@ -1,0 +1,3 @@
+[feature] - [169] - [semver:minor] - Diary Update
+
+5 Ağustos Cuma gününün günlüğü eklendi.

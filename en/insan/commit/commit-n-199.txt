@@ -1,0 +1,4 @@
+Update naming on fraud auditing dashboard
+
+In keeping with legal advice we are updating the nomenclature to
+Duplicate candidate matches

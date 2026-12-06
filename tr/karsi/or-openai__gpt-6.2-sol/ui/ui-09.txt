@@ -1,0 +1,35 @@
+Fotoğraf aç
+Yeni proje
+Son kullanılanlar
+Farklı kaydet
+Dışa aktar
+Kırp
+Sola döndür
+Yatay çevir
+Arka planı kaldır
+Katmanı çoğalt
+Katmanı gizle
+Katmanları birleştir
+Fırça boyutu
+Kenarları yumuşat
+Beyaz dengesi
+Gölgeleri aç
+Parlak alanları kıs
+Otomatik düzelt
+Seçimi tersine çevir
+Seçimi kaldır
+Geri al
+Yinele
+Ekrana sığdır
+Önceki hâlini görmek için basılı tutun.
+Kırpma alanını ayarlamak için köşeleri sürükleyin.
+En boy oranını korumak için Shift tuşunu basılı tutun.
+Görüntüyü kaydırmak için boşluk tuşunu basılı tutup sürükleyin.
+Fırçanın etkisini azaltmak için opaklığı düşürün.
+Renk seçmek için fotoğrafta bir noktaya tıklayın.
+Bu dosya biçimi desteklenmiyor.
+Fotoğraf açılamadı. Dosya bozuk olabilir.
+Bu katman kilitli. Düzenlemek için kilidini açın.
+Kaydetmek için yeterli disk alanı yok.
+Dışa aktarma başarısız oldu. Yeniden deneyin.
+Kaydedilmemiş değişiklikler var. Çıkmadan önce kaydetmek ister misiniz?

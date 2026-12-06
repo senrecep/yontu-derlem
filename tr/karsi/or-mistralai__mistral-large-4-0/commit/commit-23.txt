@@ -1,0 +1,3 @@
+test: test verisi üreten betiği yeniden yaz
+
+Eski betik karmaşık ve bakımı zordu; daha okunabilir ve genişletilebilir bir yapıya taşındı.

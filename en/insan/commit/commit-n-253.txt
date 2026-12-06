@@ -1,0 +1,7 @@
+Add additional metadata to SAML Auth event (#5847)
+
+**Why:** Because we want to ensure that partners won't run into issues
+when we launch the IALMAX implementation using the Comparison attribute
+of the RequestedAuthnContext element in the auth request. This will
+allow us to analyze how partners are sending us their SAML requests and
+can also be used for troubleshooting in the future.

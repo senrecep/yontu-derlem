@@ -1,0 +1,1 @@
+Firebase cloud fonksiyonlarının lokasyonu değiştirildi, modüllere güncellemele

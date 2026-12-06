@@ -1,0 +1,38 @@
+Bağlan
+Kaydet
+İptal
+Ağı unut
+Parolayı göster
+Gelişmiş ayarlar
+Bağlantıyı test et
+Gizli ağ ekle
+Kablosuz ağlar
+Ethernet
+VPN yapılandırması
+Proxy ayarları
+Veri kullanımı
+Uçak modu
+Ağ profilleri
+IP ayarlarını düzenle
+DNS sunucusu ekle
+MAC adresini kopyala
+Mevcut ağları listelemek için taramayı başlatın
+Bağlantı hızınızı ölçmek için testi çalıştırın
+Statik IP ataması yapmadan önce ağ yöneticinize danışın
+VPN bağlantısı etkinleştirildiğinde tüm veri trafiğiniz şifrelenir
+DNS değişiklikleri internet hızınızı etkileyebilir, dikkatli olun
+Bu ağa her seferinde otomatik bağlanmak için profili kaydedin
+Gizli ağlar taramada görünmez, ağ adını el ile girmeniz gerekir
+Wi-Fi sinyali zayıf, yönlendiriciye yaklaşmayı deneyin
+Bağlantı başarısız oldu. Lütfen parolayı kontrol edip tekrar deneyin.
+IP adresi alınamadı. Yönlendiricinizi yeniden başlatın.
+DNS sunucusu yanıt vermiyor. Alternatif bir DNS adresi girin.
+Bağlantı zaman aşımına uğradı. Lütfen daha sonra tekrar deneyin.
+Geçersiz proxy adresi. Lütfen adresi ve bağlantı noktasını kontrol edin.
+VPN sunucusuna bağlanılamadı. Sunucu adresini ve kimlik bilgilerini doğrulayın.
+Sertifika doğrulama hatası. Bağlantı güvenli değil.
+Wi-Fi donanımı devre dışı. Cihaz ayarlarından etkinleştirin.
+Bu ağ profili silinecek. Devam etmek istiyor musunuz?
+Ağ ayarları sıfırlanacak. Tüm kayıtlı ağlar silinecek.
+Kablosuz ağ taraması tamamlandı.
+Bağlantı hızı: yavaş

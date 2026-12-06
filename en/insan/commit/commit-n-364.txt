@@ -1,0 +1,13 @@
+Add banner when redirected from CF/DM
+
+When visitors are redirected from the soon-to-be-deprecated Capital
+Framework and Design Manual websites, the landing URLs will have certain
+query string parameters:
+
+?utm_medium=redirect&utm_source=capitalframework
+?utm_medium=redirect&utm_source=designmanual
+
+When this traffic comes in, we want to show a banner to users to let
+them know they've been redirected.
+
+This change adds that banner using JavaScript.

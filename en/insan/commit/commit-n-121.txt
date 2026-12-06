@@ -1,0 +1,3 @@
+docs: Adding new runbook for k8 deprecated versions
+
+Runbook details a tool called kubent that helps identify deprecated versions within a cluster that will have to be upgraded before moving to a newer kubernetes version

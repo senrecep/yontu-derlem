@@ -1,0 +1,3 @@
+Update lib/scripts/sso.sh
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

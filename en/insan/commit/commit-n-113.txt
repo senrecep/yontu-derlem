@@ -1,0 +1,3 @@
+test: :zap: Add wait function for certificate creation
+
+This will allow us to provide a valid number of retries rather than a vague finger in the air sleep statement.

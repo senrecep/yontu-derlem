@@ -1,0 +1,2 @@
+Kisiler eklendi. Logo gimp`te hazirlandi ve projeye eklendi. HTML ve
+CSS`te degisiklikler yapildi.

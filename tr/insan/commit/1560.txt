@@ -1,0 +1,1 @@
+gereksiz satirlar kaldirildi ve fetch yerine axios'a geçildi

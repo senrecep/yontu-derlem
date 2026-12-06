@@ -1,0 +1,4 @@
+navigation collapse olduğunda landing page css değişimi
+
+navigation collapse olduğunda landing page css değişimi javascript ile
+yapıldı, mevcut foksiyone ekleme ve css'e ek yazıldı

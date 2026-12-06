@@ -1,0 +1,3 @@
+Add new status "Scheduled"
+
+For the next cycle before Find is open, courses which are ready to be published show the status "Scheduled"

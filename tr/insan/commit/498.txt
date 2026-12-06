@@ -1,0 +1,4 @@
+rabbit mq message log kütaüphanesi düzenlendi, gereksiz sayfa ve kodlar temizlendi, namespace orginize edildi
+
+rabbit mq message log kütaüphanesi düzenlendi, gereksiz sayfa ve kodlar
+temizlendi, namespace orginize edildi

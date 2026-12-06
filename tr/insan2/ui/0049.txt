@@ -1,0 +1,40 @@
+Satır ekle
+Yeni satır ekle
+Varsayılan değer
+Bütün yeni kayıtlar da gösterilecek varsayılan değeri seçin. Eğer bu alana varsayılan bir değer atanmaz ise, boş değer bölümünü seçin.
+Bu alan için varsayılan değeri girin. Tabloya sonradan veri girdiğinizde, seçilmiş alan için her yeni kayıtta bu dizin kullanılmış olacaktır. Bu nedenle, aşağıda girilmesi gereken hücre formatına karşılık gelmelidir.
+İzin verilen maksimum metin uzunluğunu giriniz.
+Sayı biçimini girin.
+Bu alanın içerebileceği veri uzunluğunu belirleyin. Eğer ondalık alansa, en büyük sayı uzunluğunu, ikilik bir alansa, veri bloğunun uzunluğunu girin. Bu veritabanında, girilen değer tanımlanan sınırları aşarsa, bu değerlere göre düzenlenecektir.
+Bu alanda izin verilen en fazla ondalık hane sayısını belirtin.
+Burası geçerli biçimde verinin nasıl görüneceğini gösterir (biçimi değiştirmek için sağdaki düğmeyi kullanın).
+Burası verinin çıktı biçimini belirlediğiniz yerdir.
+Eğer bu alan Otomatik Artırmalı değerden oluşuyorsa seçin. Bu türün alanlarına veri giremezsiniz. Gerçek bir değer otomatik olarak yeni kayıt içine eklenecektir (önceki kayıt artımından sonuca).
+Tablo kaydedilemiyor, çünkü "$column$" iki kere kullanıldı.
+"$column$" sütunu birincil anahtara aittir. Eğer sütunu silerseniz birincil anahtar da silinecektir. Sütunu silmek istediğinizden emin misiniz?
+Birincil Anahtar Etkilendi
+Sütun
+Devam edilsin mi?
+Bağlantı sorunları sebebi ile tablo kaydedilemedi.
+Veri kaynağı silinmiş olduğu için tablo süzgeci ayarlanamadı.
+Bir tablonun dizinlerini düzenleme yapmadan önce onu kaydetmeniz gerekir. Değişiklikler şimdi kaydedilsin mi?
+Birincil anahtar yok
+Bu veritabanında bir kaydı belirleyebilmek için benzersiz bir dizin veya birincil anahtar gereklidir. Ancak bu yapı kurallarının sağlanması durumunda bu tabloya veri girebilirsiniz. Birincil anahtar yaratılsın mı?
+"$column$" sütunu değiştirilemedi. Bunun yerine sütun silinip, yeni biçimle eklensin mi?
+Tablo tasarımını kaydederken hata
+Otomatik artırma alanı için SQL cümlesi gir. Bu cümle tablo oluşturulduğunda doğrudan veritabanına transfer edilmiş olacak.
+Tür bilgisi veri tabanından alınamadı. Tablo tasarımı veri kaynağında mevcut değildir.
+alan adını değiştir
+alan türünü değiştir
+alan açıklamasını değiştir
+alan niteliğini değiştir
+Veri kaynağı "$name$" 'e bağlanmak için parola gerekiyor.
+Dizin $path$ yok. Oluşturulsun mu?
+Bu dosya var. Üzerine yazılsın mı?
+Klasör
+Veritabanı özellikleri
+Veri Kaynağı Özellikleri: #
+Varolan bir veritabanına bağlanmak için 'Varolan veritabanına bağlan' seçeneğini seçin.
+Program kütüphanesi #lib# yüklenemedi ya da bir hata meydana geldi. ODBC veri kaynağı seçimi kullanır olmayabilir.
+Veri kaynağının türü, bu platformda desteklenmiyor. Ayarlarını değiştirmenize izin verilir, fakat büyük ihtimalle veritabanınıza bağlanamazsınız.
+#1 belirlenmeli.

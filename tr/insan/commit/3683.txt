@@ -1,0 +1,1 @@
+terfisi gelen personel icin modele gerekli fieldlar eklendi, layz property methodlar yazildi rref #5275

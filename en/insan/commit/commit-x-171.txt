@@ -1,0 +1,4 @@
+[INTERNAL] package.json: Temporarily point @ui5/project dependency to GitHub repository
+
+Required to get API changes from @ui5/project and to make a release of
+@ui5/builder possible

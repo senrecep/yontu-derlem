@@ -1,0 +1,1 @@
+ADD, Generic DataGrid'e geçildi. View metodları düzeltildi. rref #5436

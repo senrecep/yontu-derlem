@@ -1,0 +1,25 @@
+{ $name } kişisine şifrelenmemiş bir ileti göndermeye çalıştınız. İlke gereği, şifrelenmemiş iletilere izin verilmiyor.
+Özel bir görüşme başlatılmaya çalışılıyor. Özel görüşme başladığında mesajınız yeniden gönderilecektir.
+İletiniz şifrelenirken bir hata oluştu. İleti gönderilmedi.
+{ $name } sizinle olan şifrelenmiş bağlantısını kapattı. Yanlışlıkla şifrelememiş mesaj göndermenizi önlemek için mesajınız gönderilmedi. Lütfen şifrelenmiş görüşmeyi sonlandırın veya yeniden başlatın.
+{ $name } ile özel görüşme ayarlanırken bir hata oluştu.
+Kendi OTR mesajlarınızı alıyorsunuz. Ya kendinizle konuşmaya çalışıyorsunuz ya da birileri mesajlarınızı size geri yansıtıyor.
+{ $name } kişisine son ileti yeniden gönderildi.
+{ $name } kişisinden alınan şifrelenmiş ileti, şu anda gizli iletişim kurmadığınız için okunamıyor.
+{ $name } kişisinden okunamayan bir şifrelenmiş ileti aldınız.
+{ $name } kişisinden hatalı oluşturulmuş bir veri iletisi aldınız.
+{ $name } kişisinden heartbeat alındı.
+{ $name } kişisine heartbeat gönderildi.
+OTR kullanarak görüşmenizi korumaya çalışırken beklenmeyen bir hata oluştu.
+{ $name } kişisinden tanınmayan bir OTR iletisi aldınız.
+{ $name }, farklı bir oturuma yönelik bir ileti gönderdi. Birden çok kez oturum açtıysanız iletiyi başka bir oturum almış olabilir.
+{ $name } kişisiyle gizli görüşme başladı.
+{ $name } kişisiyle, şifrelenmiş ancak doğrulanmamış görüşme başlatıldı.
+{ $name } kişisiyle şifrelenmiş görüşme başarıyla yenilendi.
+İleti şifrelenirken bir hata oluştu.
+Bu verileri beklemeyen { $name } kişisine şifrelenmiş veriler gönderdiniz.
+Okunamayan bir şifrelenmiş ileti gönderdiniz.
+Hatalı oluşturulmuş bir veri iletisi gönderdiniz.
+[yeniden gönderildi]
+{ $name } sizinle şifrelenmiş görüşmeyi sonlandırdı. Siz de aynısını yapmalısınız.
+{ $name } kayıt dışı (OTR) bir şifrelenmiş görüşme yapmak istiyor. Ancak bunu destekleyecek bir eklentiniz yok. Daha fazla bilgi için https://en.wikipedia.org/wiki/Off-the-Record_Messaging adresine bakabilirsiniz.

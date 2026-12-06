@@ -1,0 +1,1 @@
+Firebase database den Firestore ye geçiş, beğeni durumu değiştiğinde UI güncellemesi

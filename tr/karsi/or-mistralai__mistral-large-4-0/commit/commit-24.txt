@@ -1,0 +1,3 @@
+fix(fatura): PDF çıktısında vergi tutarının hatalı yuvarlanması
+
+Muhasebe ekibi, manuel olarak kesilen bir faturayı incelerken PDF'teki KDV tutarının sistem ekranındaki tutarla 1 kuruş farklı olduğunu fark etti. İncelemede, PDF oluşturulurken tutarın kuruş basamağında yanlış yuvarlama kuralı uygulandığı (yuvarlama yönünün beklenden farklı olduğu) görüldü. Tutar artık her iki yerde de aynı şekilde hesaplanıyor ve PDF ile ekran çıktıları birebir uyumlu hale geldi.

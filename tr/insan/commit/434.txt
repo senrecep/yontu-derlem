@@ -1,0 +1,3 @@
+browser dil tercihine göre default language ayarlanması
+
+browser dil tercihine göre default language ayarlanması

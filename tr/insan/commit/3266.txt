@@ -1,0 +1,1 @@
+K nearest neigbors algoritması konu özeti eklendi

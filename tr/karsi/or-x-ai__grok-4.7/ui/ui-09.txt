@@ -1,0 +1,44 @@
+Kırp
+Döndür
+Yatay çevir
+Dikey çevir
+Parlaklığı ayarla
+Kontrastı artır
+Doygunluğu azalt
+Keskinleştir
+Bulanıklaştır
+Kırmızı gözü kaldır
+Arka planı sil
+Katman ekle
+Katmanı birleştir
+Seçimi tersine çevir
+Serbest dönüştür
+Perspektifi düzelt
+Renk dengesini aç
+Eğriler
+Düzeyler
+Filtre galerisi
+Dışa aktar
+Farklı kaydet
+Son değişikliği geri al
+Yinele
+Izgarayı göster
+Cetvelleri gizle
+Yakınlaştır
+Uzaklaştır
+Tuvale sığdır
+Gerçek boyutta göster
+Seçili alanı kopyala
+Panoya yapıştır
+Efekt yoğunluğunu sürükleyerek ayarlayın
+Shift tuşuna basılı tutarak oranı koruyun
+Katmanı sürükleyerek sıralamayı değiştirin
+Fırça boyutunu köşeli parantez tuşlarıyla değiştirin
+Dosya biçimi desteklenmiyor
+Görüntü açılamadı, dosya bozuk olabilir
+Yeterli bellek yok, işlem iptal edildi
+Değişiklikler kaydedilmedi
+Dışa aktarma tamamlanamadı
+Seçim boş, önce bir alan işaretleyin
+Bu filtre yalnızca RGB görüntülerde çalışır
+Katman kilitli, önce kilidi kaldırın

@@ -1,0 +1,40 @@
+Rapor gönderilirken bir hata oluştu. Lütfen daha sonra tekrar deneyin.
+Site düzeldi mi? Bize bildirin
+Sıkı
+Özel
+Standart
+Gelişmiş izlenme koruması hakkında daha fazla bilgi
+Bu sitede gelişmiş izlenme koruması AÇIK
+Bu sitede gelişmiş izlenme koruması KAPALI
+Site çalışmıyor mu?
+Neden?
+Bunları engellemek bazı web sitelerini kısmen bozabilir. Takipçiler engellendiğinde bazı düğmeler, formlar ve giriş alanları çalışmayabilir.
+Korumalar kapalı olduğu için bu sitedeki tüm takipçiler yüklendi.
+Bu sayfada Firefox tarayıcısının tanıdığı bir takipçi tespit edilmedi.
+Takip amaçlı içerikler
+Sosyal medya takipçileri
+Kripto madencileri
+Parmak izi toplayıcılar
+Engellendi
+İzin verildi
+Bulunmadı
+Koruma ayarları
+Korumalar panosu
+Aşağıdakilerle ilgili sorun yaşıyorsanız korumaları kapatın:
+Giriş alanları
+Formlar
+Ödemeler
+Yorumlar
+Videolar
+Rapor gönderin
+Bu çerezler, internette yaptığınız şeyler hakkında veri toplamak için sizi siteden siteye takip eder. Reklam verenler ve analiz şirketleri gibi üçüncü taraflar tarafından yerleştirilirler.
+Kripto madencileri sayısal para madenciliğinde bulunmak için sisteminizin hesaplama gücünü kullanır. Kripto madencilik betikleri pilinizi tüketir, bilgisayarınızı yavaşlatır ve elektrik faturanızı kabartabilir.
+Parmak izi toplayıcılar profilinizi oluşturmak için tarayıcı ve bilgisayarınızdaki ayarları toplar. Bu dijital parmak izini kullanarak farklı web siteler arasında sizi takip edebilirler.
+Web siteleri; takip kodu içeren harici reklamlar, videolar ve başka içerikler yükleyebilir. Takip amaçlı içerikleri engellemek sitelerin daha hızlı yüklenmesini sağlayabilir ama bazı düğmeler, formlar ve giriş alanları çalışmayabilir.
+Sosyal ağlar, internette yaptıklarınızı, gördüklerinizi ve izlediklerinizi takip etmek için diğer web sitelerine takipçiler yerleştirirler. Bu sayede sosyal medya şirketleri, sosyal medya profillerinizde paylaştıklarınızdan çok daha fazla şey öğrenebilir.
+Aşağıda işaretlenen bazı takipçilerle etkileşimde bulunduğunuz için bu sayfadaki engellemeleri kısmen kaldırıldı.
+Daha fazla bilgi al
+Takipçi engellemesi kısmen kaldırıldı
+Koruma ayarlarını yönet
+Bozuk Bir Siteyi Bildirin
+Bazı takipçileri engellemek bazı web sitelerinde sorunlara yol açabilir. Bu sorunları bize bildirirseniz Firefox tarayıcısını iyileştirme şansımız olur. Bu rapor, sayfanın adresini ve tarayıcı ayarlarınızla ilgili bilgileri Mozilla’ya gönderir. Daha fazla bilgi alın

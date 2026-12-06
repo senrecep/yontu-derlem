@@ -1,0 +1,1 @@
+modal kapandığında değerlerin (bazilari) sifirlanması eklendi

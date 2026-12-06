@@ -1,0 +1,6 @@
+Deprecate duplicate CFGOVPage.parent() method (#7128)
+
+The CFGOVPage.parent() method duplicates functionality already
+available via the base treebeard Node.get_parent() method.
+
+This commit also removes an unnecessary app_label on v1.CFGOVPage.

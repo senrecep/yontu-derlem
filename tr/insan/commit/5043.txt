@@ -1,0 +1,5 @@
+Tasarımsal Eklemeler
+
+-Yeni üstbar eklendi.
+-Maximize olayı düzeltildi.
+-Form sayfalarının isimleri düzeltildi.

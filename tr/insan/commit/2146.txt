@@ -1,0 +1,3 @@
+Birim modeline curriculumable adında scope ekle
+
+Müfredat oluşturabilecek birimlere erişmek amacıyla oluşturulmuştur.

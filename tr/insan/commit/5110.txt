@@ -1,0 +1,1 @@
+[feature]-[530]-[semver:minor]-README.md dosyası güncellendi

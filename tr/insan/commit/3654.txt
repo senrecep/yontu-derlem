@@ -1,0 +1,1 @@
+Kullanilmayan okutman ders ucreti goruntuleme viewi kaldirildi.

@@ -1,0 +1,9 @@
+Improve search result snippet rendering
+
+Sort highlighted search result matches by longest first and dynamically
+set minimum match character lengths to 1/2 the length of the user's query
+to reduce fuse.js noise.
+
+See: https://github.com/cfpb/ctrl-f/commit/9eade56656e3cd0384b0b667f43da78aa6b9c1d8
+Fixes: https://github.local/CFPB/1071-data-collection/issues/245
+Fixes: https://github.local/CFPB/1071-data-collection/issues/246

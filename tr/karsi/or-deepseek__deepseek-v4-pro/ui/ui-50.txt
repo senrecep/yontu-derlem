@@ -1,0 +1,40 @@
+Kaynağı Ekle
+RSS Bağlantısını Yapıştır
+Kaynak Adı (Opsiyonel)
+Test Et
+İptal
+Kaydet
+Kaynak Ekleme Sihirbazı
+Url'yi buraya girin...
+Örnek: https://site.com/rss
+Kaynak zaten mevcut
+Geçersiz URL formatı
+Bağlantı kurulamadı, sunucuya ulaşılamıyor
+Kanal bilgisi alınamadı
+Bu kaynak başarıyla eklendi
+Son eklenen kaynaklar
+Önerilen kaynakları keşfet
+Tarama geçmişi
+Hızlı ekle
+QR kodu ile ekle
+Panodan Al
+URL kopyala
+Hata raporla
+Geri bildirim gönder
+Ayarlar
+Kategori seç
+Yeni klasör oluştur
+Mevcut klasöre ekle
+RSS doğrulanıyor...
+Besleme ayrıştırılamadı
+Lütfen internet bağlantınızı kontrol edin
+Eksik veya hatalı alan
+İçerik boş olamaz
+URL çok uzun
+Kaynağa zaten abonesiniz
+Yeniden dene
+Daha sonra hatırlat
+Kaynak silinsin mi?
+Varsayılan kaynaklarım
+Yedeklemeden geri yükle
+Özel etiketler ekle

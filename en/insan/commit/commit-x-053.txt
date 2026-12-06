@@ -1,0 +1,3 @@
+Purge existing metrics at the beginning of a new run
+
++ In order to avoid keeping stale values as we now allow reconnection

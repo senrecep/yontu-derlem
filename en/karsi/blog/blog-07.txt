@@ -1,0 +1,11 @@
+For almost seven years, I opened the same editor every morning without thinking about it. My fingers knew every shortcut. My config file was a small museum of plugins I'd installed once and never touched again. It wasn't perfect, but it was home.
+
+Then, a few weeks ago, a coworker showed me their setup, and I got curious. I told myself it was just a weekend experiment. That wasn't true.
+
+The first few days were rough. I kept hitting the wrong keys and closing tabs I still needed. Simple things, like jumping to a file, suddenly took real thought. I felt like a beginner again, which was humbling and a little annoying.
+
+But somewhere around day five, something clicked. The new editor felt lighter. I stopped hunting for plugins and just wrote code. I even deleted half the settings I'd carried over, because I didn't actually need them.
+
+I'm not here to tell you to switch. Your old editor is probably fine. Still, it's refreshing to shake up a habit you'd stopped noticing. It reminded me that comfort and progress aren't always the same thing.
+
+Now, if only my fingers would stop reaching for the old shortcuts.

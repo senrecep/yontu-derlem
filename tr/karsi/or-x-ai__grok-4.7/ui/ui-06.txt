@@ -1,0 +1,50 @@
+Güncellemeleri denetle
+Şimdi güncelle
+Güncellemeyi ertele
+Daha sonra hatırlat
+Güncellemeyi indir
+Kurulumu başlat
+Kurulumu duraklat
+Kurulumu iptal et
+Yeniden başlat ve kur
+Yeniden başlatmayı ertele
+Ayrıntıları göster
+Sürüm notlarını görüntüle
+Güncelleme geçmişi
+Otomatik güncellemeler
+Yalnızca indir, kurma
+Arka planda denetle
+Güncelleme kanalı
+Kararlı sürüm
+Beta kanalı
+Güncellemeyi atla
+Bu sürümü yok say
+İndirmeyi sürdür
+İndirmeyi durdur
+Önbelleği temizle
+Güncellemeyi doğrula
+Onar ve yeniden dene
+Ayarları aç
+Bildirimleri kapat
+Yeni bir sürüm hazır
+Güncelleme indiriliyor
+Kurulum tamamlandı
+Yeniden başlatma gerekiyor
+Bağlantı kurulamadı
+Sunucuya ulaşılamıyor
+İndirme yarıda kesildi
+Dosya bütünlüğü doğrulanamadı
+Yeterli disk alanı yok
+Güncelleme paketi bozuk
+Kurulum izinleri yetersiz
+Bu sürüm artık desteklenmiyor
+Güncelleme bulunamadı
+Denetleme zaman aşımına uğradı
+İmza doğrulaması başarısız
+Kurulum geri alınıyor
+Önceki sürüme dön
+Güncellemeyi şimdi uygulamak için yeniden başlatın
+İndirme sırasında ağ bağlantınız kesildi
+Güncelleme, açık uygulamalar kapatıldıktan sonra kurulacak
+Bu güncelleme zorunludur ve ertelenemez
+Son denetleme başarısız oldu; yeniden deneyin

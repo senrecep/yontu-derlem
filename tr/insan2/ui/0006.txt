@@ -1,0 +1,40 @@
+Bu profil artık doğru olmayabilir
+Ekran Kalibrasyonu
+Başlat
+Sürdür
+Tamam
+Kalibrasyon ekran renk ayarlarınızı yönetebileceğiniz bir profil üretecektir. Kalibrasyon için ne kadar vakit harcarsanız, renk profiliniz o kadar kaliteli olacaktır.
+Kalibrasyon esnasında bilgisayarınızı kullanamayacaksınız.
+Kalite
+Yaklaşık Süre
+Kalibrasyon Kalitesi
+Kalibrasyon için kullanılacak algılayıcı aygıtını seçin.
+Kalibrasyon Aygıtı
+Bağlı olan ekran türünü seçin.
+Ekran Türü
+Ekran için bir hedef beyaz nokta seçin. Çoğu ekran D65 parlaklığına ayarlanmalıdır.
+Profil Beyaznoktası
+Lütfen ekran parlaklığını kişisel tercihinize göre ayarlayın. Renk yönetimi ayarladığınız düzeyde en doğru olacaktır.
+Alternatif olarak, bu aygıt için diğer profillerde kullanılan parlaklık düzeyini kullanabilirsiniz.
+Ekran Parlaklığı
+Bir renk profilini farklı bilgisayarlarda kullanabilir ya da farklı ışıklandırma koşulları için bile profiller oluşturabilirsiniz.
+Profil Adı:
+Profil Adı
+Profil başarıyla yaratıldı!
+Profil kopyala
+Yazılabilir ortam gerekir
+Profil ekle
+İnternet bağlantısı gerektirir
+Profili GNU/Linux, Apple OS X ve Microsoft Windows sistemleri üzerinde nasıl kullanacağınıza dair bu yönergeleri faydalı bulabilirsiniz.
+Özet
+Profil Ekle
+Dosyayı İçe Aktar…
+Ekle
+Bazı sorunlar tespit edildi. Bu profil düzgün çalışmayabilir. Ayrıntıları göster.
+Her aygıt, renk yönetimleri için güncel bir renk profiline gereksinim duyar.
+Daha çoğunu öğren
+Renk yönetimi hakkında daha çok bilgi edin
+Tüm kullanıcılar için ayarla
+Bu profili bilgisayardaki tüm kullanıcılar için geçerli yap
+Etkinleştir
+Kalibrasyon…

@@ -1,0 +1,5 @@
+"popup" sınıfı "table_popup" olarak güncellendi.
+
+Gereksiz açıklama satırları çıkartıldı.
+Eklentiler için "text-transform: uppercase" özelliği eklendi.
+JQUERY ile konum belirleme özelliği eklendi.

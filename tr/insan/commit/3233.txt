@@ -1,0 +1,1 @@
+operatorler konusu icinde tablolarda bulunan syntax hataları düzeltildi, eksik kisimlar eklendi

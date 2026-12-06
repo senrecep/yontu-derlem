@@ -1,0 +1,5 @@
+Ensure gulp tests return Promises
+
+Fixes a couple of instances where Jest test functions were creating
+`Promise`s without returning them, so the test runner would get confused
+about which test was failing.

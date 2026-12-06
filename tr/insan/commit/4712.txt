@@ -1,0 +1,1 @@
+Kod stili tüm katkı sağlayanlarda ortak olması için projeye eklendi (Google AOSP stili)

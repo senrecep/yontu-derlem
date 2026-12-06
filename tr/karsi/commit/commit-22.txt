@@ -1,0 +1,6 @@
+Başarısız işler için yeniden deneme mekanizması ekle
+
+Başarısız olan işler artık hemen hata olarak işaretlenmiyor. Kalıcı
+hata sayılmadan önce en fazla üç kez yeniden deneniyor. Böylece ağ
+kesintisi gibi geçici sorunlar yüzünden işler gereksiz yere başarısız
+olmuyor.

@@ -1,0 +1,7 @@
+Geçen hafta hayatımın en yıpratıcı ama bir o kadar da komik yazılım maceralarından birini yaşadım. Yeni geliştirdiğim projede her şey tıkır tıkır işliyordu; ta ki kullanıcı profilini güncelleme butonuna basana kadar. Ekranda beliren o anlamsız hata kodu, tam dört gün boyunca kabusum oldu.
+
+İlk gün "Aman canım, en fazla yarım saate çözerim" kibriyle oturdum bilgisayarın başına. Kodları satır satır okudum, veritabanı bağlantılarını deştim, yetmedi API isteklerini yüzlerce kez simüle ettim. İkinci günün sonunda kahve tüketimim tavan yapmış, kendimi "Acaba mesleği mi bıraksam?" aşamasında bulmuştum. Üçüncü gün artık kodun içine onlarca anlamsız log mesajı bırakmış, ekranla doğrudan kavga ediyordum. Hata o kadar saçma bir yerdeydi ki, sistem bazen çalışıyor, bazen patlıyordu.
+
+Dün gece, gözlerim artık monitörün ışığından kan çanağına dönmüşken son bir kez fonksiyonları gözden geçireyim dedim. Ve işte oradaydı: Küçük, masum ama bir o kadar hain bir yazım hatası. İki farklı yerde kullandığım değişken adının arasına fazladan bir alt çizgi koymuşum. Evet, sadece tek bir alt çizgi! Otomatik tamamlama yüzünden gözümden kaçmış ve sistem boş değer döndürdüğü için zincirleme bir reaksiyon başlatmış.
+
+O an hissettiğim rahatlama ile monitörü pencereden atma isteği arasındaki o ince çizgiyi tarif edemem. Sinirden kahkahalar atarken bir yandan da kaybettiğim dört güne yandım. Ama yazılımcı olmak tam da böyle bir şey galiba; seni günlerce delirtmeye yetecek minicik bir karakterin peşinden koşup, onu bulunca dünyanın en mutlu insanı olmak.

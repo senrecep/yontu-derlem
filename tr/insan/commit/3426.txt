@@ -1,0 +1,3 @@
+view manager stratejisi değiştirildi
+
+module view manager layout, partial ve view template yapısı değiştirildi

@@ -1,0 +1,1 @@
+send metodu 2. parametre için açıklama eklendi

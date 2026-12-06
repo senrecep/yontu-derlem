@@ -1,0 +1,3 @@
+[feature] - [196] - [semver:minor] - diary güncellendi
+
+#196

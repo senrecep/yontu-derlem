@@ -1,0 +1,40 @@
+Yasadışı ilaçlara atıf yok
+Yasadışı ilaçlara atıflar
+Yasadışı ilaçların kullanımı
+Tütün ürünlerine atıf yok
+Tütün ürünlerine atıflar
+Tütün ürünlerinin kullanımı
+Herhangi biçimde çıplaklık yok
+Kısa sanatsal çıplaklık
+Uzun çıplaklık
+Cinsel doğaya atıf veya betimleme yok
+Kışkırtıcı atıflar veya betimlemeler
+Cinsel atıflar veya betimlemeler
+Canlı cinsel davranış
+Herhangi biçimde küfür yok
+Hafif veya sık olmayan küfür kullanımı
+Orta kullanımlı küfür
+Şiddetli veya sık küfür kullanımı
+Uygunsuz mizah yok
+Kaba mizah
+Kaba veya banyo mizahı
+Olgun veya cinsel mizah
+Herhangi biçimde ayrımcı dil yok
+Belirli bir insan kümesine karşı olumsuzluk
+Duygusal zarara neden olmaya tasarlanmış ayrımcılık
+Cinsiyet, cinsellik, ırk veya din tabanlı açık ayrımcılık
+Herhangi biçimde reklam yok
+Ürün yerleştirme
+Belirli markalara veya ticari markalı ürünlere açık atıflar
+Kullanıcılar belirli gerçek dünya ögelerini satın almaya özendirilir
+Herhangi biçimde kumar yok
+Belirteç veya kontör kullanarak rastlantısal etkinlikler üzerinde kumar
+“Oyun” parası kullanarak kumar
+Gerçek para kullanarak kumar
+Para harcama yeteneği yok
+Kullanıcılar gerçek para bağışlamaya özendirilir
+Uygulama içi gerçek para harcama yeteneği
+Diğer kullanıcılarla sohbet etme yolu yok
+Sohbet işlevi olmadan kullanıcıdan kullanıcıya etkileşimler
+Kullanıcılar arasında denetlenen konuşma işlevi
+Kullanıcılar arasında denetlenmeyen konuşma işlevi

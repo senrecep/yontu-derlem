@@ -1,0 +1,1 @@
+FIX: viewlarda ceviriler duzenlendi, gereksiz yorumlar cikarildi.  rref #5456

@@ -1,0 +1,7 @@
+ensure name is always set in update
+
+if null was passed in, then we'd try and set the db value for name to
+null and get a constraint violation integrity error
+
+if we don't want to update it at all we should not pass the field in at
+all, or pass in the old value (we currently do the latter).

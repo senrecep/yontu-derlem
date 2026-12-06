@@ -1,0 +1,3 @@
+model düzenlendi
+
+modelde kullanılmayan birkaç kısım silindi

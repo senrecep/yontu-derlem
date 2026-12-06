@@ -1,0 +1,36 @@
+Ödeme
+Sepete dön
+Teslimat adresi
+Yeni adres ekle
+Kayıtlı adreslerim
+Fatura adresim teslimat adresimle aynı
+Teslimat yöntemi
+Standart teslimat
+Tahmini teslimat tarihi
+Ödeme yöntemi
+Kredi veya banka kartı
+Kart üzerindeki ad ve soyad
+Kart numarası
+Son kullanma tarihi
+Ay / Yıl
+Güvenlik kodu (CVV)
+Güvenlik kodu genellikle kartınızın arkasında yer alır.
+Kartımı sonraki alışverişler için kaydet
+Taksit seçeneklerini göster
+Sipariş özeti
+Ara toplam
+Kargo ücreti
+İndirim
+Ödenecek toplam
+İndirim kodunuz var mı?
+Kodu uygula
+Bu indirim kodunun süresi dolmuş.
+İndirim kodunu kaldır
+Lütfen geçerli bir kart numarası girin.
+Kartınızın son kullanma tarihi geçmiş.
+Posta kodunu kontrol edin.
+Bu adrese teslimat yapılamıyor.
+Mesafeli satış sözleşmesini okudum ve kabul ediyorum.
+Ödemeyi tamamla
+Ödemeniz işleniyor. Lütfen bu sayfayı kapatmayın.
+Ödemeniz onaylanmadı. Kart bilgilerinizi kontrol edin veya başka bir ödeme yöntemi seçin.

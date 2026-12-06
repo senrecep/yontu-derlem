@@ -1,0 +1,5 @@
+feat: added category api for cli application
+
+Added new endpoint(/api/category) for get list of categories and create a new category
+
+Refs: #54475

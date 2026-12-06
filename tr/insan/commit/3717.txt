@@ -1,0 +1,1 @@
+CHANGE rref #5320 Görevler catalog data olarak oluşturuldu. Modele ilgili field Eklendi

@@ -1,0 +1,14 @@
+Tarih alanında saat dilimi kaynaklı bir günlük kayma düzeltildi
+
+Tarih alanı, saat bilgisi olmadan "YYYY-AA-GG" biçiminde saklanıyordu.
+Değer okunurken bu metin UTC gece yarısı olarak yorumlanıp bir Date
+nesnesine çevriliyordu. Ardından kullanıcının yerel saat dilimine göre
+biçimlendiriliyordu. UTC'nin gerisinde kalan saat dilimlerinde (örneğin
+UTC-5) bu dönüşüm saati önceki günün akşamına çekiyordu. Bu yüzden
+ekranda ve kaydedilen veride tarih bir gün geri görünüyordu. Değer her
+kaydetme işleminde aynı dönüşümden geçtiği için kayma birikebiliyordu.
+
+Tarih artık saat dilimi dönüşümü yapılmadan yalnızca takvim tarihi
+(yıl, ay, gün) olarak ayrıştırılıyor ve biçimlendiriliyor. Böylece
+gösterilen ve saklanan değer, kullanıcının saat diliminden bağımsız
+olarak girilen tarihle aynı kalıyor.

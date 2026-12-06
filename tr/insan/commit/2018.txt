@@ -1,0 +1,1 @@
+Kuralların çalışma sırasını yeni bir DSL ile deterministik yap

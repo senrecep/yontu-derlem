@@ -1,0 +1,10 @@
+clustering: pass `spec.startupWaitSeconds` for Clone request
+
+MySQLCluster's `spec.startupWaitSeconds` have been used for
+setting startupProbe values for `mysqld` container.
+
+With moco-agent v0.7, Clone RPC call can take `boot_timeout`
+value to wait for `mysqld` to start after cloning completes.
+
+This commit uses `spec.startupWaitSeconds` for `boot_timeout`
+Clone request.

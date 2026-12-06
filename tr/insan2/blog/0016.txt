@@ -1,0 +1,13 @@
+Yine bir MSDN Bülten içeriği ile karşınızdayım. Haberleri toparlarken farkına vardım da, sakin bir ayı geride bırakmışız. Ekim ayı da geldi, geçti. İki ay sonra koca bir yılı da yiyip bitirmiş olacağız. Mihaly Csikszentmihalyi, Flow adlı kitabında zamanın algımızdaki geçiş hızı ve mutluluk hissiyatımız ile ilişkisinden bahseder. Mihaly’ye göre zamanın hızlı geçtiğini düşünüyorsanız mutlusunuz demektir. Mutlu olduğunu düşünmeyenler için umarım aşağıdaki haberler işe yarar :)
+
+Kar amacı gütmeyen kuruluşlara 1 milyar USD Azure kredisi.
+
+Kasım ayında özellikle Container ve Docker konuları ile ilgilenenlerin kaçırmak istemeyeceği bir Istanbul Azure Meetup buluşmamız daha var. Detaylara http://www.meetup.com/Istanbul-Azure-Meetup/ sitesinden ulaşabilirsiniz. Herkesi bekliyoruz.
+
+Özellikle Containerlar ve Docker ile ilgilenenler için Windows Server 2016’nın çıkışı çok önemli. Hemen bir WS 2016 makine alıp karıştırayım diyenler Azure image’inden faydalanabilir. Windows Containers ve Docker kullanımı konusuna giriş yapmak isteyenler de buradan ilerleyebilir. Geçen aylardan Windows Containers konuştuğumuz Azure Meetup’ın video kaydına da buradan ulaşabilirsiniz.
+
+Preview 5’te esas gelişmeler performans tarafında kendini gösteriyor. Eğer daha önceki Preview sürümlerini kullanıyorsanız Preview 5 ile projelerin yüklenme ve edit modlarında hız farkları görmeniz olası. Tabi bunun için biraz büyük projelerle Visual Studio’yu zorlamanızda da fayda var. Diğer gelen yenilikler ufak refactoring, debugging ve solution navigasyonu ile ilgili yazılımcı üretkenliğini hedefliyor. Detayları merak edenler buradan göz atabilirler. Doğrudan VS15 Preview 5 indirmek isteyenler de buraya tıklayabilir.
+
+Mac kullanıcıların “Touchpad bizde bir başka” yorumlarına cevaben sonunda Windows 10’da da modern touchpad yenilikleri kendini gösterecek gibi duruyor. Build 14946’da Touchpad’in yanı sıra birkaç ufak Wifi odaklı yenilik de mevcut. Detaylara hızlıca buradan göz atabilirsiniz.
+
+Microsoft Philanthropies’e ait bu haberi sizlerle paylaşmamın nedeni aslında bir anlamda hayırseverliğe vesile olmak. Kar amacı gütmeyen kuruluşlar için geçerli olan bir Microsoft desteği diyebileceğimiz bu programla ilgili detayları merak edenler Microsoft Blog’undaki yazıma göz atabilirler.

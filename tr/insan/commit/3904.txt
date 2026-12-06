@@ -1,0 +1,1 @@
+ADD, Translation eklentisinden dolayı etkilenen testler gözden geçirildi.

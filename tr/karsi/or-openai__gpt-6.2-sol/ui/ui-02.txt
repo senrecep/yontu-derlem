@@ -1,0 +1,36 @@
+Yeni klasör
+Dosyayı aç
+Birlikte aç
+Yeniden adlandır
+Kopyala
+Kes
+Yapıştır
+Çöp kutusuna taşı
+Kalıcı olarak sil
+Geri yükle
+Tümünü seç
+Seçimi kaldır
+Özellikler
+Gizli dosyaları göster
+Ada göre sırala
+Liste görünümüne geç
+Bu klasörde ara
+Üst klasöre git
+Konumu kopyala
+Arşivi buraya çıkar
+İptal
+Yeniden dene
+Değiştir
+Atla
+Her ikisini de sakla
+Önizlemek için boşluk tuşuna basın.
+Birden fazla dosya seçmek için Ctrl tuşunu basılı tutun.
+Dosyaları taşımak için hedef klasöre sürükleyin.
+Bu klasör boş.
+Bu adda bir dosya zaten var.
+Dosya başka bir uygulama tarafından kullanılıyor.
+Bu klasöre erişim izniniz yok.
+Diskte yeterli boş alan yok.
+Dosya adı geçersiz karakterler içeriyor.
+Harici sürücüye erişilemiyor.
+Seçili öğeleri kalıcı olarak silmek istediğinizden emin misiniz?

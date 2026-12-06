@@ -1,0 +1,1 @@
+Kayıt olurken frontend de axios kullanıldı, tasarımda iyileştirmeler

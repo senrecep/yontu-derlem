@@ -1,0 +1,9 @@
+call the all-service sms billing query for org reports
+
+they're now functionally identical (almost), so we can just drop in
+replace without changing any tests
+
+note that this is marginally more inefficient, since it'll run the
+subquery for the whole of notify rather than just for that org, but i
+think that's acceptable for removing large chunks of code from this
+quite tricky file

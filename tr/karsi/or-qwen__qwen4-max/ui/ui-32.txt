@@ -1,0 +1,39 @@
+Görevi kaydet
+Bu kartı sürükleyerek sütunlar arasında taşıyabilirsiniz.
+Son tarih, başlangıç tarihinden önce olamaz.
+Alt görev ekle
+Değişiklikler otomatik olarak kaydedilir.
+Kartı arşivle
+Görev başlığı boş bırakılamaz.
+Sorumlu ata
+Son tarihi geçmiş görevler kırmızıyla vurgulanır.
+Dosya yüklenemedi: boyut 10 MB sınırını aşıyor.
+Etiketleri düzenle
+Açıklama eklemek için tıklayın.
+Bu görevi düzenleme izniniz yok.
+Tamamlandı olarak işaretle
+Yorum yaz
+Bağlantı panoya kopyalandı.
+Panoya taşı
+Aynı ada sahip bir etiket zaten var.
+Bir görevi tamamlamak için onay kutusunu işaretleyin.
+Zamanlayıcıyı başlat
+Bağlantı kurulamadı. İnternet bağlantınızı denetleyip yeniden deneyin.
+Kopyasını oluştur
+Bu alanı yalnızca proje yöneticileri düzenleyebilir.
+Yorum gönderilemedi, lütfen yeniden deneyin.
+Takipten çık
+Etiket adı en fazla 24 karakter olabilir.
+Bağlantıyı kopyala
+Atanan kişi projeden çıkarıldığı için görev güncellenemedi.
+Filtreleri temizle
+Bu kart başka bir kullanıcı tarafından taşındı; görünümü yenileyin.
+Son tarihe göre sırala
+Arşivlenen kartlar 30 gün sonra kalıcı olarak silinir.
+Dosya iliştir
+Alt görev sınırına ulaştınız (en fazla 50).
+Değişiklikler kaydedilemedi. Sayfayı yenileyip tekrar deneyin.
+Öncelik: Yüksek
+Bu kartı silmek geri alınamaz.
+Görev oluşturuldu.
+Tümünü seç

@@ -1,0 +1,3 @@
+test(Ingress): Adding test for ingress controller v1
+
+Creating a intergration test to be ran against the latest version of the ingress controller v1

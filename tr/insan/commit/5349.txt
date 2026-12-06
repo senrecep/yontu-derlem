@@ -1,0 +1,1 @@
+[Feature]-[36]-[semver-minor]- Ufuk Yetiskin dosyası altındaki günlük yapılan işler güncellendi. 23 Mart tarihine kadar olan Issues kapatıldı. (#39)

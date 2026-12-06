@@ -1,0 +1,1 @@
+HOTFIX class  dökümantayonu güncellendirrefs #5036, GH-151

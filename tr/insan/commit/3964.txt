@@ -1,0 +1,1 @@
+CHANGE, #159 Ön kayıt işlemi kayıt onaylama hariç tamamlandı

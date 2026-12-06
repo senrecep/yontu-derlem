@@ -1,0 +1,11 @@
+Tokenization Dataset download.
+
+- Initial commit to establish tokenization dataset among other SadedeGel datasets.
+- Raw and tokenized tarballs are available in GC Bucket. Acceseed via access and secret keys.
+- Download command works in the same fashion as `sadedegel-dataset-extended download`. There is now `sadedegel-dataset-tokenization download`.
+- Add relevant changes to `setup.py`
+- Test download command.
+
+**Future**
+- Add necessary checks for dataset and file hiearrchy.
+- Add versioning to hierarchy as other tokenization corpus can come.

@@ -1,0 +1,1 @@
+React Native projesi oluşturuldu, giriş ekranı üzerinde çalışılıyor

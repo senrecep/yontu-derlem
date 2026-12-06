@@ -1,0 +1,40 @@
+Sıkıştır
+Arşive Ekle
+Klasör Oluştur
+Ayarlar
+Dosya bulunamadı
+Şifreyle Koru
+ZIP Arşivini Boz
+Çıkart ve Klasörü Aç
+Sürükle ya da dosya eklemek için tıkla
+Bellek yetersiz
+Bölümlere ayır
+Dosya zaten var, üzerine yazılsın mı?
+Arşiv türü desteklenmiyor
+Dosya Ekle
+Tümünü Çıkart
+Sıkıştırma Düzeyi
+Hızlı Sıkıştır
+Maksimum Sıkıştır
+Arşivi Onar
+Hata: Şifre yanlış
+Geçici dizin oluşturulamadı
+Sıkıştırma iptal edildi
+Yardım Menüsü
+RAR'a dönüştür
+Disk dolu, işlem tamamlanamadı
+Geçmişi Temizle
+Dosyayı Sil
+Arşiv Yorumu Ekle
+Sağlama doğrulaması başarısız
+Lütfen geçerli bir hedef seçin
+Kendiliğinden açılan arşiv oluştur
+Dosya adı çok uzun
+Sıkıştırma oranı: %42
+İlerleme durumu kaydediliyor...
+Arka planda çalıştır
+Virüs taraması yap
+Parola görünür olsun
+Bu işlem geri alınamaz, emin misiniz?
+Seçili dosyaları e-postayla gönder
+İçeriği önizle

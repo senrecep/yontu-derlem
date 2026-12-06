@@ -1,0 +1,3 @@
+test(external-dns): add test for deleting an ingress + use 'Eventually' func
+
+The eventually function saves about 40 seconds on the current "create & test A record".

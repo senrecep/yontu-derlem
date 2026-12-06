@@ -1,0 +1,1 @@
+ders katılımı giriş iş akışının ayrıntılı dökümmantasyonu yapıldı,bpmndeki id isimleri iş akış adımlarının adına göre değiştirildi, rref #5354

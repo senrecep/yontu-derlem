@@ -1,0 +1,6 @@
+SelmanOrhan.rst sayfasının güncellenmesi
+
+ - Üniversiteler sayfası ile ilgili kullanıcı kullanım bilgileri eklendi
+ - İlgi Alanları sayfası ile ilgili kullanıcı kullanım bilgileri eklendi 
+ - Projeler sayfası ile ilgili kullanıcı kullanım bilgileri eklendi
+ - Yapılan işlemlerle ilgili ekran resimleri eklendi

@@ -1,0 +1,1 @@
+Dinamik değerle sorgu üretimi DSL'e ekleme yap

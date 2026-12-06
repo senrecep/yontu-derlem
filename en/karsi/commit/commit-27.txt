@@ -1,0 +1,5 @@
+Fix Windows build failure caused by hard-coded path separator
+
+The build assumed '/' as the path separator, so path construction
+failed on Windows. Build paths with the platform-aware path utilities
+so the build works on all operating systems.

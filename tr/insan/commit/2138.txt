@@ -1,0 +1,5 @@
+Update config/environments/development.rb
+
+Get ruby power!
+
+Co-Authored-By: Recai Oktaş <roktas@gmail.com>

@@ -1,0 +1,4 @@
+Add description-stack to the API (#152)
+
+This information is useful for extracting data from tests. This enables
+us (for example) to generate visualizations with descriptions. See https://github.com/nubank/visual-flow/pull/36

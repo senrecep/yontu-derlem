@@ -1,0 +1,3 @@
+Kullanıcı silinince ona ait dosyalar da silinsin
+
+Kullanıcı silme işlemi sırasında, kullanıcıya ait yüklenmiş dosyalar da depolama alanından kaldırılıyor.

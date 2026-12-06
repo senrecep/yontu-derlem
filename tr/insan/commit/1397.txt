@@ -1,0 +1,5 @@
+Güncelleme yapıldı. (v1.5)(12.01.2022)
+
+-- Projede kullanılan başlıkların yazı değerleri bold hale getirildi.
+-- Css klasörü Education,Libraries & Frameworks,Tools,Animations,Small Strutures ve Others olmak üzere 6 alt klasörlere ayrıldı ve içerikler bu alt klasöre uygun olarak yeniden düzenlendi.
+-- Css klasörüne yeni eklemeler yapıldı.

@@ -1,0 +1,1 @@
+kayit formu eklendi soru cevap formu global olarak değiştirildi kayıt formu da onu kullanıyor

@@ -1,0 +1,1 @@
+SSO aktiflik durumunu yapılandırmadan oku

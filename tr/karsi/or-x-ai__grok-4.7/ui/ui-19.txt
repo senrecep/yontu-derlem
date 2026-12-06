@@ -1,0 +1,37 @@
+Formülü denetle
+Hata izini göster
+Formülü onar
+Hesaplamayı yenile
+Döngüsel başvuruyu çöz
+#DEĞER! hatası: sayı beklenirken metin bulundu
+#BAŞV! hatası: hücre başvurusu geçersiz
+#AD? hatası: tanınmayan işlev veya ad
+#BÖL/0! hatası: sıfıra bölme
+#YOK hatası: aranan değer bulunamadı
+#SAYI! hatası: geçersiz veya çok büyük sayı
+#BOŞ! hatası: kesişen aralık yok
+Formül çubuğunu aç
+Hatalı hücreye git
+Hata denetimi
+Formül değerlendirme
+Önceki hata
+Sonraki hata
+Bu hatayı yoksay
+Tüm hataları yok say
+Hesaplama seçenekleri
+Otomatik hesapla
+El ile hesapla
+Formülü metne çevir
+Bağımlıları izle
+Öncülleri izle
+İz oklarını kaldır
+Eksik kapanış parantezi
+İşlev adı yazımını denetleyin
+Aralık boyutu uyuşmuyor
+Dizi formülü geçersiz
+Bağımsız değişken sayısı hatalı
+Adlandırılmış aralık bulunamadı
+Döngüsel başvuru algılandı
+Formülü kopyala
+Hatayı düzelt
+İpucu: formüle eşittir işaretiyle başlayın

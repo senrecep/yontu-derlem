@@ -1,0 +1,3 @@
+test(ingress): merge the two controller contexts together
+
+It was confusing having two files that both did the same thing but pointing at different controllers. In my opinion this makes much more sense.

@@ -1,0 +1,7 @@
+Update veri-tipleri.md
+
+[3-4]satır  aralığındaki aşağıdaki yazıyı değiştirdim. 
+Değişkenler, verileri hafızada belli bir alan içinde tutmaya, saklamaya yararlar. Her değişken tanımı yapılırken bir veri tipi belirtilir. Veri tipine göre de değişken tanımlandığı esnada hafızada ne kadar yer kaplayacağı belli olur. Yazının başında da verilen tabloya tekrar göz gezdirelim şimdi.
+
+[26-35] satır aralığındaki veri tipi tablosuna ek bütünlük sağlamak amacıyla sınırlı aldıkları değerleri yazdım.
+long veri tipinde eksik gördüğüm tanıma ekleme yaptım.

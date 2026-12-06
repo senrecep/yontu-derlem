@@ -1,0 +1,3 @@
+Correctly set RAILS_ENV for Make test target (#5821)
+
+**Why**: Since the Webpack configuration has special considerations for test environment (specifically, checking absence of i18n keys), ensure that the `yarn build` would be run with the correct environment.

@@ -1,0 +1,40 @@
+Firefox geçen hafta { $count } takipçiyi engelledi
+Koruma düzeyi standart olarak ayarlanmış
+Gizlilik ayarlarına git
+Koruma düzeyi sıkı olarak ayarlanmış
+Koruma düzeyi özel olarak ayarlanmış
+Gizlilik Korumaları
+Gelişmiş İzlenme Koruması
+Takipçiler, gezinti alışkanlıklarınız ve ilgi alanlarınız hakkında bilgi toplamak için internette sizi takip eder. Firefox bu takipçilerin ve diğer kötü amaçlı betiklerin çoğunu engeller.
+Şu anda tüm korumalar kapalı. Firefox koruma ayarlarınızı yöneterek hangi takipçilerin engelleneceğini seçebilirsiniz.
+Ayarları yönet
+Bugün
+Bu hafta engellenen her takipçi türünün toplam sayısını gösteren bir grafik.
+Sosyal medya takipçileri
+Sosyal ağlar, internette yaptıklarınızı, gördüklerinizi ve izlediklerinizi takip etmek için diğer web sitelerine takipçiler yerleştirirler. Bu sayede sosyal medya şirketleri, sosyal medya profillerinizde paylaştıklarınızdan çok daha fazla şey öğrenebilir. Daha fazla bilgi alın
+Siteler arası takip çerezleri
+Bu çerezler gezdiğiniz siteleri takip ederek internette yaptıklarınız hakkında veri toplar. Bu çerezleri reklamcılar ve analitik şirketleri gibi üçüncü taraflar kullanır. Siteler arası takip çerezlerinin engellenmesi, sizi takip eden reklamların sayısını azaltır. Daha fazla bilgi alın
+Takip amaçlı içerikler
+Web siteleri; takip kodu içeren harici reklamlar, videolar ve başka içerikler yükleyebilir. Takip amaçlı içerikleri engellemek sitelerin daha hızlı yüklenmesini sağlayabilir ama bazı düğmeler, formlar ve giriş alanları çalışmayabilir. Daha fazla bilgi alın
+Parmak izi toplayıcılar
+Parmak izi toplayıcılar profilinizi oluşturmak için tarayıcı ve bilgisayarınızdaki ayarları toplarlar. Bu dijital parmak izini kullanarak farklı web siteler arasında sizi takip edebilirler. Daha fazla bilgi alın
+Kripto madencileri
+Kripto madencileri sayısal para madenciliğinde bulunmak için sisteminizin hesaplama gücünü kullanır. Kripto madencilik komut dosyaları pilinizi tüketir, bilgisayarınızı yavaşlatır ve elektrik faturanızı kabartabilir. Daha fazla bilgi alın
+Bir daha hiçbir parolayı unutmayın
+Firefox Lockwise
+Firefox Lockwise parolalarınızı tarayınızda güvenle saklar.
+Parolalarınızı güvenle saklayın ve tüm cihazlarınızla senkronize edin.
+Hesapları göster
+Kayıtlı hesaplara git
+Parolalarınızı yanınızda taşımak için Firefox Lockwise uygulamasını yükleyin.
+parola güvenli şekilde depolanıyor Nasıl çalışır?
+Sync’i etkinleştir…
+Eşitleme tercihlerine git
+Cihazları yönet
+Diğer cihazlarla eşitlenmiyor
+Cihazları yönet…
+Veri hırsızlıklarından haberiniz olsun
+Nasıl çalışır?
+Bilinen veri ihlallerinde bilgilerinizin çalınıp çalınmadığını öğrenmek ve yeni ihlallerden haberdar olmak için Firefox Monitor’ü ziyaret edin.
+Bilgileriniz bilinen bir veri ihlalinde yer alırsa Firefox Monitor sizi uyarır.
+İhlal uyarılarına kaydolun

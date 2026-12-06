@@ -1,0 +1,2 @@
+Personel modeli düzeltildi, mernis ve hitap adımları düzeltildi
+rref #5250

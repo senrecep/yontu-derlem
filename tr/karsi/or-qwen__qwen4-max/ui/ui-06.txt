@@ -1,0 +1,39 @@
+Güncellemeleri denetle
+Şimdi indir ve yükle
+Sonra hatırlat
+Yükle ve yeniden başlat
+Güncellemeleri duraklat
+Sürüm notlarını görüntüle
+Yükleme geçmişini aç
+Otomatik güncellemeleri etkinleştir
+Ayarlar
+Gelişmiş seçenekler
+İndirme hızını sınırla
+Ölçülen bağlantıda indirmeyi kapat
+Yalnızca güvenlik güncellemelerini yükle
+Kanal: Kararlı
+Beta sürümlerine geç
+Proxy ayarlarını yapılandır
+Önbelleği temizle
+Günlük dosyasını dışa aktar
+Yeniden dene
+İptal
+Bu düğme, cihazınızdaki tüm uygulamalar için kullanılabilir güncellemeleri denetler.
+İndirme arka planda sürerken uygulamayı kullanmaya devam edebilirsiniz.
+Yükleme sırasında bilgisayarınızı kapatmayın.
+Sürüm notları, bu güncellemedeki değişiklikleri ve düzeltmeleri listeler.
+Ölçülen bağlantılarda indirme yapılmaz; kotanız korunur.
+Güncellemeler için yeterli disk alanı yok. En az 2,4 GB boş alan gerekiyor.
+Sunucuya bağlanılamadı. İnternet bağlantınızı denetleyip yeniden deneyin.
+İndirilen paketin bütünlüğü doğrulanamadı. Dosya bozuk olabilir.
+Dijital imza geçersiz. Güncelleme güvenlik nedeniyle engellendi.
+Yükleme başarısız oldu. Hata kodu: 0x80070005
+Başka bir yükleme işlemi sürüyor. Lütfen tamamlanmasını bekleyin.
+Bu sürüm cihazınızla uyumlu değil.
+Güncelleme sunucusu şu anda yanıt vermiyor. Birkaç dakika sonra yeniden deneyin.
+Yönetici izni gerekiyor. Devam etmek için yönetici olarak oturum açın.
+Güncellemeler denetleniyor…
+İndiriliyor: %42 — 3 dakika kaldı
+Yüklemeye hazır. Yeniden başlatma yaklaşık 5 dakika sürebilir.
+Tüm uygulamalar güncel. Son denetim: bugün 09:41
+Değişiklikler yeniden başlatıldıktan sonra uygulanacak.

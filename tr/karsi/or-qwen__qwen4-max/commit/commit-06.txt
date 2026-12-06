@@ -1,0 +1,13 @@
+düzeltme: tarih alanındaki saat dilimi kaynaklı gün kayması
+
+Tarih alanı yalnızca gün bilgisi içeren "YYYY-AA-GG" dizgesi olarak
+saklanıyordu. Bu dizge new Date() ile ayrıştırıldığında ECMAScript
+gereği UTC gece yarısı olarak yorumlanıyor, ardından yerel saat
+dilimiyle biçimlendirildiğinde (toISOString/getDate karışık kullanımı)
+UTC'nin gerisindeki saat dilimlerinde tarih bir gün geriye kayıyordu.
+Örneğin 2024-05-10 değeri UTC-3'te 2024-05-09 olarak gösteriliyordu.
+
+Ayrıştırma ve biçimlendirme artık saat diliminden bağımsız yapılıyor:
+gün bilgisi yerel takvim bileşenleriyle (getFullYear/getMonth/getDate)
+okunuyor ve UTC'ye dönüştürülmeden yazılıyor. Böylece kullanıcı hangi
+saat diliminde olursa olsun seçtiği gün aynen korunuyor.

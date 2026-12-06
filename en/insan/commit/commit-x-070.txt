@@ -1,0 +1,6 @@
+Better handling for Cloning state
+
+Previously, MOCO failed to determine the Cloning state if the
+primary is down during cloning operation.  This commit improves
+it by recording the completion of cloning in a status field of
+MySQLCluster.

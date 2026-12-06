@@ -1,0 +1,7 @@
+Update 
+
+Kaynakça:
+https://docs.oracle.com/javase/tutorial/java/nutsandbolts/switch.html
+https://www.geeksforgeeks.org/switch-statement-in-java/
+https://www.w3schools.com/java/java_switch.asp
+https://www.journaldev.com/588/java-switch-case-string

@@ -1,0 +1,3 @@
+Use same course header title in both cycles
+
+In the next cycle use "Is it on Find" instead of "Will it be on Find"

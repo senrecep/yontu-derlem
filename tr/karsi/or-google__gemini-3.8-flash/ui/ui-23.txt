@@ -1,0 +1,35 @@
+Notu Paylaş
+Bağlantıyı Kopyala
+Ortak Çalışan Ekle
+Bağlantıya sahip olan herkes görüntüleyebilir
+Düzenleme yetkisi ver
+Yalnızca görüntüleyebilir
+E-posta ile davet et
+Bağlantı panoya kopyalandı
+Paylaşım bağlantısı oluşturulamadı, lütfen tekrar deneyin.
+Paylaşımı Durdur
+Bu kullanıcının erişimini kaldır
+Geçersiz e-posta adresi
+PDF olarak dışa aktar ve paylaş
+QR kod oluştur
+Not sahibi
+İzinleri Yönet
+Davet Gönder
+Ortak çalışanlar notu eşzamanlı olarak düzenleyebilir.
+Bağlantı erişim süresi doldu
+Salt okunur bağlantı oluştur
+Bu nota yalnızca davet edilen kişiler erişebilir.
+İnternet bağlantısı yok, paylaşım ayarları güncellenemedi.
+Parola koruması ekle
+Parola korumalı bağlantı hazır
+Web'de Yayınla
+Bu not internetteki herkes tarafından görülebilir hale gelecektir.
+Yayından Kaldır
+Davet gönderilemedi, kullanıcı bulunamadı.
+Erişim İste
+Bu notu paylaşma yetkiniz bulunmuyor.
+Düz metin olarak kopyala
+Bağlantı izinlerini sıfırla
+Maksimum ortak çalışan sınırına ulaşıldı.
+Erişim yetkisi güncellendi
+Diğer uygulamalarla paylaş

@@ -1,0 +1,40 @@
+Liste içerisindeki sayı önünde bir metin göstermek için bir karakter girin. Eğer "1.)" biçemini kullanan bir numaralandırılmış liste oluşturmak isterseniz kutu içerisine ".)" girin.
+Listedeki numaradan önce görüntülenecek bir karakter ya da metin girin.
+Alt düzeyleri göster:
+Göreceli boyut:
+Karakter biçemi:
+Numaralandırma
+Ardışık sayı
+Liste sıralı dizisinde her aşağı seviyeye gittiğinizde numaralandırmayı bir arttırır.
+Tüm Düzeyler
+Numaralamayı takip eden:
+Numara hizalama:
+Şurada hizalı:
+Girintilendi:
+Sayfa sol kenar boşluğundan ilk satırı takip eden numaralandırılmış paragraftaki satırların başlangıcına kadar olan uzaklığı girin.
+Sekme sonu:
+Eğer numaralandırmadan sonra bir sekme boşuk seçerseniz, bu sekme boşluk konumu için negatif olmayan bir değer girebilirsiniz.
+Numaralandırma sembolünün hizalanacağı sayfanın sol kenarından uzaklığı girin.
+Sekme durağı
+Boşluk
+Hiçbir şey
+Sol sayfa kenar boşluğu (veya metin nesnesinin sol kenarı) ile numaralandırma alanının sol kenarı arasında bırakılacak boşluk miktarını girin. Geçerli paragraf biçemi bir girinti kullanıyorsa, buraya girdiğiniz miktar girintiye eklenir.
+Liste hiyerarşisindeki önceki seviyeye göre geçerli seviyeyi girintiler.
+Numaralandırma genişliği:
+Numaralandırma alanının genişliğini girin. Numaralandırma sembolü bu alanda sola, ortaya veya sağa olabilir.
+Numaralandırma sembolünün hizası, gerekli minimum alanı elde etmek için ayarlanır. Numaralandırma alanı yeterince geniş değilse metnin başlangıcı ayarlanır.
+Numaralandırma ve metin arasındaki en az boşluk:
+Numaralandırma simgelerinin hizalamasını ayarlayın. Numaralandırma simgesini doğrudan "Şuraya hizala" konumundan başlatarak hizalamak için "Sol"'u seçin. Simgeyi "Şuraya hizala" konumundan hemen önce bitirerel hizalamak için "Sağ"'ı seçin. Simgeyi "Şuraya hizala" konumunun etrafında ortalamak için "Ortalanmış"'ı seçin.
+Konum ve Aralama
+Girinti ve aralama değerlerini varsayılan değerlere döndürür.
+Değiştirmek istediğiniz seviyeleri seçin.
+Seçili nesne için bir isim girin. Ad, Gezgin'de görünecektir.
+Tanımlama
+Bir başlık metni girin. Bu kısa isim HTML biçiminde alternatif bir etiket olarak görünecektir. Erişebilirlik araçları bu metni okuyabilirler.
+Bir açıklama metni girin. Karmaşık bir nesneyi veya nesneler grubunu tanımlamak için uzun bir açıklama metni ekran okuma yazılımları için girilebilir. Tanımlama erişebilirlik araçları için alternatif bir etiket olarak görünür.
+Seçilen nesneye bir başlık ve açıklama atar. Bunlar erişilebilirlik araçları için erişilebilirler ve belgeyi dışa aktardığınızda alternatif etiketlerdir.
+Erişilebilirlik teknoloji araçlarını destekle (programın yeniden başlatılması gereklidir)
+Yardım gereçlerinin (örneğin, harici ekran okuyucular, Braille aygıtları, konuşma tanıma girdi aygıtları gibi) kullanılmasını mümkün kılar. Yardım desteğini etkin hale getirebilmeniz için bilgisayarınızda Java Runtime Environment kurulu olmalıdır.
+Salt-okunur metin beglelerinde metin seçim imlecini kullan
+Salt okunur belgelerde imlecin görüntülenmesini sağlar.
+Canlandırmalı resimlere izin ver

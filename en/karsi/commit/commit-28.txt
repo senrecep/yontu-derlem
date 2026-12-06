@@ -1,0 +1,6 @@
+Fix settings form losing unsaved changes on tab switch
+
+Switching tabs unmounted the settings form and threw away its local
+state, so any edits the user hadn't saved were lost. Keep the form
+state across tab changes so edits stay in place until the user saves
+or discards them.

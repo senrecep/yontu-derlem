@@ -1,0 +1,5 @@
+Veritabanı bağlantı havuzu boyutunu ortam değişkeninden oku
+
+Veritabanı bağlantı havuzunun boyutu artık bir ortam değişkeninden
+okunuyor. Bu sayede havuz boyutu, uygulama yeniden başlatılmadan
+yapılandırılabiliyor.

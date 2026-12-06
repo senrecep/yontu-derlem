@@ -1,0 +1,3 @@
+Kullanıcı silinince dosyaları da sil
+
+Kullanıcı silindiğinde kendisine ait tüm dosyalar da otomatik olarak kaldırılıyor.

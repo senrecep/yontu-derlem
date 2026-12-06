@@ -1,0 +1,35 @@
+Siparişi Onayla
+Kredi veya Banka Kartı
+Kart numaranızı kontrol edip tekrar deneyiniz.
+CVV, kartınızın arka yüzündeki son üç hanedir.
+Fatura adresi teslimat adresiyle aynı
+İndirim Kodunu Uygula
+Geçerli bir son kullanma tarihi giriniz.
+3D Secure ile Güvenli Ödeme
+Teslimat Adresi
+Lütfen zorunlu alanları eksiksiz doldurunuz.
+Bu kartı sonraki alışverişlerim için kaydet
+Tek Çekim
+Taksit Seçenekleri
+Kupon kodu geçersiz veya kullanım süresi dolmuş.
+Güvenli Ödeme Yap
+Bilgileriniz 256-bit SSL protokolü ile korunmaktadır.
+Kapıda Nakit veya Kredi Kartı ile Ödeme
+Kart üzerindeki isim boş bırakılamaz.
+Yeni Adres Ekle
+Sipariş Özeti
+Bankanız bu işlemi onaylamadı, lütfen kartınızı kontrol ediniz.
+Farklı bir ödeme yöntemi seç
+SMS onay kodu hatalı veya süresi dolmuş.
+Alışveriş Kredisi ile Öde
+Ön Bilgilendirme Koşulları'nı okudum ve kabul ediyorum.
+Kart bakiyeniz bu işlem için yetersizdir.
+Adrese Teslimat
+Teslimat Noktası Seç
+Ödeme işlemine devam edebilmek için sözleşmeyi onaylamalısınız.
+Adresi Düzenle
+Hediye Paketi İstiyorum
+Kurumsal Fatura Bilgileri
+Lütfen 3 haneli güvenlik kodunu eksiksiz giriniz.
+İptal ve İade Koşulları
+Sipariş tutarı güncellendi.

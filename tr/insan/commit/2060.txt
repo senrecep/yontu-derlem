@@ -1,0 +1,1 @@
+Dinamik değer ile sorgu üretimi için gerekli düzenlemeleri yap

@@ -1,0 +1,14 @@
+--Business-
+IBrandService, IColorService ve implemente eden managerler oluşturulup genel crud komutları yazıldı.
+ICarService'e GetCarDetail metodu yazıldı ve dto listesi döndürüldü.
+
+Contants/Message classı, magic stringi temel anlamda kaldırmak için kullanıldı.
+
+--Core--
+IDto oluşturuldu, IEntity yanlış klasör altındaydı düzeltildi.
+
+--Entities--
+CarDetailDto oluşturuldu.
+
+--ConsoleUI--
+Temel kullanım için Araç, Renk, Marka işlemleri tanımlandı ve test edildi.
