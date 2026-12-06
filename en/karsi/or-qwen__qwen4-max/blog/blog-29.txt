@@ -1,0 +1,19 @@
+Income questions are where our forms lose people. We see it in the analytics: users reach the income page, hesitate, switch tabs to find a payslip, and sometimes never come back. When we watch research sessions, we hear the same worries — "Is that before or after tax?" "Does my partner's wage count?" "What if it changes every week?"
+
+So we've written a set of guidelines for anyone designing a form that asks about money.
+
+**Name the number you actually need.** "Income" is not a question. "Your pay before tax and other deductions" is. If we need net pay, we say so, and we say what has been taken out. We never assume users share our definition of gross.
+
+**Fix the time period, and offer a choice.** Ask for the amount per week, month or year, whichever the user knows. Doing the arithmetic is our job, not theirs. If we need a full tax year, we name the dates rather than saying "the last financial year".
+
+**Be explicit about whose income and what counts.** We list the sources we care about — wages, self-employment, pensions, benefits, rental income — and, just as importantly, the ones we don't. A short "do not include" list prevents more errors than a long "include" list.
+
+**Say why we're asking, and what happens next.** One sentence before the question: "We use this to work out how much help you can get." Users are far more willing to share sensitive figures when the purpose is obvious.
+
+**Handle irregular income honestly.** If someone's hours change, we ask for a typical amount or an average over a named period, and we let them tell us it varies. We don't force false precision.
+
+**Write error messages that teach.** "Enter an amount" helps nobody. "Enter your monthly pay before tax, like 1450" does. No currency symbols required, no commas required, no decimals demanded.
+
+**Only ask what we will use.** Every extra income field is another chance to lose someone who is entitled to help.
+
+We'll keep testing these with users and updating them here.

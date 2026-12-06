@@ -1,11 +1,17 @@
-So, confession time: I was drinking five cups of coffee a day. Five. I didn't even notice until I counted the mugs piling up in the sink one Sunday and thought, okay, maybe this is a problem.
+Few questions on a government form cause as much hesitation as "What is your income?" In research sessions, we've watched people stop, scroll back, open a banking app and sometimes give up entirely. The problem is rarely the person. It's usually the words we chose.
 
-I decided to try cutting back for a month. I wasn't going to quit completely, because I'm not a monster. I'd just drop to one cup in the morning.
+Over the past few months, we've been writing content guidelines for any form that asks about money coming in. Here is what we've learned so far.
 
-The first week was rough. Around 2 p.m. every day, my brain turned into wet cardboard. I had a low-grade headache that followed me everywhere like a sad little cloud. I drank a lot of water and an embarrassing amount of herbal tea, most of which tasted like warm grass.
+First, say exactly what we mean by income. "Income" sounds simple, but people read it in different ways. Some include benefits, some forget tips or freelance work, and many aren't sure whether to give the figure before or after tax. We now name the parts we want: "Include wages, self-employment earnings and benefits. Do not include loans or gifts from family."
 
-Week two got easier. By week three, something weird happened: I started sleeping better. Like, actually falling asleep before midnight. I woke up without wanting to throw my alarm across the room.
+Second, give a clear time period. "Your annual income" leaves people guessing which year we mean. "How much did you earn between 6 April 2025 and 5 April 2026?" takes longer to read, but it takes much less time to answer.
 
-Now that the month's over, I'm sticking with one cup, maybe two on bad days. The best part is that my morning coffee feels special again. I sit down, take my time, and actually taste it instead of gulping it on the way out the door.
+Third, ask one thing at a time. Instead of one large box, we split income into separate questions for each source. People find it easier to answer small, specific questions than to add up a total in their heads.
 
-Would I recommend it? Honestly, yes. Just stock up on snacks for week one.
+Fourth, explain why we're asking. A short line such as "We use this to work out how much support you can get" makes people less anxious and builds trust. People are more willing to share personal details when they understand the reason.
+
+Fifth, plan for uncertainty. Many people have earnings that change from month to month. We tell them it's fine to give an estimate, and we show them how to update it later without penalty.
+
+Finally, we test everything with real users. That includes people with low literacy, people who use screen readers and people whose first language isn't English. Guidelines written at a desk only go so far.
+
+These guidelines are still a draft. We'll publish them openly once we've finished the next round of research. We'd love to hear how other teams handle the same questions.

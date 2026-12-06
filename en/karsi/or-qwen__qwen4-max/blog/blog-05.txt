@@ -1,0 +1,11 @@
+Last week we switched off the Public Records Finder, a search tool that had been running since 2004. It still worked, in the sense that it returned results. But those results came from an index we stopped updating in 2019, and the framework underneath it had been unsupported for nearly as long. Every month it cost us money to keep alive and every month it quietly misled a few thousand people.
+
+We did consider repairing it. Then we tested it alongside our main catalogue with fourteen users, including three archivists and a family historian. Nine of them did not realise they were using two different services. They searched one, found nothing, and assumed the record did not exist. That settled the argument for us: the problem was not the old code, it was the second front door.
+
+Redirecting people took far longer than decommissioning the server. We started nine months out, with a banner on every results page explaining the change and linking to the equivalent catalogue search. We emailed the 3,100 registered account holders twice, wrote to record offices and local studies libraries, and briefed the phone and email support teams so they could talk people through the new search rather than simply apologise. We hand-mapped the 200 most common queries to their catalogue equivalents and set up permanent redirects for the rest, so old bookmarks and links from published citations still land somewhere useful.
+
+In the first week after switch-off, 94 per cent of traffic to the old addresses reached the right page. We watched the logs daily, found eleven broken redirect patterns — mostly old date-range formats — and fixed them within a day. Sixty-two people contacted us. Most were asking where a familiar feature had gone, not objecting to the change.
+
+Two things we would do again. First, treat retirement as a service design task with its own research and backlog, not an infrastructure chore at the end of a project. Second, keep someone watching the redirects for months afterwards; the long tail of old links is longer than you expect.
+
+Thank you to everyone who tested, wrote in, and told us plainly what they needed.

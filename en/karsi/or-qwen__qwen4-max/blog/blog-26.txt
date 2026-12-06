@@ -1,0 +1,13 @@
+Earlier this year we commissioned an independent accessibility audit of our tax payment service. The auditors tested against WCAG 2.2 level AA using screen readers, keyboard-only navigation and 400% zoom, and they logged 31 issues. We have fixed 27. Here is what changed.
+
+The most serious problems were in error handling. When someone entered an invalid payment reference, we showed a red banner at the top of the page but left the field itself unmarked, so screen reader users heard "error" with no indication of where. We now associate each message with its field using `aria-describedby`, move focus to the error summary, and name the field in the link text. We also rewrote the messages: "Enter a payment reference, like the 14-character one on your reminder letter" replaced "Invalid input".
+
+Keyboard users were losing their place. Our custom date picker trapped focus, and the "Continue" button sat before the summary in the tab order even though it appeared after it visually. We removed the date picker entirely — three text inputs with autocomplete attributes are simpler and worked better in testing — and reordered the markup so tab order matches what people see. We added visible focus styles with a 3:1 contrast ratio, because our old pale grey outline was effectively invisible.
+
+Several pieces of text failed contrast checks, including the grey hint text and the green "Payment received" tag. We darkened both. We also stopped using colour alone to convey status: the tag now includes a tick icon and the word "Paid".
+
+The audit flagged our 20-minute session timeout as a barrier for people who need longer to read and type. We now warn users at 17 minutes and let them extend the session with a single keypress, and we save entered details so nothing is lost if the session does end.
+
+Receipts were downloadable PDFs that no screen reader could read reliably. They are now HTML pages with a proper heading structure, available immediately after payment.
+
+Four issues remain, all in a legacy bank redirect flow we do not control. We have raised them with the supplier and agreed dates. We have also added automated checks to our build pipeline and booked testing sessions with disabled users every quarter, so the next audit tells us less that we did not already know.

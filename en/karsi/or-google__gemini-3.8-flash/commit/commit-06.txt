@@ -1,0 +1,3 @@
+Fix unresponsive menu button on mobile screens
+
+Resolve an issue where tapping the menu button failed to register on touch devices, preventing users from opening the navigation menu.

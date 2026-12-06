@@ -1,0 +1,3 @@
+Debounce search requests so they are not sent on every keystroke
+
+The search box fired a request for each key press. A short delay now waits until typing pauses before sending the request.

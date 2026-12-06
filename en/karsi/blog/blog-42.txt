@@ -1,11 +1,11 @@
-Last month I finally did the thing I'd been putting off for two years: I dropped my phone plan from the "unlimited everything" tier to the cheapest one my carrier offers. I'm now paying $25 a month instead of $70, which works out to $540 a year. That's a weekend trip, or a lot of really good coffee.
+For six years, my blog lived on a hosted platform. It was easy at first: pick a theme, write in a browser editor, hit publish. But over time the trade-offs piled up. The editor mangled my code blocks. The platform started injecting a newsletter popup I never asked for. Page weight crept past two megabytes for a post that was mostly text. And when the pricing changed last spring, I realized I was paying a monthly fee to rent a space I didn't really control.
 
-So what did I give up? Honestly, less than I feared. The big one is data. I get 5GB now, which means no more streaming podcasts on the bus without thinking about it. I download episodes at home over Wi-Fi like it's 2012, and it's fine. Kind of nice, actually.
+So I moved everything to a static site generator. I chose Hugo, mostly because a single binary and fast builds appealed to me, but honestly Eleventy, Astro, or Jekyll would have worked just as well. The tool matters less than the shift in ownership.
 
-I also lost the hotspot feature, which stung exactly once, when my home internet went down during a work call. I ended up at a café, slightly sweaty, pretending everything was planned.
+The migration took two weekends. The export gave me a messy XML file, so I wrote a small script to convert each post into Markdown with front matter for the title, date, and tags. About a third of the posts needed manual cleanup, mostly broken image links and embedded widgets that no longer existed. I set up redirects for every old URL, because nothing annoys me more than a dead link from a Stack Overflow answer.
 
-The slower speeds during "network congestion" are real, too. Maps sometimes takes an extra few seconds to load at busy train stations. I've survived.
+Now my posts are plain text files in a Git repository. I write in my own editor, preview locally, and push. A CI job builds the site and deploys it to a static host in under a minute. Hosting costs me nothing. Pages load almost instantly, and there is no tracking script I didn't add myself.
 
-The weirdest part? I check my phone less. When data feels a little precious, mindless scrolling loses some of its appeal.
+It isn't all upside. I lost the built-in comments, and I now own every broken build and expired certificate. Search took some extra work. But those feel like honest problems, the kind I can actually fix.
 
-Would I go back? Not yet. Ask me again after my next internet outage.
+The biggest surprise is that I write more. When publishing feels like committing code, it fits naturally into how I already work. The blog finally feels like mine.

@@ -1,0 +1,9 @@
+When I first started exploring open-source contributions, I felt intimidated by sprawling codebases. Then I stumbled upon a gentler entry point: documentation fixes. It's now my go-to strategy for learning a new project, and I believe it can work for anyone.
+
+My first pull request was correcting a broken link in a project's docs. That simple task required me to clone the repository, navigate the file structure, and understand the documentation toolchain. I had to read existing docs carefully to figure out where the corrected link should point. This process forced me to engage with the codebase without the pressure of understanding complex logic.
+
+As I tackled more documentation issues, my understanding grew organically. Updating an outdated function description meant diving into the source code to confirm behavior. This naturally led to exploring related files and grasping the project's architecture. Each doc fix was like a breadcrumb, leading me deeper into the system.
+
+Beyond learning, documentation contributions are immensely valuable. They improve the project for everyone and are often welcomed warmly by maintainers. This builds your reputation and confidence. Soon, you'll find yourself ready to handle code issues with a solid mental model of the project.
+
+If you're unsure where to begin with open-source, start with a typo or a clarification in the docs. It's a small act that unlocks big learning.

@@ -1,11 +1,13 @@
-When I first started working from home, I assumed my life would stay basically the same, just with a shorter commute. I was wrong, in the best and weirdest ways.
+It started with a graph that looked like a gentle ramp. The ingestion service I maintain is a Python process that normally idles around 400 MB. It was climbing steadily to 3 GB over about four days before the OOM killer stepped in. Nobody had noticed, because Kubernetes quietly restarted it every time. I only saw it because I happened to zoom out on a dashboard one Monday morning.
 
-The first thing to go was my alarm. I still wake up early, but now it's the sunlight and the neighbor's dog doing the job. My mornings got slower, too. Instead of gulping coffee on a crowded train, I actually sit by the window and drink it while it's still hot. Revolutionary, I know.
+On Monday and Tuesday I did the obvious things. I added tracemalloc snapshots behind a debug endpoint and compared them every hour. The top allocations were boring: dicts, strings and a few lists inside the JSON parsing code. Nothing grew dramatically on its own. That was my first hint that this wasn't a simple "append to a global list" bug.
 
-Lunch changed completely. I used to grab whatever sad sandwich was nearest the office. These days I cook real food, mostly because my kitchen is ten steps away and procrastination makes an excellent sous-chef.
+On Wednesday I switched to objgraph and counted object types over time. One number stood out. Instances of a small request context class kept rising, even though each one should have lived for a single message. objgraph's show_backrefs drew me a tangled picture, and at the end of the chain sat something I hadn't touched in months: a functools.lru_cache on a method.
 
-I also learned I need boundaries. For the first few months, my laptop lived on the dining table and work bled into every evening. Now I close it at six and physically put it in a drawer. Sounds silly, works perfectly.
+That was when it clicked. When you put lru_cache on an instance method, self becomes part of every cache key. Every cached call kept a strong reference to the object, and through it the whole context: the parsed payload, the logger adapter and a database session. The cache had maxsize=None because someone decided the lookups were cheap and the key space was small. Git blame says that someone was me. The key space really was small. The objects attached to the keys were not.
 
-And I walk more than ever. Without the commute, I take a loop around the block before and after work, just to tell my brain the day has started and ended.
+Thursday was for the fix. I moved the cached function to module level and keyed it only on the values it actually needed. I also gave it a sensible maxsize. Then I added a gauge that sends cache_info() to our metrics so this kind of growth can't hide again.
 
-Honestly? I don't think I could go back.
+On Friday I let the service run and watched memory level off at 420 MB. Then I wrote this post.
+
+Here's what I'm taking away. tracemalloc tells you what was allocated, but not why it's still alive. With Python leaks, the real question is almost always "who still holds a reference?" Tools that walk references answer that much faster. I'm also searching every codebase I own for lru_cache on methods.

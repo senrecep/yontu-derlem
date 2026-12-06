@@ -1,0 +1,15 @@
+Rename user roles table and add migration
+
+The user roles table has been renamed, and a migration is included that
+performs the rename in place. No rows are copied or dropped, so existing
+data and indexes are preserved.
+
+If you reference this table directly — raw SQL, views, stored procedures,
+reports, ETL jobs, ORM models, or external integrations — update those
+references to the new table name before deploying. The old name is not
+kept as an alias or compatibility view, so anything still pointing at it
+will fail with a "table does not exist" error once the migration runs.
+
+Apply the migration and deploy the updated code together: the new code
+expects the new name and will not work against the old schema. If you
+need to roll back, revert the code and roll the migration back as a pair.

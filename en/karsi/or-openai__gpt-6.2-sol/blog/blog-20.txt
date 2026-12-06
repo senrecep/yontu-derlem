@@ -1,9 +1,11 @@
-In my first week as a manager, I told everyone my door was always open. Then I spent most of the week wearing headphones. In my defense, I was trying to finish the work I’d done before I became a manager. Which was, of course, the problem.
+Turning off an old email notification service is straightforward. Making sure people still get the updates they rely on is the harder part. We’re planning the move around the people who subscribe, not the date we’d like to switch the old service off.
 
-I kept picking up tasks I should’ve handed off. Once, I asked someone to put together a project update, then rewrote the whole thing after dinner. I told myself I was saving her time. The next week, she sent me a draft with a note: “Did you want to just write this one?” Fair question. I hadn’t explained what I wanted, and I’d given her every reason to think I’d redo it anyway.
+We’ll start by working out what people receive today and who is responsible for each mailing list. Some lists may look inactive because they only send a yearly reminder or an alert when something changes. We’ll check with the teams that run them before deciding what needs to move.
 
-I also put off giving feedback because I wanted our one-on-ones to feel relaxed. So I’d say “all good” for three weeks, then bring up a problem the other person could’ve fixed after week one. By the time I said something, I was annoyed, and they were understandably confused.
+Where we can transfer subscriptions, we’ll carry over the topics people chose and how often they asked to hear from us. We’ll also carry over unsubscribe records so the move doesn’t restart emails people have stopped. If we need someone to confirm their subscription, we’ll explain why, give them enough time to respond and provide a way to get help. We won’t ask everyone to sign up again just because we’re changing the technology.
 
-The thing that helped most was asking a question I felt a little silly asking: “Do you want advice, or do you just need me to listen?” It turns out a lot of people already know what they’re going to do. They just want five minutes to talk it through.
+We’ll move a small group of lists first. Before and after each move, we’ll check that subscriber counts match what we expect, that messages arrive and that people can change their preferences or unsubscribe. We’ll keep the old service available while we test, but we’ll make sure only one service sends each update. If we find missing subscriptions or a rise in failed deliveries, we’ll pause the next move and investigate.
 
-I still catch myself reaching for the keyboard when someone shows me a draft. These days, I try to keep my hands in my lap and ask what they think first.
+Before we switch off the old service, we’ll update sign-up forms, replace links we control and redirect old sign-up pages. We’ll also tell support teams what’s changing so they can help people who stop receiving updates.
+
+We’ll treat the shutdown date as a checkpoint, not a deadline. We’ll only switch off the old service once we’ve accounted for every list and checked that the new service is doing its job. For subscribers, the best sign that we’ve got it right will be the simplest one: the next update they expect arrives.

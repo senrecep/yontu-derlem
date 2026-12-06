@@ -1,0 +1,13 @@
+We've been running remote usability sessions with people in rural areas, and we've learned that a slow mobile connection changes everything about how you need to work.
+
+Many of the people we serve don't have reliable broadband. They're testing our services on 4G or even 3G, sometimes with data caps, sometimes with signal that drops when the weather turns. When we started, we assumed video calls were the gold standard. We quickly found out that asking someone to share their screen over a shaky connection uses up their data allowance and frustrates them before they've even started.
+
+So we've changed how we work. We offer a choice upfront: video if their connection is strong, or a phone call where we guide them through the service by describing what they should see. We also run sessions in shorter bursts, 20 to 30 minutes rather than an hour, because holding a connection that long is hard on older phones and limited data plans.
+
+We've started sending test materials in advance by email or text, so they can download them when they have WiFi at a local café or library, rather than streaming during the session. When we do use video, we turn our cameras off and ask participants to do the same, which saves bandwidth for the actual screen share.
+
+We also build in pauses. We ask people to tell us immediately if the connection drops, and we have a plan B ready: a follow-up call to finish the task, or asking them to take screenshots and send them later. We never make someone repeat work because of a technical glitch that wasn't their fault.
+
+What we've found is that these adaptations don't just help rural users. They make our research more accessible for anyone on a limited data plan, anyone using an older device, or anyone in a busy household where the bandwidth is shared. Designing for the slowest connection makes the service work better for everyone.
+
+The insights we get from these sessions are worth the extra planning. Rural users often have specific needs around connectivity that urban-focused testing misses entirely. We're committed to making sure their voices shape our services, even when the technology makes it difficult.

@@ -1,13 +1,13 @@
-I'll be honest: when I bought three plastic planters and a bag of potting soil last spring, I pictured myself as some kind of urban farmer. I imagined handing friends baskets of tomatoes and casually mentioning that, oh, these? Just grew them on my balcony.
+For years, my home server ran on certificates I renewed by hand. Every ninety days, a calendar reminder would nag me, I'd SSH in, run certbot, restart nginx, and forget about it until the next reminder. Last month I finally decided to automate the whole thing, and in the process I managed to take my server offline for most of a weekend.
 
-Reality had other plans.
+The setup itself was simple. I installed certbot with the nginx plugin, confirmed that a dry run worked, and enabled the systemd timer that comes with the package. Twice a day it checks whether any certificate is within thirty days of expiry and renews it if needed. I added a deploy hook to reload nginx after a successful renewal, so the server would actually start using the new certificate.
 
-My balcony faces west and is roughly the size of a yoga mat. The tomatoes got enough sun, sure, but they also got blasted by wind every afternoon, and by July they leaned over like tired commuters. I ended up tying them to a broom handle. It wasn't pretty, but it worked.
+This is where I tried to be clever. I wanted the reload to be safe, so I wrote a small script that ran `nginx -t` before reloading. If the config test failed, the script would stop nginx entirely and send me an alert. My theory was that serving nothing was better than serving something broken.
 
-The basil was the real star. It grew so fast I started putting it in everything: pasta, eggs, even a sandwich that probably didn't need it. The lettuce, on the other hand, bolted the moment the weather got warm and turned bitter overnight. Lesson learned.
+What I didn't account for was an old config file. Weeks earlier, I'd retired a test site but left its file in sites-enabled, still pointing at a certificate I had since deleted. Nginx kept running happily with the old config loaded in memory, so I never noticed. The moment the renewal fired, the config test failed. My script dutifully stopped nginx, and the alert went to an email address routed through the same server.
 
-Then there were the pigeons. One of them decided my pepper pot was the perfect place to nap, and no amount of polite arm-waving changed its mind. We eventually reached an understanding. It got the corner, I got the peppers. Four of them, in total, over the whole summer.
+I found out on Sunday when my partner asked why the photo library wouldn't load.
 
-Was it worth it? Completely. There's something oddly calming about watering plants at sunset with a cup of tea, checking for new leaves like they're tiny notifications from the real world.
+The fixes were boring. I removed the dead config. I changed the hook so it reloads only on success and leaves the running process alone if the test fails. I also moved alerts to an external notification service. Now a weekly cron job runs `nginx -t`, so config drift shows up before a renewal forces the issue.
 
-Next year I'm trying strawberries and a proper trellis. The pigeon is welcome to stay.
+Automation doesn't remove mistakes. It just schedules them.

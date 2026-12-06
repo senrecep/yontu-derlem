@@ -1,0 +1,3 @@
+ci: move slow tests to a separate job
+
+Isolate long-running test suites into a dedicated CI job to reduce overall pipeline runtime and provide faster feedback on pull requests.

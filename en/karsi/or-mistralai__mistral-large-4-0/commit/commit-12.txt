@@ -1,0 +1,6 @@
+Fix crash on report screen when no data is present
+
+The report view assumed the result set was never empty and accessed
+the first element without validation. When the query returned no
+records, this triggered an exception and crashed the screen. Add a
+guard to check for empty data and render an empty state instead.

@@ -1,13 +1,15 @@
-For years my "home lab" was a laptop with a cracked hinge wedged behind the TV. Last month I finally gave it a proper home: the hall closet, right between the vacuum and a box of winter scarves.
+When we redesigned the appointment booking page earlier this year, it was tempting to call it a success the day it went live. It looked cleaner, and colleagues told us it felt easier. But "feels easier" is not evidence, so we set out to find out whether it actually helped the people who rely on it.
 
-The hardware is nothing fancy. A secondhand mini PC, two hard drives in a cheap USB enclosure, and a small switch I found in a drawer. The whole setup cost less than a nice dinner out, which felt like a win before I'd even plugged anything in.
+Before we looked at any data, we agreed what "helped" would mean. We chose three measures: the share of people who started a booking and finished it, how long it took them, and the number of calls to our contact centre about appointments. Writing these down first stopped us from picking whichever numbers looked best afterwards.
 
-The hardest part wasn't software. It was heat. Closets are basically designed to trap air, and after the first afternoon the door felt suspiciously warm. I ended up drilling two vent holes near the top and bottom and adding a quiet USB fan. Now it hums along at a temperature I'm no longer embarrassed about.
+Next, we made sure the comparison was fair. Rather than switching everyone over at once, we ran the old and new pages side by side for four weeks, randomly showing each visitor one version. This mattered because demand for appointments rises and falls with the seasons. A simple before-and-after comparison could easily have mistaken a quiet month for an improvement.
 
-Running cable was the other adventure. I fished an Ethernet line under the carpet edge and along the baseboard, swearing gently the entire time. Wi-Fi would have been easier, but I wanted something I could forget about.
+The results were encouraging. Completion rose from 71% to 79%, and the median time to book fell by just under a minute. Calls about appointments also dropped, though by less than we had hoped.
 
-On the software side, I kept it simple: Debian, Docker, and a handful of containers. There's a media server, a photo backup, a password manager, and a little dashboard that tells me everything is fine. Mostly it is.
+Numbers only tell part of the story, so we also watched people use the page. We ran moderated sessions with twelve participants. They included people using screen readers, people with low digital confidence and people booking for a relative. These sessions explained the figures. Most people found the new date picker much easier, but two screen reader users struggled to tell which dates were unavailable. An average would have hidden that problem.
 
-The best part is the silence. No blinking lights in the living room, no fan noise while I'm watching a movie. Just a closet that quietly does a surprising amount of work.
+We also looked at who was not finishing. When we split the data by device, we saw that mobile users still dropped off more often at the final confirmation step. That gave us a clear next priority.
 
-My partner still calls it "the warm cupboard." Honestly, I've stopped arguing.
+What did we learn? Decide what success looks like before you launch. Make sure your comparison is fair. Pair data with watching real people use the service, and look past the average to the people it hides.
+
+We have fixed the screen reader issue and are now testing a simpler confirmation step. We will share what we find.

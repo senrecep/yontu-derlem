@@ -1,0 +1,15 @@
+When users tap our app icon, they expect instant access. But a slow cold start can feel like an eternity. We recently focused on reducing our app’s cold-start time and managed to cut it by more than half. Here’s how we approached the problem and the specific optimizations that made the biggest difference.
+
+Cold start refers to the time it takes to launch an app when it isn’t already running in memory. For our team, it was a nagging metric—averaging around 2.8 seconds on low-end devices, well above our target. User research suggested that every 100ms delay reduces engagement, so we made this a priority.
+
+We began by instrumenting our app with Apple’s MetricKit and custom traces to break down the launch sequence into phases: premain (dyld, libSystem init), main, and first frame render. The data pointed to a surprisingly large chunk spent in premain due to excessive dynamic library loading and static initializer overhead. Once the main function hit, our dependency injection container was eagerly constructing dozens of modules before the UI could appear.
+
+Our attack plan targeted three areas. First, we audited all linked frameworks. We merged several small dynamic libraries into the main executable and converted others to static libraries, slashing dyld’s loading time. We also deferred some framework initializations using runtime loading where the feature wasn’t immediately needed.
+
+Second, we attacked the post-main phase by embracing lazy initialization. Our DI container was switched to a lazy provider model, constructing view controllers and their dependencies only when requested. We moved heavy operations—like database migration checks and analytics SDK setup—off the main thread or delayed them until after the first frame appeared.
+
+Third, we optimized the first frame presentation. We stripped down the startup storyboard to bare essentials, removed blocking I/O in viewDidLoad, and switched to a lightweight placeholder UI that loads real content asynchronously. Image decoding and JSON parsing were pushed to background queues to keep the main thread free.
+
+The results were striking. Cold-start time dropped from 2.8 seconds to 1.2 seconds on our reference device, a 57% improvement. Even better, our 90th percentile animation frame time during launch fell below 100ms, making the transition feel buttery smooth.
+
+This effort reminded us that cold start isn’t a single problem but a chain of small delays. By methodically profiling, questioning every eager operation, and deferring work, we delivered a launch experience our users notice. We’re now baking these patterns into our architecture to prevent regressions and exploring baseline profiles to push the number even lower.

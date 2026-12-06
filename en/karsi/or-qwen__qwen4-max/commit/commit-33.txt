@@ -1,0 +1,4 @@
+Fix typo in expired link error message
+
+Correct a spelling mistake in the error text shown to users when they
+open an expired link. Wording and behavior are otherwise unchanged.

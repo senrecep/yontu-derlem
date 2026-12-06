@@ -1,0 +1,4 @@
+Load fonts from package
+
+Remove the font files from the repository and load them
+from the package instead.

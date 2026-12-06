@@ -1,0 +1,11 @@
+Our reports endpoint had a p95 of 2.4 seconds, and I had a theory: the database was slow. I had held this theory for about three weeks, mostly because it let me avoid looking closely. Last Thursday I finally generated a flame graph, and it took me an embarrassing hour to understand what I was looking at.
+
+I used py-spy against the running worker, dumped an SVG, and opened it in a browser. My first read was completely wrong. I assumed the x-axis was time, so I read the picture left to right like a story. It isn't. The stacks are sorted alphabetically so that identical frames merge. I also assumed tall towers meant expensive code. They don't. Height is just stack depth — how many frames deep the call chain goes. Only width matters: a frame's width is the fraction of samples where that function was on the stack.
+
+Once that clicked, the shape told me things immediately. My first graph was mostly thin, spiky towers with nothing wide, which should have been a clue. The samples were only catching threads that were actively running, and my threads were parked waiting on sockets. I re-ran including idle threads, and the picture changed completely: one enormous plateau, maybe 60% of the total width, sitting under `build_report_rows`.
+
+A wide plateau near the top is the thing to hunt for. It means lots of samples landed in the same leaf function. Mine was a tiny helper called `fetch_display_name`, sitting directly under a per-row loop. Classic N+1: nine hundred rows, nine hundred round trips, each one cheap and utterly innocent-looking in isolation. The flame graph made the aggregate impossible to ignore in a way that reading the code hadn't.
+
+I batched the lookups into one query and re-profiled. The plateau vanished, replaced by a modest lump in JSON encoding, and p95 dropped to 310ms.
+
+What I'm taking away: the database theory wasn't wrong so much as useless. The database was fast nine hundred times. The graph didn't tell me anything I couldn't have found by reading carefully — it told me where to read.

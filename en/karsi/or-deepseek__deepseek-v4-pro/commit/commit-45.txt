@@ -1,0 +1,7 @@
+Fix notification badge counting read messages
+
+The badge count was incorrectly including messages that had already been marked
+as read. This happened because the query used to calculate the unread count did
+not filter out messages where `read_at` was set. As a result, every message in
+the conversation was counted, even after being read, causing the badge to never
+decrement.

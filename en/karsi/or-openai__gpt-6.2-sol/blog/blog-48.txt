@@ -1,9 +1,9 @@
-I told my friend Maya I’d help her move on Saturday, back when Saturday was just a square on the calendar and not the hottest day of the year.
+The first email my server delivered was a message to myself with the subject “it works.” I watched it arrive in my Gmail inbox and took a screenshot of the log. A year later, I moved my mail to a hosted provider. The server was still working when I shut it down. That made the decision harder than I expected.
 
-By nine, we’d worked out a system: carry two boxes, drink some water, stand in front of the one working fan and argue about whose turn it was to carry the next box. Maya had labeled almost everything “misc,” which meant a box could contain three tea towels or every book she’d ever owned. I learned to lift with suspicion.
+Getting mail to flow took a weekend. Getting it to flow reliably took most of the year. I set up SPF and DKIM, checked my DMARC reports, and asked my hosting provider to fix reverse DNS. Each piece made sense on its own. What took longer to sink in was that passing all those checks didn’t entitle me to a spot in anyone’s inbox. One afternoon, a message to a client sat in my outbound queue while their provider temporarily deferred it. From my side, the server was doing exactly what it should: waiting and retrying. From the client’s side, I hadn’t replied.
 
-The worst part was getting the couch down the stairs. We got it wedged on the landing and stood there for a minute, each waiting for the other to have a good idea. Then Maya took the feet off. Apparently they just unscrewed.
+That incident changed what I monitored. A green uptime check told me that a port was open, not that a message had made it anywhere. I started sending test messages through an external mailbox and checking how long they took to arrive. I also restored a backup onto a fresh machine and discovered that I’d saved every message but missed a file that mapped my aliases. Finding that out on a quiet Sunday was worth the whole drill.
 
-At the new place, we ate pizza on the kitchen floor because neither of us could remember which box had the plates. The tiles were cool enough that I considered lying down right there.
+The work wasn’t especially hard once I knew what I was doing. It was just hard to put down. When a password reset didn’t arrive, I couldn’t tell myself it was probably slow and go make coffee. I opened the logs. Eventually I noticed I was doing that even when the missing email wasn’t important.
 
-Maya texted me the next morning to say she’d found the plates. They were in the box marked “plates.” In our defense, it was a very hot day.
+I kept my domain and moved the mailboxes. Nobody had to learn a new address, and I can move again if I need to. That turned out to be the kind of control I actually wanted. I’d happily run another mail server to learn something new about email. I just wouldn’t make it the place where my dentist sends appointment reminders.

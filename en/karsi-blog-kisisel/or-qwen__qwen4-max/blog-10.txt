@@ -1,0 +1,11 @@
+I signed up for the talk slot at eleven on a Tuesday night, which is the only hour when speaking in public feels like a reasonable idea. By Wednesday morning I'd invented four separate reasons to cancel, all of them involving weather.
+
+The meetup was in the back room of a coworking space, above a shop that sells vacuum cleaner parts. Twenty-odd chairs, a projector that needed a dongle nobody could find, and a very calm organiser called Priya who kept saying "it's just us, don't worry about it." I worried about it. I had eighteen slides for fifteen minutes, which I now understand is a form of self-harm.
+
+The first ninety seconds were awful. My mouth went dry in a way that felt medically interesting, and I heard my own voice come out about half an octave higher than usual. Then I got to the part about the bug that took me three days to find — the one that turned out to be a typo in a config file — and somebody in the second row laughed. Actually laughed, at the right spot. Something in my chest unclenched.
+
+After that it was just... talking. I skipped two slides entirely and nobody noticed. I said "basically" roughly nine hundred times. A guy in the front row nodded along at everything like a small friendly metronome, and I will never know his name but I think about him often.
+
+Three people asked questions afterwards. One of them knew more than me and was kind about it. We ate cold pizza and I floated home on the night bus, replaying my own sentences like an idiot.
+
+I've done eleven talks since. None of them felt like that first one.

@@ -1,0 +1,13 @@
+We used to open every technical interview with a whiteboard puzzle. Candidates stood at a board, markers in hand, and solved algorithm problems while we watched. We told ourselves it was objective. It was not. Strong engineers froze. People who had memorized puzzle patterns sailed through and then struggled with the work we actually do. After a year of tracking who thrived after hire, we dropped the puzzles.
+
+Our process now has four parts, and each one maps to something we do every week.
+
+We start with a short conversation about a system the candidate has built. We ask what broke, what they would change, and how they decided when to stop. We are listening for judgment, not a perfect architecture. Someone who can explain a tradeoff they regret is usually more useful to us than someone who recites a textbook design.
+
+Next we do a collaborative working session on a small, realistic problem. The candidate shares a screen, we pair, and we work in a normal editor with documentation open. The task looks like a slice of our codebase: a bug with incomplete context, an API that needs a careful change, a test that should have caught something. We care less about finishing than about how they read unfamiliar code, ask questions, and recover when an assumption is wrong. We stay in the session with them. Silence from the interviewer was never a feature.
+
+Then a teammate who would work with them reviews a short piece of writing. We ask for a design note or a postmortem of a past incident, written in advance. Clear writing predicts clear thinking in pull requests, incident channels, and design docs. We do not grade prose style. We look for structure, honesty about uncertainty, and whether a reader could act on it.
+
+Finally we talk about how they work with other people. We ask about disagreement, feedback they gave that landed badly, and a time they changed their mind. Engineering here is mostly coordination. Technical skill without that is not enough.
+
+We still assess technical depth. We just stopped pretending a puzzle on a wall was the way to see it. The sessions take longer to design and a little longer to run. They are also fairer, closer to the job, and better at predicting who will do well here six months later. That tradeoff was easy once we measured it.

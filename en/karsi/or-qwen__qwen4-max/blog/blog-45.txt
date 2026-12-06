@@ -1,0 +1,13 @@
+I spent last Saturday unplugging my mouse. Literally — I put it in a drawer and decided to use my own side project, a small recipe box app I've been poking at for eight months, with nothing but the keyboard. I gave myself twenty minutes to add a recipe. I never finished.
+
+The first problem was embarrassing. My "Add recipe" button was a `div` with an `onClick`. It looked like a button, had a hover state like a button, and was completely invisible to the Tab key. I'd written maybe forty of those. Wrapping them in real `<button>` elements took an hour and fixed a dozen bugs I hadn't known about, including one where the hover state stuck on touch devices.
+
+Then I hit the CSS. Two years ago I'd added `*:focus { outline: none }` because the blue ring "looked messy." Removing that line was the single highest-value change of the day. Suddenly I could see where I was. I replaced it with `:focus-visible` so mouse users don't get rings on every click, and keyboard users get a thick, obvious one.
+
+The modal was worse. Tab escaped it immediately and wandered around the page behind the overlay, highlighting invisible links. I wrote a focus trap, moved focus to the first field on open, and — the part I'd never have thought of — restored focus to the triggering button on close. Escape closes it now. That last detail made the app feel less like a trap and more like a room.
+
+The ingredient list was the humbling part. I'd built a custom multi-select with checkboxes styled as pills. Keyboard users could toggle items but had no idea which one they were on. I ended up throwing out my clever component and using a real `<fieldset>` with native checkboxes. Less pretty. Actually usable.
+
+What surprised me most: I'd assumed accessibility was a compliance chore, a checklist for someone else's benefit. Instead it forced me to notice that my interface had no coherent structure — just a pile of clickable shapes. Fixing the keyboard path made the code smaller and the mouse experience better too.
+
+I still haven't tested with a screen reader. That's next Saturday, and I'm nervous.

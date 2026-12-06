@@ -1,13 +1,13 @@
-I hadn't planned on stopping. I was driving back from my aunt's place last Saturday, took a wrong turn, and suddenly there it was: my old primary school, looking smaller than any building has a right to look.
+Last month, we cleared the calendars of five engineering teams for a week and asked one question: what would you build if nobody had assigned it to you? Forty-two engineers signed up, formed fourteen project groups, and spent five days working on whatever they believed was worth their time.
 
-The gate was open for some weekend craft fair, so I wandered in. The first thing that hit me was the smell. Floor polish, old radiators, and something faintly like pencil shavings. It hasn't changed in thirty years.
+We kept the rules deliberately light. Teams had to mix, so no group could be made entirely of people who already shared a standup. Every project needed a demo on Friday, even if the demo was a slide explaining why the idea failed. And we asked managers to protect the week fiercely: no sprint work, no "quick" incident follow-ups, no status meetings.
 
-The corridors used to feel endless. Now I could cross one in about eight steps. The coat hooks came up to my knees. The water fountain I once had to stand on tiptoe to reach was so low I'd have to crouch to use it. Did I crouch? Of course I crouched. The water still tasted like metal.
+Some of what came out surprised us. The most popular demo was not a feature at all but a tool that replays production traffic against staging builds. Our platform and payments engineers built it together after realizing they had each been cobbling together half-versions of it for years. It has since become part of our release checklist. Another group cut our cold-start build time from eleven minutes to four by profiling a dependency graph nobody had touched since 2022.
 
-My old classroom had new paint, a smartboard and a reading corner full of beanbags, which felt unfair. We had one wobbly bookshelf and a carpet with a map of the world on it. I used to sit on Australia.
+Not everything worked. Three projects stalled by Wednesday, and one team discovered that the data they needed simply did not exist in usable form. We counted those as results too, since each one saved us a quarter of speculative planning.
 
-The playground had been resurfaced, but the big oak by the fence was still there. That's where Danny Morris and I buried a "time capsule," which was really just a biscuit tin with two marbles and a drawing of a dinosaur. I didn't dig for it. Some things are better left as stories.
+The less visible outcomes may matter more. People now know who to ask in other teams, and several cross-team channels created that week are still active. Two engineers have since moved to the teams they worked with during the week.
 
-On the way out, a woman running the cake stall asked if I was a parent. "Former pupil," I said, and she smiled like she understood.
+We also learned what to change. Friday demos ran too long, and some quieter engineers felt overshadowed by bigger groups. Next time we will cap group sizes and hold demos in parallel tracks.
 
-I bought a lemon slice and sat on the low wall by the gate. Nobody told me to get off it.
+We are planning the next hack week for spring, and this time we already have a waiting list.

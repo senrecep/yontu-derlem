@@ -1,13 +1,21 @@
-I used to think cooking for a crowd was just cooking for two, multiplied. Reader, it is not.
+For six years, a single cron job reconciled every payment we processed against our bank and card-network settlement files. It ran at 2 a.m., took about forty minutes, and almost nobody thought about it. Last quarter we replaced it. This post explains why, and, just as importantly, what we tried not to lose.
 
-It was my sister's thirtieth birthday, and in a moment of pure confidence I offered to make dinner for eighteen people. I picked lasagna, because lasagna feels safe. It's forgiving, it feeds a lot of people, and nobody expects it to be fancy.
+The old job was a 3,000-line Python script. It loaded a full day of transactions into memory and matched them against settlement records by amount, date and reference. It then wrote any mismatches to a table that our finance team reviewed each morning. It worked. The trouble was everything around it.
 
-What I hadn't considered was that I owned exactly one baking dish. So on the morning of the party, I was at the store buying three disposable trays and a small mountain of cheese. Then I came home and realized my oven could only fit two trays at once. Cue some frantic math about timing.
+First, volume. When the job was written, a busy day meant 40,000 payments. Now it means well over a million, and the script's memory use had grown with it. Twice this year the job was killed partway through. Because it wrote results only at the end, a crash meant starting over and finance waiting until noon.
 
-The sauce alone took over every pot I had. My kitchen looked like a crime scene in marinara. At one point I was grating mozzarella with one hand and texting my friend "how long do you bake lasagna if it's really, really big?" with the other.
+Second, latency. Finance wanted to catch mismatches within hours, not the next morning. A batch that runs once a day cannot do that, no matter how fast it is.
 
-And yet, somehow, it worked. The first two trays came out bubbling and golden right as people arrived. The third went in while we ate salad, and by the time people wanted seconds, it was ready. Nobody knew it had nearly been a disaster. Well, not until I told them, loudly, after two glasses of wine.
+Third, legibility. Matching rules had piled up as nested conditionals, each added for a real edge case and few documented. When a rule misfired, finding the responsible branch took a day of reading.
 
-What I remember most isn't the stress, though. It's the quiet moment when the whole table went silent because everyone was busy eating. Best feeling ever.
+The new system processes settlement files as they arrive and matches them a few at a time. It saves its progress as it goes, so a failure costs minutes rather than hours. Each matching rule is now a small, named function with its own tests and a comment linking to the incident that prompted it.
 
-Next time, I'm buying more baking dishes. And maybe starting the day before.
+But we want to be honest about what the old job got right, because several of its choices survived intact.
+
+It was idempotent. Running it twice for the same day produced the same output, which made reruns safe and boring. We kept that property on purpose, and it shaped how the new system saves its progress.
+
+It never auto-corrected. When something didn't match, the script flagged it and stopped there; a person decided what to do. We were tempted to add automatic adjustments for small rounding differences, and we decided against it. Money that moves silently is money nobody can explain later.
+
+And its edge cases were real. Before deleting a single conditional, we replayed eighteen months of historical data through both systems and investigated every disagreement. Most turned out to be bugs in our new code, not the old.
+
+The old job was not elegant, but it held years of lessons. Our task was to keep them and give them room to grow.

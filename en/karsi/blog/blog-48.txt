@@ -1,9 +1,13 @@
-So, last Saturday I agreed to help my buddy Sam move apartments. Easy, I thought. A few boxes, a couch, maybe pizza afterward. What I didn't factor in was the weather app cheerfully announcing 36 degrees with zero clouds.
+For twelve months I ran my own mail server. Postfix, Dovecot, Rspamd, a small VPS, and a stubborn belief that email, of all things, should belong to me. Last month I migrated everything to a paid provider and shut the box down. I regret neither decision.
 
-By nine in the morning I was already sweating through my shirt. Sam's new place is on the third floor, and of course the elevator was "temporarily out of service." I'm pretty sure that sign has been there since 2019.
+The setup itself was the easy part. A weekend of reading, a few config files, DNS records for SPF, DKIM and DMARC, and I had working mail. Sending a test message to myself felt like a small act of independence. That feeling lasted until I emailed a recruiter and the message landed in their spam folder.
 
-We carried everything up those stairs. The bookshelf. The mattress. A mysterious box labeled "misc" that weighed roughly as much as a small car. At one point we just sat on the landing, passing a bottle of lukewarm water back and forth and laughing at how ridiculous we looked.
+Here is the first lesson: deliverability is not something you configure. It is something you earn, and the big providers decide whether you've earned it. My IP had perfect records and a clean history of its own, but it belonged to a cheap hosting range that someone else had abused years ago. I spent evenings checking blocklists, filing delisting requests and warming up the address by sending mail slowly. Most of it worked. Some of it never did.
 
-Around three, we finally dropped the last box. Sam ordered pizza, cranked the fan to max, and we lay on the floor like two melted popsicles.
+The second lesson: email is the one service you can't let go down. My blog can be offline for an hour and nobody notices. When my mail server's disk filled up because of a log rotation mistake, I missed a password reset and a bank notification before I even knew something was wrong. I added monitoring, then alerts for the monitoring, and slowly realized I'd built myself a second job.
 
-Honestly? My back hurts and I'm sunburned in weird places. But there's something nice about spending a whole day helping someone start a new chapter. Next time, though, I'm checking the forecast first.
+The third lesson was the most useful one. Running the server taught me more about how the internet works than any course I've taken. I now read email headers fluently. I understand TLS certificates, reverse DNS and why mail queues exist. When a colleague's newsletter started bouncing at work, I diagnosed it in ten minutes.
+
+So why quit? Because I stopped learning but the maintenance never stopped. After the first six months, I was no longer discovering anything. I was just patching, renewing and worrying. The costs now outweighed the benefits.
+
+If you're tempted to try it, do. Treat it as a course with a fixed end date, keep a backup provider ready, and never make it the address your bank knows. Self-hosting mail is a great teacher. It's just a terrible roommate.

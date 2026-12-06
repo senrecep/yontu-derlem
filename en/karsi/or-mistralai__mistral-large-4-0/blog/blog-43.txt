@@ -1,0 +1,11 @@
+When our team expanded beyond a single office last year, we had to rethink how we reviewed code. With engineers in Lisbon, New York, and Singapore, the sun never really sets on our pull requests, and we quickly learned that "awaiting review" couldn't mean "waiting for the next morning."
+
+We settled on an asynchronous-first rhythm that respects both deep work and time zones. Every PR needs two approvals, but we no longer expect them to arrive within hours. Instead, we use a simple rotation: each day, one person in each region acts as the "review anchor," responsible for triaging new requests and ensuring nothing stalls. This anchor doesn't have to review everything themselves—they just make sure the right eyes land on the right changes before the end of their local day.
+
+We also invested heavily in context. Our PR templates now require authors to include not just what changed, but why, plus screenshots or terminal output for UI and CLI work. A reviewer in Singapore reading a change from New York at 9am shouldn't need a Slack thread to understand the reasoning. We write for the reader who wasn't in the room.
+
+Meetings helped too, but sparingly. We hold a fifteen-minute sync twice a week—once covering the Americas and Europe overlap, once covering Europe and Asia—to unblock complex architectural discussions that don't translate well to text. Everything else stays in writing.
+
+The result isn't just faster reviews; it's better ones. People have time to think before responding, which means fewer drive-by comments and more thoughtful feedback. Our cycle time actually dropped by forty percent after we made the switch, because work now flows continuously instead of batching up at 9am in each time zone.
+
+Time zones are a constraint, but they've made us more deliberate communicators. We wouldn't go back.

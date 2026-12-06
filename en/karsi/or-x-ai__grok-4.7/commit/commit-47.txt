@@ -1,0 +1,3 @@
+ci: raise Go version to the current release
+
+Update the Go version used in CI so builds run on the current release.

@@ -1,0 +1,13 @@
+A few years ago, we realized our hiring process was broken. Like many engineering organizations, we relied heavily on traditional whiteboard puzzles: reversing linked lists or balancing binary trees under the watchful gaze of an interviewer. But solving obscure algorithmic brainteasers under extreme pressure rarely correlates with writing maintainable production software or architecting resilient systems. We decided to retire the whiteboard entirely.
+
+Whiteboard puzzles optimize for candidates who have spent weeks memorizing competitive programming patterns, not necessarily those who excel at solving ambiguous, day-to-day technical challenges. These exercises induce artificial anxiety, disadvantage experienced engineers who haven’t studied academic algorithms recently, and unnecessarily narrow our talent pipeline. We wanted a process designed to evaluate candidates on the exact work they would do alongside us.
+
+Today, our technical interview reflects our daily engineering realities across three core stages.
+
+First, we conduct a practical pair-programming session. Candidates use their own laptops, preferred development environments, and standard online documentation. We present a realistic bug or a modest feature extension derived from a sanitized version of our actual codebase. Rather than testing syntactic recall, we focus on problem decomposition, debugging instincts, and how candidates communicate their thought process in real time.
+
+Second, we host a pragmatic system design discussion. Instead of asking candidates to design a global-scale social network from scratch, we explore an architectural problem our team recently solved. We examine data modeling, service boundaries, reliability, and trade-offs. The goal is to see how an engineer balances theoretical best practices against practical business constraints.
+
+Finally, we spend time exploring past projects, engineering philosophy, and cross-functional collaboration. We discuss how candidates handle technical disagreements, mentor peers, and learn from production incidents.
+
+By replacing contrived trivia with realistic collaboration, our interview loop has become both more humane and substantially more predictive. Candidates walk away with a genuine preview of our team culture, and we gain high-signal insight into how we will solve complex problems together.

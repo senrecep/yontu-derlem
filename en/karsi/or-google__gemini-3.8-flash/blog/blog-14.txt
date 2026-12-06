@@ -1,0 +1,11 @@
+For decades, getting a residential building permit in our city meant one thing: a trip to City Hall. Residents and local contractors had to print out a twenty-page PDF, gather physical blueprints, wait in line at the planning desk, and then wait weeks for an update via mail. It was a slow, opaque process that frustrated applicants and overwhelmed our municipal staff.
+
+Last year, our digital service team set out to change that. We partnered closely with the Department of Permitting and Inspections to transform this cumbersome paper trail into a simple, intuitive online service. 
+
+We started by listening. We held workshops with local builders, homeowners, and desk clerks to map the entire application journey. What we found was clear: people didn’t just want a digital form—they wanted transparency. They needed to know what documents were required before starting, and they wanted real-time updates on their application’s status.
+
+Building the new portal required a complete rethink of the underlying workflow, not just digitizing a paper form. We created a responsive, mobile-friendly platform that guides users through each step with plain-language prompts. Applicants can now upload plans digitally, pay fees securely, and track their application in real time from their phone or computer. Behind the scenes, automated routing delivers submissions directly to the right inspectors, cutting administrative overhead.
+
+Since launching our beta version three months ago, the results have exceeded our expectations. Over 75 percent of all residential permit applications are now submitted online. Average processing times have dropped from twenty-four days to just nine. More importantly, residents no longer need to take half a day off work to drop off paperwork, and our city staff can spend more time providing technical guidance rather than managing physical folders.
+
+This launch is just the beginning. We are actively monitoring user feedback, refining the interface, and preparing to expand the service to commercial permits later this year. By designing public services around the needs of our community, we are building a more accessible, efficient, and responsive local government.

@@ -1,0 +1,3 @@
+Fix report screen crash when no data available
+
+The report screen crashed because it attempted to process an empty data set without verifying its content. When no data was returned, the code tried to access the first element of the collection, triggering an exception. Added a guard clause to check for an empty state and display an appropriate message instead.

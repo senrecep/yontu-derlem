@@ -1,9 +1,15 @@
-So there I was last Tuesday, cruising down the highway with my coffee in the cup holder and a terrible playlist on, feeling great. Then the car made a noise I can only describe as a sad cough. The dashboard lit up like a Christmas tree, and the engine just quit.
+Last spring, we commissioned an independent accessibility audit of our online tax payment service. We expected a few minor issues. Instead, the report listed 47 failures against WCAG 2.2 level AA, and several of them meant some people simply could not pay their tax online. This post explains what we found and what we changed.
 
-I coasted onto the shoulder, put the hazards on, and sat there for a minute pretending this wasn't happening. Trucks kept roaring past and rocking the whole car. Not relaxing.
+The most serious problem was our session timeout. After fifteen minutes of inactivity, the service silently cleared the form and sent users back to the start. For people using screen readers, switch devices or voice control, fifteen minutes is often not enough to find a reference number and enter bank details. We now warn users two minutes before a timeout, let them extend the session with a single button, and save their progress so nothing is lost.
 
-I called roadside assistance, and they told me it'd be "about an hour." It was two. With nothing else to do, I ate the emergency granola bar I'd forgotten about (it was from 2024, and it was still fine), watched the clouds, and texted my sister dramatic updates. She was not impressed.
+Our error messages also failed people. When a payment reference was entered incorrectly, the field turned red and nothing else happened. Screen reader users heard no announcement, and people with colour vision deficiencies often saw no change at all. Every error now appears in a summary at the top of the page, links directly to the field that needs fixing, and explains in plain words what to do.
 
-When the tow truck guy finally showed up, he was amazing. He was calm and funny, and he told me stories about the weirdest breakdowns he's seen. Apparently a dead alternator is pretty boring by his standards.
+We rebuilt the date fields too. The old date picker could not be operated by keyboard, so we replaced it with three simple text inputs for day, month and year. It is less clever, but everyone can use it.
 
-The repair bill hurt a little. Still, I got a strange afternoon out of it, and it was kind of peaceful once I stopped panicking. Lesson learned: keep snacks in the car, charge your phone, and actually listen when your car starts making weird noises.
+Some fixes were small but mattered. We added visible focus states, corrected heading levels, labelled every form field properly, and raised text contrast on our grey hint text. We removed the CAPTCHA entirely and now rely on server-side checks instead.
+
+The biggest change was to how we work. Accessibility used to be something we checked at the end. Now automated tests run on every pull request, and each sprint includes manual testing with a keyboard and a screen reader. Twice a year we pay disabled users to test the service with us, and we watch rather than guide.
+
+Automated tools caught about a third of the original issues. The rest needed people.
+
+We have published an updated accessibility statement listing the two issues we have not yet fixed and when we expect to. If you find something we missed, please tell us. We would rather hear about it than have someone give up.

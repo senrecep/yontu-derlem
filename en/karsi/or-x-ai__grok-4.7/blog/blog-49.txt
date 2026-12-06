@@ -1,0 +1,9 @@
+We mentor junior engineers by pairing with them and giving them small areas of ownership they can grow into. Neither practice is a ceremony we schedule when someone is struggling. Both are how we build software every day.
+
+Pairing starts on the first week. A senior engineer sits with a new teammate and works through a real change: reading the code, writing a test, negotiating a name, and shipping something small. We do not treat the junior as an observer. They drive the keyboard for stretches of the session, and we talk through the tradeoffs out loud so the reasoning is visible, not just the result. When a pull request comes back with comments, we pair again on the revisions. The goal is not speed. The goal is that the next change is a little easier to start alone.
+
+Ownership comes next, and it stays small on purpose. We do not hand a new engineer a whole service and call it growth. We give them a slice they can understand end to end: a single endpoint, a background job, a dashboard panel, a migration script. They become the person who knows that slice best. They review changes that touch it. They write the runbook note. They get paged if it misbehaves during their hours, with a senior nearby the first few times.
+
+The two practices reinforce each other. Pairing builds the judgment that ownership requires. Ownership creates the stakes that make pairing concrete. When someone is stuck, we pair rather than take the work back. When they succeed, we widen the area by one more slice, not by an entire system.
+
+We measure this less by tickets closed and more by what juniors can explain. After a few months, we expect them to walk a teammate through their area, defend a design choice, and pair with the next person who joins. Mentoring, for us, is not a side program. It is the way the team stays capable as it grows.

@@ -1,0 +1,13 @@
+When we started measuring cold start honestly, the number was worse than our dashboards suggested. Users on mid-range Android devices were waiting just over four seconds from tap to a usable home screen. iOS was better, but not by enough to feel instant. We set a simple goal: cut that time in half without shipping a thinner product.
+
+We began by instrumenting the path end to end. Startup traces, not anecdotes, told us where the milliseconds went. Nearly half the cost sat on the main thread before the first frame: eager dependency injection, three analytics SDKs initializing in parallel, a synchronous read of a large preferences file, and a network call we had convinced ourselves was just a config fetch. The rest was layout inflation and image decode for a screen the user might never see on that session.
+
+The first change was the least glamorous. We stopped doing work we did not need yet. Feature modules that used to construct themselves at process start now register lazily and initialize on first use. Analytics and crash reporting still start, but after the first frame, on a background queue, with a hard cap on how much they can block. The config fetch moved behind a cached default; the network refresh happens after the UI is interactive.
+
+On Android we adopted baseline profiles so the runtime no longer interpreted our hottest startup methods on every cold launch. We also removed two content providers that were running code before Application.onCreate. On iOS we trimmed the dynamic frameworks loaded at launch and moved noncritical work out of didFinishLaunching. Both platforms got a lighter first screen: fewer nested view groups, images decoded off the main thread, and a splash that hands off only when the home feed can render from cache.
+
+We treated measurement as part of the product. Every pull request that touched startup ran a device-lab trace, and we failed the build if the median cold start regressed by more than fifty milliseconds. That guardrail mattered more than any single optimization. Without it, the time we saved would have leaked back within a quarter.
+
+Six weeks after the first change, median cold start on our reference devices had fallen from 4.1 seconds to 1.9. The long tail improved too: the ninety-fifth percentile dropped from just under seven seconds to a little over three. Support tickets about the app feeling stuck declined in the same window, which told us the lab numbers matched what people felt.
+
+We did not get there with one clever trick. We got there by treating startup as a shared budget and making that cost visible. Once we published the numbers, other teams started spending the budget carefully.

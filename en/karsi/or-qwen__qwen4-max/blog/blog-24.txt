@@ -1,0 +1,11 @@
+I ride the same three streets to work every morning, and until last weekend I couldn't have told you whether my town had eleven kilometres of bike lanes or forty. The council publishes a PDF. A PDF. So I built my own map from OpenStreetMap instead, and it took about four hours, most of which I spent drinking coffee and squinting at tags.
+
+The data pull was the easy part. In Overpass Turbo I queried my town's boundary for ways tagged `highway=cycleway`, plus any road carrying `cycleway=lane`, `cycleway=track` or `cycleway:both=*`, and exported GeoJSON. Two hundred and six features. I saved the query, so refreshing the map is one click. The data is ODbL, which means attribution in the footer and no further licensing anxiety.
+
+Then came the humbling part. A third of the segments had no `surface` tag at all, and "protected" turned out to mean anything from a concrete curb to a stripe of paint beside parked cars. I ended up writing a small classification function that sorts each way into separated, painted, or shared, and I kept the raw tags in the properties so I can change my mind later without re-fetching anything.
+
+Rendering was deliberately boring: MapLibre GL JS, a free basemap style, one GeoJSON source, three line colours, and a click handler that shows the street name and whatever tags exist. No backend, no database, no build step beyond copying files. The whole thing is 94 KB and lives in a static folder.
+
+What surprised me was how much I learned about my own town in an afternoon. There's a beautiful separated path along the river that stops abruptly at a roundabout, and the map makes that gap obvious in a way the PDF never did. I added the missing `cycleway=track` on two streets I ride daily, and my map got better because someone else's data got better.
+
+Next: a width layer, and a filter I'm calling "would I let a twelve-year-old ride here alone."

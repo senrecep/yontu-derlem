@@ -1,0 +1,6 @@
+Fix Windows build broken by hard-coded path separator
+
+The path was assembled with a literal "/", which Windows does not
+accept as a separator, so the build failed to resolve the file.
+Use the platform's native separator when joining path components
+so the build works on Windows as well as Unix-like systems.

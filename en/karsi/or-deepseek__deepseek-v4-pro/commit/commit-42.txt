@@ -1,0 +1,3 @@
+Fix admin table price column sorting as numbers
+
+The price column was sorted lexicographically instead of numerically, leading to incorrect order when values included currency symbols or commas. This change ensures the column is sorted using numeric comparison.

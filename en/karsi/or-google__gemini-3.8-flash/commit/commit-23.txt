@@ -1,0 +1,3 @@
+Quote CSV export fields containing commas
+
+Wrap fields in double quotes when they contain commas to prevent delimiter conflicts and ensure the exported data parses correctly.

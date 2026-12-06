@@ -1,0 +1,6 @@
+Move test fixtures into a shared folder
+
+Relocate the per-suite fixture files into a single shared directory so
+they can be reused across test suites instead of being duplicated.
+Update the fixture paths in the affected tests accordingly; no fixture
+content or test behavior changes.

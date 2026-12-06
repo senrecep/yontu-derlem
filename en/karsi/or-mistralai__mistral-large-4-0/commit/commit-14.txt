@@ -1,0 +1,4 @@
+Fix duplicate discount code application on cart
+
+Verify the code isn't already applied before adding it to the
+cart to prevent the same discount from being applied twice.

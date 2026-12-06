@@ -1,0 +1,7 @@
+Replace third-party logging library with stdlib logger
+
+Switch to the standard library's logging module to eliminate an
+external dependency. This reduces the project's dependency footprint,
+simplifies installation, and removes maintenance overhead associated
+with tracking upstream releases, while providing sufficient
+functionality for our logging needs.

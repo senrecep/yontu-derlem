@@ -1,0 +1,11 @@
+Last year, our internal PKI was a ticking time bomb. We had certificates scattered across config files, secrets managers, and someone's laptop from 2019. Rotating them meant filing tickets, waiting for maintenance windows, and hoping nobody forgot to reload the service. When we finally counted, we found over 400 internal services with unique certificates, and three had already expired in production without anyone noticing.
+
+We decided to move everything to a centralized certificate management system built around our internal CA and HashiCorp Vault. The goal was simple: no human should ever touch a private key again, and every certificate should renew itself well before expiry.
+
+The migration took six months. We started by building an inventory service that scanned our networks and cloud APIs to find every TLS endpoint. Surprisingly, we discovered services nobody remembered existed, including a metrics endpoint running on a VM in a closet. Once we had the full picture, we deployed Vault's PKI secrets engine and configured short-lived certificates—90 days instead of the previous five years—to limit exposure if a key ever leaked.
+
+For the actual cutover, we used a sidecar pattern. Each service got a lightweight agent that watched for certificate expiry and requested new ones from Vault automatically. We ran both the old and new systems in parallel for two weeks per service, comparing fingerprints to ensure continuity. The trickiest part was handling legacy services with custom clients that didn't support standard TLS libraries; we had to patch their configuration to read certs from a mounted volume instead of hardcoded paths.
+
+We also standardized on mTLS for service-to-service communication, which eliminated an entire class of "is this internal traffic actually encrypted?" debates. Every workload now presents a SPIFFE-compliant identity, and authorization policies live in code rather than firewall rules.
+
+The results exceeded our expectations. Certificate-related incidents dropped to zero, and onboarding a new service now takes minutes instead of days. More importantly, when the next CA compromise happens—and it will—we can revoke and reissue everything in under an hour. Our on-call engineers finally sleep through the night.

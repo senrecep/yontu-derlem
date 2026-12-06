@@ -1,0 +1,3 @@
+Prevent duplicate application of discount codes on cart page
+
+Guard against applying the same discount code multiple times by checking for existing redemptions before adding.

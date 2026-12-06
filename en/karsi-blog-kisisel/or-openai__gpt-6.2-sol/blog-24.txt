@@ -1,0 +1,7 @@
+Last winter I decided to make a little website that told me what to cook based on what was already in my fridge. This was mostly because I’d bought a third jar of mustard without realizing I had two at home. Apparently, building a website felt easier than opening the fridge before going shopping.
+
+I spent one Saturday getting the basics working. You could type in three ingredients and get a recipe suggestion, as long as your ingredients were eggs, rice, and frozen peas. Then I spent most of Sunday picking a shade of yellow for the buttons. I’m still pretty happy with the yellow.
+
+The project stalled when I tried to add actual recipes. I’d get home from work, open my laptop, and realize I could either spend an hour figuring out how to handle “half an onion” or just fry the half onion and eat dinner. Dinner won every time.
+
+The folder is still on my desktop, optimistically named “fridge-app.” Every few months I open it, click the yellow button, and let it suggest fried rice. Which, honestly, is usually what I should make anyway.

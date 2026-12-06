@@ -1,0 +1,11 @@
+For years, certificate management on our platform was a spreadsheet problem. Roughly 430 internal services terminated TLS with certificates we minted by hand from an internal CA, tracked expiry dates in a shared sheet, and renewed them whenever a wiki reminder or a customer report told us to. It worked until it didn't: last spring an expired certificate on an internal auth proxy took down login for forty minutes, and the postmortem's only real action item was "never do this manually again."
+
+We set three goals. No human in the issuance path. Certificates short-lived enough that a missed renewal is a warning, not an outage. Rotation invisible to application code.
+
+The target design was boring on purpose. We stood up an ACME endpoint in front of our existing CA and ran an agent alongside every workload. Certificates now live 24 hours and are renewed at two-thirds of their lifetime. Instead of a shared bootstrap secret, the agent proves workload identity using attestation from the platform it runs on, so nothing sensitive sits in a config file.
+
+Migration was the hard part, not issuance. We started by scanning every listening port in every environment to build a real inventory, which turned up 60-odd endpoints nobody owned. Then we shipped both the old and new roots in every trust bundle, so a service could accept either chain during the transition. For three weeks the agents ran in shadow mode, issuing certificates and comparing chains without serving them. Only then did we flip services over, one team at a time, behind a flag they controlled.
+
+The failures were all in the clients. JVMs cached truststores at startup and ignored updates. Two services pinned leaf certificates rather than issuers. A vendor appliance wanted a PKCS#12 bundle and a restart. Long-lived gRPC connections never re-handshook, so they happily rode an expired certificate until we added connection age limits.
+
+The whole thing took fourteen months, most of it spent on that long tail. We have had zero expiry incidents since, and certificate rotation went from a quarterly fire drill to something nobody thinks about. The lesson we keep repeating: automate issuance first, but budget most of your time for the consumers you forgot you had.

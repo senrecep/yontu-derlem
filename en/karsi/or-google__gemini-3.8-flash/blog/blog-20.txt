@@ -1,0 +1,11 @@
+Over the past eight years, our legacy email alert system has delivered millions of essential updates to citizens across the country. But behind the scenes, maintaining the custom-built infrastructure has become costly, fragile, and increasingly misaligned with our modern security and accessibility standards. We knew we had to retire it. The real challenge, however, was decommissioning the platform without stranding hundreds of thousands of active subscribers.
+
+When dealing with public sector communications, dropping an email address isn’t just a lost lead—it means someone might miss an urgent flood warning, a tax deadline, or an update on local planning applications. From day one of planning our migration to the new cloud-based notifications platform, preserving user continuity was our primary success metric.
+
+We started with a thorough data audit. Legacy systems accumulate digital clutter, from stale, bounced addresses to duplicated preferences across siloed departmental lists. Rather than blindly copying this database over, we cleaned it. We cross-referenced subscription records and validated them against modern data-protection standards, ensuring we only migrated users with active, legitimate consent.
+
+Next, we focused on transparent communication. Before touching any user accounts, we ran an early "service update" campaign. We explained what was changing, verified that users still wanted their alerts, and gave them an easy one-click mechanism to update their topics. This turned what could have been a silent, jarring technical shift into an opportunity for users to regain control of their inboxes.
+
+Technically, we implemented a dual-run period. We ported subscriber segments in phased cohorts, testing delivery rates and subscription management links alongside our analytics tools. If a cohort experienced delivery anomalies, we paused, investigated, and iterated our routing rules before proceeding.
+
+Retiring legacy technology is never just about turning off servers. It requires treating user data with respect and keeping the public informed every step of the way. As we switch off the old system next month, we are proud that not a single subscriber has been left in the dark.

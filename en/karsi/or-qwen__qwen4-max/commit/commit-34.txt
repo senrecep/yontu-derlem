@@ -1,0 +1,17 @@
+Bump YAML parser to patched release for security advisory
+
+The previously pinned YAML parser version is affected by an upstream
+security advisory: its default load path constructs arbitrary language
+objects from document tags, so a crafted document can execute code in
+the host process during parsing.
+
+This is reachable in practice. Our config loader and manifest importer
+both accept YAML from user-supplied files and remote URLs, meaning
+anyone who can supply a document could trigger the unsafe
+deserialization path with the privileges of the running service.
+
+Update the dependency to the fixed release and refresh the lockfile.
+The patched version restricts construction to safe scalar and
+collection types by default; all existing call sites already used the
+safe-load API, so no source changes were needed and parsing behaviour
+for valid configs is unchanged.

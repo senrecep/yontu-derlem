@@ -1,0 +1,13 @@
+We expected the database failover to finish in under two minutes. It took forty-seven. This is what happened, why recovery ran long, and what we are changing.
+
+On Tuesday morning the primary in the east region failed its health checks. Automation promoted the west replica, updated DNS, and began draining application pools. The promotion itself finished in about ninety seconds, and the new primary accepted writes. The path applications actually use did not.
+
+The first delay was name resolution. Several services run long-lived workers that retry writes when a connection drops. We publish a thirty-second TTL on the database name and had verified it in staging. One internal resolver was set to honor a five-minute minimum. It sits in front of the three services that own most write traffic. Until that cache expired, those workers kept sending writes to the old address. The writes failed, the workers retried, and from the outside the failover looked incomplete.
+
+The second delay was ours. Error rates stayed high, so the on-call engineer followed the runbook and ran the promotion script again. The script is not idempotent. The second run tried to reverse replication while the first DNS change was still propagating. For eleven minutes the topology was inconsistent: some nodes believed they were replicas of a host that believed it was a replica of them. We saw the contradiction on the lag dashboard, stopped the script, and rebuilt the topology by hand.
+
+That rebuild exposed a third gap. It needed a base backup we had not staged on the new primary. Copying one across regions took eighteen minutes. Our failover tests used a small dataset that already lived on both sides. They never asked a production-sized backup to move, and they never left the long-lived workers running.
+
+Reads recovered first. Writes returned after the resolver cache expired and pools recycled. We closed the incident at forty-seven minutes. No data was lost. A handful of imports were retried later that day. Customer-facing errors stayed elevated for the full window.
+
+We are treating the duration, not the promotion, as the failure. We are removing the resolver minimum and adding a check that fails if any resolver on the path imposes a higher floor than we publish. We are making the promotion script idempotent and locking it so a second run cannot start while the first is in flight. We are staging a base backup in each region. The next exercise will use a production-sized dataset with batch workers running. The runbook now forbids a second invocation. We will publish those results.

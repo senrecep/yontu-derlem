@@ -1,0 +1,3 @@
+Fix menu button not responding to taps on mobile
+
+Add touch event listeners and increase the tap target size to ensure the button registers taps reliably on mobile devices.

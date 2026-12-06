@@ -1,0 +1,3 @@
+Resize images larger than 4000px on upload
+
+Downscale uploaded photos that exceed 4000 pixels in width or height before saving them to storage. This reduces file size and optimizes storage usage while preserving the original aspect ratio.

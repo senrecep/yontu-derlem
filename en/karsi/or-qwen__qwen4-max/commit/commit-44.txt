@@ -1,0 +1,6 @@
+Remove bundled font files and load them from the package
+
+The font binaries are no longer vendored in the repository; they are now
+resolved from the installed font package instead. This shrinks the repo
+and lets font updates be picked up through dependency upgrades rather
+than manual file replacements.

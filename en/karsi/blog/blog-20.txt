@@ -1,13 +1,13 @@
-A year ago I got promoted to manager, and I thought I was ready. Spoiler: I wasn't. Here are the mistakes I made, so maybe you can skip a few.
+For eleven years, our email notification service has quietly done its job. Every week it sends updates to more than 400,000 people who asked to hear about changes to guidance, consultations and deadlines. But the software it runs on is no longer supported and is expensive to patch. It also cannot meet current accessibility and security standards. It is time to retire it.
 
-First, I kept doing my old job. Whenever a tricky bug came up, I grabbed it myself. It felt productive, but I was taking growth opportunities away from my team and leaving the actual managing undone.
+The hard part is not switching it off. The hard part is making sure that the only thing subscribers notice is better emails.
 
-Second, I confused being liked with being good. I avoided hard conversations because I wanted everyone to stay happy. One teammate kept missing deadlines, and I said nothing for months. When I finally brought it up, they asked, fairly, why I hadn't mentioned it sooner. Ouch.
+We started by treating subscribers as people who had made a choice, not as rows in a database. Each of them chose a topic, a frequency and, often, a specific page to follow. Our first job was to map every one of those choices to the same thing in the new platform. Where a topic no longer exists, we matched it to the topic that replaced it. We then checked that mapping with the content teams who own each topic.
 
-Third, I assumed everyone wanted feedback the way I do. I like it blunt and fast. Turns out some people need context, some want it in writing, and some just need a day to process. One size fits nobody.
+We also had to be honest with subscribers. Moving their details to a new system is different from asking them to sign up again, but they still deserve to know what is happening. Before the migration, we will email everyone to explain what will change and what will not. Each email will let people unsubscribe or change their preferences in one click.
 
-Fourth, I tried to have all the answers. If someone asked something I didn't know, I'd improvise instead of saying "I'm not sure, let me find out." People can smell that. Admitting I didn't know actually made them trust me more.
+Next, we planned for failure. For six weeks, we will run the new service alongside the old one. The new service will prepare its emails but not send them, and we will compare them with what the old system actually delivers. We will investigate every difference before we go any further. After shutdown, we will keep the old system's data in read-only storage for three months so we can restore anyone we missed.
 
-And finally, I forgot about myself. I worked late, skipped lunch, and absorbed every bit of stress so the team wouldn't feel it. They felt it anyway, because a burned-out manager is hard to hide.
+Finally, we are measuring the right things. Success is not the day the old servers go dark. Success is every subscriber still getting what they asked for, on time, with bounce and complaint rates no worse than before.
 
-So year two's plan is simple: delegate more, speak up earlier, ask more questions, and log off at a reasonable hour. Wish me luck. I'll report back next December.
+Once the migration is complete, we will write a follow-up post about what we learned, including our mistakes.

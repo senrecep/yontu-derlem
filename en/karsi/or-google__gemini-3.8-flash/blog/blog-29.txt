@@ -1,0 +1,11 @@
+Asking people for their financial details is one of the most sensitive interactions we design. When residents apply for public benefits, child support, or legal aid, questions about income often cause the highest anxiety and the most user errors. Are we asking for gross or net? What about irregular shifts or side gigs? To help teams build more accessible services, we developed a new set of plain-language guidelines for requesting income information.
+
+First, eliminate financial jargon. Most people do not casually use the terms "gross" and "net." Instead, we recommend using direct, everyday phrases like "your total pay before taxes or deductions are taken out" or "the take-home amount that enters your bank account." In our user testing, replacing technical terms with descriptive explanations drastically reduced incorrect submissions and follow-up calls.
+
+Second, ground questions in physical documents. Don't leave people guessing which number on their paystub or tax form matters. We now provide clear instructions with visual cues, such as: "Look at the box labeled 'Total Earnings' at the top of your paystub" or "Find line 15000 on your tax return." Pointing directly to source documents reduces cognitive strain and speeds up completion times.
+
+Third, accommodate modern earning patterns. Fewer people earn a predictable salary every two weeks. Our forms should allow users to report income by the hour, week, month, or year, with explicit guidance for fluctuating earnings like tips, freelance contracts, or seasonal work. If an approximation is acceptable, state it openly: "Give your best estimate of your average monthly income over the past three months."
+
+Finally, always explain why. Income questions feel intrusive. A short sentence explaining that this information determines eligibility, paired with a clear reassurance about privacy and data protection, establishes trust and prevents people from abandoning the process midway.
+
+Clear forms ensure that everyone receives the support they qualify for without unnecessary stress. You can explore the full guidelines and pattern examples in our design system today.

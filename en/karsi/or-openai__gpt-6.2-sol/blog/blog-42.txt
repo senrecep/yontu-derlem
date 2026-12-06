@@ -1,7 +1,9 @@
-I finally switched to a cheaper phone plan last month, after spending roughly a year looking at my bill and thinking, “That seems a bit much,” then doing absolutely nothing about it.
+The first thing I did after deciding to leave my hosted blogging platform was export everything. The second thing I did was open the export in a text editor and discover that “everything” meant the posts, some metadata, and a long list of links to images I didn’t actually have.
 
-The new plan costs $25 a month instead of $60. The catch is that I went from unlimited data to 10 GB, and my hotspot now comes out of that same allowance. I used to tether my laptop on train rides without thinking about it. Now I download whatever I need before I leave, which works beautifully on the days I remember.
+That set the tone for the migration. I’d imagined spending a Saturday picking a static site generator and tinkering with CSS. Instead, I spent most of it downloading screenshots and figuring out which URLs I’d published twelve years ago. One old post still gets a handful of visits a month from a forum thread. I wanted that link to keep working more than I wanted my new URLs to look tidy.
 
-I also gave up free roaming in Canada. I only go once or twice a year, so buying a travel eSIM when I need one still works out cheaper. It’s just one more thing to remember before a trip, right up there with checking whether my passport is actually where I think it is.
+I settled on Eleventy because I could start with a directory of Markdown files and one layout. I converted the export, kept the old slugs wherever I could, and added redirects for the handful that didn’t fit. Before switching DNS, I ran a link checker against a preview build. It caught a broken image, two bad redirects, and a link I’d apparently pasted into a post with the closing parenthesis attached. That one had been broken since 2017.
 
-The funny thing is that I checked my usage after the first month and had nearly 4 GB left. Apparently, most of my “unlimited” data use was just scrolling on my couch, six feet from the Wi-Fi router. I’d still pay for unlimited if I were on the road every week. For now, I’m pretty happy to keep the $35.
+The hosted editor did some things I miss. I could fix a typo from my phone without thinking about Git, and I never had to look at a build log to find out why a paragraph hadn’t made it onto the internet. On the other hand, my entire archive now lives in a folder I can search with `rg`, and I can preview a change without publishing it.
+
+The part I like most is how little the new setup asks of me. To start this post, I copied yesterday’s Markdown file, changed the date, and deleted the body. Then I wrote.

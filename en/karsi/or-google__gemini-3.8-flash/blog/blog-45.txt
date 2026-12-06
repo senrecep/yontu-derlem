@@ -1,0 +1,11 @@
+Last weekend, I decided to disconnect my mouse and use my side project—a minimalist markdown notes app—using only my keyboard. I had always considered myself an accessibility-conscious developer. I used semantic `<button>` and `<nav>` tags, wrote sensible `alt` text, and passed automated Lighthouse audits with flying colors. I honestly assumed the transition would be smooth.
+
+Within thirty seconds, I was completely lost.
+
+My first realization was that automated tools lie through omission. A 100% accessibility score doesn't mean your app is usable; it just means it didn't break specific static rules. My custom dropdown menus, built with clever CSS transitions, were completely invisible to the `Tab` key. Even worse, my past self had committed the cardinal frontend sin: years ago, annoyed by ugly default browser styling, I had slapped `outline: none` across the global stylesheet and forgot about it. Navigating my own interface was like wandering through a pitch-black room.
+
+Fixing it humbled me. The easy part was restoring focus indicators with `:focus-visible`, crafting a subtle, high-contrast glow that respected mouse clicks while honoring keyboard navigation. The hard part was focus management. When I opened a modal to edit a tag, the keyboard focus stayed stranded on the background page, happily activating hidden elements beneath the backdrop. I had to learn how to trap focus properly, forward `Escape` events, and return focus to the triggering element upon closing.
+
+I also discovered how sluggish web apps feel without sensible shortcuts. Tabbing through forty list items just to reach the search bar was excruciating. Implementing a quick "Skip to Content" link and a basic `Cmd+K` palette transformed the entire user experience.
+
+What started as an afternoon experiment swallowed an entire four-day weekend. But when I finally plugged my mouse back in, something unexpected happened: I barely used it. The app was noticeably faster, crisper, and genuinely delightful to navigate. Building for keyboard accessibility isn't about checking compliance boxes for a hypothetical edge case; it forces you to understand your application's actual structure. If your DOM is a mess, your keyboard navigation will be a nightmare. Clean one, and you inevitably fix the other.

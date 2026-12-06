@@ -1,0 +1,11 @@
+I arrived at the library expecting to teach syntax. I left having learned more about patience, language, and the strange courage it takes to type a first line of code in a room full of strangers.
+
+Twelve people showed up with laptops of every age. One woman had borrowed her grandson’s machine and did not know where the power button was. A retired mechanic sat in the back with a notebook, insisting he would “just watch.” By the second hour he was debugging a loop out loud, and the rest of us were learning from him.
+
+I had prepared a tidy sequence: variables, then conditionals, then a tiny program that greets you by name. The sequence lasted about twelve minutes. Someone asked what a file was. Someone else asked whether the computer could hear us. I stopped marching through slides and started answering the question in front of me. That was the first lesson I took home: a beginner’s confusion is rarely about the concept you think you are teaching. It is about the three concepts underneath it that everyone else has already forgotten they once did not know.
+
+I also learned how much of programming is social. The room worked better when people sat in pairs and read errors together. An error message that looked like an accusation on one screen became a puzzle once two people shared it. I stopped saying “that’s easy” entirely. Easy is a word that shrinks the person who is stuck. “Common” worked better. “I still mix those up” worked better still.
+
+The library itself did something the classroom never quite managed. People wandered in from the stacks, lingered, and sometimes stayed. A teenager helping her mother with indentation taught me that explanation is a skill you can practice at any age, and that the best explanations often come from someone who learned the thing yesterday.
+
+I am still rewriting the workshop in my head. Next time I will start with a working program and let people break it on purpose. I will leave more silence after a question. And I will remember that the goal was never to produce programmers in an afternoon. It was to make the machine feel a little less like a locked door.

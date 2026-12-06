@@ -1,0 +1,3 @@
+Trim spaces around username in signup form
+
+The signup form now trims leading and trailing spaces from the user name.

@@ -1,0 +1,11 @@
+We spent the last year moving our building permit application in our mid-sized city from paper forms to an online service. The old process meant residents printed forms, filled them in by hand, and either posted them or queued at the counter. Staff then retyped the details into our case system. Errors were common, and people often waited weeks to hear whether their application was complete.
+
+We started by watching how people actually applied. We sat with residents in the planning office and with colleagues who processed the forms. The service was designed around our internal steps rather than around the person trying to build an extension or open a small shop. Questions were written in legal language. Required documents were listed in three different places. Nobody could tell you whether they had sent everything we needed.
+
+The new service asks one question at a time. It shows only the questions that apply. If you are replacing windows, you are not asked about foundations. You can save and return. You upload plans as you go, and you see a clear list of what is still missing before you submit. When you finish, you get a reference number and an email that says what happens next and how long it usually takes.
+
+Behind the scenes, applications arrive in a structured form. Caseworkers no longer retype addresses or hunt for missing pages. They spend their time on the decision, not on the paperwork. We also publish simple performance data: how many applications we receive, how many are complete on first submission, and how long people wait for a decision.
+
+The move was not only technical. We rewrote the guidance with the people who use it. We tested the service with residents who had never applied online before, including people who rely on a phone rather than a laptop. We kept a paper route for anyone who needs it, and our contact centre can complete an application with someone over the phone.
+
+We are not finished. Some complex cases still need a conversation, and we are still improving how we explain conditions. But fewer applications come back incomplete, and people tell us they understand what we are asking for. That is the standard we want for every service we run.

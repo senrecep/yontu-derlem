@@ -1,0 +1,11 @@
+We shipped our first product with three engineers and a Figma file that looked like a wiring diagram. For two years, design was something we did between deployments—functional, consistent, and occasionally beautiful by accident. Last quarter, we hired Maya, our first dedicated product designer, and everything about how we build changed.
+
+The decision wasn't sudden. We noticed we were spending more time debating button radii than edge cases, and our user research was limited to support tickets and our own assumptions. We needed someone whose job was to ask "why" before we asked "how."
+
+Onboarding her forced us to articulate processes we'd never documented. Suddenly we had design critiques alongside code reviews, and pairing sessions that started with a problem statement instead of a database schema. Maya introduced us to usability testing with actual users—something we'd theorized about but never practiced. The first session was humbling: users struggled with flows we'd considered intuitive because we knew the code behind them.
+
+The technical shift has been just as significant. We now treat design systems as seriously as our API contracts, versioning components and documenting interaction patterns. Handoff isn't a Figma link dropped in Slack anymore; it's a shared vocabulary. Engineers still own the implementation, but we build with constraints and accessibility requirements from the first prototype, not as retrofits.
+
+What surprised us most was the speed. Features that once cycled through three rounds of "make it work, then make it pretty" now ship complete. We're not just shipping faster—we're shipping things that feel intentional.
+
+Hiring a designer wasn't about adding polish. It was about giving the product a dedicated advocate who could hold the user's perspective while we held the system's. We're still learning how to balance her design explorations with our technical debt sprints, but the direction is clear: the best products need both disciplines at the table from day one.

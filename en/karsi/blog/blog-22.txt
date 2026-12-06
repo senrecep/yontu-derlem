@@ -1,7 +1,18 @@
-I'd been planning this trip for months. Three days on the coast, a printed list of hikes, a seafood place I'd bookmarked back in March, and a sunrise kayak tour I'd paid for in advance. I even packed sunscreen. Optimism is a funny thing.
+On Tuesday, November 17, the storage volume under our primary PostgreSQL instance in the eu-west region failed at 14:02 UTC. Our failover plan says a replica should be promoted within two minutes. It took us twenty-three. During those twenty-three minutes, about 40 percent of requests to the checkout and account pages returned errors. Here is what happened, why it took so long, and what we are changing.
 
-It started raining before I'd finished unloading the car, and it didn't stop. Not dramatic, stormy rain either, just a steady, grey drizzle. The kayak tour got cancelled by text at 5 a.m. The hiking trails turned into mud slides. The seafood place had a handwritten sign on the door: "Closed for family emergency. Sorry!"
+The promotion itself worked. Our orchestration tool detected the failure after 30 seconds, picked the healthiest replica, and promoted it in under a minute. By 14:04, we had a primary that accepted writes. On paper, the incident should have ended there.
 
-So I gave up on the plan. I bought a secondhand paperback from the little shop by the harbour and read the whole thing in one sitting by the window. I discovered that the café next to my rental made the best cinnamon buns I've ever had, and I went back three times. I took a nap at 2 p.m. without feeling guilty about it, which hasn't happened since I was about six.
+It didn't, because our applications kept talking to the old primary. Most services connect through a DNS name that points at whichever node is currently the primary. That record was updated correctly. However, several services had cached the old address for much longer than the 30-second TTL we assumed. One connection pool library looked up the hostname once at startup and never again. Another service ran on a runtime image whose resolver ignored TTLs entirely. These services kept retrying against a dead host. Their retry logic used exponential backoff with no upper limit, so each wait was longer than the one before.
 
-On the last evening the clouds finally broke for maybe twenty minutes. I stood on the beach in a borrowed raincoat and watched the sky turn pink. It wasn't the trip I planned, but honestly, I think I needed this one more.
+Diagnosis cost us more time. Our dashboards showed the new primary as healthy and accepting writes, which was true. The on-call engineer reasonably concluded that the database was fine and began looking for a problem in the application layer. At 14:15, someone noticed in the connection logs that the new primary was getting only a fraction of its usual traffic. Restarting the affected services forced fresh DNS lookups, and error rates were back to normal by 14:25.
+
+None of these problems were new. We had run failover drills, but only in staging. Services there are redeployed so often that stale caches rarely last long enough to matter. Our drills tested the database. They never tested the clients.
+
+Here is what we are changing:
+
+- Every service will connect through a proxy layer that tracks which node is the primary, so clients no longer depend on DNS behaving correctly.
+- We are checking all connection libraries for DNS caching and capping retry backoff at ten seconds.
+- We are adding a dashboard panel that compares traffic on the primary against its seven-day baseline, so a database that is "healthy but idle" is obvious at a glance.
+- We will run failover drills in production every quarter, during business hours.
+
+We are sorry for the disruption. The database did its job. Now we need the rest of the system to do the same.

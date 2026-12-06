@@ -1,0 +1,3 @@
+fix(login): validate empty password field client-side
+
+Submitting the login form with an empty password previously triggered a server error. The form now shows a warning instead of sending the request.

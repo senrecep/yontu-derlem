@@ -1,0 +1,3 @@
+Fix incorrect first day of week in the date picker
+
+Some locales showed the wrong week start, so the calendar did not match local conventions.

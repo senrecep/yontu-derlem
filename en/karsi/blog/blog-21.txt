@@ -1,7 +1,17 @@
-I've been meaning to build a shelf for about two years. Last Saturday I finally ran out of excuses, mostly because my books had started piling up on the floor like a slow avalanche.
+For years I treated flame graphs like modern art. I knew they were supposed to mean something, and I nodded along when other people explained them. Last week a slow endpoint finally made me learn how to read one.
 
-I kept it simple: one pine board, two brackets, a handful of screws, and a borrowed drill my neighbor handed over with a look that said, "Please bring this back in one piece." I measured three times, cut once, and still ended up half a centimeter short. Apparently that's normal. I sanded the edges anyway, and honestly, sanding is weirdly calming. There's something nice about watching rough wood turn smooth under your hands.
+The endpoint returned a customer's order history. It felt fine locally, but in production the p95 latency had crept past two seconds. My first move was to add timing logs everywhere, and they told me almost nothing. Everything looked a little slow, and nothing looked guilty.
 
-The hardest part was the wall. I found a pipe I didn't know existed (luckily before drilling into it), moved everything ten centimeters to the left, and tried again. The level said straight. My eyes said slightly crooked. I chose to trust the level.
+So I attached a sampling profiler, sent a few hundred requests at the endpoint, and opened the SVG it produced. I had my usual first reaction: a wall of colorful rectangles stacked like a city skyline.
 
-Now it's up, holding eleven books, a plant, and a small ceramic fox I've had since college. It isn't perfect. One screw sits a little proud, and the stain came out darker than I planned. But every time I walk past it, I feel ridiculously proud. I made that. Next up: maybe a second one.
+What finally made it click was learning that the x-axis is not time. It shows the share of samples. A wide box means a function was on the stack in many samples, either doing work itself or calling something that was. The y-axis is call depth, so each box sits on top of the function that called it.
+
+Once I knew that, I stopped staring at the tall spikes. Height only means a deep call chain, and every framework has plenty of those. Width is what matters, especially wide boxes near the top with nothing above them. Those plateaus show where the CPU is actually spending its time.
+
+Once I could see my plateau, it was embarrassingly obvious. About forty percent of the width sat inside a date-formatting helper. It ran once per line item and built a new locale-aware formatter every time. Below it sat the serializer I'd been blaming. Its own slice was thin, and it only looked wide because it called the helper.
+
+I cached the formatter and redeployed, and p95 dropped to around four hundred milliseconds. I captured a second flame graph afterward, and the plateau was gone. In its place was a fairly even spread across database calls and JSON encoding.
+
+Here are the lessons I'm keeping. Profile under realistic load, not with a single request. Look for width, not height. Check which boxes are wide because of their own work and which are wide only because of what they call. And remember that a sampling profiler shows CPU time by default. If your problem is waiting on I/O, you need an off-CPU or wall-clock view.
+
+I still don't love modern art, but now I can read the graphs.

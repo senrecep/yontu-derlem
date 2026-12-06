@@ -1,0 +1,11 @@
+I spent last weekend hunched over my laptop, the glow of the screen my only companion, as I wrestled with a ghost in the machine: a race condition in the job queue I had built for my side project. What began as a simple feature to handle background tasks quickly turned into a lesson in concurrency.
+
+My job queue was straightforward: a Node.js app using Redis to store jobs. Workers would pop jobs from a list, process them, and acknowledge completion. It worked perfectly in development. But in production, with multiple workers, I noticed duplicate processing. Orders were being shipped twice, emails sent in triplicate. It was a mess.
+
+I started debugging on Saturday morning. I added verbose logging to trace every job's lifecycle. The logs revealed that two workers occasionally grabbed the same job within milliseconds of each other. The root cause? My pop operation wasn't atomic. I was using a simple `lrange` to peek at jobs and then `lrem` to remove them, but between those commands, another worker could swoop in. Classic race condition.
+
+Fixing it meant embracing Redis's atomic commands. I replaced the peek-and-remove with a Lua script that popped a job and updated its status in one fell swoop. The script ran atomically on the Redis server, eliminating the window for contention. I deployed the fix late Saturday night, but I wasn't confident yet.
+
+Sunday was for testing. I simulated high loads with concurrent workers, hammering the queue with thousands of jobs. No duplicates appeared. I finally breathed. But the experience underscored a painful truth: building robust concurrent systems is hard. Assumptions that hold in a single-threaded world shatter when parallelism enters the picture.
+
+That weekend taught me to always consider atomicity from the start. Debugging a race condition is like chasing shadows—they disappear when you try to observe them. Now, I write my queue operations with care, always asking: what if another worker interleaves here? It's a scar I'm happy to carry, a reminder that concurrency is not an afterthought but a design requirement.

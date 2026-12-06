@@ -1,0 +1,11 @@
+fix(deps): upgrade YAML parser to address security vulnerability
+
+The previous version of the YAML parser contained a vulnerability that
+could allow arbitrary code execution or denial of service when parsing
+maliciously crafted YAML documents. An attacker could exploit this by
+submitting specially formatted input that triggers unsafe deserialization
+or resource exhaustion during parsing, potentially compromising the
+system or causing service disruption.
+
+This update upgrades the dependency to the patched release, which safely
+validates untrusted input and eliminates the risk.

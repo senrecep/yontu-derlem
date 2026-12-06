@@ -1,0 +1,3 @@
+Add dark theme option to settings page
+
+Users can now enable a dark color scheme from the settings menu to reduce eye strain in low-light environments.

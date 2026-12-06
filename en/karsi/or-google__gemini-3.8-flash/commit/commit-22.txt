@@ -1,0 +1,9 @@
+Increase default request timeout to 30 seconds
+
+The previous 5-second timeout was often too aggressive for high-latency
+connections, cold starts, and complex queries, leading to premature
+request failures and unnecessary client retries.
+
+Extending the default to 30 seconds accommodates transient network spikes
+and heavier downstream processing while still preventing connections from
+hanging indefinitely.

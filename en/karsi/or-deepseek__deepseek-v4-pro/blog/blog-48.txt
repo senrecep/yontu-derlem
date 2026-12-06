@@ -1,0 +1,13 @@
+A year ago, I decided to run my own mail server. I’d been self-hosting everything else – websites, Git, calendars – and email felt like the final frontier. I wanted control, privacy, and the satisfaction of closing one more corporate account. I read the warnings: “Email is hard.” “Don’t do it.” Naturally, I ignored them.
+
+I spun up a tiny VPS, installed Postfix, Dovecot, and Rspamd, and spent a weekend configuring SPF, DKIM, and DMARC. After some tinkering, I sent a test mail to my Gmail account. It landed in the inbox, not spam. I felt like a wizard. For a few weeks, it was bliss.
+
+Then the cracks appeared. Deliverability became a second job. Even with perfect DNS records and a clean IP, Microsoft’s Outlook/Hotmail silently rejected or greylisted my messages. Sometimes emails would vanish with no bounce. I spent evenings on mailing operator forums, submitting delisting requests to obscure blacklists I’d never heard of, and begging Microsoft’s support forms for a second chance. One small misconfiguration and my domain’s reputation would tank for days. The worst part? I’d only find out I missed an important message when a friend messaged me on Signal: “Did you get my email?”
+
+The maintenance never stopped. Certificates needed rotation, Rspamd rules needed tuning as spammers evolved, and every package update risked breaking the delicate delivery pipeline. My phone buzzed with anomalies: a sudden flood of bounce-back spam from a compromised WordPress site somewhere, eating my limited VPS resources. I learned that running a mail server means being an eternal sentinel against the internet’s background noise.
+
+After twelve months, I asked myself what I’d gained. I’d learned an immense amount about SMTP, DNS intricacies, and the ugly economics of email reputation. But I hadn’t gained peace of mind. I was constantly anxious about missing something important. My “private” inbox was actually less reliable than Gmail’s, and my time was being devoured by operational toil that had nothing to do with coding or creativity.
+
+So I moved my domain to a paid email provider. The migration was bittersweet but took a single afternoon. Now my mail just works. I get fewer late-night alerts, and I can use email like a normal human again: as a tool, not a second job.
+
+The biggest lesson? Self-hosting is invaluable for learning and owning your stack, but email is a trust network you can’t build alone. I don’t regret the year. Every DNS debug session repays that SMTP suffering. But I’ll never self-host primary email again. Delegating isn’t failure—it’s engineering pragmatism.

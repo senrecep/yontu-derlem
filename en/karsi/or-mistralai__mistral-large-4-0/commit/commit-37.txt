@@ -1,0 +1,5 @@
+Add exponential backoff retries to webhook sender
+
+Retry failed deliveries with increasing delays between attempts
+to handle transient network issues and avoid overwhelming
+receiving endpoints during outages.

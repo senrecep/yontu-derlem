@@ -1,0 +1,9 @@
+I finally did it. After months of "I'll get to it this weekend" and a growing pile of old laptops and Raspberry Pis cluttering my office, I decided to turn that unused closet into a server room. It's not exactly a data center, but honestly? It feels pretty close from down the hall.
+
+The closet was the obvious choice—out of sight, out of mind, and conveniently located near the router. I moved in an old Dell tower I'd rescued from a friend's curbside pile, added a small fan to keep things from sounding like a jet engine, and ran an ethernet cable through the wall. Voila: instant infrastructure.
+
+People ask why I bother when cloud storage exists, and sure, that's easier. But there's something satisfying about having your own little corner of the internet that doesn't belong to Amazon or Google. I'm running a media server, a few Docker containers, and that backup solution I've been procrastinating on for years. The LED lights blinking in the dark closet at 2 AM have become oddly comforting.
+
+Is it overkill? Probably. Did I spend way too long cable-managing a space no one will ever see? Absolutely. But now when I want to stream a movie or grab a file from anywhere, it's just... there. No subscription fees, no wondering what "premium tier" means this month.
+
+Plus, the closet stays warm in winter. Small victories.

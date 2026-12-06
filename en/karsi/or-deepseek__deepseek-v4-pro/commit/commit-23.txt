@@ -1,0 +1,3 @@
+Quote CSV fields containing commas
+
+Fields that contain a comma are now properly enclosed in double quotes to prevent parsing errors.

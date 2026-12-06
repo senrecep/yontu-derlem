@@ -1,0 +1,3 @@
+Tighten lint rules and fix resulting warnings
+
+Update the linter configuration to enforce stricter code quality standards and resolve all newly introduced warnings across the codebase.

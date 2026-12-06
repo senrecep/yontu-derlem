@@ -1,0 +1,35 @@
+What do I mean by the title, you ask. Like, simple, Google "windows 10", click the first result, change user agent of the browser to some other OS, Microsoft will finally let you download an ISO, download the ISO, use [Rufus](https://rufus.ie) to burn it into some USB drive and install off that, right?
+
+Well, not exactly. I mean, that's fine, but what to do when you have multiple computers to install on? For example, I have a desktop at home, a workstation at work, and a laptop. I basically need the same setup on all of them, and that includes the same settings, plus quite a few programs: Visual Studio, Qt, Microsoft Office (for the occasional paper/presentation I have to work on), Android Studio etc.
+
+That takes time. Also, what if you want to quickly refresh your OS? Reinstalling seems like a nightmare. Especially considering that it is not only the programs, you have to set up Windows again, including that horrible OOBE experience. And then disabling all the nagging and annoying stuff in Windows 10, telemetry etc. It takes lots of time and it is boring.
+
+So, what I decided to do and, in the end, I highly recommend, is to take the time and do it once in a virtualized environment, and then use some Windows tools to capture the install, generalize it and generate an install medium and ISO that you can use to later deploy your image anywhere. Like, seriously, I now reinstall my OS monthly, and with this method, I am up and running in 15 minutes. Indeed, it took me a few days to figure it out, but it was worth the effort.
+
+I recommend watching the following video which explains very well the general idea for the process. Afterwards, read on to find out how I adapted his idea for my use case.
+
+{%- include youtube_embed.html id="PdKMiFKGQuc" ratio="9/16" -%}
+
+Okay, so, I recommend doing everything in a virtual machine. I use Hyper-V, so I will refer to that, but you can use whatever virtualization software you want.
+
+## Create an internal virtual switch
+
+You'll need this because you need a way to communicate from the host to the VM, so you have a place to take all the scripts and installation files from. I communicate using a network share I set on the host.
+
+## Create the VM
+
+Make sure to add 2 NICs, one for NAT access to the Internet, one for the internal network which enables communication with the host. Leave Secure Boot enabled, assign a generous amount of RAM (I set 8192MB, I have 24GB physical), DISABLE dynamic memory (trust me, this saves you headaches further on with dism), "memory weight" to High, more than 1 virtual processors (I set it to 4, I have 8 physical), and attach a Windows 10 ISO to its virtual DVD drive.
+
+Also, if you want to enable components like Hyper-V or WSL2 in your master image, you will need to enable nested virtualization for your VM. To do so, run this in  an administrative PowerShell, as explained [here](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/nested-virtualization):
+
+```
+Set-VMProcessor -VMName <VMName> -ExposeVirtualizationExtensions $true
+```
+
+## Install Windows
+
+Boot from the DVD and install Windows. Do the standard stuff until you get to the "Select your region" screen (when the OOBE experience starts). Once on that screen, press [Ctrl] + [Shift] + [F3]. This will reboot you to the desktop in audit mode. That's one different thing I do as opposed to the video. This allows us to customize the default profile ([CopyProfile](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/customize-the-default-user-profile-by-using-copyprofile)). We will make the changes here, and when we are ready, we will generalize our image and prepare it as a source of files for a Windows installation.
+
+## Install programs and customization
+
+Now's the time to do the actual setup: install our custom software and customize the system with the settings we want. Between each major step, I recommend making a checkpoint for the VM, so that it is easier to recover to the last good state in case you mess something up. This proved very useful for me, and allowed me to have the cleanliest output in the end, but beware that checkpoints can become pretty large, so be prepared with hard drive space. In the end, you can consolidate checkpoints you do not need anymore and regain some of that hard drive space back.

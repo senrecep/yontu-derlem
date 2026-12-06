@@ -1,0 +1,11 @@
+We spent last month visiting farms across three counties to watch people try to complete our online grant application. Sitting at their kitchen tables and in farm offices, we saw the form completely differently than we do from our desks in the office. What we thought was a straightforward digital journey turned out to have unexpected obstacles at every step.
+
+First, we learned that "online" doesn't mean "at a desk." Many farmers started the form on a tablet in the barn, then tried to finish it on a phone with poor signal in the field. Our save-and-return feature wasn't working reliably on older devices, leaving people worried they'd lose hours of work. We also discovered that uploading photos of receipts from a mobile camera was failing silently—users thought it had worked when it hadn't, which would have caused problems at the assessment stage.
+
+Second, our language was wrong. Phrases like "submit supporting documentation" meant nothing to someone who thinks in terms of "selling receipts" or "vet bills." We assumed everyone understood terms like "eligible expenditure," but watching people hesitate over these words showed us we were speaking government jargon, not plain human language.
+
+Third, and perhaps most importantly, we learned that isolation matters. Many small farmers don't have an accountant or a neighbour nearby who can help if they get stuck. When the form errored, they didn't call a helpline; they simply gave up and waited for next year's round. This isn't just a technical problem—it's a trust problem.
+
+We're now simplifying the language, fixing the mobile upload bugs, and adding a "print this page" option for those who want to check their answers with someone they trust. We're also testing a phone support line during evenings, when farmers are actually available to call.
+
+Going out to meet people where they live and work changed everything. We won't design services in isolation again.

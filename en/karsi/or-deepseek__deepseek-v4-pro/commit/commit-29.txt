@@ -1,0 +1,5 @@
+feat: read database pool size from environment variable
+
+The connection pool size is no longer hardcoded. It is now obtained
+from the environment, allowing it to be configured at runtime without
+code changes.

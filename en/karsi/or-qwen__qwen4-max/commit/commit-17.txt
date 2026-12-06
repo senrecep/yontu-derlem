@@ -1,0 +1,5 @@
+ci: move slow tests to a separate job
+
+The slow tests ran on every push and dominated the main test job's
+runtime. Split them into their own job so the fast suite reports back
+quickly while the slow tests run in parallel.

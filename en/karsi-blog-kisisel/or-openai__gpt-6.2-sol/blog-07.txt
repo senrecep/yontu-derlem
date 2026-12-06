@@ -1,0 +1,7 @@
+Last weekend I switched from Sublime Text to VS Code after almost eight years. I’d love to say I made a careful list of pros and cons, but what actually happened was that a coworker showed me how they stepped through a test without leaving the editor, and I thought, “Fine. I’ll try it.”
+
+The first morning was mostly muscle memory getting in my way. I kept hitting the wrong shortcut to jump to a file, and I spent an embarrassing amount of time trying to make the sidebar look like the one I’d just left. At lunch I opened Sublime to fix a typo. It felt like putting on my old slippers.
+
+A week in, I’ve stopped trying to recreate my old setup. I like having a terminal right there, especially when I’m running one test over and over. I also turned off a bunch of notifications because apparently I don’t want my editor to talk to me that much.
+
+Sublime is still installed, and I’ll probably keep opening it for quick notes. The funny thing is, I used to think switching would take a whole weekend of setting things up. Mostly it took a few days of pressing the wrong keys and getting on with my work.

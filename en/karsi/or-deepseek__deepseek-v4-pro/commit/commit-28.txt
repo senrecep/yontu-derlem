@@ -1,0 +1,4 @@
+Preserve unsaved settings on tab switch
+
+Previously, switching tabs in the settings form discarded any unsaved
+changes. Now the form state is preserved, preventing accidental data loss.

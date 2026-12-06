@@ -1,0 +1,5 @@
+Rename user roles table and add migration
+
+Add a database migration that renames the user roles table to align with the updated schema.
+
+WARNING: This is a breaking change. Any services, models, background jobs, or raw SQL queries directly referencing the old table name will fail once this migration is applied. Please ensure all code and downstream dependencies are updated to reference the new table name before running this migration.

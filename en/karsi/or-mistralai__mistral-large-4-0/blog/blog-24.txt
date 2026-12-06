@@ -1,0 +1,9 @@
+Last month I started biking to work instead of taking the bus, and it quickly became clear that my town has bike lanes—but nobody seems to know exactly where they are. The city website had a PDF map from 2019, but I wanted something interactive, something I could check on my phone while riding. So I decided to build my own.
+
+I found the raw data on the municipal open data portal. It was a GeoJSON file with about 400 line segments, each tagged with street name, lane type (protected, painted, or shared), and surface material. Perfect. I wrote a small Python script using GeoPandas to clean it up—standardizing the lane types, dropping a handful of null geometries, and reprojecting everything to Web Mercator. Then I exported a simplified version to keep the file size down.
+
+For the frontend, I didn't want to over-engineer it. I used Leaflet.js with a minimal dark basemap from CartoDB. I loaded the GeoJSON directly and added a simple layer control so I could toggle between protected lanes and painted ones. The whole thing lives on a static HTML page hosted on GitHub Pages; no backend, no database, just a single fetch request to the data file.
+
+The tricky part wasn't the code—it was the data quality. Some segments overlapped, others had conflicting attributes, and a few "bike lanes" turned out to be sidewalks mislabeled in the source. I spent an afternoon manually fixing about twenty segments after cross-referencing them with OpenStreetMap. It reminded me that open data is only as good as the people maintaining it.
+
+The map is live now, and I use it every morning. It isn't perfect—there are still gaps where the city hasn't mapped new construction—but it's more current than the official PDF. Sometimes the best side projects aren't about building something complex; they're about solving a small, annoying problem in your own life with whatever tools you have. Next up: adding a heatmap of Strava segments to see which lanes actually get used.

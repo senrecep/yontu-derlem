@@ -1,0 +1,9 @@
+For six years my blog lived on a hosted platform, and for six years I quietly resented it. Not because it was bad — it was fine, it was free, it worked — but because every time I wanted to change something small, I had to negotiate with someone else's idea of what a blog should be. Last month I finally moved everything to a static site generator, and the whole thing took a weekend.
+
+The export was the ugly part. The platform handed me a single XML blob containing eleven years of posts as raw HTML, most of it wrapped in nested spans left over from a WYSIWYG editor I'd abandoned in 2016. I ran it through pandoc, then spent a Saturday evening with a regex and a growing sense of regret, stripping out inline styles until the Markdown looked like something a human wrote. About forty posts needed manual fixes: code blocks that had lost their indentation, images still hotlinked to a CDN I no longer control. I downloaded those images and committed them alongside the content, which felt like finally taking possession of my own writing.
+
+The rest was pleasantly boring. Templates for the post list and the individual pages, a stylesheet I wrote from scratch in about two hundred lines, and a build that finishes in under half a second. I kept the old permalink structure exactly, so nothing broke, and I hand-wrote the RSS template to match the old feed URL byte for byte. Nobody's reader noticed the switch.
+
+I lost two things. Comments are gone; I archived them as static text under each post and turned off new ones, which honestly removed more spam than conversation. And I can't publish from my phone anymore. That turned out to be a feature — the friction of needing a laptop and a git commit has made me slower and, I think, better.
+
+The site is now 1.4 megabytes. It loads before you finish blinking. I own every byte of it.

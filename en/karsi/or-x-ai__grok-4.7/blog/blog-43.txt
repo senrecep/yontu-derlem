@@ -1,0 +1,13 @@
+We treat code review as a handoff, not a meeting. Our engineers span about twelve hours of time zones, so a pull request opened in one afternoon often lands in someone else’s morning. We built the process so work keeps moving while people sleep, without turning review into a bottleneck.
+
+Every change starts with a description a reviewer can act on alone. The author states the problem, the approach, and what they are unsure about. Screenshots, test results, and a note on risk stay in the pull request, not in a chat thread half the team will miss. Large changes are split before review, because smaller diffs travel better across a day of silence.
+
+We assign a primary reviewer in a neighboring time zone when we can, and a secondary reviewer closer to the author. The primary owns the first pass and leaves comments specific enough to answer without a call: what is wrong, why it matters, and what done looks like. If a question needs a conversation, we propose a time instead of an open-ended “thoughts?” Most reviews finish in writing.
+
+We expect a first response within one working day of the reviewer’s local time, not one calendar day of the author’s. Authors do not ping before that window. If a reviewer will miss it, they name a backup. We would rather reassign a pull request than leave it unread.
+
+Review is scheduled work, usually the first hour after standup, so it does not depend on who happens to be online. Authors batch non-urgent changes instead of sending a stream of interruptions. Urgent fixes are labeled, and the on-call reviewer in the active region takes them.
+
+If two rounds of comments do not settle an issue, we write the options in the pull request and ask a third engineer in whichever region is awake. The decision and the reason stay in the thread.
+
+Each week we check time to first review and time to merge by region. When one corridor slows down, we adjust ownership or overlap hours rather than asking anyone to stay late. That keeps the work fair no matter where the sun is.

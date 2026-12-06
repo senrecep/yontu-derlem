@@ -1,0 +1,3 @@
+Fix Windows build broken by a hard-coded path separator
+
+Use a platform-independent separator so path handling works on Windows as well as on Unix-like systems.

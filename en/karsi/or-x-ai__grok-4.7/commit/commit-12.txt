@@ -1,0 +1,3 @@
+Fix report screen crash when no data is present
+
+The report screen assumed a dataset always existed and read its fields without a null or empty check, so rendering threw when there was nothing to display.

@@ -1,0 +1,3 @@
+Update installation instructions in README for new package name
+
+Reflect the updated package name in the installation commands to ensure users install the correct package.

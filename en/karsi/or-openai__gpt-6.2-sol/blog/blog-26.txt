@@ -1,7 +1,11 @@
-My car picked a particularly unhelpful place to give up: halfway home on the highway, with my groceries in the trunk and a pint of ice cream already on borrowed time.
+A tax payment deadline doesn’t move because a website is hard to use. When we commissioned an accessibility audit of our public tax payment site, we asked the auditors to follow the whole journey: finding the right payment option, entering a reference number, paying and getting a receipt. We wanted to know where someone might get stuck, not just which pages failed a check.
 
-First came a little shudder. Then I pressed the gas and got a lot of noise but not much else. I managed to pull onto the shoulder, put my hazards on, and call for a tow. The dispatcher asked which mile marker I was near. I’d spent years driving past those signs without reading a single one, so that was a fun little quiz.
+The audit showed us how small problems could add up. On one page, the keyboard focus indicator was hard to see. On another, we used colour alone to mark fields with errors. And when a payment was complete, the confirmation was visible on screen but wasn’t announced by screen readers. That last issue could leave someone wondering whether to try paying again.
 
-The tow truck took about forty minutes. When the driver arrived, he asked where I wanted the car taken. I gave him the name of my mechanic, then asked if I could get my groceries out first. He said, “Depends. What flavor?”
+We started with the payment form. We put the expected format for each reference number next to the field, where people could read it before typing. When we found an error, we kept the information people had already entered and moved keyboard focus to an error summary. Each message now explains what needs fixing and links to the relevant field. We also made the focus indicator easier to see across the site.
 
-Mint chocolate chip, for the record. By the time I got home, it was more of a milkshake, so I poured it into a mug and drank it on the couch. Honestly, that part of the day went better than expected.
+We changed what happens after people select “Pay”, too. The site now announces when a payment is processing and makes clear when it has gone through. We put the amount, date and payment reference together on the confirmation page, so people don’t have to download a receipt to check those details.
+
+We tested the revised journey with a keyboard, with screen readers and at high zoom. We also asked people who use assistive technology to try it with test payments. That helped us catch something our checks had missed: our new reference number hint explained what to enter, but not where to find it. We added that information.
+
+We now include the full payment journey in our release checks, not just the pages we’ve changed. We’ve also updated our accessibility statement with the issues we still know about and how to report a problem. The audit gave us a list of fixes, but the most useful change was to how we test: we start at the beginning and don’t stop until we know the payment has gone through.

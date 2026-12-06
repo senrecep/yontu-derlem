@@ -1,0 +1,6 @@
+ci: bump Go to the current release
+
+Update the Go toolchain used in CI to the latest stable release so
+builds and tests run against a supported version. This keeps our
+coverage in line with what users run and surfaces toolchain-related
+issues early.

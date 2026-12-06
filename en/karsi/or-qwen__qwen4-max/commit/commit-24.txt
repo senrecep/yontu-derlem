@@ -1,0 +1,16 @@
+Replace logging library with the standard library logger
+
+The third-party logging library no longer earns its place as a
+dependency. Everything we use it for — log levels, structured fields,
+output routing and formatting — is covered by the standard library
+logger, so the extra abstraction only added indirection.
+
+Dropping it removes one dependency to audit, upgrade and keep
+compatible with new runtime versions, and it eliminates the second
+logging configuration path that had to be kept in sync with the
+standard one. Log records now flow through the same setup as the rest
+of the application and its dependencies, which makes filtering and
+output formatting predictable in tests and in production.
+
+Level semantics and call sites are unchanged; only the emitted
+formatting differs slightly.

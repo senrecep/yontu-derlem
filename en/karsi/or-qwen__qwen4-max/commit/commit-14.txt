@@ -1,0 +1,6 @@
+Fix duplicate application of discount codes on cart page
+
+The cart form did not check whether a code was already attached to the
+cart, so resubmitting it applied the same discount a second time. Ignore
+codes that are already present and show an "already applied" notice
+instead of recalculating the total.

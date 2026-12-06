@@ -1,0 +1,9 @@
+Exit with error on full disk during nightly backup
+
+The nightly backup script previously exited successfully even when the target disk
+was full, because it did not check the exit status of the commands used to create
+backup files (e.g., tar, cp, or rsync). When the disk ran out of space, those
+commands failed silently, and the script reported success. The script now checks
+the return codes of all relevant steps and exits with a non-zero status if a
+write error or disk-full condition is detected, ensuring that monitoring systems
+can alert on the failure.

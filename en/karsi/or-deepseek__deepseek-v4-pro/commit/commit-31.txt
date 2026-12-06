@@ -1,0 +1,3 @@
+Remove deprecated v1 endpoints
+
+The v1 endpoints have been removed. Any clients still relying on these endpoints will now receive errors and must migrate to the v2 endpoints immediately to restore functionality.

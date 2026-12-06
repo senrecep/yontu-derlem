@@ -1,0 +1,6 @@
+Limit login attempts to five per minute
+
+Add rate limiting to the login endpoint so that a single client can
+make at most five attempts per minute. Further attempts within the
+window are rejected until the limit resets, slowing down brute-force
+and credential-stuffing attacks.

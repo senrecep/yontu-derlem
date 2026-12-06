@@ -1,9 +1,11 @@
-So, I finally did it. After months of nursing my old laptop through overheating fits and a battery that died if I so much as looked at it, I caved and bought a new one. It arrived on Thursday, and I've been poking at it ever since like a kid with a new toy.
+For four years, our video streaming backend ran on a Kubernetes cluster we built and operated ourselves. It served us well, but upgrades had become quarterly ordeals, and two of us spent more time patching etcd than improving playback. This spring we moved everything to a managed Kubernetes service. The migration took eleven weeks. Here is what broke along the way.
 
-First thing I noticed? It's ridiculously light. I keep picking up my bag thinking I forgot to pack it. The screen is bright and crisp, almost too crisp. I can now see every smudge on my glasses. The keyboard took a day to get used to, since the keys are shallower than on my old one, but now typing feels quick and kind of satisfying.
+The first surprise was networking. Our old cluster used a CNI plugin with a large pod CIDR, and our transcoding jobs spawned hundreds of small, short-lived worker pods per node. The managed service assigns pod IPs from the VPC subnet, and within an hour of shifting ten percent of traffic, we exhausted the available addresses. New pods sat in Pending while the autoscaler kept asking for more. We fixed it by adding secondary subnets and enabling prefix delegation, but we should have load-tested IP allocation, not just throughput.
 
-Battery life has been the real surprise. I worked from a café for most of Saturday and still had juice left when I got home. That alone feels like a small miracle.
+The second problem was storage. Our packager wrote HLS segments to local NVMe disks before uploading them. On the managed node pools, the instance types we picked exposed that storage differently, and our hostPath mounts quietly pointed at the root volume instead. Segment writes slowed down, latency for live streams climbed past six seconds, and viewers noticed before our dashboards did. Switching to a local volume provisioner and pinning the packager to the right node pool brought latency back under two seconds.
 
-It's not perfect, though. There are only two ports, so I've already ordered a dongle, and the speakers sound a bit tinny when I crank up music.
+Third, we underestimated how much our tooling depended on control plane access. Several debugging scripts read etcd directly, and our admission webhook relied on an API server flag the provider does not let us set. Rewriting those against the public API took a week we had not budgeted.
 
-Still, I'm happy. It's fast, it's quiet, and it doesn't sound like a jet engine when I open more than three browser tabs. Ask me again in a month, but so far, so good.
+Finally, autoscaling behaved differently. The managed cluster autoscaler is more conservative about scaling down, which was good for stability and bad for our bill during the first month.
+
+Would we do it again? Yes. Upgrades are now a button press, on-call pages for infrastructure dropped by about 60 percent, and the team is back to working on the player. Our advice: migrate a realistic slice of traffic early, audit every assumption about nodes, and treat the control plane as something you no longer own.

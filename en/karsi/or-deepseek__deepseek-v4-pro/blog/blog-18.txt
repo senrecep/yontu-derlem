@@ -1,0 +1,9 @@
+For years, starting a side project meant scaffolding a React app, installing a dozen dependencies, and configuring a build toolchain. It felt like the only “proper” way to build for the web. But for small experiments, I realized that overhead was stealing time I could have spent on the actual idea.
+
+The wake-up call came when I tried to revive a prototype after six months. The node_modules folder was a disaster: outdated packages, security warnings, broken build scripts. I wasted an evening fighting with the toolchain, only to remember the “app” was just a form and a couple of API calls. It had never needed a framework.
+
+I started questioning the default choice. Most of my side projects are simple CRUD tools, dashboards, or visual experiments. They don’t need a virtual DOM, state stores, or client-side routing. They can be server-rendered HTML with a dusting of JavaScript. So I switched to vanilla JS, occasionally enhanced with Alpine.js or HTMX for interactivity.
+
+The shift was liberating. Without a build step, I can ship a prototype in hours instead of days. Hosting is effortless: static files or a tiny server, no CI/CD pipelines. My projects age gracefully; a dashboard I built two years ago still runs without any dependency updates. The mental load is lighter, too. I’m no longer juggling state normalization or memoization—I’m just building features.
+
+Heavy frameworks still make sense for large, collaborative applications. But for my side projects, simplicity has become my secret weapon. Dropping the framework has returned the focus to the idea itself, not the infrastructure around it. And honestly, it’s made programming feel like play again.

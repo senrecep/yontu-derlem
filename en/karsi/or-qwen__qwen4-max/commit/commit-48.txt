@@ -1,0 +1,6 @@
+Trim whitespace around username on signup
+
+Strip leading and trailing spaces from the username field before
+validation and submission. Accidental spaces (e.g. from copy-paste
+or mobile autocorrect) previously created accounts with names that
+looked identical but failed to match on login.

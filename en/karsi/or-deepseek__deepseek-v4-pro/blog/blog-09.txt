@@ -1,0 +1,9 @@
+I run a handful of services on a small home server—a blog, a Nextcloud instance, and a few side projects. Setting up HTTPS with Let’s Encrypt was a breeze. Certbot automatically tweaked my Nginx config, and I felt a surge of pride watching the padlock appear. The real challenge, I thought, was renewal. I added a cron job: `0 3 * * 1 certbot renew --quiet`. I dry-ran it once, saw the “not yet due” message, and called it done.
+
+Three months later, a friend messaged me: my blog was showing a certificate error. Sure enough, the certificate had expired. Panic. I had automation! Why did it fail?
+
+After combing through logs, I uncovered the truth. The cron job ran perfectly, but the renewal failed silently. The reason? Weeks earlier, I’d moved my Nginx reverse proxy into Docker and reorganized my file structure. Certbot on the host was still dropping ACME challenge files into the old webroot path, unreachable by the containerized Nginx. Every week, validation failed, and my `--quiet` flag suppressed the errors.
+
+The quick fix was manually renewing with the correct path and restarting the stack. But to bulletproof the setup, I made two changes. First, I switched to a DNS-based challenge via Cloudflare’s plugin, eliminating the webroot dependency entirely. Second, I wrote a small script that checks certificate expiry daily and sends me a Telegram alert if it’s under 30 days. I also swapped the cron job for a systemd timer so logs are preserved.
+
+That outage stung, but it taught me a critical lesson: automation without observability is a time bomb. A silent failure is worse than no automation at all, because it lulls you into a false sense of security. Now my certificates renew invisibly, and I get friendly nudges long before they expire. If you self-host, remember: don’t just automate—monitor.

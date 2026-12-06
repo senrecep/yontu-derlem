@@ -1,7 +1,11 @@
-Last Sunday, I opened the hall cupboard to look for an umbrella and got hit on the foot by a waffle maker. I hadn’t made waffles in three years. It felt like a sign.
+A decade of earthquake records is now available to download as a single dataset. Until now, anyone who wanted to compare records across years had to gather separate files and work out which columns meant the same thing. We wanted to do that work once, document our decisions and make the results available to everyone.
 
-I put it up for sale online, along with a lamp that didn’t fit anywhere and a pair of boots I’d bought in the optimistic belief that they would “stretch.” I took photos by the window, mentioned the scratch on the lamp base, and checked what similar things were going for before picking a price.
+We started by comparing the files year by year. Some column names had changed, and dates and coordinates were not always written in the same format. We gave consistent names to fields that meant the same thing and converted timestamps to Coordinated Universal Time (UTC) where the original time zone was known. When we couldn’t verify a value from the source records, we left it blank rather than guessing. The data dictionary explains what those blanks mean.
 
-The waffle maker sold that afternoon. The buyer messaged me later to say his kids had insisted on breakfast for dinner, which made me weirdly happy. The boots took two weeks and a small price drop. The lamp is still here, doing a surprisingly good job of lighting the corner where I take photos of everything else.
+One of the harder decisions was what to do with records that looked like duplicates. Two earthquakes can occur close together, so a similar time and location weren’t enough to treat two rows as the same event. Where an event identifier and the source records confirmed that one entry was a revision of another, we kept the revised entry. We also kept the reported magnitude scale where it was available: putting magnitudes in one column doesn’t make measurements from different scales directly comparable.
 
-I haven’t made enough money to brag about, but I did buy myself a nice lunch with the proceeds. Better still, I can now get the umbrella out without wearing shoes.
+We’ve published the dataset as a CSV so it can be opened in a spreadsheet or used in code. On the download page, we’ve included the data dictionary, notes on the original sources and a change log so readers can see what we’ve corrected after publication.
+
+We’ve also set out what the dataset can’t tell us. A year with fewer recorded earthquakes didn’t necessarily have fewer earthquakes: monitoring coverage and reporting practices can change over time. The download is a historical record, not a live alert feed.
+
+If you spot something that doesn’t look right, please use the feedback link on the download page. Including the event identifier, if there is one, will help us trace the entry back to its source.

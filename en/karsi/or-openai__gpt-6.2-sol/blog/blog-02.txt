@@ -1,7 +1,11 @@
-I left after work on Friday with a tent, a bag of groceries, and a sleeping pad I’d never bothered to take out of its packaging. The campground was only an hour away, but by the time I pulled in, it was already getting dark. I put the tent up by the light of my car headlights, then ate cheese and crackers for dinner because I’d packed everything for tacos except the tortillas.
+We went into our interviews with small farmers expecting to learn which questions on our online grant application form were hardest to answer. We came away with a different question: how much work were we asking people to do before they could even decide whether to apply?
 
-On Saturday I woke up to a squirrel making an astonishing amount of noise for something that small. I made coffee and took it down to the lake. A guy in a canoe waved at me, and I waved back with my mug and spilled coffee on my shoe. Luckily, I’d brought a second pair of socks. Less luckily, they were in the car, so I just sat there with one bare foot in the sun.
+Several farmers told us they opened the form between jobs, often on a phone. One had set aside an evening to apply, only to reach a question that required a document kept in the farm office. We had put the document checklist inside the form because that was where applicants would need it. We hadn’t considered that they needed it earlier, to decide when and where to start.
 
-I did a short hike that afternoon and spent the rest of the day reading. I’d brought two books, which was wildly optimistic considering I kept putting the first one down to watch a duck dive under the dock.
+We also learned that a question can be easy to read and still be hard to answer. When we asked for the size of the farm, some people wondered whether to include rented fields. They knew the numbers; they didn’t know which number we wanted. A hint that simply said “Enter the total area” didn’t help. We need to explain what counts, using the same terms we use in the eligibility rules.
 
-It rained a little on Sunday, so I packed up a damp tent and stopped for pancakes on the way home. By noon I was back in my apartment, trying to find somewhere to hang the tent that didn’t block the bathroom door. I’d barely been gone two days, but for once I didn’t feel like I needed another weekend to recover from my weekend.
+The interviews changed how we think about saving progress, too. We’d treated it as a convenience for people filling in a long form. For farmers who might have to stop when a delivery arrives or a job takes longer than expected, being able to come back without re-entering information can make the difference between finishing and giving up.
+
+We’re now testing a short checklist people can see before they start, clearer wording on land and tenancy, and a way to save and return that works on a phone. In our next round of research, we’ll ask farmers not just to fill in the form, but to find what they need, leave, and pick up where they stopped.
+
+We’d been designing for a single sitting. We’re now designing for the way people actually fit an application into their day.

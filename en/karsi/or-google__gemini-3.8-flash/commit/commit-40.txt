@@ -1,0 +1,5 @@
+Defer location permission request until map is opened
+
+Prompting for location access immediately on app launch creates unnecessary friction and can lead to high denial rates, as users lack context for why the permission is needed. 
+
+Requesting permission only when the user accesses the map provides clear context, adheres to platform best practices, and improves the likelihood of users granting access.

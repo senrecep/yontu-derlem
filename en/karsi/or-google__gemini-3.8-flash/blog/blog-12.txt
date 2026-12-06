@@ -1,0 +1,15 @@
+A couple of years ago, I wrote a small command-line utility in Ruby to automate database sanitization and local environment synchronization for our team. At the time, Ruby was the obvious choice for me: its syntax is expressive, string manipulation is effortless, and I managed to prototype the entire workflow in an afternoon.
+
+For months, it served us well. But as the team expanded, friction crept in. Distributing a Ruby CLI to engineers who didn't write Ruby meant debugging mismatched runtime versions, Bundler conflicts, and broken native extensions. On top of that, the startup time—nearly a full second just to parse arguments and require gems—began to grate on me during tight feedback loops.
+
+I finally bit the bullet and rewrote the entire tool in Go.
+
+The porting process took roughly two evenings. Moving from Ruby’s dynamic, duck-typed elegance to Go’s rigid static typing was an adjustment. I sorely missed Ruby’s enumerable methods; mapping, filtering, and reducing slices in Go felt painfully verbose. Writing `if err != nil` twenty times in a single file made me feel like an accountant rather than a programmer.
+
+Yet, the moment I typed `go build` and produced a single, self-contained binary, my skepticism vanished.
+
+The operational benefits were immediate. Distribution became trivial: I simply cross-compiled binaries for macOS and Linux, uploaded them to our internal release bucket, and told the team to download one file. No runtime requirements, no dependency hell. The performance gain was also staggering. Startup time dropped from roughly 850 milliseconds to less than 15 milliseconds. It felt instant.
+
+So, was the rewrite worth it?
+
+Unequivocally, yes. I still prefer Ruby for prototyping, exploratory scripts, and backend services where developer happiness and expressive syntax reign supreme. But for a CLI tool meant to run across different machines, CI pipelines, and developer environments without babysitting, Go is practically unbeatable. Giving up Ruby’s syntactic sugar was a very small price to pay for a tool that just works, every single time, without an entire language runtime tagging along behind it.

@@ -1,0 +1,11 @@
+When a public health alert went out late on a Thursday afternoon, traffic to our guidance page jumped from a few thousand visits an hour to more than a hundred thousand. We had planned for busy days, but not for a spike of that size. This is how we responded and what we changed.
+
+Our first move was to confirm what the monitoring was showing. Response times were rising and a queue was building. The page was mostly static text and a few downloads, which helped. We scaled the origin, raised cache lifetimes for assets that would not change during the incident, and switched off non-essential features that were adding load, including a feedback widget and a related-content search that hit the database on every view.
+
+We split the team. One group stayed on the technical response: watching error rates, checking that the page remained accurate, and preparing a lighter version if we needed it. Another group worked with communications and public health colleagues so that social media posts and press lines pointed to the same URL and did not send people to outdated copies. A third person kept a running log so that decisions and times would be clear for the review that followed.
+
+Within about forty minutes, error rates had fallen and most requests were being served from cache. We kept higher capacity in place overnight and into the next morning, when a second wave arrived as news bulletins repeated the link. The page stayed up. A handful of users saw slow loads in the first quarter of an hour; we have not found evidence of widespread failure after that.
+
+The review the following week was frank. Our load tests had assumed a gradual rise, not a cliff. Alert thresholds were set for weekday patterns and did not page anyone quickly enough out of hours. The runbook mentioned scaling but did not say who could approve emergency cache changes, or how to reach communications after 6pm. We have rewritten those sections, added an out-of-hours contact rota, and scheduled a test that simulates a sudden tenfold increase.
+
+We are grateful to public health colleagues who checked wording before it went live, and to the engineers who stayed until the graphs were quiet. Sudden demand is part of running a public information service. Our job is to keep the useful page available when people need it most.

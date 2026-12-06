@@ -1,0 +1,23 @@
+Fix race allowing two workers to claim one job
+
+The dequeue path read and claimed a job in two separate statements:
+a SELECT for the oldest pending row, followed by an UPDATE setting
+status = 'running' and owner = <worker id>. Neither statement took a
+row lock, and the surrounding transaction ran at READ COMMITTED, so
+the read and the write were not atomic with respect to other workers.
+
+When two workers polled at nearly the same time, both SELECTs returned
+the same row before either UPDATE committed. Each worker then wrote
+its own owner value and proceeded, believing it had won the claim; the
+second UPDATE simply overwrote the first. The job ran twice, and any
+side effects it produced (duplicate emails, double charges) were
+duplicated with it. The window was small but widened under load, since
+pollers cluster around the same queue-empty wakeup.
+
+Claim the job in a single atomic statement instead: SELECT ... FOR
+UPDATE SKIP LOCKED LIMIT 1 inside the same transaction as the status
+update. The row lock serializes competing claimers, and SKIP LOCKED
+makes losers move on to the next pending job rather than block. The
+UPDATE now also guards on status = 'pending' and checks the affected
+row count, so a worker that fails to claim treats it as an empty queue
+instead of executing the job.

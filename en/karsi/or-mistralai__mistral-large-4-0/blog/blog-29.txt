@@ -1,0 +1,11 @@
+When we first started reviewing our income questions, we noticed something troubling: people were skipping fields, guessing at numbers, or abandoning applications. We realized that the way we asked about money was creating unnecessary friction. So we set out to rewrite our guidance using plain language principles, and the results changed how we think about financial questions.
+
+Income feels like a straightforward topic, but it isn't. "Gross annual income" means nothing to someone who gets paid hourly. "Household income" confuses people who live with roommates versus partners. We learned to define terms when they appear, use examples, and never assume people know what tax year we mean. When we ask "What is your total income before taxes?" instead of "Please state your gross earnings," completion rates improved immediately.
+
+We also discovered that context matters more than we expected. People feel vulnerable sharing financial details, especially if they're worried about eligibility or privacy. We now explain why we're asking, how the information will be used, and who can see it before they type. A simple line like "We use this to check which support you qualify for" transforms a transactional question into a transparent exchange.
+
+Formatting changed everything too. Breaking income into clear categories—employment, benefits, self-employment—helps people find their situation quickly. We use bullet points instead of dense paragraphs, place examples in parentheses next to the field, and allow people to enter either weekly or annual amounts based on their pay. These adjustments respect people's time and cognitive load.
+
+We test every income question with real users before launch. We watch where they hesitate and what they misunderstand. If someone asks if their partner's salary counts, we know our label needs work. We iterate until the question feels obvious.
+
+Writing about money doesn't have to feel cold or complicated. When we use words people use, explain our reasoning, and design for how people think about finances, we build trust. And trust, we've found, is what makes people willing to share the information we need to help them.

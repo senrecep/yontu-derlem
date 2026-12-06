@@ -1,0 +1,13 @@
+We recently experienced a database failover that took significantly longer than our target recovery time, and we want to share what happened, why it took longer than expected, and what we're doing about it.
+
+At 14:32 UTC on Tuesday, our primary database node became unresponsive during a routine maintenance window. Our automated failover mechanism detected the failure within 30 seconds, which was within our expected parameters. However, the actual promotion of the replica to primary took 11 minutes instead of the 90 seconds we target. During this window, all write operations to the affected database were queued or rejected, impacting approximately 12% of our API requests.
+
+When we dug into the logs, we found the delay wasn't caused by the failover tool itself, but by a cascade of three smaller issues. First, the new primary needed to replay a backlog of WAL files accumulated during the brief network partition. Second, our connection pool settings were too conservative, causing clients to hold onto stale connections rather than reconnecting quickly. Third, a DNS TTL of 300 seconds meant some application servers were still trying to reach the old primary IP minutes after the switch.
+
+What worked well was our detection speed and the fact that we didn't lose any committed transactions. The automated health checks caught the failure immediately, and our replication setup ensured data integrity was maintained throughout the incident. Our monitoring also alerted us promptly, so we were communicating with stakeholders within five minutes.
+
+Where we fell short was in our testing. We had tested failovers in staging, but we hadn't simulated the combination of a network partition plus a backlog of writes plus DNS caching effects. Our runbooks also assumed a "clean" failover scenario that didn't account for the messy reality of connection pools and DNS propagation.
+
+To prevent this from happening again, we're implementing several changes. We're reducing the DNS TTL on our database endpoints to 60 seconds and switching to a service discovery mechanism that updates more aggressively. We're also adjusting our connection pool settings to use shorter idle timeouts and implementing a "connection draining" signal that forces applications to reconnect during failovers. Finally, we're adding a synthetic test that runs hourly to simulate failover conditions with realistic network latency and backlog scenarios.
+
+We know that incidents like this erode trust, and we take that seriously. We're committed to making our infrastructure more resilient, and we'll continue to share what we learn along the way.

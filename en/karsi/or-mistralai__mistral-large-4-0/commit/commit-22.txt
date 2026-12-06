@@ -1,0 +1,7 @@
+Increase default request timeout from 5 to 30 seconds
+
+The previous 5-second limit was too aggressive for real-world conditions,
+causing intermittent failures on slower connections or when the backend
+performs heavier work (e.g., large exports, bulk imports, complex queries).
+30 seconds aligns with the upstream gateway timeout and common client
+defaults, reducing flaky errors while still preventing indefinite hangs.

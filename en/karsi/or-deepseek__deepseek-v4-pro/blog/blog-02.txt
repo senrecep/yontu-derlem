@@ -1,0 +1,13 @@
+We recently spent several weeks visiting small farms across the country, sitting down with farmers at their kitchen tables and in dusty tractor cabs to watch them use our new online grant application. We thought we’d built something straightforward. We were wrong. Here’s what we learned.
+
+First, connectivity is everything. Many of the farmers we met live in rural areas with patchy broadband and limited mobile data. Multi-page web forms that time out after 20 minutes aren’t just inconvenient—they’re unusable. One farmer lost 45 minutes of work when the signal dropped, and told us he wouldn’t be coming back.
+
+Second, we’d designed for a desk, but farmers use their phones. They grab a few minutes between chores, in the yard or the polytunnel, often with mud on their hands. Small touch targets, long dropdowns and PDF uploads made the process painful. We learned that mobile-first isn’t a buzzword—it’s a necessity.
+
+Third, we talked a different language. Terms like ‘business reference number’ and ‘land parcel identifier’ drew blank stares. Farmers thought in herd numbers, field names and SBI references. We’d fallen into the trap of using internal government jargon instead of the words they actually use.
+
+Fourth, uploading evidence was a major barrier. Many farmers keep records on paper in ring binders. Asking them to scan, photograph and combine multiple documents using a smartphone while balancing a lambing season schedule just didn’t work. They told us, “Just let me drop into the office with my folder, or let me take a photo and move on.”
+
+Most importantly, we learned that time and trust are precious. Small farmers are under huge financial and emotional pressure. A clunky form feels like another system stacked against them. Several told us they’d given up on grants entirely because the process was too hard.
+
+We’re now rebuilding the form with these insights. That means offline progress saving, plain English field labels, a mobile-first design, and the ability to capture evidence with a simple camera snap. We’re also testing paper-assisted routes for those who need them. Our next step is to co-design these changes alongside the farmers who will use them—because the only way to get this right is to keep listening.

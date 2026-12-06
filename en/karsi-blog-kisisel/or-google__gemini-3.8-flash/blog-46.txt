@@ -1,0 +1,7 @@
+I still think about that massive, beige monolith sitting on our fake-wood desk. It was an old Gateway running Windows 98, complete with a CRT monitor that made a satisfying *thunk-twang* sound whenever you hit the degauss button. It wasn't mine—it was the shared "family computer"—which meant my programming sessions were strictly negotiated between my sister’s MSN Messenger drama and my dad checking the weather.
+
+That machine was where I wrote my very first lines of code in QBasic. There was no Stack Overflow, no sleek auto-complete IDEs, and definitely no GitHub. If my code threw a syntax error, I had to stare at an ancient, dog-eared paperback manual from the local library until my eyes watered under the heavy glow of the screen. 
+
+The coolest thing I ever built back then was a painfully simple text adventure game. You typed "go north" or "open chest," and if you made a typo, the whole thing crashed. But when it actually worked? Man, that feeling was unmatched. Hearing the hard drive grind like a coffee maker while the cooling fans roared to life made me feel like an absolute hacker straight out of a nineties movie.
+
+These days, I code on a silent, razor-thin laptop with infinite computing power at my fingertips. It’s vastly better, of course. Yet, every once in a while, when a build is taking too long, I catch myself missing the clack of those chunky keys, the warm hum of that heavy monitor, and the pure, stubborn patience it taught me.

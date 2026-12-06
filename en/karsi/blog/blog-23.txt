@@ -1,11 +1,15 @@
-For about six years, every thought I had went into an app. Notes, to-do lists, half-baked ideas at 2 a.m., all neatly synced across three devices. And honestly? I rarely looked at any of it again.
+Our research over the past year has mostly taken place in towns and cities, over reliable broadband. When we started testing a new grants application service with farmers and rural business owners, we knew our results so far had missed a lot. We didn't expect the research method itself to need so much change.
 
-A few months ago I found an old spiral notebook in a drawer, half full of scribbles from college. As I flipped through it, I actually remembered things: the coffee stain on one page, the angry underlining on another. It felt like reading a diary I didn't know I'd kept.
+Our usual setup was a video call with screen sharing and a prototype in the browser. It broke down almost straight away. In our first session, the participant's video froze within four minutes. By the time we switched to audio only, we had lost track of what they were doing on screen. We cancelled the next two sessions and rethought our approach.
 
-So I bought a cheap notebook and a pen I like, and I've been carrying them around ever since.
+Here's what we changed.
 
-What surprised me is that writing by hand slows me down just enough. I can't copy and paste, so I have to decide what's worth keeping. I can't get distracted by a notification halfway through a sentence. When I open the notebook, nothing else is waiting for me. There's no inbox and no feed, just my own messy handwriting.
+**We dropped video.** We now run sessions over an ordinary phone call. On a weak signal, that's far more reliable than any app. Participants describe what they see and do, and we ask them to read out headings and button labels. It's slower, but it works. Many people also seem more relaxed without a camera pointed at them.
 
-It's not perfect. I can't search it, and I've definitely lost a grocery list or two. But I think more clearly on paper, and I actually go back and reread what I wrote.
+**We made the prototype lighter.** Our first prototype loaded nearly 3MB of scripts and images. We cut it back to plain HTML, which loads in seconds even on a 2G connection. That was a useful lesson in itself, because it showed us how heavy our live service had become.
 
-It turns out that matters more to me than syncing ever did.
+**We stopped treating slowness as a technical fault.** When a page took twenty seconds to load, we used to apologise and wait. Now we ask participants what they would normally do. Some said they would give up and phone the helpline. Others said they would try again later from the library. Those answers are findings, not interruptions.
+
+**We planned for things going wrong.** A few days before each session, we post out a short paper guide. The thank-you payment includes a mobile data top-up, and we always agree a backup time in case the connection drops completely.
+
+None of this is complicated, but it has changed what we build. A service that only works on a good connection doesn't work for everyone. The only way to find that out is to test in the conditions people actually live with.

@@ -1,0 +1,8 @@
+Fix date field shifting by one day due to timezone
+
+The bug occurred because the date was stored without explicit timezone
+information and was being parsed as a local date. When the system's
+local timezone was behind UTC, the conversion to local time subtracted
+enough hours to cross midnight, causing the displayed date to shift
+one day earlier. This fix ensures the date is consistently treated as
+a local date in the intended timezone, preventing the unwanted shift.

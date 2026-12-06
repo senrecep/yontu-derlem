@@ -1,9 +1,15 @@
-Last January I decided this was finally the year I'd learn Portuguese. I downloaded one of those cheerful language apps, picked a daily goal, and promised myself I'd never break my streak.
+For as long as anyone in the office can remember, applying for a street use permit in our city meant a trip to the second floor of City Hall. You picked up a four-page form, filled it in by hand, attached a site sketch, and handed it to a clerk who checked it, stamped it and placed it in a tray. Then you waited, usually three to five weeks, often phoning to ask where things stood.
 
-And honestly? For a while it was great. Five minutes on the bus, a few more before bed, and little celebratory sounds every time I matched "o gato" with a cartoon cat. Two hundred days later, I could read menus, count to a thousand, and tell you the boy drinks milk. Very useful.
+Last spring, we set out to change that.
 
-Then I went to Lisbon. On my first morning, a friendly waiter asked me something simple, and my brain completely froze. He spoke fast, swallowed half his vowels, and didn't wait for me to tap the right tile. I mumbled "obrigado" and pointed at a pastry.
+We started by watching, not building. We sat with the permits team for two weeks and followed forty applications from the counter to the final decision. Nearly a third were sent back at least once because information was missing. The most common gaps were the dates of the work and a contractor's insurance details. Officers spent more time chasing missing details than assessing requests.
 
-That's when it clicked. The app taught me to recognize Portuguese, not to use it. I'd never had to produce a sentence under pressure, guess from context, or survive the awkward silence of not knowing a word.
+So our first goal was not a digital copy of the paper form. We wanted a service that asks the right questions in the right order. We broke the four pages into short steps, with one topic per screen, and rewrote every question in plain language. If a question depends on an earlier answer, we only ask it when it applies. A resident reserving a parking space for a moving van no longer sees questions meant for construction firms.
 
-I still open the app most days. It's a nice habit. But now I also do a weekly video call with a tutor, and I watch terrible soap operas with subtitles. Turns out the messy part was the part I actually needed.
+We tested each version with real applicants, including homeowners, small builders, event organisers and a few people who had never applied before. Every round changed something. In one test, people didn't know what a "site plan" was, so we replaced it with an option to drop a pin on a map.
+
+We also worked closely with the officers who process applications. Their new case view shows everything in one place, and the form now catches missing details before a request reaches them.
+
+The service has been live for five months. Average processing time has dropped from twenty-four days to nine, and far fewer applications are sent back. Paper forms are still available at City Hall for anyone who needs them, and staff at the counter can help residents apply online.
+
+We are not finished. Next, we will add online payment and status updates by text message.

@@ -1,0 +1,15 @@
+For six years, a 3,800-line Python script called settle.py reconciled our payments every night at 02:10. It read settlement files from three processors, matched them against our internal ledger, and emailed a summary to finance. Last quarter we replaced it with a service that does the same work in eleven minutes instead of four hours. We want to be honest about why, because "it was slow" is only half the story.
+
+The real problem was that we couldn't change it safely. Everything happened inside one transaction and one process: if a processor uploaded a malformed file at 05:00, the whole run died and we replayed the entire night. There were no tests we trusted, because the script's behaviour depended on module-level state assembled at import time. On-call engineers learned to fear the pager alert named RECON_STALE, and rightly so.
+
+So we rewrote it. The new job partitions work by settlement date, so a single bad day can be reprocessed in isolation. Matching is a pipeline of explicit stages, each with fixtures drawn from real (anonymised) files. Runs are idempotent and checkpointed. Money is still integer minor units.
+
+That last point is where the story turns. Almost everything we kept, we kept because the old script had it right.
+
+It never guessed. When a ledger entry and a settlement row didn't match on amount, currency, and reference, it refused to reconcile them and wrote both to a quarantine file with a reason code. No fuzzy matching, no tolerance windows, no "close enough." We were tempted to add heuristics; we didn't. Six years of near-zero silent misallocations came from that stubbornness.
+
+It logged decisions, not just outcomes. Every match, every rejection, every rounding adjustment went to an append-only table with the input hashes that produced it. We inherited that schema almost unchanged, and it is still the first place we look when finance asks why a payout is short by $0.03.
+
+It failed loudly and stopped. No partial commits, no best-effort continues. A reconciliation job that quietly does 90% of the work is worse than one that does none.
+
+The rewrite was a translation, not a repudiation. The old code was ugly because it had absorbed six years of processor quirks, and those quirks were the valuable part. We changed the structure and kept the judgement. If you're planning something similar, inventory what your legacy job refuses to do before you list what it can't.

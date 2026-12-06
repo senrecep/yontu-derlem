@@ -1,0 +1,3 @@
+Fix typo in expired link error message
+
+The error message displayed when a link has expired contained a typographical error. This is now corrected.

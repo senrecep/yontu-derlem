@@ -1,11 +1,15 @@
-Every winter, when the first properly cold Sunday rolls around, I make my grandmother's lentil soup. It's not fancy. Red lentils, one onion, a carrot, cumin, a spoonful of tomato paste, a knob of butter, and a pinch of dried mint at the end. That's it. But somehow it tastes like her kitchen every single time.
+For years I treated compilers as black boxes. Code went in, binaries came out, and whatever happened in between belonged to people far smarter than me. Last month, that changed: my first patch to a large open-source compiler project was merged, and the journey taught me more than the code itself.
 
-Nana never measured anything. When I was about ten, I asked her how much cumin to add, and she just tipped some into my palm and said, "That much. Smell it. Does it smell like enough?" I had no idea what enough smelled like. I do now.
+It started with a bug. A warning fired on perfectly valid code in one of our internal libraries, and instead of silencing it, I went looking for the cause. After two evenings of stepping through the frontend with a debugger, I found it: a missing check for a template edge case. The fix was four lines. I was thrilled.
 
-She taught me to fry the onion slowly, longer than feels reasonable, until it goes soft and golden and the whole house knows dinner is coming. She taught me to rinse the lentils until the water runs clear, and to stir with a wooden spoon because metal "makes it nervous." I still don't know what that means, but I still use the wooden spoon.
+Then I opened the pull request, and the real education began.
 
-The best part is the finish: melt butter in a small pan, add the mint and a little chili flake, let it sizzle for ten seconds, then pour it over each bowl. She'd do this right at the table, like a tiny magic trick, and we'd all lean in to hear the hiss.
+The first reviewer replied within a day, politely asking for a regression test. Fair enough. I wrote one. The second reviewer pointed out that my four lines fixed the symptom, not the underlying problem, and suggested a better place for the check. That stung a little, but they were right. My rewrite touched a different file entirely and, embarrassingly, broke three unrelated tests I hadn't thought to run locally.
 
-She's been gone six years now. I've tried writing the recipe down properly, with grams and minutes, but it never quite works on paper. So I just make it, and I smell it, and I ask myself if it's enough.
+Over the next three weeks, the patch went through seven revisions. I learned the project's coding conventions, how its test suite is organized, and why commit messages there read like small essays. Every comment came with a reason, and nobody made me feel like an intruder, even when I asked questions that probably seemed obvious.
 
-It usually is.
+A few lessons stood out. First, read the contributor guide before writing code, not after. Second, run the full test suite, even when it takes an hour. Third, treat review comments as free mentorship from experts, because that's exactly what they are.
+
+When the final approval arrived with a simple "LGTM, thanks for the fix," I stared at my screen for a minute. Four lines had grown into forty, but every one of them was better.
+
+I've already picked my next issue.

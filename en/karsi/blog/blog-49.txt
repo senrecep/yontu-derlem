@@ -1,11 +1,13 @@
-I was thirty-four the first time I put my face in the water on purpose. I don't mean getting splashed or dunked by a cousin at a lake. I mean actually lowering my face into a pool and breathing out. It felt like a tiny act of rebellion against my own nervous system.
+When a junior engineer joins our team, we don't hand them a stack of documentation and wish them luck. We've learned that people grow fastest when they work alongside someone and own something real. So our mentoring rests on two habits: pairing and small ownership areas.
 
-Growing up, swimming just never happened. There were no lessons and no beach vacations, and somewhere along the way "I can't swim" became a fun fact I'd say at parties with a shrug. But the shrug got heavier every summer. Watching my friends dive off docks while I stayed on the towel stopped feeling quirky and started feeling like missing out.
+For the first few weeks, new engineers spend most of their coding time pairing with a teammate. We rotate partners on purpose, so they see how different people debug, name things, and decide when code is good enough to ship. The junior engineer drives more often than not. It's slower at first, but typing the code yourself builds memory that watching never does. The navigator's job is to ask questions rather than dictate answers: "What do you expect this test to do?" or "Where would you look next?"
 
-So last spring I signed up for adult beginner lessons at the community pool. There were five of us: a retired nurse, two college students, a guy who'd just moved here from somewhere landlocked, and me. Our instructor, Dana, had the patience of a saint and the voice of a kindergarten teacher, which honestly helped.
+Pairing also makes it safe not to know things. When a senior engineer says out loud, "I have no idea what this function does, let's find out," it shows that confusion is normal, not a weakness.
 
-The first weeks were humbling. I clung to the wall like it owed me money. Floating on my back felt impossible because my brain refused to believe the water would hold me up. Then one Tuesday it just did. I lay there staring at the ceiling tiles with my ears underwater, everything muffled and calm, and I almost cried.
+After a month or so, we give each junior engineer a small ownership area. It might be an internal CLI tool, one service's alerting rules, or the onboarding scripts. It should be small enough to understand fully, but important enough that others depend on it. They become the person we ask about it, they review changes to it, and they decide what to improve next.
 
-Now I can swim laps. They're slow, slightly crooked laps, but they're laps. I still swallow water sometimes, and my flip turns are more like flip pauses.
+Ownership changes how people think. Instead of waiting for tickets, they start noticing problems and proposing fixes. A mentor stays close, reviewing plans and helping with trade-offs, but the decisions belong to the owner.
 
-If you're an adult who never learned, here's my unsolicited advice: just go. Everyone there is a beginner too, and nobody's watching as closely as you think.
+We check in every two weeks to talk about what's going well and what feels stuck. Over time, pairing sessions become less frequent and ownership areas grow.
+
+None of this is complicated. It just takes patience, and a team willing to treat mentoring as real work rather than a favor.

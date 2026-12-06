@@ -1,0 +1,6 @@
+fix(watcher): ignore node_modules to prevent 100% CPU usage
+
+The file watcher was recursively traversing node_modules, which
+contains tens of thousands of files on large projects. Monitoring
+every change in this directory caused the process to consume 100%
+CPU. The watcher now skips node_modules entirely.

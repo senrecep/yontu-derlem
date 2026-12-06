@@ -1,0 +1,5 @@
+Fix price column sorting in admin table
+
+The price column was compared as strings, so values were ordered
+lexicographically (e.g. "100" before "20"). Parse the values as numbers
+before comparing so the column sorts by actual amount.

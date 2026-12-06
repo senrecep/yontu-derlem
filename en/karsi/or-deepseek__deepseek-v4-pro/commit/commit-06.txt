@@ -1,0 +1,3 @@
+Fix menu button not responding to taps on mobile
+
+The button's tap handler was not bound to touch events, causing taps on mobile screens to be ignored. This change ensures the menu responds to tapping on touch-enabled devices.

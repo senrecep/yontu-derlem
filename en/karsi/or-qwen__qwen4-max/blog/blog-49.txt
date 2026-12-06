@@ -1,0 +1,9 @@
+We used to onboard junior engineers the way most teams do: a wiki page, a starter ticket, and an open invitation to ask questions. It produced people who could close tickets and couldn't tell us why the system behaved the way it did. So we changed two things, and kept them.
+
+The first is deliberate pairing. Not "shadow someone if you feel like it," but two ninety-minute sessions a week, on the calendar, with a named partner who rotates every month. The junior drives. This matters more than it sounds: the person typing is the person thinking, and it's very easy to nod along while someone else solves the problem. The senior's job is to narrate their own uncertainty out loud — "I suspect the cache, but let's check the logs before we believe me" — and to resist grabbing the keyboard. We end each session by writing down one thing we learned in a shared doc. Six months of those notes is a better onboarding guide than anything we wrote on purpose.
+
+The second is a small area they genuinely own. Not a fake project. Something real and bounded: the webhook retry path, the nightly reconciliation job, the admin search page. They review PRs that touch it, they get paged for it with a senior backing them up, they decide what to refactor and defend that decision in planning. When they break something, we write the postmortem together and nobody's name goes in the title. Ownership is what converts pairing knowledge into judgment, because now the consequences are theirs.
+
+We keep the areas small on purpose. A junior who owns one job end to end learns more than one who half-owns a service.
+
+The test we use isn't velocity. It's whether, six months in, they can debug something we've never seen together — and tell us, with reasons, what they'd change.

@@ -1,0 +1,11 @@
+We love feature flags. They let us merge unfinished work, deploy on a Friday, and expose a risky change to one percent of traffic before anyone notices. Every flag is also a branch we have to reason about and a small loan against future attention. Left alone, that interest compounds.
+
+Our first move was taxonomy. Release toggles live for days, experiment flags live until the analysis is done, ops kill switches and permission flags are permanent infrastructure. Only the first two categories are debt, and naming them separately made the cleanup problem tractable.
+
+Every flag now starts life in a central registry with an owner, a type, a creation date, and an expiry date. No metadata, no merge: a CI check reads the registry and fails the build. Expired release flags fail the build too, which sounds harsh and is. The alternative we tried first, a polite weekly reminder, did nothing.
+
+Cleanup itself is mostly mechanical. A script opens a pull request that deletes the flag, collapses the dead branch, and drops the config entry; we check evaluation logs first to confirm nobody is still hitting the old path. We land those removals on their own, never bundled with feature work, so a revert stays cheap.
+
+The cultural piece mattered as much as the tooling. Flag removal is normal engineering work, estimated and scheduled like anything else, not a guilt-driven chore someone does on a quiet afternoon. New engineers see the registry on day one and copy the pattern.
+
+We also track the total on a dashboard and review the trend monthly. The number matters more than any individual flag: if it climbs for two months, we stop shipping new toggles until it comes down. Ours has hovered around forty for a year, down from three hundred, and we no longer find conditionals whose owners left the company.

@@ -1,13 +1,13 @@
-I'd been going to the local JavaScript meetup for almost two years before I finally put my hand up to speak. Every month I'd sit in the third row, eat a slice of slightly cold pizza, and think, "I could do that." Then someone asked for volunteers, and apparently my arm had opinions of its own.
+When a new backend engineer joins us, we want them to ship something real within their first week. We're not in a hurry. Nothing builds confidence like seeing your own code run in production. Here's how we structure those first two weeks.
 
-My talk was about the time I rewrote our team's build script and accidentally made it slower. Not exactly a triumphant topic, but it was honest, and I figured people might enjoy watching me suffer a little.
+Before day one, we make sure the boring parts are done. Laptop, accounts, repository access and VPN credentials are ready when they arrive. That way the first morning goes to meeting people, not filing tickets with IT.
 
-The week before, I rehearsed in my kitchen so many times that my cat started leaving the room when I opened the laptop. I trimmed slides, added jokes, removed jokes, then put half of them back.
+Every new hire gets an onboarding buddy. This is a teammate who isn't their manager and who has cleared space in their own schedule. The buddy helps them set up the local environment, walks them through our service map, and is the first person to ask "obvious" questions. We tell new engineers plainly that there are no obvious questions here.
 
-On the night, my hands were shaking so badly I could barely plug in the HDMI adapter. Of course, it didn't work on the first try. Somebody in the front row lent me theirs without saying a word, and honestly, that small kindness calmed me down more than any breathing exercise.
+By day three, they pick up a small, well-scoped ticket we've set aside in advance. It usually touches one service and has clear acceptance criteria. It goes through our full workflow: branch, tests, code review, staging and deploy. The goal is to learn the pipeline, not to solve a hard problem.
 
-Once I started talking, something weird happened: I kind of enjoyed it. People laughed at the right moments (and one wrong moment, but let's not dwell on that). A few asked questions afterward, and one person told me they'd made the exact same mistake last year.
+In the second week, we widen the lens. They shadow an on-call shift without carrying the pager, sit in on a design review, and read two or three recent postmortems. These show how our systems fail and how we talk about failure. That tells them more about our culture than any wiki page.
 
-Was it perfect? Not even close. I talked too fast and skipped a slide entirely. But I walked home feeling ten feet tall.
+We end the two weeks with a short retrospective between the new engineer, their buddy and their manager. What was confusing? Which docs were out of date? Every answer becomes an improvement for the next person. Many of our best onboarding fixes have come from people who joined only days earlier.
 
-If you've been sitting in the third row thinking "I could do that," you probably can. Bring your own adapter, though.
+Onboarding never really finishes, but these two weeks set the tone: we trust you, we'll support you, and we expect you to make us better.

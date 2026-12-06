@@ -1,0 +1,5 @@
+Remove unused helper functions
+
+Delete helper functions that are no longer referenced anywhere in
+the codebase to reduce dead code and maintenance overhead. No
+functional changes.

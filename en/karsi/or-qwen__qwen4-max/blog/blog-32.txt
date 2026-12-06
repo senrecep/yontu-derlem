@@ -1,0 +1,11 @@
+When we redesigned the appointment booking page, we knew what we wanted to fix. People were arriving with a reference number and a deadline, and leaving without an appointment. What we did not know was whether our new design would actually help. So before we wrote any code, we agreed how we would judge it.
+
+We started with a baseline. Six weeks of analytics told us that 61% of people who started booking finished it. Most drop-offs happened at the date picker, where the available slots were shown one week at a time. Session recordings and 14 usability sessions, including five with people using screen readers or magnification, showed the same thing: people could not tell whether an empty week meant "fully booked" or "not loaded yet".
+
+We picked four measures and set them down in a public dashboard: completion rate, median time to book, calls to our support line asking for help booking, and the number of people who abandoned and started again within an hour. The last one mattered most to us. Restarting is a quiet sign of failure that completion rates hide.
+
+We rolled the new page out to 20% of traffic for three weeks rather than switching everything at once, so we had a fair comparison during the same period of demand. Completion rose from 61% to 78%. Median time fell from 9 minutes 20 seconds to 4 minutes 40 seconds. Restarts halved. Support calls about booking fell by 22%, though our contact centre told us some of that was seasonal.
+
+Not everything improved. On small screens, our new summary panel pushed the confirmation button below the fold, and three test participants scrolled past it twice. We fixed that before wider release. We also learned that people booking on someone else's behalf, often carers, still struggled with the name fields, so that is next.
+
+We are careful about the word "helped". Faster bookings for people who were already succeeding is progress. The real test is whether the 22% who still do not finish can, and we have not answered that yet.

@@ -1,0 +1,13 @@
+We often design forms that ask users for their income. It’s a sensitive topic, and the way we phrase our questions can either build trust or create anxiety. Over the years, we’ve developed some plain-language guidelines that help us write better income-related content.
+
+First, always explain why we need the information. People are more willing to share personal details if they understand the purpose. For example, instead of just “Enter your income,” we can say “We need your income details to check if you’re eligible for this benefit.” This simple addition reduces uncertainty and increases completion rates.
+
+Second, be specific about what we mean by “income.” The term can mean different things to different people. Do we want gross income, net income, or taxable income? Do we include benefits, pensions, or rental income? We should use plain language to describe exactly what needs to be included. A bulleted list or a short paragraph can clarify: “Include money from wages, self-employment, state benefits, pensions, and any other regular payments.” If we need to exclude something, say that clearly too.
+
+Third, break down complex questions into smaller, easier steps. Instead of a single daunting field, we can guide users through a series of simple questions. For instance, we might ask: “Do you have a job?” If yes, “What is your monthly take-home pay?” and so on. This approach reduces cognitive load and helps people provide accurate answers. It also makes the form feel more like a conversation.
+
+We should also use plain words and avoid formal or legal jargon. Instead of “remuneration,” say “pay.” Instead of “per annum,” say “per year.” And always test our content with real users. What seems clear to us might be confusing for someone else. Testing reveals where people hesitate or misinterpret.
+
+Finally, consider the tone. Asking about income can feel intrusive. We can use a neutral, supportive voice. Phrases like “We understand this can be sensitive, but we keep your information secure” can reassure users. Never sound judgmental or bureaucratic.
+
+By following these guidelines, we’ve seen fewer errors, less drop-off, and more positive feedback. Good income questions are not just about getting data—they’re about respecting the people who share it.

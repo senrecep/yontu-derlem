@@ -1,0 +1,5 @@
+Replace external logging library with standard library logger
+
+The third-party logging dependency added unnecessary complexity and overhead for our current requirements, which are fully satisfied by the built-in logger. 
+
+Migrating to the standard library reduces the project's external dependency footprint, simplifies maintenance, and eliminates supply chain risk while keeping logging behavior consistent across the application.

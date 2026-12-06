@@ -1,0 +1,11 @@
+Six months ago, I pushed a tiny utility library to GitHub to solve an annoying state management problem I kept running into. It had twelve stars—mostly colleagues and a supportive bot. Then, someone shared it on Hacker News on a Tuesday morning. By Wednesday night, my notifications looked like a stock market ticker during a crash, and I suddenly found myself maintaining a project used by thousands.
+
+Here is what that baptism by fire taught me:
+
+First, saying "no" is the most important skill in open source. In the first 48 hours, I received thirty feature requests. Every requester genuinely believed their niche edge case should be a first-class citizen in the API. I tried to accommodate everyone initially, which almost destroyed the library’s original simplicity. I had to learn that rejecting PRs isn't mean; it's product curation. Every added feature is a permanent maintenance contract.
+
+Second, documentation and automation are your only real shields against burnout. When you have ten users, you can answer questions in issue threads. When you have ten thousand, answering "how do I configure this?" thirty times a day will make you hate your own code. I stopped writing code for two weeks and focused exclusively on comprehensive docs, automated issue templates, strict linting, and CI pipelines. The friction for contributors rose slightly, but my sanity was salvaged.
+
+Finally, open source has an empathy asymmetry. People rarely open an issue to say, "Hey, this worked great, thank you!" They arrive when things break, often frustrated and under their own workplace deadlines. Treating their urgency as a personal failing was a fast track to exhaustion.
+
+Building a popular tool felt incredible, but scaling it wasn't about clever algorithms. It was about defining clear boundaries, building robust guardrails, and remembering that my free time doesn't belong to strangers on the internet.

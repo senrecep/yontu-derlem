@@ -1,0 +1,3 @@
+Trim whitespace from username in signup form
+
+Strip leading and trailing spaces from the username input during signup to prevent accidental whitespace in account names.

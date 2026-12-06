@@ -1,11 +1,28 @@
-I bought my first guitar three weeks after my thirty-second birthday. It wasn't a midlife crisis, exactly. It was more like a quiet itch I'd been ignoring since I was fifteen and too shy to ask for lessons.
+For the past three years, we have used a small internal tool to help colleagues across the department plan, track and approve purchases. It started as a replacement for a spreadsheet, built by two developers over a few sprints. Today it handles thousands of requests a year, from software licences to office furniture, and it has become one of the services our colleagues rely on most.
 
-Here's what nobody tells you: your fingers are going to hurt. A lot. For the first month, pressing down on the strings felt like gripping a cheese slicer. My partner would find me at the kitchen table, blowing on my fingertips like they were hot soup. The calluses do come, though, and there's a weird pride in running your thumb over them.
+This week we published its full source code under an open licence. Anyone can now read it, run it, reuse it and suggest improvements.
 
-The bigger surprise was my own impatience. As an adult, I'm used to being decent at things. I have a job I understand, I can cook a passable risotto, and I know how to fix a leaky tap. Suddenly I was fumbling a G chord for the hundredth time, and it felt ridiculous. Kids learn without that baggage. They're bad at everything, so being bad at guitar is just another Tuesday.
+**Why we did it**
 
-What helped was lowering the bar. I played fifteen minutes a day with no pressure and no goal except showing up. Some evenings I'd play the same three chords over and over while the kettle boiled. That counted.
+Public money paid for this code, so we think the public should be able to see it. For a long time, though, we treated this tool as an exception. It felt too internal, too specific to our processes and, frankly, too untidy to show anyone.
 
-Six months in, I can play maybe a dozen songs badly and two songs reasonably well. Last weekend I played one of them for a few friends around a fire, and nobody winced. Somebody even sang along.
+Those reasons did not hold up. When we spoke to teams in other departments and in local government, we found that many of them were building something similar from scratch. Some were paying suppliers for features we had already built. Keeping our code private was not protecting anything. It just made everyone repeat the same work.
 
-I'm not going to be a rock star. But I've rediscovered something I'd forgotten: the joy of being a beginner. It's humbling, a little embarrassing, and honestly one of the best things I've done in years.
+Opening the code has also made us better at our jobs. Getting ready for release pushed us to write documentation we had put off, remove hard-coded settings, and check the codebase for secrets and personal data. We now have clearer tests and a simpler setup process. That helps new members of our own team as much as anyone outside it.
+
+**How you can contribute**
+
+You do not need to work in government to contribute. We are particularly interested in:
+
+- fixes for accessibility issues, especially in the approval forms
+- improvements to the reporting and export features
+- easier configuration for organisations with different approval rules
+- clearer documentation and translations
+
+The repository includes a contributing guide, a code of conduct and a list of issues labelled as good first tasks. A member of our team will review every pull request, and we aim to respond within five working days. If we cannot accept a change, we will explain why.
+
+**What comes next**
+
+Working in the open is new for this service, and we expect to learn as we go. We will share what goes well and what does not in future posts. If you are reusing the code in your own organisation, please tell us.
+
+You can find the repository, along with instructions for getting started, linked from our service page. We look forward to building it with you.

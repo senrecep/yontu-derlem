@@ -1,0 +1,6 @@
+Add resource requests and limits to deployment
+
+Set CPU and memory requests and limits on the application container
+so the scheduler can place pods accurately and no single pod can
+starve the node of resources. This also gives the pods a defined QoS
+class and prevents unbounded memory growth from affecting neighbors.

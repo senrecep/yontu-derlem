@@ -1,0 +1,9 @@
+For years, I reached for React out of habit. Every side project started the same way: create-react-app, configure the build pipeline, install half a dozen dependencies, and pray nothing breaks. But somewhere between the third npm install and the fifteenth minute of waiting for webpack to bundle, I realized I was spending more time fighting my tools than building the thing I actually wanted to exist.
+
+The moment it clicked was during a weekend hackathon. I needed a quick dashboard to track my reading list, and instead of scaffolding a new React app, I just opened a single HTML file and wrote some vanilla JavaScript. No build step. No node_modules folder ballooning to 300MB. No mental overhead of deciding between useState and useReducer for a simple counter. I shipped it in two hours, and it worked perfectly.
+
+That’s when I understood that heavy frameworks solve problems I don’t have on side projects. I don’t need virtual DOM diffing for a todo list. I don’t need a complex state management library when a few event listeners and a localStorage call will do. The complexity tax of modern frontend tooling—config files, transpilers, bundlers—only makes sense at scale, when you have a team and a product with real users. For a personal project, that tax is just friction.
+
+Now I build with the platform. HTML, CSS, and modern JavaScript modules give me everything I need. When I want interactivity, I reach for Alpine.js or HTMX—tiny libraries that let me sprinkle behavior into markup without abandoning the simplicity of a static page. My projects load instantly because they’re just files the browser can read. I iterate faster because I’m not waiting for hot module replacement or debugging source maps.
+
+I’m not saying frameworks are bad—they’re incredible for what they’re designed for. But side projects are playgrounds, not products. They deserve tools that get out of the way. Mine finally do.

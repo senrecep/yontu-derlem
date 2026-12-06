@@ -1,0 +1,5 @@
+Reduce startup time by loading plugins lazily
+
+Defer plugin loading until first use instead of initializing every
+plugin at process start. Measured startup time dropped because plugin
+initialization is no longer on the critical path.

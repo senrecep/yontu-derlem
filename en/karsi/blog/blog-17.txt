@@ -1,11 +1,19 @@
-I never thought I'd be the kind of person who runs on purpose. For most of my life, running was something I did only when a bus was pulling away. So when I signed up for a local 10 km race last spring, I mostly wanted to see whether I'd actually show up.
+When we started talking about a shared design system, the idea seemed obvious. Five small agency teams were each building forms, buttons and error messages from scratch. Each of them was solving the same accessibility problems on its own. Surely one set of components would save everyone time.
 
-The first week was humbling. I started with a run-walk plan: one minute jogging, two minutes walking, repeated for about twenty minutes. Even that left me red-faced and a bit embarrassed in front of a dog walker who passed me twice. But I kept going three mornings a week. Slowly the running minutes got longer and the walking ones got shorter.
+Our first version proved us wrong. We built a polished library, published it, wrote an announcement and waited. Almost nobody adopted it. When we asked why, the answers were humbling. One team ran an older content management system that couldn't load our package. Another had a single developer who couldn't justify a week of migration. A third didn't trust that we'd still be maintaining it next year.
 
-A few things helped more than I expected. The biggest was going slow. I'd been treating every run like a test. Once I dropped to a pace where I could still talk, everything got easier. Proper shoes mattered too, and so did rest days, which I used to think of as cheating.
+So we changed how we worked. Here's what made the difference.
 
-Around week six I ran five kilometres without stopping and grinned the whole last stretch. That was when I started to believe the 10 km might actually happen.
+We started with what teams already had. We didn't design ideal components. Instead, we audited the services our partner agencies were running and picked the patterns that appeared everywhere: text inputs, date fields, error summaries and the start page. Doing those four well mattered more than shipping forty.
 
-Race day was chilly and noisy and wonderful. I didn't break any records and finished in just over an hour, but I didn't walk once. Crossing that line felt ridiculously emotional.
+We made adoption gradual. Every component works as plain HTML and CSS, and JavaScript only adds to it. A team can copy one pattern into an existing page on a Tuesday afternoon without rebuilding anything. Several teams began that way and moved to the full package months later.
 
-If you're thinking about trying it, my advice is simple: start smaller than your ego wants, be patient, and enjoy the weird little victories along the way. You might surprise yourself.
+We treated the documentation as the product. Each component page explains when to use it, when not to, and what research supports it. We include the accessibility testing we did with screen readers and with real users. That way, small teams without specialists can rely on that work instead of repeating it.
+
+We shared ownership. A contribution group meets every two weeks, with at least one person from each agency. Anyone can propose a change, and we judge proposals by evidence from user research, not by who argues loudest. When one team found that our address lookup failed for rural properties, their fix became the default for everyone.
+
+We were honest about support. We published a roadmap, a policy for retiring old components and the name of a person to contact. That last part sounds small, but it answered the trust question better than any promise could.
+
+A year on, four of the five teams use the system in live services, and the fifth is moving over. We haven't eliminated duplicated work entirely, but we spend far less time rebuilding the same button.
+
+If you're starting something similar, begin smaller than you think. And before you ask teams to adopt anything, ask them what's stopping them.

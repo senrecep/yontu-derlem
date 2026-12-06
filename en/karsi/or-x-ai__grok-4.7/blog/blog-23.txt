@@ -1,0 +1,13 @@
+When we design public services, we cannot rely only on sessions in well-connected offices. Rural users often reach us on a phone over a patchy mobile signal. Remote usability sessions let us meet people where they are, but only if we plan for the connection they actually have.
+
+We start by being honest about what a session can be. A video call that drops every few minutes is not a fair test of the service or the participant. We ask in advance what device they use, which network they are on, and when their signal is usually strongest. We offer a phone call as a fallback, and we keep each task short enough that a dropped call does not waste the session.
+
+Heavy prototypes and live screen sharing often fail on slow data. Where we can, we send a lightweight link beforehand, or we ask the participant to open the service on their own phone while we talk them through the task. We watch what we can, and we listen carefully to what we cannot see. A long pause before a page loads is as useful as a comment.
+
+We build in extra time. A session that would take forty minutes on a good connection can take an hour when pages load slowly or the call has to be restarted. We say this up front, pay people for the time we booked, and do not rush them when the network is the problem rather than the design.
+
+Consent matters more, not less, at a distance. We explain what we will record, what happens if the call fails, and that they can stop at any time. We avoid asking people to install unfamiliar software if a phone call and their own browser will do.
+
+The findings are often about the connection as much as the interface. Timeouts, large files, and steps that assume a stable session show up quickly. We treat those as design problems, not as reasons to exclude rural users from research. If a service only works on a fast connection, it does not work for everyone we serve.
+
+Remote research with rural participants is slower and less polished than a lab session. It shows us the service as people actually use it, and it keeps our decisions honest.

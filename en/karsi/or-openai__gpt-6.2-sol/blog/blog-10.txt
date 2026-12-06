@@ -1,9 +1,9 @@
-I almost bailed on my first meetup talk because I couldn’t figure out what to do with my hands. This was the problem my brain had chosen to focus on, apparently, instead of the fact that I’d never spoken into a microphone before.
+By the end of a backend engineer’s first two weeks, we want them to have shipped a small change and know who to ask when they get stuck. We don’t expect them to have memorized our architecture. We do want them to be able to follow a request through the system and explain what happens when it fails.
 
-The meetup was in the back room of a café, and my talk was about a little app I’d built to help my roommates keep track of whose turn it was to take out the trash. I’d rehearsed it so many times that my roommate could do the opening line in a pretty unflattering impression of me.
+Before day one, we assign an onboarding buddy and pick a starter task. We look for something with a clear finish line that still takes the new engineer through our usual workflow: a missing test, a confusing error message, or a small improvement to an internal endpoint. On the first morning, we pair on setup until we can run the service and its tests locally. If a setup step only works because someone remembers an undocumented command, we fix the instructions while it’s fresh.
 
-When they called my name, I walked up with my glass of water, put it down, and immediately forgot where I’d put it. Then the first slide came up: a screenshot with “TAKE OUT THE TRASH, BEN” in enormous letters. Someone laughed. I hadn’t planned for that to be a joke, but it was exactly what I needed.
+For the rest of week one, we alternate short walkthroughs with time to work independently. In one session, we follow an actual request from the API to the database and pull up the logs it leaves behind. We review the first pull request together, explaining which comments reflect team conventions and which are just preferences.
 
-I still talked too fast. I skipped a slide and only noticed because I’d been looking forward to showing it. But afterward, a woman came up and asked if I’d considered just giving Ben his own trash can. We ended up talking for twenty minutes.
+In week two, we give the new engineer more room to drive. We ask them to write the rollout plan for their change, then we watch the deployment together and check the metric or log line that tells us it worked. We also invite them to shadow an on-call handoff so they can see what we pay attention to after code ships.
 
-On the bus home, I found the little index card I’d made for myself. At the top, in all caps, I’d written “PAUSE AFTER INTRO.” I hadn’t paused once. I kept the card anyway.
+We close with a short retro. We ask where they lost time, what they felt comfortable doing alone, and what still feels unclear. Then we fix at least one thing they flagged before the next engineer joins. Some of our best onboarding docs started as a question someone was willing to ask twice.

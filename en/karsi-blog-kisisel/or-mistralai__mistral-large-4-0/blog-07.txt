@@ -1,0 +1,7 @@
+I've been with VS Code for six years now. We had a good run—the extensions, the themes, all those little tweaks I'd accumulated like digital furniture. But lately I've been feeling that itch, you know? The one where you wonder if the grass is actually greener on the other side.
+
+Last month I finally pulled the trigger. Downloaded Neovim, poured a coffee, and spent three hours just configuring my setup. Three hours! My younger self would have laughed, but honestly? It felt like moving into a new apartment and finally organizing your closet.
+
+There's something weirdly nostalgic about relearning keybindings. Muscle memory is funny—my fingers still reach for Cmd+P sometimes, then catch themselves mid-air. But there's this lightweight feeling to Neovim that VS Code lost somewhere along the way. It opens instantly, doesn't spin up a dozen background processes before I've typed a single line.
+
+Am I ditching VS Code forever? Probably not for team projects—the collaboration features matter. But for solo tinkering? I'm loving this minimalist life. Sometimes you just need to shake things up after years of comfort, right?

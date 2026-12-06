@@ -1,0 +1,11 @@
+Fail loudly when the nightly backup hits a full disk
+
+The backup command's exit status was discarded because its output was
+piped into the logging helper. Without pipefail, the script's exit code
+came from the logger, which succeeded even when every write failed with
+ENOSPC. The result was a truncated or empty archive, a log full of write
+errors that nobody read, and a exit status of 0 that made the scheduler
+report the run as successful.
+
+Check the backup command's status explicitly and exit non-zero on
+failure, so a full disk surfaces as a failed job instead of a silent one.

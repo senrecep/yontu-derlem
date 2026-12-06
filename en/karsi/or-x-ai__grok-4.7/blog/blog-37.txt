@@ -1,0 +1,11 @@
+We spent the better part of last year replacing a certificate workflow that had quietly become one of our most fragile operational dependencies. Hundreds of internal services relied on certificates issued by a mix of scripts, shared spreadsheets, and a single internal CA that only a handful of people knew how to operate. Renewals were calendar reminders. Outages were the audit.
+
+The migration started with an inventory, not a tool choice. We crawled service registries, load balancer configs, and Kubernetes secrets, then reconciled what we found against what owners believed they ran. The gap was larger than we expected: orphaned certificates, services sharing private keys, and endpoints whose trust stores had not been updated in years. We assigned an owner to every certificate and refused to automate anything we could not name.
+
+From there we standardized issuance. We stood up a new internal CA with short-lived certificates, automated enrollment, and a clear revocation path. Services that could speak ACME or our internal issuance API moved first. Legacy workloads that could only consume files on disk got a small agent that fetched certificates and reloaded the process. We kept the old CA online in read-only mode so we could dual-issue during the cutover and roll back without a scramble.
+
+The hard part was not cryptography. It was coordination. We published a migration calendar by criticality, ran office hours, and built dashboards that showed expiry, issuer, and last successful renewal for every service. Teams that missed a window got a page, not a surprise incident. We also rewrote our runbooks so on-call engineers could rotate a certificate without knowing which historical script had created it.
+
+We measured success in incidents avoided and in time returned. Manual renewal tickets dropped to near zero. Mean time to issue a new internal certificate fell from days to minutes. More importantly, certificate expiry stopped appearing in our incident reviews. The old CA is now decommissioned, and every internal service renews without a human in the loop.
+
+We would do the inventory earlier next time, and we would budget more explicitly for the long tail of services nobody wanted to own. Automation only works after we know what we are automating.

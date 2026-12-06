@@ -1,11 +1,9 @@
-Last Saturday I went back to my old primary school for its summer fair. I hadn’t been inside since I was eleven, but I still knew exactly which door to try when the main one was locked.
+By Wednesday of hack week, three teams were crowded around a screen watching a test fail. Normally, that would have been a frustrating way to spend an afternoon. This time, we cheered: the test had caught a bug we’d previously needed two services and a shared staging environment to reproduce.
 
-The first thing I noticed was how low the coat hooks were. I remember standing on tiptoe to hang up my raincoat, and now I could have bumped one with my knee. The hall smelled of floor polish and, thanks to the fair, slightly burnt popcorn. I bought a paper cup of tea and wandered into my old classroom, where two kids were running a guessing game with a jar of sweets.
+We’d set aside a week for engineers from Product, Platform, Data, and Reliability to work together on problems that rarely fit neatly into one team’s backlog. On Monday, we pitched ideas in two minutes each, then formed groups around the ones we wanted to try. We asked each group to show something by Friday, but we didn’t require a launch. A working prototype, a useful measurement, or a convincing reason not to build something all counted.
 
-“Three hundred,” I said, with the confidence of someone who used to do maths in that very room.
+The test came from a group building a local fixture for our event pipeline. By Friday, we could replay a small set of scrubbed events on a laptop and see where they went wrong. Another group made our deploy notifications more useful by adding links to the relevant dashboards and runbooks. We also tried generating release notes from pull requests. The draft looked polished, but it missed a customer-facing change that had been split across three PRs. We kept the idea of collecting links automatically and dropped the generated summary.
 
-It was eighty-six.
+After demos, we gave the projects we wanted to keep an owner and a next step. The deploy notifications went live the following week, and two teams volunteered to try the event fixture in their regular development work.
 
-Out on the playground, I found the low wall where my friend Ellie and I used to eat our lunch. We’d spend half the break negotiating a crisp swap, then complain we hadn’t had enough time to play. I took a photo and sent it to her. She replied almost immediately: “Is that wall actually that small?”
-
-I’d expected the visit to make me feel ancient. Mostly, it made me want to sit on that wall with Ellie and trade my salt and vinegar for her cheese and onion. I texted her to ask if she fancied lunch next week. She said yes, but she’s still not sharing her crisps.
+The most useful thing we took back to our usual work was knowing who to ask. We’d spent months filing tickets about the event pipeline. After a week of debugging it together, we had enough shared context to start the next conversation with a failing test.

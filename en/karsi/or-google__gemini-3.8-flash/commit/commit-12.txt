@@ -1,0 +1,5 @@
+Fix crash on report screen when there is no data
+
+The report screen crashed because the rendering logic attempted to access properties on empty or null data objects without prior validation. When no records were returned, this resulted in an unhandled exception. 
+
+Added an empty state check to ensure the screen handles null or empty datasets gracefully.

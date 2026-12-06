@@ -1,0 +1,13 @@
+We spent two years running our video streaming backend on a self-managed Kubernetes cluster hosted on bare metal. It worked, but every patch Tuesday meant draining nodes by hand, and our on-call rotation had grown allergic to etcd failures. When the cloud provider offered us credits for a managed Kubernetes service, we decided to bite the bullet and migrate.
+
+The plan seemed simple: spin up a managed cluster, replicate our Helm charts, and cut over the DNS. We gave ourselves a weekend. What we didn't account for was how deeply our infrastructure had ossified around the quirks of our self-managed setup.
+
+First, our custom CNI plugin didn't exist in the managed environment. We had relied on specific iptables rules for multicast video traffic, and the managed network overlay silently dropped packets larger than 1400 bytes. Our transcoding pods started timing out mysteriously; it took us six hours to realize the MTU mismatch was the culprit.
+
+Then there were the storage classes. Our self-managed cluster used a local SSD provisioner with a specific reclaim policy. The managed cluster's default CSI driver treated our persistent volumes differently, and during the cutover, three of our stateful sets lost their volumes. We had to restore from backups, which cost us four hours of downtime for the affected regions.
+
+IAM was another surprise. We had been using service accounts with hardcoded credentials baked into our images. The managed cluster enforced IRSA (IAM Roles for Service Accounts), which meant our pods couldn't authenticate to S3 until we rewired the identity layer. Our video ingestion pipeline stalled completely.
+
+Monitoring broke too. Our Prometheus setup relied on node exporters running on every host, but the managed nodes were ephemeral and inaccessible. We lost visibility into disk pressure exactly when we needed it most.
+
+In the end, the migration took three weekends instead of one. We learned that managed Kubernetes isn't just "Kubernetes with the boring parts removed"—it's a different product with different defaults. We now test our infrastructure assumptions against the managed provider's documentation before we touch production, and we keep a runbook of the quirks we've discovered. The upside? We haven't patched a node in six months.

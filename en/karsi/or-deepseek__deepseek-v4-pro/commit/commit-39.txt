@@ -1,0 +1,4 @@
+Move test fixtures into shared folder
+
+Consolidate test fixtures into a shared location to improve
+organization and reuse across test suites.

@@ -1,0 +1,8 @@
+Add pagination to user list
+
+The user list previously returned all records in a single response,
+which became slow and memory-heavy as the number of users grew.
+
+The list endpoint now accepts page and page size parameters and
+returns the total count along with the current page metadata, so
+clients can request results in chunks.

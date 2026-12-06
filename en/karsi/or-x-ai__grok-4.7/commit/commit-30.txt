@@ -1,0 +1,3 @@
+Add an index on orders to speed up the monthly report
+
+The monthly report was scanning the orders table. The new index lets that query avoid the full scan and finish faster.

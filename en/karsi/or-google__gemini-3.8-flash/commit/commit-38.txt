@@ -1,0 +1,3 @@
+Fix first day of the week in date picker for certain locales
+
+Ensure the date picker correctly respects locale-specific week start configurations, resolving an issue where the wrong day was displayed as the start of the week in some regions.

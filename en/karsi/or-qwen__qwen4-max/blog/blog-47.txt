@@ -1,0 +1,15 @@
+Six months ago we began work on a single login service for government. We are a small team drawn from four agencies, and this is an honest account of what we have learned so far.
+
+The problem we are trying to solve is familiar. Someone claiming support, registering a business and renewing a passport currently needs three accounts and three passwords. They do not experience three agencies; they experience government. We want the front door to match how people actually think.
+
+We spent our first six weeks in discovery. We spoke to 34 users, mapped eleven existing login systems and read every support ticket we could get hold of. The pattern was clear: signing in usually works. It is everything around it that fails — resetting a password, changing an email address, losing a phone. Those journeys are where people give up, and where call centre costs sit.
+
+The hardest conversations have not been technical. Each agency has a different appetite for risk, and a different legal basis for what it must know about a person. Agreeing one login meant agreeing what "good" looks like across all of them. We brought policy and fraud colleagues into the room in week one, and we would do that again. Writing a shared set of principles took longer than writing our first code.
+
+Accessibility has shaped the design more than any other constraint. We tested early prototypes with people using screen readers, switch access and magnification, and our first attempt at error handling was unusable. We rebuilt it. We have also stopped treating accessibility as a checklist at the end; it is now part of our definition of done.
+
+We now have a working service in private beta, with one agency and a few hundred invited users. Nothing has been switched off. We are running the new login alongside an existing one so we can compare completion rates and support requests directly.
+
+Plenty is unresolved. We do not yet have a good answer for people who act on behalf of others: accountants, carers, parents. We are still designing for people without a smartphone or a stable address. And migration is the question that keeps us awake — moving millions of accounts without forcing everyone to reset a password.
+
+Over the next six months we will widen the beta to a second agency and publish our research. If your team owns a login, or supports people who use one, we would like to talk to you.

@@ -1,0 +1,9 @@
+I used to reach for a heavy frontend framework the moment a side project had more than one page. It felt responsible. Components, routing, a state library, a build pipeline that promised I would never have to think about the browser again. For a while that story held. Then I noticed I was spending evenings upgrading dependencies instead of finishing the thing I had opened the editor to build.
+
+The cost showed up in small ways first. A fresh project took longer to scaffold than to sketch. Hot reload was fast until it was not. A minor version bump broke a plugin I barely remembered installing. I would open a repo after three months and spend the first hour just getting it to compile. The framework was not the product. The product was a form, a list, and a page that explained what I was trying to do. None of that needed a virtual DOM to exist.
+
+I also started resenting the distance from the platform. I could describe a component tree fluently and still feel rusty writing a form that worked without JavaScript. CSS had improved while I was busy configuring it away. The browser already gave me navigation, forms, and a document model that search engines and screen readers understand. I had been wrapping those primitives in abstractions I then had to debug.
+
+So I stopped. For side projects I now start with HTML, CSS, and a little JavaScript, and I add a tool only when the pain is specific and repeated. A static site does not need a client router. A small interactive widget does not need a global store. When a project genuinely grows into an application, I can still bring in a framework with my eyes open, knowing what I am paying for.
+
+The work is slower in the first hour and faster in the tenth. I ship more often. I understand the pages I publish. That trade is the one I wanted all along.

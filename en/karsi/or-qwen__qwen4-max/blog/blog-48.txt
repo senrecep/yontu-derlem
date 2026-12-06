@@ -1,0 +1,15 @@
+A year ago I moved my personal mail onto a €4 VPS: Postfix, Dovecot, rspamd, a fresh DKIM key, SPF and DMARC records I was unreasonably proud of. Last month I pointed my MX records at a paid provider and deleted the whole thing. Here's what I actually learned.
+
+The setup was the easy part, and that's the trap. A weekend gets you a working mail server. Every blog post about self-hosting mail ends there, which is why so many of us start. The year that follows is the actual project.
+
+Deliverability isn't a technical problem, it's a reputation problem, and reputation can't be configured. My IP was clean, my DNS was correct, my TLS was valid, and Gmail still filed my messages under Spam for six weeks because the /24 around me had a history. Microsoft was worse: mail to Outlook simply vanished, no bounce, no folder, nothing. I filled out their sender-information form twice. The second time worked, for about four months.
+
+Silent failure is the worst failure mode in any system I've operated. A crashed web server tells you. A mail server that's quietly being rejected tells the sender nothing and tells me nothing, and I only found out when a recruiter mentioned they'd never heard back from me. I'd been confident, which is not the same as being correct.
+
+I also learned to count the real cost in interruptions, not euros. Certbot renewals, a Dovecot upgrade that changed its auth socket path, a blocklist listing after someone else on my subnet spammed, an afternoon spent reading rspamd logs to figure out why my own mother's emails scored 6.2. Maybe two hours a month, always unscheduled, always with a low background hum of *is mail still working?*
+
+What I don't regret: I understand email now in a way I never would have otherwise. I can read a Received chain and a DMARC report without guessing. That knowledge transferred.
+
+What I'd do differently is separate the two things I conflated. I wanted to own my address and my archive. I did not need to own the plumbing, and owning the plumbing was the part that made me unreliable. So I kept my domain, kept a local copy of every message via a nightly imapsync, and rented the delivery.
+
+Own the identity. Rent the transport.

@@ -1,0 +1,11 @@
+When we published our tax payment service two years ago, we believed it met basic accessibility standards. Last spring, we commissioned an independent audit against WCAG 2.2 AA, and the findings changed how we work.
+
+The audit revealed barriers that automated tools had missed. Keyboard users couldn't see where focus landed on the payment form because the indicator was too faint. Screen reader users struggled with error messages that appeared below fields without clear instructions, and several form labels were ambiguous—'Reference' meant nothing to someone using assistive technology. Colour contrast on the 'Pay now' button failed for users with low vision, and the timeout warning gave only 60 seconds with no way to extend it.
+
+We treated these as urgent priorities, not nice-to-haves. First, we redesigned the focus states across every page, making them a high-contrast yellow that's impossible to miss. We rewrote error messages to use plain language and linked them directly to the field in question, with a summary at the top of the page for screen reader users. We increased the contrast ratio on all interactive elements to at least 4.5:1 and made the timeout extendable up to 20 minutes.
+
+But we didn't just fix code. We invited five disabled users—two screen reader users, one keyboard-only user, one with low vision, and one with cognitive disabilities—to test the changes. Their feedback led us to simplify the payment journey from five steps to three and to add a progress indicator that works for everyone, not just sighted users.
+
+Since relaunching, we've seen completion rates rise by 18% among assistive technology users, and support calls about payment errors have dropped by a third. We've also published our accessibility statement with honest, specific detail about what we fixed and what we're still working on.
+
+Accessibility isn't a checkbox we tick once. We now run automated scans every week, manual checks every sprint, and user research with disabled participants at least twice a year. The audit taught us that building for the edges—people with disabilities, on slow connections, using old devices—makes the service better for everyone. We're committed to keeping it that way.

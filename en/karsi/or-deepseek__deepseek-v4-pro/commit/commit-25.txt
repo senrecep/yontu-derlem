@@ -1,0 +1,10 @@
+Fix race condition causing two workers to take the same job
+
+The race condition occurred when multiple workers queried for the next
+available job simultaneously. The query to fetch and lock a job did not
+use an atomic operation, allowing two workers to read the same job
+record before either could update its status to "in-progress." Because
+the read and the status update were not performed within the same
+critical section or using row-level locking, both workers received the
+same job, resulting in duplicate processing and potential data
+corruption.

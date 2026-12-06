@@ -1,0 +1,3 @@
+Upgrade YAML parser dependency to resolve security advisory
+
+The previous version of the YAML parser is vulnerable to a known security advisory that could allow arbitrary code execution or denial of service when processing maliciously crafted input. This exposes the system to remote exploitation through unsafe object deserialization. Upgrading to the patched version mitigates these risks and secures parsing routines against untrusted payloads.

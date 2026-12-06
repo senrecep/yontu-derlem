@@ -1,0 +1,5 @@
+Quote CSV fields that contain commas
+
+Unquoted values with embedded commas were split into extra columns
+when the export was parsed. Wrap any field containing a comma in
+double quotes so each value stays in a single column.

@@ -1,0 +1,3 @@
+Rename the user roles table and add a migration
+
+Warning: the user roles table has been renamed. Update any queries, models, or other code that still uses the old table name, and apply the new migration before deploying.

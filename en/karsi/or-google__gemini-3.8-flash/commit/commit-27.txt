@@ -1,0 +1,3 @@
+Fix Windows build failure caused by hard-coded path separator
+
+Replace the static path separator with a platform-agnostic path resolver to resolve build failures on Windows environments and ensure cross-platform compatibility.

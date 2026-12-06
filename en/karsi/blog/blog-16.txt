@@ -1,9 +1,13 @@
-I almost didn't go. The tickets had been sitting in my inbox for weeks, bought back when my friend swore she'd come, and then life happened, as it does. So on Friday night I stood in front of the mirror asking myself whether going to a concert alone was brave or just a little sad.
+For years, our Erlang test suite looked healthy on paper. We had hundreds of EUnit tests and a set of Common Test suites covering the billing and session services. Coverage numbers were respectable. Still, every few months a bug reached production that no test had anticipated. One was a binary split at an awkward byte boundary. Another was a timestamp that rolled over at midnight UTC. A third was a message that reached a gen_server in an order we had never considered.
 
-Turns out it was neither. It was great.
+After the third such incident in one quarter, we sat down to ask an uncomfortable question. Our tests checked the examples we thought of. Who was checking the ones we didn't?
 
-Nobody needed me to decide when to get drinks or where to stand. I drifted toward the left side of the floor, found a spot near a pillar, and leaned. The opening act was a guy with a loop pedal and a slightly out-of-tune guitar, and I liked him more than I expected to.
+Property-based testing had come up before, usually from an enthusiast or two, and we had always put it off. This time we ran a two-week experiment. We picked PropEr, since it integrates cleanly with rebar3 and its type-driven generators felt natural for code already annotated with specs. We chose a single target: the module that encodes and decodes our wire protocol.
 
-When the main band came on, something shifted. Without anyone beside me to glance at, I just listened. I closed my eyes during the slow songs. I sang badly during the loud ones. A woman next to me offered me a piece of gum halfway through, and we shared a nod during the encore like old friends.
+The first property was embarrassingly simple: for any valid message, decoding the encoded form returns the original. Within minutes, PropEr found a failure. A nested list with an empty binary at the tail was encoded with a length prefix one byte short. Shrinking reduced a large random structure to a three-element counterexample, which made the fix obvious. That bug had existed for two years.
 
-I took the night bus home with ringing ears and a weirdly full heart. I think I'll do it again. Maybe even on purpose next time.
+The experiment won over the skeptics, but it also showed us the real costs. Writing good generators takes thought. A careless one produces either trivial inputs or values so unrealistic that they test nothing useful. Newcomers find properties harder to read than example tests. And long-running stateful properties slowed our CI pipeline.
+
+So we adopted a few rules. Properties live alongside example tests rather than replacing them: examples document intent, and properties hunt for surprises. Every new codec or parser ships with a round-trip property. We reserve stateful models built with proper_statem for components where concurrency bugs are expensive, such as our session registry. CI runs a modest number of iterations per commit, while a nightly job runs each property thousands of times and files counterexamples automatically.
+
+Six months in, properties have caught eleven bugs before release, and we now reach for them whenever a function has an obvious invariant. We still write plenty of ordinary tests. We just no longer trust them to imagine everything.

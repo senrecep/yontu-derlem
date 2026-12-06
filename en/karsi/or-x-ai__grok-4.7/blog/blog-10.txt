@@ -1,0 +1,9 @@
+When a new backend engineer joins us, we treat the first two weeks as a structured introduction to how we build, ship, and support our systems, not as a trial by fire. We want them productive without leaving them alone with an unfamiliar codebase and a pile of unanswered questions.
+
+Before they arrive, we prepare a laptop, access to our repositories, staging environments, and internal docs, and we assign an onboarding buddy who will be their first point of contact. On day one we walk through our architecture: the services we own, how requests move through them, where data lives, and which dashboards and logs we trust when something breaks. We keep that session concrete and short, then point them to the written version so they can revisit it later.
+
+During the first week we pair on a small, well-scoped change that touches a real service. The goal is not speed. We want them to see our review culture, our testing expectations, and the path from a local branch to production. We also schedule short conversations with neighboring teams so they learn who owns adjacent systems and how we escalate incidents. Each afternoon we leave time for reading and questions rather than filling the calendar end to end.
+
+In the second week we widen the scope. They take a slightly larger ticket with their buddy nearby, join an on-call shadow session, and practice tracing a request through logs and metrics. We review what still feels unclear and adjust their next tasks accordingly. By the end of the fortnight they have shipped something, met the people they will depend on, and know where to look when they are stuck.
+
+We measure onboarding by confidence and context, not by ticket count. A new engineer who understands our systems and feels able to ask for help is ready for the work that follows.

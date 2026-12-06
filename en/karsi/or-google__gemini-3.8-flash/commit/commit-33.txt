@@ -1,0 +1,3 @@
+Fix typo in expired link error message
+
+Correct a spelling mistake in the notification shown to users when an access link has expired.

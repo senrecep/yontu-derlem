@@ -1,0 +1,10 @@
+Fix incorrect rounding of tax amount on invoice PDF
+
+The tax value was being truncated to two decimal places instead of
+being rounded half-up, which caused the invoice total to differ by
+one cent from the amount actually charged.
+
+Discovered during manual QA when comparing the generated PDF for
+order #8471 against the payment gateway record. The invoice displayed
+a tax amount of $45.67 while the correct rounded value should have
+been $45.68.

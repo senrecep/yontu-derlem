@@ -1,0 +1,8 @@
+Increase default request timeout from 5s to 30s
+
+The previous 5-second default was too aggressive for many real-world
+scenarios, causing unnecessary timeouts on slower networks or when
+servers need additional processing time for larger payloads. Raising the
+default to 30 seconds provides a more reasonable balance between
+responsiveness and reliability, reducing false-positive failures without
+impacting fast requests.

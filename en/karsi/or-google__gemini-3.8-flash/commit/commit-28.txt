@@ -1,0 +1,3 @@
+fix(settings): preserve unsaved form changes across tab switches
+
+Navigating to a different tab previously reset the settings form, discarding any uncommitted user input. The form state is now maintained across tab navigation so changes are kept until explicitly saved or canceled.

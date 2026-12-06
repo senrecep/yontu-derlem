@@ -1,0 +1,11 @@
+We treat model freshness as a product requirement, not a one-time training milestone. Our recommendation service handles millions of sessions a day, and the signals that make a suggestion useful decay quickly. New items appear, tastes shift with seasons and campaigns, and yesterday’s clicks stop predicting tomorrow’s intent. If we leave a model untouched for weeks, ranking quality erodes even while latency and uptime look fine.
+
+The pipeline starts with a feature store that keeps training and serving features aligned. Impressions, clicks, adds to cart, and dismissals land in a streaming layer within minutes. We materialize the same definitions offline so a retrain sees the world the serving path will see. That contract prevents the training-serving skew that makes a fresh model behave worse than the one it replaces.
+
+Retraining is scheduled, not heroic. Candidate generators refresh often because popularity and availability move fast. Ranking models retrain on a fixed window we chose by measuring how quickly offline metrics drift after a freeze. Each run pulls a rolling dataset, applies the same filters we use in evaluation, and writes a versioned artifact to the model registry with lineage: data snapshot, code commit, and feature schema.
+
+Promotion is gated. A new model must beat the champion on held-out slices—cold-start users, long-tail items, and high-traffic categories—not only on a global average. We shadow it on live traffic, comparing scores without changing what users see. If calibration and latency stay inside budget, we canary a small share of requests, watch online metrics and guardrails, and roll forward or back automatically.
+
+Freshness also means knowing when not to ship. We monitor input drift, label delay, and sudden catalog changes. A spike in missing features or a broken join halts promotion even if the loss looks better. On-call owns the pipeline the same way we own the service. Alerts page a person, and runbooks say whether to retrain, pin the last good model, or fail open to a simpler ranker.
+
+We do not chase a perfect retrain interval. We measure how fast relevance decays, automate the path from event to serving, and keep a human gate where a bad model costs more than waiting an hour.

@@ -1,0 +1,13 @@
+For years my "home lab" was a laptop with a cracked hinge wedged behind the TV. Last month I finally gave it a proper home: the hall closet, right between the vacuum and a box of winter scarves.
+
+The hardware is nothing fancy. A secondhand mini PC, two hard drives in a cheap USB enclosure, and a small switch I found in a drawer. The whole setup cost less than a nice dinner out, which felt like a win before I'd even plugged anything in.
+
+The hardest part wasn't software. It was heat. Closets are basically designed to trap air, and after the first afternoon the door felt suspiciously warm. I ended up drilling two vent holes near the top and bottom and adding a quiet USB fan. Now it hums along at a temperature I'm no longer embarrassed about.
+
+Running cable was the other adventure. I fished an Ethernet line under the carpet edge and along the baseboard, swearing gently the entire time. Wi-Fi would have been easier, but I wanted something I could forget about.
+
+On the software side, I kept it simple: Debian, Docker, and a handful of containers. There's a media server, a photo backup, a password manager, and a little dashboard that tells me everything is fine. Mostly it is.
+
+The best part is the silence. No blinking lights in the living room, no fan noise while I'm watching a movie. Just a closet that quietly does a surprising amount of work.
+
+My partner still calls it "the warm cupboard." Honestly, I've stopped arguing.

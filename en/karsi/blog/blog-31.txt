@@ -1,11 +1,11 @@
-I hadn't seen Marco, Priya and Dev in the same room for almost two years, so when Priya texted "board games at mine, Saturday, no excuses," I didn't make one.
+A few years ago, we counted the feature flags in our main service and found 214. Fewer than forty were still doing anything useful. The rest were fossils: flags fully rolled out months earlier, flags guarding experiments nobody remembered, and a handful whose purpose no one could explain. Every one of them was a branch in the code, a row in the config, and a small tax on anyone reading it. Here is how we stopped that from happening again.
 
-I showed up with a bag of chips and a game I'd never actually played. That turned out to be a mistake. We spent the first forty minutes reading the rulebook out loud, arguing over what "adjacent" meant, and finally deciding to make up our own rules. Honestly, our version was probably better.
+First, every flag is born with an owner and an expiry date. When someone creates a flag in our configuration service, those two fields are mandatory. The default expiry is thirty days, and extending it requires a one-line reason. This sounds bureaucratic, but it takes ten seconds and forces the useful question up front: when will we know this is done?
 
-Somewhere around the second game, things clicked. Dev still sighs dramatically every time he rolls badly. Marco still makes deals he has no plan to keep. Priya still wins quietly while the rest of us are busy betraying each other. Nothing had changed, and I loved that.
+Second, we separate flag types. Release flags exist to ship code safely and should die quickly. Experiment flags live until the result is in. Operational flags, like kill switches for expensive features, are allowed to be permanent, but they are labeled as such and reviewed every quarter. Mixing these categories was a big part of our original mess, because a permanent kill switch and a forgotten rollout looked identical.
 
-What surprised me was how little we talked about work, or bills, or any of the grown-up stuff. We just laughed, mostly at Marco's terrible bluffing, until our faces hurt.
+Third, we let automation nag us. A nightly job checks each flag's expiry date and opens a ticket for the owner when a flag passes its deadline. If a flag has served the same value to all traffic for two weeks, the job reports that too, since it is almost certainly ready for removal. Tickets land in the owner's normal queue, not on a separate dashboard nobody checks.
 
-We packed up after midnight, chips everywhere, scorecards covered in rude doodles. Nobody wanted to leave first.
+Finally, removal is part of the definition of done. A feature is not finished when it reaches one hundred percent of users; it is finished when the flag and the dead branch are deleted. We often open the cleanup pull request at the same time as the rollout, so it is ready to merge the moment the numbers look good.
 
-On the drive home I realized I'd been missing this more than I'd admitted. We've already picked a date for the next one. I'm bringing a game I actually know how to play.
+Today we hover around thirty active flags. The code reads better, and we trust what remains.

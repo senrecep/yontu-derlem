@@ -1,0 +1,3 @@
+Fix memory leak in websocket handler
+
+The leak occurred because outbound message channels were never closed after a connection terminated. This left dangling goroutines that blocked on the channel forever, preventing the associated connection and its buffers from being collected. The fix ensures the channel is closed and all pending writes are discarded when the connection is torn down.

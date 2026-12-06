@@ -1,7 +1,11 @@
-When I started working from home, I thought the best part would be sleeping in. For about a week, it was. Then I realized that rolling out of bed five minutes before my first meeting made the whole morning feel like I was running late, even when I wasn’t.
+On Monday, I restarted a Python service and watched its memory drop from 1.8 GB to 240 MB. By lunch it was climbing again. The service pulled jobs from a queue, processed each one, and went back to waiting. The queue was nearly empty. Whatever the service was holding on to, it wasn’t work.
 
-Now I take a short walk before I open my laptop. I usually go around the block with a mug of coffee. It’s not much of a commute, but it gives me a chance to wake up before anyone asks me a question.
+I spent Tuesday blaming the allocator. A process can keep memory it has already freed for reuse, so a rising RSS graph isn’t proof of a leak. I enabled `tracemalloc` on a staging worker and took snapshots an hour apart under a replay of production traffic. The amount of memory traced by Python was growing too. Most of the extra bytes came from the line that decoded job payloads. I read that line until I could recite it. There was nothing wrong with it.
 
-Lunch changed, too. At first, I ate at my desk because it seemed easier. Then one afternoon I found a piece of toast on my bookshelf and couldn’t remember putting it there. These days, I close my laptop and eat in the kitchen. Sometimes I even make something that requires a pan.
+On Wednesday, I noticed that my smallest replay, the one I’d been using while editing code, never reproduced the growth. It contained only successful jobs. I added one malformed payload and watched it fail three times, exhaust its retries, and disappear from the queue. Its decoded payload was still in memory.
 
-The hardest habit to change was checking my email after dinner. I still do it occasionally, but leaving my laptop in a drawer helps. Most evenings, by the time I’ve cleared the plates, I’ve forgotten what felt so urgent at five.
+The culprit was a dictionary of recent failures I’d added months earlier to make debugging easier. I stored the exception itself. The exception held a traceback, the traceback held a frame, and the frame’s local variables included the decoded payload. I thought I was keeping an error message. I was keeping the job that produced it. Worse, “recent” was just part of the variable name. Nothing ever expired.
+
+On Thursday, I changed the dictionary to store the exception type, a short message, and a timestamp. I capped the number of entries and added a test that drove thousands of distinct jobs through the failure path. On Friday, I left a patched worker running alongside an old one. The old worker climbed. The patched one rose during warm-up, then leveled off.
+
+I’d spent half the week asking why Python wouldn’t give the memory back. The more useful question was what I’d asked Python to remember. Next time I add a debugging cache, I’m writing the eviction rule before I write the first entry.

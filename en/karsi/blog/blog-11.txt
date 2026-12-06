@@ -1,11 +1,13 @@
-I deleted the apps last Sunday night, half as an experiment and half because I caught myself scrolling through a stranger's kitchen renovation at 1 a.m. Here's what happened.
+For years, our river gauge network has quietly done its job. Around 600 sensors on rivers and streams record water levels every fifteen minutes, and that data feeds our flood warning service. If you wanted the raw numbers, though, you had to email us and wait for a spreadsheet.
 
-The first two days were honestly a little embarrassing. My thumb kept drifting to the spot where Instagram used to live, like a tongue poking at a missing tooth. Every time I waited for the kettle or stood in line, my hand went looking for something to do.
+Last spring we decided that was the wrong way round. The readings are collected with public money, they are not personal data, and they are most useful the moment they are taken. So we built a simple open API that publishes every reading as it arrives.
 
-By Wednesday, things got quieter. Not just my phone, but my head. I noticed I was finishing thoughts instead of abandoning them halfway for a notification. I read forty pages of a novel I'd been "reading" since August.
+We kept the first version deliberately small. There are three endpoints: a list of stations with their locations, the latest reading for each one, and a history of readings going back 28 days. Responses come in JSON or CSV. There is no sign-up and no key. We published the documentation before the code was finished and asked a handful of likely users to try it and tell us what was confusing. They told us a lot. Our timestamps were in local time without saying so, and our station names did not match the ones on the signs by the river. Both are fixed now.
 
-The weirdest part? I didn't miss as much as I expected. Nobody's big news slipped past me. The friends who mattered texted or called, and those conversations felt warmer somehow, less like performances.
+Then we waited to see what would happen. We did not expect much traffic in the first month. Within a week, a kayaking club had built a page showing which local rivers were safe to paddle. A farmer in the uplands connected the nearest gauge to a text alert so they knew when to move livestock off low fields. A secondary school used a month of readings in a geography lesson about how quickly rivers respond to rain.
 
-I also realized how much I'd been comparing. Without a steady feed of other people's highlights, my own ordinary week felt perfectly fine. Good, even.
+Some uses surprised us more. An insurance startup now checks gauge data when it assesses claims. A local newspaper embeds live charts in its flood coverage, which means people see the same numbers our forecasters see. Two councils have dropped the screen-scraping scripts they had been quietly maintaining for years against our old website.
 
-I'm not swearing off social media forever. But I'm keeping the apps off my home screen, and I think that small bit of friction might be the best thing I've done all year.
+We have learned a few things along the way. Open data is only useful if it is reliable, so we now monitor the API as carefully as the flood warning service itself. Clear documentation matters more than clever features. And the best ideas came from people we had never met.
+
+Next, we are adding rainfall gauges and longer historical records. If you are using the API, or would like to, we would love to hear from you.

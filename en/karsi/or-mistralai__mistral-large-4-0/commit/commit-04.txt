@@ -1,0 +1,5 @@
+Fix date shifting one day earlier in timezones behind UTC
+
+Date-only strings (e.g. "2024-03-15") were parsed into Date objects at UTC midnight. When that instant was formatted in a local timezone behind UTC (e.g. UTC-5), it fell on the previous calendar day, causing the date field to display one day earlier than entered.
+
+Parse date-only values as local midnight instead of UTC midnight (or keep the entire parse/format pipeline in UTC) so the calendar date remains stable regardless of the viewer's timezone.

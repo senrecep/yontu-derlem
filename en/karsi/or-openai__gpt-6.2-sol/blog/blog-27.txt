@@ -1,13 +1,7 @@
-Last Sunday, I went over to Grandma’s to teach her how to make a video call. She’d already put the kettle on and cleared a space at the kitchen table, as if we were about to do her taxes.
+I started my hobby app with SQLite because I wanted to build a thing, not spend Saturday configuring the thing that stores the thing. I ran a migration, got a database file, and moved on to the feature I actually cared about. That was exactly the right tradeoff for an app that might never make it past my laptop.
 
-I showed her how to find my name and tap the little camera. For our first practice call, I went out into the hallway. When she answered, all I could see was the ceiling.
+SQLite stayed pleasant after deployment, too. My app mostly reads data, and its writes are short. I enabled WAL mode so reads could continue during a write, and I resisted the urge to switch databases just because the app was now “in production.” The biggest operational lesson was that a database file is only convenient if it lives somewhere persistent and I know how to back it up safely. Copying a live file by hand was not the backup plan I wanted to rely on.
 
-“Can you see me?” she asked.
+Postgres started to look better when I added a background import job. I could keep SQLite and make the importer commit in small batches, but I was now thinking about how that job would share SQLite’s single writer with requests from the web app. Postgres could let those processes write concurrently when they weren’t contending for the same rows. A managed instance would also let me deploy the app and the worker separately without figuring out how they’d share a local file. In exchange, I’d get a monthly bill, network connections, and another service to think about when something broke.
 
-“No, but that light fixture could use a dusting.”
-
-Her face appeared just long enough for her to tell me I could dust it myself.
-
-We tried again after tea. This time I stayed at the table and let her figure it out without me pointing at the screen. She got it on the second go, then called my aunt and walked her around the kitchen to show her the cake she’d made.
-
-On Tuesday, my phone rang while I was making dinner. It was Grandma, holding up two cardigans and asking which one she should wear to lunch. I said the blue one. She said she’d been leaning toward the green, but it was nice to see me anyway.
+I kept SQLite and shortened the import transactions. What changed was my test for switching: I no longer ask whether the app is big enough for Postgres. I ask whether I’m spending more time working around a single writer or a local file than I’d spend running a separate database. So far, the answer is no.

@@ -1,0 +1,4 @@
+Quote CSV fields containing commas
+
+Unquoted fields containing commas corrupted the CSV output since
+commas are the field delimiter. Quote them to produce valid CSV.

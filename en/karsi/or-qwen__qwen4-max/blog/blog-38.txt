@@ -1,0 +1,13 @@
+We have just published ten years of earthquake records as a single downloadable dataset: every event our monitoring network detected between 2015 and 2024, just over 41,000 in total. It is available as CSV and GeoJSON under an open licence, with no registration required.
+
+The records were always public in some form, buried in daily bulletins and individual event pages. What people could not do was download them in bulk, and that is what researchers, insurers and local resilience teams kept asking us for. So we stopped treating the catalogue as a by-product of our reporting and started treating it as a product in its own right.
+
+Cleaning it was the hard part. Over a decade we had changed magnitude scales twice, renamed several monitoring stations and migrated the catalogue between three systems. Early entries recorded depth in kilometres, later ones in metres. Timestamps mixed local time and UTC. Around 900 events appeared twice, logged by different duty officers minutes apart.
+
+We worked through this systematically rather than event by event. We standardised on UTC and moment magnitude, converted all depths to kilometres, and deduplicated by comparing origin times and epicentres within a defined tolerance. Where we could not confidently reconcile two records, we flagged them instead of deleting them. Every row keeps its original values in separate columns, so anyone who disagrees with our decisions can reverse them.
+
+Alongside the data we have published a data dictionary, a plain English changelog and an honest statement of limitations. Detection of small events improved markedly after 2017, so the early years are less complete than they look. Magnitudes for offshore events carry wider uncertainty. This is a record of what our instruments detected, not a hazard assessment.
+
+Two things made the biggest difference. We shared a rough draft with three university groups before polishing anything, and their questions rewrote our documentation. And we wrote the caveats first, which forced us to be clear about what the dataset can and cannot support.
+
+We will refresh the file annually and are exploring an API for anyone who needs newer events. If you use it and find something odd, please tell us — the corrections are as valuable as the downloads.

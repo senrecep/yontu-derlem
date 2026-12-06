@@ -1,0 +1,9 @@
+For most of a year I read LLVM the way you read a novel in a language you half speak: following the plot, missing the jokes. InstCombine especially felt like a room full of people who had all agreed on something I hadn't been told. Then I found a pattern it missed — a `select` between two values that differed in exactly one bit, which should have collapsed into an `and` — and I decided that was my way in.
+
+The patch was eleven lines. The test file took me two evenings. I had never written FileCheck assertions before, and my first attempt checked so much of the surrounding IR that it would have broken the moment anyone sneezed near the pass pipeline.
+
+Review was humbling in a very specific way: nobody was unkind, and everybody was right. The first reviewer asked whether the fold held when the differing bit was the sign bit, and pointed me at Alive2 to prove it rather than argue about it. It held. The second asked for a negative test — a case that looks similar and must *not* transform — which I hadn't considered at all, because I was still thinking like someone defending a patch instead of someone maintaining a compiler. The third wanted the comment rewritten to say *why* the transform is legal, not what the code does. Three rounds, nineteen days, and a `TODO` I was told to leave for later.
+
+I don't have commit access, so a maintainer landed it for me. I refreshed the page like it was a load-bearing wall.
+
+What surprised me is how little of the process was about code. It was about evidence: prove it, test the boundary, explain it for the person who reads this at 2 a.m. in three years. My eleven lines are still there, slightly rewritten by someone else, which I've come to think is the whole point.

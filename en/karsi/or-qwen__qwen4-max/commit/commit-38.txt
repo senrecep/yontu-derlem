@@ -1,0 +1,7 @@
+Fix wrong first day of week in date picker for some locales
+
+The calendar grid used a hardcoded week start instead of the one
+defined by the active locale, so weekday headers and day cells were
+shifted for locales that don't start the week on Sunday. Derive the
+week start from the locale data and apply it to both the header row
+and the day grid.

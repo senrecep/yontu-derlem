@@ -1,0 +1,12 @@
+fix: stop leaking connections in the websocket handler
+
+Each connection was added to the active-clients map and given a ping
+ticker when the handler started, but neither was released when the read
+loop returned. Clean disconnects happened to remove the entry further
+down the call path, while aborted or timed-out connections exited early
+and skipped that code entirely. The map kept a reference to the client,
+so its read/write buffers and the ticker goroutine were never freed, and
+the heap grew steadily under reconnect churn.
+
+Move the map removal and ticker shutdown into a deferred cleanup block
+so that every exit path from the handler releases the connection.

@@ -1,0 +1,4 @@
+Fix settings form losing unsaved changes on tab switch
+
+The form unmounted when the active tab changed, discarding any
+unsaved input. Preserve the form state across tab switches.

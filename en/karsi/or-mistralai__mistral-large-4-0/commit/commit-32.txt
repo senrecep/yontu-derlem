@@ -1,0 +1,5 @@
+Compare email addresses case-insensitively on signup
+
+Normalize emails to lowercase before checking for existing users so
+variations in casing (e.g. User@Example.com vs user@example.com)
+are treated as the same address and don't create duplicate accounts.

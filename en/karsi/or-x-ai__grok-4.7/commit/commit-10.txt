@@ -1,0 +1,5 @@
+Fix incorrect rounding of the tax amount on invoice PDFs
+
+The tax figure on generated invoice PDFs did not match the invoice
+total. Found while comparing a PDF against the source invoice for a
+line with a fractional tax amount.

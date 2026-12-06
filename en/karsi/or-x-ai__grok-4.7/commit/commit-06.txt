@@ -1,0 +1,4 @@
+Fix menu button not responding to taps on mobile
+
+Touch input on mobile screens was ignored, so taps did nothing.
+Handle taps so the menu button opens as expected.

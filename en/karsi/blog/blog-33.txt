@@ -1,11 +1,13 @@
-The fridge stopped humming at 6:40 this morning. That's how I knew. You don't notice that sound until it's gone, and then the silence is so loud it wakes you up.
+It started with a single duplicate email. A user wrote in on Friday evening to say they had received the same invoice twice, three minutes apart. I shrugged it off as a retry glitch, closed my laptop, and told myself I'd look at it Monday. By Saturday morning there were four more reports, and I knew my weekend had other plans for me.
 
-I lay there for a minute, hoping it was just the bedroom lamp. It wasn't. No heat, no Wi-Fi, no coffee maker. Outside, the snow had piled up overnight. It looked beautiful, and a little smug about it.
+The job queue in question is something I wrote myself about two years ago. It's small: a Postgres table, a handful of worker processes, and a polling loop that grabs the next pending job, marks it as running, and executes it. It had processed millions of jobs without complaint, which is exactly why I trusted it far more than I should have.
 
-So I improvised. I dug out the camping stove from the back of the closet, boiled water in a dented pot, and made the slowest cup of pour-over of my life. Honestly? It might have been the best one too. Something about waiting for it made it taste earned.
+My first instinct was to blame the email provider. Their logs showed two distinct API calls, though, so the duplication was happening on my side. I added logging around every state transition and tried to reproduce the problem locally. Nothing. One worker, ten workers, a thousand fake jobs — everything ran exactly once.
 
-I wrapped myself in two blankets and sat by the window. The whole street was quiet. A neighbor was shoveling in his pajamas and a parka. A kid was making snow angels in the middle of the sidewalk. No screens glowing anywhere.
+The breakthrough came Sunday afternoon, when I stopped staring at code and started reading timestamps. Every duplicate had been picked up by two workers within the same few milliseconds. Then I looked at the fetch query again and saw it: I was selecting the oldest pending job in one statement and updating its status in a second one. Between those two statements, another worker could read the same row, see it still marked as pending, and claim it too.
 
-I read actual paper pages until my fingers got cold, then switched to just watching the snow.
+Locally, my machine was too fast and too quiet for the window to matter. In production, a recent traffic increase meant workers were polling at the same moment far more often, and the window finally got hit.
 
-The power came back around ten. Everything beeped at once, and the fridge started humming again. I was almost disappointed.
+The fix was almost embarrassingly short. I replaced the two queries with a single UPDATE using SELECT ... FOR UPDATE SKIP LOCKED inside a subquery, so claiming a job became atomic. I also added a unique idempotency key to outgoing emails, because I no longer believe any system of mine will run something exactly once.
+
+What stays with me isn't the bug itself. It's how long I assumed that code was correct simply because it had never failed loudly. Old code isn't proven code; it's just code that hasn't met the right traffic yet.

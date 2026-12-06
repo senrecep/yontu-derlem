@@ -1,0 +1,5 @@
+Return 404 instead of 500 for unknown user id
+
+Requests for a user id that does not exist previously triggered an
+unhandled lookup error and returned 500. Handle the missing-user case
+explicitly and respond with 404 Not Found.

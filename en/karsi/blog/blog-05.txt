@@ -1,9 +1,15 @@
-So, confession time: I barely slept for three nights last month, and it's entirely Andy Weir's fault. A friend had been nagging me to read *Project Hail Mary* for ages, and I finally caved during a rainy weekend. Big mistake. Or the best mistake, depending on how you look at it.
+When we first took a close look at our old public records search tool, one detail stood out: it had been running, largely untouched, since 2005. In twenty years it had outlived three website redesigns, two hosting contracts and most of the people who built it. It still worked, mostly. But we couldn't make it accessible, it depended on software that was no longer supported, and every security patch felt like a small act of faith.
 
-The setup is simple. A guy wakes up on a spaceship with no memory of who he is or how he got there. That's it. That's all I'll tell you, because half the fun is piecing things together alongside him.
+Deciding to retire it was easy. Doing it without leaving people stranded was the hard part.
 
-What hooked me wasn't just the plot, though. It was the voice. Ryland Grace is funny, nerdy, a little bit of a coward, and completely honest about all of it. He solves problems with actual science, and somehow Weir makes math feel like a thriller. I caught myself grinning at equations. Equations!
+We started by finding out who actually used it. The analytics told us about volume, but not about people. So we spoke to twenty-three regular users: solicitors, family historians, journalists, local council staff and a handful of residents checking property boundaries. Several told us they had bookmarked deep links years ago and never visited the homepage. That changed our plan. We couldn't just put a notice on the front page and expect everyone to see it.
 
-And then there's a friendship in this book that snuck up on me and genuinely made me tear up on the bus. Not my proudest moment, but I regret nothing.
+We matched every old search type to its equivalent in the newer records service, which already covered about ninety per cent of the same data. The remaining ten per cent was mostly scanned documents from before 1970. We worked with the archive team to publish those in the new service before we switched anything off.
 
-I kept telling myself "one more chapter," and suddenly it was 2 a.m. again. If you need a book that feels like pure, nerdy joy, grab this one. Just maybe clear your schedule first.
+Then we built redirects. We didn't send everything to one landing page. Instead, we wrote rules that turned old query strings into new searches wherever we could. If you had bookmarked a search for a particular parish, you landed on results for that parish, with a short banner explaining what had changed.
+
+We ran both services side by side for four months. We emailed registered users, briefed the library network and gave helpline staff a script. Calls rose for a few weeks, then fell below their previous level.
+
+The old tool went offline in September. Traffic through the redirects has dropped by two thirds since then, which tells us people are updating their bookmarks.
+
+What would we do differently? Talk to users earlier. We spent our first month on technical planning that the interviews partly overturned. The hardest dependencies were never in the code. They were in people's habits.

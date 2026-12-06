@@ -1,0 +1,3 @@
+Fix memory leak in the websocket handler
+
+Closed connections were never removed from the handler’s client set, so their buffers and listeners stayed referenced after disconnect.

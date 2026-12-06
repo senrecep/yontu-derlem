@@ -1,0 +1,11 @@
+I spent last Saturday finally tackling something I'd been putting off for months: automating the Let's Encrypt certificate renewal on my home server. The setup had been running on a manually-renewed cert for nearly two years, and every ninety days I'd SSH in, run the certbot command, restart Nginx, and promise myself I'd fix it properly "next time."
+
+The automation itself was straightforward. Certbot's systemd timer, a dry-run to verify it worked, and a cron job for good measure. I watched the logs for a few cycles and everything looked green. My Nextcloud instance and a few other services were humming along over HTTPS, the browser padlock reassuringly closed.
+
+Then came the mistake.
+
+I'd configured the renewal hook to restart Nginx, but I'd pointed it at the wrong service name in my systemd override. On the first automatic renewal at 3:00 AM, certbot succeeded beautifully, the hook fired, and Nginx never came back up. The error was embarrassingly simple: I'd written nginx.service when my distro had installed it as nginx-main.service or something equally obscure. The renewal worked perfectly; the web server just didn't.
+
+I discovered it when I tried to check my calendar from my phone the next morning and got a connection timeout. SSH still worked, thankfully, so I could dig through the journal and find the failed unit. Twenty minutes later, after correcting the service name and running a manual test, everything was back online with a fresh certificate and an uptime counter that had reset to zero.
+
+The irony wasn't lost on me: I'd automated the thing that was supposed to prevent outages and instead created one. Now I have a monitoring alert for Nginx uptime, and the renewal hook includes a health check that pages me if the service doesn't respond within thirty seconds. Sometimes the best way to learn is to watch your own infrastructure fail in production, even if production is just a closet in your apartment.

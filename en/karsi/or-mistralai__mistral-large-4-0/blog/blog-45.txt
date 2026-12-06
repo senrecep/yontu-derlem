@@ -1,0 +1,11 @@
+I spent last weekend trying to make my side project, a recipe organizer, fully usable without a mouse. I thought it would take an hour. It took four days, and I learned more about accessibility than I did in the last three months of reading docs.
+
+The first surprise was how many things looked fine but weren't. Every button worked with Enter, or so I thought, until I tried Tab. I had built a custom dropdown using divs with onClick handlers, so keyboard users couldn't open it at all. Screen readers announced it as "clickable" with no hint it was a menu. I had to scrap the fancy component for a native select, or add proper ARIA roles and keyboard handlers.
+
+Focus management became my obsession. When I opened a modal to edit a recipe, focus stayed on the trigger button behind the overlay. I could tab through the page while the modal was "open," which was confusing and dangerous. I had to trap focus inside the modal, close it with Escape, and return focus to the trigger. That took six hours of debugging because my first attempt created an infinite focus loop.
+
+Skip links were another revelation. I never realized how much I relied on a mouse to scroll past the nav until I tried tabbing through forty links to reach the main content. Adding a "Skip to main content" link that only appears when focused took twenty minutes but changed everything.
+
+The strangest part was testing. I disabled my trackpad and tried to cook dinner using only my keyboard while following my own app. I couldn't. I kept reaching for the mouse to click tiny edit icons or dismiss a toast that auto-hid before I could tab to it. I added keyboard shortcuts, made toasts dismissible with Escape, and restored the visible focus indicator my CSS reset had removed.
+
+By Sunday night, the app was fully navigable by keyboard. It wasn't perfect—drag-and-drop reordering still doesn't work—but the core flow was solid. More importantly, I now test every feature with Tab before shipping. It's slower, but it's the right way to build.

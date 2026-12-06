@@ -1,0 +1,13 @@
+Two years ago I published a 180-line library that turned strings like "2h30m" into durations. I wrote it so I'd stop copy-pasting the same regex between projects. It had forty stars and maybe three users, one of whom was me.
+
+Then a newsletter linked it. I woke up to 4,000 stars, sixty issues, and a pull request from someone whose employer I recognized.
+
+The first thing I learned: most issues aren't bugs. They're questions my README failed to answer. I spent that first week triaging, and by Friday I'd rewritten the docs and closed forty threads without touching the code. Documentation turned out to be the highest-leverage code I ever wrote.
+
+Second: popularity turns every casual decision into a public API. A helper I'd exported by accident was, it turned out, load-bearing for somebody's payments pipeline. I now treat "should I export this?" as a permanent commitment, and I've learned to say "that's a great idea for a separate package" without apologizing for it.
+
+Third: guilt is not a maintenance strategy. For two months I answered notifications at midnight, felt behind anyway, and started resenting the thing I'd built for fun. What fixed it was a CONTRIBUTING file with one honest sentence: I work on this on Sunday afternoons, and response times reflect that. Nobody complained. Several people thanked me.
+
+Fourth: I should have found a co-maintainer months earlier. I kept telling myself the library was too small to need one, which is exactly backwards. Small projects are the ones that quietly vanish when their single maintainer gets a new job or a new baby.
+
+Things are calmer now. The stars plateaued, issues trickle in at a rate I can actually absorb, and the code is still about 200 lines. That last number is the one I'm proudest of.

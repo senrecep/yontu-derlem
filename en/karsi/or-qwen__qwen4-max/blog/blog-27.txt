@@ -1,0 +1,9 @@
+I rebuilt my little birding log app twice last year, and the second rebuild was mostly about the database. The first version ran on Postgres because that's what I use at work, and reaching for it felt like competence. It cost me $7 a month plus a Saturday of setup: a managed instance, a connection pooler because my serverless host kept opening too many connections, and a .env file I was afraid to touch.
+
+For a thing only I and four friends use, that was a lot of ceremony. So I moved to SQLite, and the tradeoffs got interesting.
+
+What I gained: the database is a file. Deploys are a git push, not a migration dance against a remote host. Backups are a cron job that copies one file to object storage; Litestream gives me point-in-time recovery without thinking about it. Reads are absurdly fast because there's no network hop — my whole app renders in under 20ms locally. No credentials, no ports, no database that can be down while the app is up.
+
+What I gave up: concurrent writes. WAL mode buys me plenty of read parallelism, but two simultaneous writes still queue, and one long transaction can throw SQLITE_BUSY at an unlucky request. I set a busy timeout and kept writes short — fine at my scale, not at anyone else's. I also lost the ecosystem: no pg_dump workflows my friends already know, no easy read replica, weaker tooling for inspecting data remotely. FTS5 covers my search needs but it isn't tsvector, and I miss the JSON operators I'd memorized.
+
+The honest summary: Postgres is a service you operate, SQLite is a file you own. For a hobby app that fits on one box, ownership beats operability. I'd switch back the day I needed a second server.

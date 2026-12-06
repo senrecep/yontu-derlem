@@ -1,7 +1,13 @@
-For about a month, I woke up at 3:17 so often that it started to feel like an appointment. I’d check the time, do the math on how much sleep I could still get, and then lie there thinking about things like whether I’d ever replied to an email from six years ago.
+I thought making my side project keyboard accessible would take an evening. It’s a little recipe organizer, not an air traffic control panel. I figured I’d add a few focus outlines, fix the buttons I knew were really divs, and get back to working on the grocery list feature.
 
-I tried lavender spray. I tried a sleep playlist that included one inexplicably loud owl. Neither made much difference.
+Then I unplugged my mouse.
 
-What finally helped was getting out of bed when I’d been lying there awake for a while. I’d go sit on the couch with the lamp turned low and read a few pages of a book I didn’t particularly care about. When my eyelids got heavy, I’d go back to bed. I also turned my alarm clock toward the wall, which put an end to the nightly arithmetic.
+The first Tab landed on the browser’s address bar. The second landed somewhere I couldn’t see. By the time I reached a recipe, I’d tabbed through a row of icon buttons that only became visible on hover. I knew exactly where the Edit button was, and I still couldn’t tell when I was on it.
 
-It took a few days before I noticed a difference. I still wake up sometimes, but now it’s more like, “Oh, I’m awake,” and less like, “Well, there goes tomorrow.” The book is still on the couch. At this rate, I may never find out who inherits the farm.
+Replacing my homemade controls with native buttons did more than any clever event handler I’d written. I deleted a surprising amount of code. I also brought back the focus outline I’d removed months earlier because it looked “messy.” It turned out the mess was useful information.
+
+The hardest part was figuring out where focus should go after something happened. Closing the edit dialog was easy: send focus back to the button that opened it. Deleting a recipe was trickier, because that button disappeared along with the recipe. I ended up moving focus to the next recipe’s heading, or to the empty-state heading if I’d deleted the last one. Before that change, I’d press Delete, confirm, and find myself starting over at the top of the page.
+
+I’d expected drag-and-drop reordering to be the most complicated fix. Instead, I added Move up and Move down buttons. On my next grocery trip, I used them on my phone because tapping twice was easier than dragging a row past the edge of the screen. That was the first time I’d enjoyed using the reorder feature.
+
+I don’t call the app fully accessible now. I can cook from a recipe, edit it, and reorganize my list without touching a mouse, but that’s a test result, not a certification. The biggest change is in how I build new features: I press Tab while I’m still writing them, before I’ve had time to get attached to how they work.

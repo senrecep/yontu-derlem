@@ -1,0 +1,3 @@
+docs: update README install section for new package name
+
+Updated the installation commands and package references to use the new name.

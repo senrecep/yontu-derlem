@@ -1,9 +1,15 @@
-The plan was simple: a quick two-hour loop out to the lake and back, home in time for lunch. I packed one granola bar and half a bottle of water, because why would I need more?
+Last month we ran six research sessions with people who use screen readers to test our benefits eligibility screener. The screener asks a short series of questions and tells people which benefits they might be able to claim. We had already run automated accessibility checks and passed them. We learned quickly that passing a checker is not the same as working for people.
 
-The first hour went perfectly. Sun out, legs feeling strong, that smug feeling of being outside while everyone else is still on their second coffee. Then I saw a sign for a "scenic route" and thought, sure, how much longer could it be?
+We recruited participants who use JAWS, NVDA, VoiceOver on iPhone and TalkBack on Android. We asked them to complete the screener as if they were checking their own eligibility, and to think aloud as they went.
 
-Much longer, it turns out. The scenic route came with a very scenic hill, then a gravel stretch my road tires didn't like at all, and then a fork where I confidently picked the wrong way. By the time I worked out where I was, my granola bar was long gone and I was looking at a herd of cows who seemed to feel sorry for me.
+Three problems came up again and again.
 
-A tiny village shop saved me with a warm pastry and a cold lemonade, and the woman at the counter gave me directions while trying not to laugh.
+First, our error messages were silent. When someone missed a required question, a red message appeared above the field, but nothing told the screen reader it was there. Two participants pressed the continue button several times because they thought the page had frozen. Now, when there's an error, we move focus to an error summary at the top of the page. It links to each question that needs attention. We also connect each error message to its field, so it is read out with the question.
 
-I rolled home just before sunset, five and a half hours after I left. Sore, sunburned and starving, but honestly? Best ride I've had all year.
+Second, our income questions used a grid of radio buttons in a table. Screen reader users heard a stream of "radio button, not checked" with no sense of which row or column they were in. One participant said it felt like "filling in a form in the dark." We replaced the grid with one question per page. Each question now uses a fieldset and legend, so the question is read out with every option.
+
+Third, the results page announced nothing when it loaded. People landed on it and had to explore to work out whether the screener had finished. We now set the page title to describe the outcome, such as "You may be eligible for 3 benefits", and move focus to the main heading.
+
+None of these fixes was technically difficult, and most took less than a day. What made them possible was hearing directly from people who rely on assistive technology every day.
+
+We have changed how we work as a result. Screen reader testing is now part of our definition of done for any new question pattern, instead of something we leave until the end. We have also started paying a small panel of participants to come back every quarter, so we can test changes before they go live.

@@ -1,0 +1,15 @@
+Our tax payment service seemed functional, but an accessibility audit exposed how many people we were excluding. We tested the full journey against WCAG 2.1 AA with disabled users, and the findings changed our approach entirely.
+
+Error messages were our first wake-up call. Red borders alone indicated validation failures, invisible to colour-blind and screen reader users. Now errors use clear text, a warning icon, and a live region alert. We replaced colour-only status indicators with text plus icon badges, so everyone can see if a payment succeeded.
+
+Timeout warnings were completely missed by assistive technology. Users lost complex forms without warning. We added an accessible dialog that announces the timeout and pauses it, with a simple “extend session” button. No more silent data loss.
+
+Keyboard focus was chaotic. After each step, focus jumped to the page top, forcing keyboard-only users to retab everything. We rebuilt transitions to land focus on the next relevant heading or control. One user said her transaction time halved.
+
+We replaced jargon. “Remittance reference” is now “payment reference number.” Every input has a clear label and autocomplete. Our date picker works fully by keyboard. And we scrapped the CAPTCHA—impossible for testers with learning disabilities—replacing it with a honeypot and time check.
+
+Error summaries were rewritten from “Something went wrong” to a clear list of errors linked to fields, with fix instructions. This reduced support calls by nearly a third.
+
+The biggest change wasn’t a single fix. We embedded accessibility into our definition of done. We run automated axe-core checks in CI, require manual keyboard testing on every pull request, and hold monthly empathy sessions where the team watches assistive technology users navigate our service. Our accessibility statement is now a living roadmap, not a dusty PDF.
+
+Paying tax is not optional; it’s a legal duty. If our service locks anyone out, we fail. The audit hurt, but it gave us a clear path. We’re committed to following it, openly and continuously.

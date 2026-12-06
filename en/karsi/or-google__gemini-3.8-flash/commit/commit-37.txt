@@ -1,0 +1,3 @@
+Add retries with exponential backoff to webhook sender
+
+Handle transient delivery failures and temporary endpoint downtime by retrying failed webhook requests using an exponential backoff strategy, improving overall delivery reliability.

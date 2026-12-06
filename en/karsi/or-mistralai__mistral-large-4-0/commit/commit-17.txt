@@ -1,0 +1,3 @@
+Move slow tests to a separate CI job
+
+Run slow tests in a dedicated job to keep the main CI pipeline fast. This reduces feedback time on pull requests while ensuring slow tests still run regularly.

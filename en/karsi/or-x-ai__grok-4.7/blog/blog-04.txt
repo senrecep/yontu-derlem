@@ -1,0 +1,13 @@
+We used to learn about order changes the way most teams learn about anything that happens overnight: we waited. A batch job ran after midnight, pulled the day’s mutations from the order database, and wrote a snapshot that downstream systems could trust by morning. It was simple, and for a long time it was enough.
+
+It stopped being enough when “by morning” became a customer complaint. Support would see a refund that had already cleared, while the warehouse still treated the line as open. Finance would close the books on numbers that had already moved. The batch was correct when it finished. The problem was the hours in between, when every service worked from a different version of the truth. We were not short of data. We were short of a shared clock.
+
+Nightly jobs also hid their own cost. A failure at two in the morning meant a partial file, a rerun, and a morning spent deciding which rows were safe to replay. Schema changes had to be staged around the window. Backfills competed with the same job that was supposed to keep us current. The longer the batch ran, the more we treated latency as a feature of the architecture rather than a debt we paid every night.
+
+We replaced that job with an event stream of order updates. When an order is created, paid, cancelled, or partially fulfilled, the service that owns the write publishes a small, ordered event. Consumers—fulfillment, notifications, billing, analytics—subscribe and apply the change on their own schedule. We kept the database as the source of truth for the order itself. The stream is how that truth leaves the service.
+
+The shift was less about new infrastructure than about a contract. Each event carries a stable identifier, a version, and enough order state for a consumer to act without calling back in the common case. We made publishing part of the same transaction boundary as the write, so a committed change is not something we remember later. Idempotent consumers and a clear ordering key per order let us retry without inventing duplicate shipments or double refunds.
+
+What we gained is not magic real time. It is a narrower gap between what happened and what the rest of the company can see. Support and the warehouse now argue from the same sequence of updates. Incidents show up as lag and dead letters instead of as a missing file at dawn. When we need a full picture, we rebuild it from the log rather than from last night’s export.
+
+We still run a reconciliation job. It is no longer the product. It checks that the stream and the database agree, and it pages us when they do not. The nightly batch used to be how we moved orders. The stream is how we keep them moving.

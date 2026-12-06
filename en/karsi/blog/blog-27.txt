@@ -1,9 +1,11 @@
-Last Sunday I finally did it: I taught my grandmother how to make a video call. It took two hours, three cups of tea, and more patience than I knew I had.
+When I started building a small habit tracker for myself and a handful of friends, I assumed I'd reach for Postgres. It's what I use at work, and it felt like the "serious" choice. Instead, I spent a weekend arguing with myself, and the tradeoffs turned out to be more interesting than I expected.
 
-The first problem was the phone itself. She held it like it might bite her, thumb hovering nervously over the screen. "What if I press the wrong thing?" she asked. I told her nothing would explode. She didn't look convinced.
+SQLite won on simplicity almost right away. There's no server to run, no connection string to leak and no container to keep alive. The whole database is one file. I can copy it, back it up with a cron job, or open it on my laptop when something looks off. I touch this project maybe twice a month, so having fewer moving parts matters more to me than any benchmark.
 
-We started simple. Green button means answer, red button means hang up. She wrote it down on a little card in her neat cursive, as if she were memorizing a recipe. Then we practiced. I went into the kitchen and called her from there. The first time, she answered, but all I could see was her ceiling. The second time, I got a very close view of her ear. By the fourth try, there she was, beaming, glasses slightly crooked, waving like I was on the other side of an ocean instead of ten steps away.
+Performance didn't decide anything. My app has maybe twenty users. SQLite handles reads very fast, and with WAL mode turned on, the occasional overlapping write never caused me trouble.
 
-Yesterday she called me on her own. No warning, no help. Just her face filling my screen and a cheerful "Can you see me, sweetheart?"
+Postgres pulled ahead on features. I missed proper JSONB querying, richer types and array columns. SQLite's loose typing also bit me once, when dates saved in two different text formats quietly sorted wrong. Migrations felt clunkier too, because changing a table in SQLite sometimes means rebuilding it.
 
-I could. And honestly, it made my whole week.
+Deployment was the real deciding factor. Managed Postgres costs money every month, even when nobody is using the app. SQLite runs for free on the same tiny VPS as my code. The catch is that I'm tied to a single machine, so scaling out would mean rethinking things. Tools like Litestream make backups easier, but they're one more piece to understand.
+
+In the end I chose SQLite and made myself a promise: keep the SQL fairly portable and put all data access behind one module. If the app ever outgrows a single file, moving to Postgres should take an afternoon, not a rewrite. That day hasn't come yet, and I'm enjoying the quiet.

@@ -1,0 +1,11 @@
+Fix memory leak in WebSocket handler
+
+The handler stored every active connection in a clients map but never
+removed entries when sockets closed, causing disconnected connection
+objects to accumulate indefinitely. Because each retained object also
+held references to its event listeners, the garbage collector could
+not reclaim any of the associated memory.
+
+Connections are now deleted from the map in the 'close' event handler,
+and all listeners are explicitly removed before the underlying socket
+is destroyed.

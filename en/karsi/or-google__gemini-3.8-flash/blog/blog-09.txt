@@ -1,0 +1,9 @@
+Every three months, the same notification would ping my phone: my home server’s SSL certificates were nearing expiration. Tired of manually SSHing in to run Certbot, I finally decided to automate the entire renewal process last weekend. It was supposed to be a trivial twenty-minute task, but it ended up taking my entire homelab offline for half a day.
+
+I use Nginx as a reverse proxy for everything from my self-hosted git server to Nextcloud. Because I had originally generated the certificates using Certbot’s standalone mode rather than the Nginx plugin, Certbot needed exclusive control of port 80 during the challenge. Instead of reconfiguring everything to use the webroot plugin—which would have been the sensible choice—I took a shortcut. I wrote a bash script scheduled via a systemd timer. The plan was straightforward: run a pre-renewal hook to shut down Nginx, let Certbot refresh the certs, and then trigger a post-renewal hook to start Nginx back up.
+
+It sounded foolproof in my head. I tested the renewal with a dry run, saw green text, and went to bed feeling accomplished. What I forgot, however, was that dry runs don’t execute post-renewal hooks the same way a live challenge does. 
+
+The timer fired at 3:00 AM on Tuesday. Certbot successfully brought down Nginx, renewed the certificates, and then choked on my post-renewal hook due to a stupid, rushed typo: `systemctl start ngnx`. Just one missing "i." The script crashed, and Nginx remained dead in the water.
+
+When I woke up, none of my local services were reachable, external webhooks had timed out, and my home automation was completely unresponsive. It took me thirty seconds to spot the error in `journalctl`, but the embarrassment lingered much longer. I immediately scrapped the fragile restart hack and configured proper DNS-01 validation instead. No more stopping web servers, and no more self-inflicted downtime.

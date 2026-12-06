@@ -1,0 +1,11 @@
+Like most high-velocity engineering teams, we rely heavily on feature flags to decouple deployments from releases. They allow us to test in production, run gradual rollouts, and instantly revert problematic changes without redeploying code. But feature flags are also latent technical debt. Leave them unattended for too long, and your codebase turns into a maze of dead paths, obsolete conditionals, and unnecessary cognitive overload.
+
+To keep this entropy in check, we treat every new flag not as a permanent fixture, but as temporary scaffolding with a strict expiration date. 
+
+First, we enforce metadata at creation time. In our configuration system, an engineer cannot create a toggle without specifying an explicit owner, a brief purpose, and an expected deprecation milestone. Flags are categorized by type, and release flags—the most common kind—receive a default lifespan of thirty days.
+
+Second, we automate the nagging. We built an internal bot integrated with GitHub and Slack. When a release flag reaches a 100% rollout and remains stable for two weeks, the bot automatically generates a cleanup ticket in our backlog and assigns it to the original author. If a flag sits untouched past its deprecation date, our automated weekly digest surfaces it publicly in our engineering channel.
+
+Finally, we bake cleanup directly into our definition of done. A feature is not finished when it reaches 100% of users; it is finished when the conditional logic and legacy code paths are completely excised from the repository. During sprint planning, cleanup tickets carry the same operational weight as minor bug fixes. We also host quarterly "Flag Burning" afternoons, where we pair up to eliminate batches of lingering toggles in quick, focused PRs.
+
+By shifting flag removal from an afterthought to an essential phase of our development lifecycle, we prevent code rot before it starts. Feature flags give us velocity, but consistent cleanup is what keeps us moving fast.

@@ -1,0 +1,3 @@
+Replace old payment module with new provider
+
+The previous payment module has been deprecated and is no longer maintained, posing security risks and lacking support for modern payment methods. The new provider offers improved security compliance, lower transaction fees, and a more robust API, ensuring long-term reliability and easier maintenance. This migration also resolves several outstanding issues related to transaction failures and delayed callbacks.

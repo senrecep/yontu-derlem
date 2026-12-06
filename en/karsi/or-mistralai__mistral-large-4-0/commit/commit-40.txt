@@ -1,0 +1,7 @@
+Defer location permission request until map is opened
+
+The app previously asked for location access during startup, which
+interrupted the launch flow and prompted users who may never use the
+map. Moving the request to when the map screen opens improves the
+first-run experience, avoids unnecessary permission prompts, and
+follows platform best practices of requesting permissions in context.

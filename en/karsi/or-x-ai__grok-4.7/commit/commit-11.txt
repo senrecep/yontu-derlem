@@ -1,0 +1,3 @@
+Limit login attempts to five per minute
+
+Throttle authentication requests so a user can attempt to log in at most five times within any one-minute window.

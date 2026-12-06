@@ -1,0 +1,5 @@
+Replace the legacy payment module with the new provider
+
+The previous payment module is no longer maintained and cannot support
+current checkout requirements. Removing it and routing payments through
+the new provider keeps billing on a supported integration.

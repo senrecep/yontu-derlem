@@ -1,0 +1,4 @@
+docs: update README install section for new package name
+
+The install command still referenced the old package name. Replace it
+with the new name so the documented instructions work as written.

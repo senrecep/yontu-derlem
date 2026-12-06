@@ -1,0 +1,7 @@
+My home server lives in the hall closet, between the vacuum and a tote bag full of other tote bags. It’s an old office mini PC I bought secondhand, mostly because I wanted somewhere to keep our photos and give my laptop a place to back up without having to remember to plug in a drive.
+
+I put it on a wire shelf so air could get underneath it, ran an Ethernet cable along the baseboard, and spent an evening installing Debian. The installation itself was easy. Figuring out why the machine wasn’t showing up on the network took longer, mostly because I refused to believe I’d grabbed a bad cable from the drawer labeled “good cables.”
+
+For the first few days, I kept opening the closet to see how warm it felt in there. In the end, I moved the winter coats to the other side and checked the temperature with the door shut. It stayed comfortably cool. I also turned off the little power light in the BIOS, so there’s no longer a blue glow under the door at night.
+
+The nicest part came about a week later, when I pulled up a photo from an old trip on my laptop without getting off the couch. Of course, the closet isn’t my only copy: I keep a separate backup off-site. But it’s where the backups I used to put off now happen on their own, which is about as much excitement as I want from the hall closet.

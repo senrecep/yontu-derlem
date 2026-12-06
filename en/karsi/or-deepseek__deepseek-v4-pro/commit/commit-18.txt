@@ -1,0 +1,3 @@
+Add --version flag to the command-line tool
+
+The flag prints the version string and exits, following standard CLI patterns.

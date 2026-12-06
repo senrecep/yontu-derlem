@@ -1,0 +1,5 @@
+Fix race condition leading to duplicate job assignment
+
+Previously, workers fetched available jobs and updated their status in separate, non-atomic operations. When multiple workers polled the queue concurrently, they could read the same pending job before any worker marked it as claimed, causing multiple workers to process the same task simultaneously. 
+
+Resolve this by making job selection and status transition atomic, ensuring a job can only be acquired by one worker at a time.

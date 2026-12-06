@@ -1,15 +1,13 @@
-The boxes are still winning. It's been exactly seven days since I dragged two suitcases and a slightly wilted houseplant off the train, and my living room currently looks like a cardboard fort built by someone with no plan.
+For three years, my date-parsing library had eleven stars, and I knew most of the people behind them. Then a well-known framework added it as a dependency, and within a month I had thousands of users, a flooded inbox, and a sinking feeling every time I opened GitHub.
 
-Honestly, though? I don't mind.
+The first thing I learned is that popularity doesn't change the code, but it changes what the code means. A quirky edge case I had shrugged off for years suddenly broke someone's billing system. My casual "I'll fix it eventually" became a real cost for people I would never meet.
 
-The first night was strange. Every sound was new: the radiator clanking like it had opinions, a neighbor's dog barking at what I assume was nothing, buses sighing past the window until well after midnight. I lay there wondering what on earth I'd done.
+The second lesson was that I couldn't answer everything. I tried, at first. I replied to every issue within hours, often late at night, and I burned out in about six weeks. What saved me was writing things down: a contributing guide, issue templates, and a short document explaining what the library would never do. Saying no in advance turned out to be far kinder than saying no one issue at a time.
 
-By day two, I'd found the important stuff. A bakery two blocks away sells cardamom buns that I'm already a little too loyal to. There's a laundromat with a cat that sleeps on the folding table, and nobody seems bothered. The grocery store layout still defeats me, but I'm learning.
+Third, I learned to trust other people with my code. That was harder than it sounds. The first pull request I merged without rewriting it felt like leaving my front door unlocked. But two of those early contributors are now co-maintainers, and they catch mistakes I would have shipped.
 
-I got lost on Wednesday, properly lost, phone at four percent. It turned out to be the best afternoon of the week. I stumbled onto a tiny park with a fountain and a man playing accordion badly and happily, and I sat there for an hour feeling like I lived here.
+I also started taking versioning seriously. I used to bump the version whenever I felt like it. Now I follow semantic versioning strictly, write changelogs people can actually read, and deprecate things slowly, because every breaking change lands on someone's Friday afternoon.
 
-Making friends is slower. So far my social circle is the bakery guy, the laundromat cat, and a woman at the bus stop who told me the weather would turn. She was right.
+Finally, I learned that gratitude is fuel. Among the bug reports, there were messages from strangers saying the library saved them a week of work. I keep those in a folder now. On bad days, I read them.
 
-Still, something has shifted. This morning I walked to get coffee without checking the map once. Small win, but I'll take it.
-
-Next week: unpack the boxes. Probably.
+If your small project ever takes off, my advice is simple: write boundaries down early, share the load, and protect your evenings.

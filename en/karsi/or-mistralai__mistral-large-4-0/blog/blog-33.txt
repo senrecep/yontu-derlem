@@ -1,0 +1,11 @@
+Saturday morning started like any other: coffee, a dim terminal, and the smug certainty that my side-project job queue was finally stable. I'd written it three months ago, thrown it at a few hundred tasks, and it had held up. Or so I thought.
+
+By 10 AM, the alerts started. Duplicate emails. Jobs marked complete before they'd even started. The kind of nonsense that only appears when you stop looking. I pulled up the logs and saw the same job ID appearing twice in the worker output, seconds apart. Classic race condition: two workers waking up, both seeing the job as "pending," both grabbing it.
+
+I spent the next six hours in the debugger, adding sleeps, sprinkling logging statements like breadcrumbs, watching the interleaving change every time I added a millisecond delay. It always worked when I slowed it down. It always failed at full speed. I chased ghosts through the Redis connection pool, convinced the pub/sub was dropping messages, even rewrote the polling logic to use blocking pops instead of scanning.
+
+Sunday afternoon, I finally stopped coding and started drawing. On paper, the gap was obvious: the check to see if a job was claimed happened in one query, the update to mark it claimed in another. Between those two statements lived a tiny window where a second worker could slip in and see the same unclaimed job. Check-then-act, the oldest trap in distributed systems.
+
+The fix ended up being embarrassingly simple: a single atomic operation. Instead of select-then-update, I used a conditional update that only succeeded if the status was still "pending." The database became the lock. No Redis locks, no distributed mutex, just the database doing what it does best—serializing access to a single row.
+
+By Sunday evening, the test suite was green. I ran the queue through a stress test with fifty concurrent workers and watched every job process exactly once. I sat back, exhausted, and felt that specific joy of understanding something that had been taunting me for two days. Race conditions don't announce themselves; they hide in the space between two lines of code. You only find them by slowing down enough to see the gap.

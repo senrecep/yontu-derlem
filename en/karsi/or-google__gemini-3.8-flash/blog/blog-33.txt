@@ -1,0 +1,13 @@
+Friday afternoon began with the kind of hubris only a passing test suite can provide. I had spent the preceding week writing my own lightweight job queue in Go, convinced that established libraries were over-engineered monsters for my humble side project. The queue was lean, fast, and passed every integration test. I deployed it, closed my laptop, and promised myself a quiet weekend.
+
+By Saturday at 7:00 AM, my phone buzzed. Payment confirmation webhooks were firing twice for a tiny fraction of users—roughly one in every five hundred. Other jobs simply vanished without throwing a single error.
+
+I spent the next thirty-six hours descending into madness. Concurrency bugs are uniquely cruel because observing them alters their behavior. Every time I added verbose logging or attached an interactive debugger, the timing shifted and the bug went dormant. I hammered my local environment with synthetic load, but it purred along without a hitch. Yet in production, the phantom duplicates kept bleeding through.
+
+By Sunday evening, my desk was littered with cold coffee mugs and timeline sketches. I was stepping through the transaction boundary code when the flaw finally glared back at me.
+
+My workers used a textbook check-then-act pattern. When polling for pending tasks, a worker read the oldest unreserved record, marked it as claimed in memory, and then committed an update query. Under high database concurrency, two workers frequently executed the read query at the exact same millisecond before either could write back its reservation. Both workers received the same payload, processed it in parallel, and overwrote each other’s state.
+
+The resolution was humbling. It didn't require a massive rewrite, just swapping the naive poll for a proper atomic query: a single statement utilizing row-level locks with skip locked semantics.
+
+I pushed the fix around 10:00 PM. The duplicate alerts immediately flatlined. I sat in the dark of my home office, exhausted, re-learning the eternal lesson of software engineering: distributed coordination will punish your arrogance every single time. Next weekend, I'm just using Postgres message queues out of the box.

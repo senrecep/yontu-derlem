@@ -1,9 +1,13 @@
-I wasn't looking for anything in particular last Sunday, and that's the dangerous part of flea markets. Somewhere between a box of mismatched teacups and a guy selling suspiciously new "antique" tools, I spotted it: a little wooden radio, dusty, one knob missing, with a price tag that said five dollars. I didn't even haggle.
+For four years, a small Ruby script called `shipit` handled my deploys. It tagged releases, generated changelogs, and uploaded artifacts. It worked, but it was slow to start, annoying to install, and quietly dependent on whichever Ruby version happened to be around. Last month I rewrote it in Go.
 
-At home I plugged it in, and nothing happened. Not a hum, not a crackle. Fair enough, since it's probably older than my parents.
+The main reason was friction. Every time I set up a fresh laptop or CI runner, I had to install Ruby, run bundler, and hope no native gem decided to recompile. With Go, I get a single static binary: copy it, mark it executable, done. That alone almost justified the effort.
 
-So I did what any reasonable person does. I watched way too many videos and opened it up on the kitchen table. Inside was a tangle of cloth-covered wires, a few glass tubes, and capacitors that looked like they'd given up years ago. I ordered replacements and burned my thumb twice with the soldering iron. I also spent a whole evening hunting for a tiny screw that had rolled under the fridge.
+Startup time was the second reason. The Ruby version took around 400 milliseconds before doing anything useful, mostly loading gems. The Go version starts in about 10. For something I run dozens of times a day, the tool now feels instant instead of sluggish.
 
-Then, on Thursday night, I flipped the switch. The tubes slowly glowed orange and there was a warm buzz. Suddenly a jazz station drifted out of the speaker like it had been waiting all along.
+The rewrite took three evenings. Porting the logic was easy because the original was only 600 lines. Replacing Ruby's conveniences took longer. One expressive line of string handling became eight lines of Go with explicit error checks. The YAML config needed a struct for every shape. I missed blocks. I did not miss runtime surprises from typos in rarely used code paths.
 
-I still haven't found a matching knob. Honestly, I kind of like it that way.
+That last point mattered more than I expected. The compiler caught two bugs that had lived in the Ruby version for years, both in error branches I had never triggered. Go's verbosity forces you to think about every failure case, which is tedious but honest.
+
+So, was it worth it? For this tool, yes. It runs on several machines, gets used constantly, and rarely changes, which is exactly where Go shines. Easy installation and fast startup pay off every day, and the extra verbosity only costs me when I edit the code.
+
+Would I rewrite every Ruby script I own? No. For quick, exploratory, or frequently changing scripts, Ruby is still more pleasant to write. The lesson isn't that Go is better. It's that the right language depends on how a tool lives, not just how it's written.

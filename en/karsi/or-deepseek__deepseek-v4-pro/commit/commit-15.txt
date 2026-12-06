@@ -1,0 +1,3 @@
+Rename user roles table and add migration
+
+The user roles table has been renamed. A migration handles this change, but any custom code or raw queries that reference the old table name will break. Update those references immediately.

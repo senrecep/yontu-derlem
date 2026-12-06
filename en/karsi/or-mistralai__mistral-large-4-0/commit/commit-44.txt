@@ -1,0 +1,5 @@
+Load fonts from package instead of repo
+
+Remove the font files from the repository and load them from the
+package at runtime instead. This keeps the repository smaller and
+ensures the fonts stay in sync with the package version.

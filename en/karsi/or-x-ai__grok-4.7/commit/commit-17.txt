@@ -1,0 +1,3 @@
+Move slow tests into a separate CI job
+
+Run the slower test suite independently so the main CI job stays faster and failures in long-running tests are easier to isolate.

@@ -1,0 +1,5 @@
+Fix memory leak in websocket handler
+
+Closed client connections were not being properly deregistered from the active connection map, causing terminated session objects and their associated event listeners to be retained in memory indefinitely. 
+
+Ensure connection cleanup is explicitly invoked on close and error events to properly release all references.

@@ -1,0 +1,3 @@
+tighten lint rules and fix new warnings
+
+Enabled stricter linting configuration and resolved all new warnings to maintain code quality.

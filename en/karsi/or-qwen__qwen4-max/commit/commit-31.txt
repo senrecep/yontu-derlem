@@ -1,0 +1,13 @@
+Remove deprecated v1 API endpoints
+
+All v1 endpoints have been dropped from the routing table, along with
+their handlers, serializers and tests. Requests to any /v1 path now
+return 404 instead of the previous deprecation warning header.
+
+BREAKING CHANGE: clients still calling the v1 endpoints will start
+failing immediately after this release. There is no fallback or
+compatibility shim, and the removal cannot be toggled off by config.
+If you have not migrated yet, pin the previous release and move your
+integration to the v2 equivalents before upgrading. Note that v2
+differs in pagination, error payload shape and authentication headers,
+so a simple path rewrite is not sufficient.

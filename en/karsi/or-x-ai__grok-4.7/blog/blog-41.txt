@@ -1,0 +1,11 @@
+We spent years shipping without a dedicated product designer. Engineers owned the interface the way we owned the API: we sketched flows in pull requests, argued about buttons in standups, and shipped what felt obvious to the people who built it. Customers used the product. They also sent screenshots of screens that only made sense if you already knew the data model.
+
+Hiring our first product designer was not a rebrand of the roadmap. It was an admission that usability is a discipline, not a side effect of good engineering. We looked for someone who could sit in the same reviews as the rest of us, read a spec without turning it into a mood board, and push back when a technically elegant path produced a confusing product.
+
+The first month was awkward in ways we should have expected. Critiques felt slower than code review. We kept asking for a final mock before the problem was named. Our new colleague kept asking why a flow existed at all. Both habits were useful. The friction was the work.
+
+Engineers did not stop designing. We still propose interfaces, still care about empty states and error copy, still ship small visual fixes without a ticket. What changed is that someone now owns the through-line: how a feature feels across surfaces, what we ask a user to learn, and which inconsistencies we had been calling personality. Decisions that used to die in Slack now have an owner and a rationale we can point to later.
+
+We also changed how we plan. Design needs time before implementation, not a slot at the end of a sprint. We brought our designer into problem framing, not just polish. Estimates got slightly longer. Rework got shorter. Tickets about where to click dropped in the areas we redesigned together.
+
+If you are an engineering-led team considering this hire, treat it as a change to the system, not a specialist bolted on at the end. Give them context, a seat in planning, and the authority to say no. Then keep designing with them. Caring about the product was never the same as designing it well.

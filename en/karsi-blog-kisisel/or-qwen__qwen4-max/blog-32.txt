@@ -1,0 +1,9 @@
+For years the hall closet was where coats went to die. Now it's where my server lives, and honestly, the coats lost that fight fair and square.
+
+It started with a refurbished mini PC I bought for less than a decent dinner. Small, quiet, sips power. I cleared out a shelf, screwed a little bracket into the wall, and set it up next to the router I'd already been hiding in there. One ethernet cable, one power strip, done. The whole physical install took maybe forty minutes, most of which was me lying on the floor swearing at a cable that refused to bend the way I wanted.
+
+The software took longer, obviously. Debian, then Docker, then a slow accretion of things I told myself I needed: Jellyfin for my ripped DVDs, Immich so my photos stop living on three different devices, and a backup job that runs at 3am and quietly makes me feel like a responsible adult.
+
+Two things I didn't think about enough: heat and dust. Closets are cozy. I left the door cracked for a week, watched the temps climb, and eventually swapped in a cheap USB fan pointed at the shelf. Now it hovers around a comfortable number and I stopped worrying. The dust I just deal with — a can of compressed air every couple months, which is also a great excuse to admire my work.
+
+Best part? Nobody in this house notices it exists until the internet goes down. Then suddenly I'm very popular.

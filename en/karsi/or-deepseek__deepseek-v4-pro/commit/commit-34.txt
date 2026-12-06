@@ -1,0 +1,3 @@
+Upgrade YAML parser to resolve security advisory
+
+The previous dependency version contains an unsafe deserialization flaw that allows remote code execution when parsing untrusted YAML input. An attacker with control over YAML data processed by the application could exploit this to execute arbitrary commands, effectively compromising the host. This change bumps the parser to the patch release that addresses the advisory, eliminating the risk.

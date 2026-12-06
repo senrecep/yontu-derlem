@@ -1,11 +1,15 @@
-My first computer was a beige, wheezing hand-me-down that my uncle dropped off one summer with the words "it still works, mostly." He wasn't lying about the "mostly." It took about four minutes to boot, the fan sounded like a small aircraft, and the space bar only worked if you hit it slightly left of center.
+Last spring, we asked our analysts a simple question: how long does it take you to find the right table? The answers ranged from "a few minutes" to "I usually just ask Priya." That second answer worried us. Our warehouse had grown to more than four thousand tables. Knowing which ones to trust depended mostly on asking the right person or digging through old Slack threads.
 
-I loved it immediately.
+So we built an internal data catalog. We want to share what we learned, because the hard parts were not the ones we expected.
 
-I didn't have internet in my room, so everything I learned came from a dog-eared programming book I'd bought at a library sale for fifty cents. Someone had underlined random sentences in pencil, and I treated those lines like sacred guidance. I typed in every example line by line and misspelled half of them. Then I spent whole afternoons trying to work out why the screen just said SYNTAX ERROR and blinked at me.
+We started with the plumbing. Every night, a small job pulls schemas, row counts and freshness timestamps from the warehouse, then parses our dbt manifests to capture lineage. That gave us a searchable inventory within two weeks. It also gave us a searchable mess: three tables called orders_final in different schemas, two of them abandoned.
 
-My first real program asked for your name and then insulted you. It was hilarious. To me. My little sister didn't agree, which only proved it was working.
+We realized that metadata alone does not tell anyone which table to use. Analysts needed signals of trust, so we added three. First, ownership: every table must have a named team, and tables without one are flagged after thirty days. Second, usage: we mine query logs to show how often a table is read and by whom. This quietly surfaces the tables experienced colleagues actually rely on. Third, certification: owners can mark a table as the canonical source for a concept like revenue or active users, and certified tables rank first in search.
 
-Looking back, I'm struck by how slow everything was and how much that helped. Saving a file took long enough that you thought twice about whether it was worth saving. Running a loop a thousand times gave you time to wonder what it was actually doing. You couldn't search your way out of a problem, so you just sat with it until it made sense.
+Search ranking turned out to matter more than any feature we designed. Our first version sorted results alphabetically, and nobody used it. Once we weighted results by certification, recent usage and description quality, the share of searches ending in a click roughly doubled.
 
-These days I have a laptop that compiles faster than that old machine could print "hello." It's wonderful. But sometimes when I'm stuck, I still lean back, stare at the screen, and wait for the space bar to cooperate.
+We also learned to meet people where they already work. A catalog page is useful, but a Slack command that answers "where is churn data?" gets used ten times as often.
+
+There is still plenty to do. Few columns have descriptions so far. We are experimenting with drafting them automatically from lineage and query patterns, so owners only need to review a draft instead of writing from scratch.
+
+The most encouraging sign so far is a small one: fewer messages in our help channel that begin with "does anyone know which table…"

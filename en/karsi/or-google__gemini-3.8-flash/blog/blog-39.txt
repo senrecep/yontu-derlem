@@ -1,0 +1,11 @@
+Few things drain engineering momentum faster than a broken onboarding script. We’ve all been there: a new hire opens their laptop on day one, runs `bin/setup`, and immediately hits a wall of cryptic compilation errors. For a long time, our setup script suffered from inevitable bitrot. It worked when authored, but silently broke as package formulas evolved, OS versions bumped, and dependencies drifted.
+
+To fix this permanently, we treat our setup script like critical production code. 
+
+First, we test it continuously in CI. Every night, an automated workflow spins up pristine macOS and Ubuntu virtual machines to execute our bootstrap repository from scratch. If a package manager renames a formula, a GPG key expires, or an unexpected prompt blocks non-interactive execution, a build alert fires before any human encounters it. 
+
+Second, we enforce strict idempotency. The script isn’t reserved exclusively for fresh laptops; existing teammates run it weekly to keep environments synchronized. We use declarative manifests and version managers to pin explicit toolchains rather than pulling floating tags. Because every operation checks local state before executing—such as verifying an SSH key or shell configuration before modifying it—running the script repeatedly is harmless.
+
+Finally, we turned setup maintenance into an onboarding ritual. Our team convention is straightforward: the newest engineer owns the bootstrap script until the next person joins. If a new edge case surfaces during setup, diagnosing and patching that script becomes their very first merged pull request. 
+
+Automating verification removed the guesswork, while idempotency turned the script into a reliable daily utility rather than an annual gamble. Today, day-one onboarding takes twenty minutes instead of two days, and "it works on my machine" is a reliable baseline rather than a frustrating punchline.

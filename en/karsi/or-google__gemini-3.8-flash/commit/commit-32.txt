@@ -1,0 +1,3 @@
+Make email comparison case-insensitive during sign-up
+
+Ensure that email uniqueness checks ignore letter casing when a new user registers. This prevents duplicate accounts from being created with different capitalizations of the same address.

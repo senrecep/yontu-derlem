@@ -1,0 +1,5 @@
+Replace the third-party logging library with the standard library logger
+
+The external logger added a dependency and upgrade surface without
+providing behavior we rely on. The standard library logger covers our
+needs, so this removes that dependency and simplifies maintenance.

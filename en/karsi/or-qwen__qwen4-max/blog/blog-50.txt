@@ -1,0 +1,15 @@
+Last quarter our logging bill overtook the cost of the compute it was describing. That was the moment we stopped treating log volume as somebody else's problem.
+
+The first thing we did was measure instead of guess. We instrumented our query layer and found that roughly 80% of ingested bytes were never read after the first hour, and a single service — an API gateway logging every health check at INFO — accounted for nearly a fifth of our total volume. We weren't paying for observability. We were paying for a very expensive archive of things nobody had ever asked about.
+
+From there we worked in three passes.
+
+**Stop emitting what we don't read.** Health checks, successful cache hits, and per-request "entering handler" lines became counters instead of log events. If the question is "how many," a metric answers it better and costs orders of magnitude less. We also trimmed our structured logging defaults: a dozen fields we'd added "just in case" that no dashboard or alert referenced. Dropping them cut average event size by about a third with zero loss of signal.
+
+**Sample intelligently, not uniformly.** Naive random sampling is how you lose the one trace that explains an outage. We moved to tail-based sampling: buffer a request's spans and logs, then decide. Errors, slow requests, and anything touching payments are kept at 100%. Healthy, fast requests are kept at 1%. We keep enough of the boring traffic to reason about baselines, and all of the interesting traffic to reason about failures. Audit and security events bypass sampling entirely — those have retention requirements that aren't ours to negotiate.
+
+**Tier what we keep.** Hot storage now holds seven days, which covers almost every debugging session we actually run. Everything else lands compressed in object storage, partitioned by service and day, queryable through the same interface with a slower path. zstd got us better ratios than gzip at comparable CPU, and partition pruning means most historical queries scan far less than people expect.
+
+End result: about 60% lower spend, and — the part we care about more — no incident in the following two months where we wished we'd kept a log we'd dropped.
+
+The lesson we'd pass on: the goal isn't fewer logs, it's a defensible answer to "why do we keep this one?" Every field and every retention window should have an owner and a reason. Everything else is just inertia with a monthly invoice.

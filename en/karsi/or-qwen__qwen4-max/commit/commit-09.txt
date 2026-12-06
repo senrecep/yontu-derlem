@@ -1,0 +1,5 @@
+Add dark theme option to settings page
+
+Users can now switch to a dark color scheme from the settings page
+instead of being limited to the default light theme, making the
+interface more comfortable to use in low-light environments.

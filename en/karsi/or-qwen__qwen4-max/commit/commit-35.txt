@@ -1,0 +1,5 @@
+Persist sidebar collapsed state
+
+The sidebar always reset to expanded on reload, so users had to
+collapse it again in every session. Its collapsed state is now saved
+and restored on load, keeping the layout as the user left it.

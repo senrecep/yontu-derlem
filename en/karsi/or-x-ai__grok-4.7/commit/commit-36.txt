@@ -1,0 +1,5 @@
+Fix nightly backup exiting silently when the disk is full
+
+The backup script previously continued without reporting failure if the
+destination disk ran out of space, so a full disk looked like a successful
+run. It now checks for that condition and exits with an error.

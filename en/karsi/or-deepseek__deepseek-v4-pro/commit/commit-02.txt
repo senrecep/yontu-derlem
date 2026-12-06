@@ -1,0 +1,5 @@
+Add pagination to user list
+
+Introduce pagination for the user list endpoint to avoid loading all users at once.
+This improves performance for large user bases and provides a better experience
+by returning results in smaller, pageable chunks.

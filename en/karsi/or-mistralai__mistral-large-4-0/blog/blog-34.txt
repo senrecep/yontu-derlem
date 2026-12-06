@@ -1,0 +1,9 @@
+Earlier this quarter, we decided to break out of our usual sprint rhythm and run a company-wide hack week. With six engineering teams spread across different time zones, the logistics alone felt daunting, but we wanted to create space for ideas that usually get deprioritized in favor of roadmap commitments.
+
+We kicked things off on Monday with a virtual kickoff where each team pitched the problems they were itching to solve. Instead of working in silos, we encouraged cross-team pairing—platform engineers sat with frontend folks, data scientists teamed up with mobile developers. By Tuesday morning, seventeen projects were underway, from a new internal API gateway to a machine learning experiment that would eventually cut our CI times in half.
+
+The week wasn't all smooth sailing. We hit timezone coordination snags and a few projects fizzled out when the initial excitement met technical reality. But that was part of the point. On Thursday, we held "demo hour" where teams showed rough prototypes rather than polished features. The energy in the room (and the Slack channels) was electric. We saw a prototype for automated accessibility testing, a new onboarding flow that reduced setup time from two hours to twenty minutes, and a side project that visualized our deployment pipeline in real-time.
+
+By Friday, three of those prototypes had already been merged into our main branch, and two more had secured proper funding for full development. More importantly, we broke down the invisible walls between teams. The platform team now has direct contacts in product engineering, and our data team understands the constraints the mobile folks face.
+
+We're already planning the next one. Sometimes you need to step off the roadmap to see where the road could go.

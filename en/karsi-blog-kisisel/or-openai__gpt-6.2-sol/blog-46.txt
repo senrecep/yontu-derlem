@@ -1,0 +1,7 @@
+The computer I learned to program on was a beige desktop my uncle dropped off one Saturday. He said it was “still pretty quick,” which I took to mean it could do things I hadn’t figured out yet. In reality, you could turn it on, go make toast, and come back just in time to hear Windows start up.
+
+I learned BASIC from a book with a cracked spine and somebody else’s notes in the margins. My first program asked for your name and printed “HELLO” back at you. I made everyone in the house try it. My sister typed in “butt,” which was probably the first useful feedback I ever got on a piece of software.
+
+After that I tried to make a game where you guessed a number. For a whole afternoon, it told me I was wrong even when I guessed correctly. I finally found the mistake just before dinner and called my dad over to watch me win. He asked how I knew what number to guess. I’d put it in the code myself. It hadn’t occurred to me that this made the demonstration less impressive.
+
+I don’t remember what happened to the computer. I do remember the little clunk the monitor made when it turned off, and how quiet the room felt once the fan stopped. Sometimes I’d get halfway down the hallway, think of one more thing to try, and go back and turn the whole thing on again.

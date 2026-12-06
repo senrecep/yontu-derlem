@@ -1,0 +1,5 @@
+Remove deprecated v1 endpoints
+
+BREAKING CHANGE: All deprecated v1 API endpoints have been permanently removed.
+
+Clients still relying on v1 routes must immediately migrate to the corresponding v2 endpoints, as any subsequent requests to v1 will fail with 404 Not Found errors. Please consult the API documentation for the updated schemas and migration paths.

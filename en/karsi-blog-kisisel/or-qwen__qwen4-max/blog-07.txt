@@ -1,0 +1,7 @@
+I used the same editor for seven years. Not because it was perfect — the search panel drove me quietly insane — but because my hands knew it. I could split a pane, jump to a symbol, and rename a variable without a single conscious thought. That's not a tool anymore, that's a limb.
+
+So switching felt weirdly emotional. I kept reaching for shortcuts that didn't exist, typing the same three keys over and over like a man pressing an elevator button that's already lit. For two days I was slower than I'd been as an intern. There was a low, embarrassing urge to just go back and pretend the whole thing never happened.
+
+Then somewhere around day four it clicked, and I noticed I'd stopped thinking about the editor at all. Which, I think, is the whole point. The thing I'd been protecting wasn't skill, it was habit, and those feel identical from the inside.
+
+I'm not going to tell you the new one is better. It's different, and it made me a beginner again for a week, and honestly that was worth more than the feature list.

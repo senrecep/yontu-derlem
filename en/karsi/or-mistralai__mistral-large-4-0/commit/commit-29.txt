@@ -1,0 +1,3 @@
+Read database connection pool size from environment variable
+
+The pool size is now read from an environment variable instead of being hardcoded, allowing per-environment configuration.

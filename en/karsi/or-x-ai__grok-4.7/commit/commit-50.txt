@@ -1,0 +1,3 @@
+fix: ignore node_modules in the file watcher
+
+Watching large folders used 100% CPU because the watcher recursed into node_modules and tracked every file in the dependency tree. Skip that directory so the watcher no longer burns CPU on it.

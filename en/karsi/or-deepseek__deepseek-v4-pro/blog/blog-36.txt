@@ -1,0 +1,9 @@
+I've been a developer for years, but never taught someone from scratch until I volunteered at our local library's beginners' programming workshop. I walked in with slides planning to cover variables, loops, and functions in two hours. By the first break, I'd realized how much I'd forgotten about the initial climb. The workshop became about guiding people through completely new concepts, not just code.
+
+Most participants knew nothing about terminals or syntax. I explained variables as labelled boxes—a metaphor I'd once mocked but now relied on. We wrote simple scripts together, and I saw faces light up when messages printed. One woman's delight reminded me that every expert started with "Hello, World."
+
+The biggest lesson wasn't about code; it was empathy. As an experienced developer, I'm used to abstract problem-solving, but for beginners, even missing colons trigger panic. I learned to celebrate small wins and normalize errors. Debugging became a game, not failure. I also realized how much jargon we throw around. Terms like "string concatenation" are meaningless unless you build from the ground up. I avoided technical language, making concepts more accessible.
+
+Teaching reinforced fundamentals I'd taken for granted. Explaining why we use variables forced me to articulate tacit knowledge. It was like rubber duck debugging, clarifying my understanding. Programming is breaking down problems into simple steps. More importantly, I saw coding as creative expression for these learners.
+
+If you get a chance to teach or mentor, do it. It's a humbling reminder that our skills were once mountains to climb. In the library, I witnessed the universal joy of making a machine do your bidding for the first time—the spark that drew us all to this field.

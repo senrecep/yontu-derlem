@@ -1,0 +1,3 @@
+fix(notifications): stop counting already-read messages in the badge
+
+The badge reused a cached unread count that was only refreshed when new messages arrived, so it never learned when conversations were opened or messages were marked as read. Read messages therefore stayed in the cached total and the badge kept displaying them until a full reload. Recalculate the badge from the persisted read state whenever messages are marked read or read receipts arrive, so it matches the actual unread count.

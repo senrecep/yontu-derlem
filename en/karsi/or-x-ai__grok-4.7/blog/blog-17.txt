@@ -1,0 +1,11 @@
+We set out to build a design system that small agency teams would actually use, not one that looked impressive in a showcase and then sat unused. Across government, many teams are too small to maintain their own component library, yet they still need consistent, accessible services. A shared system only works if it fits the way those teams already ship.
+
+We started by listening. We sat with designers and developers from several agencies and asked what slowed them down. The answers were familiar: unclear patterns, inaccessible forms, and hours spent recreating buttons, headers and error messages. They did not want a hundred components. They wanted a small set they could trust, with guidance written in plain language.
+
+So we kept the first release deliberately narrow. Colour, type, spacing and a handful of components covered most of what teams were rebuilding every sprint. We wrote acceptance criteria for accessibility alongside the visual specs, because a pattern that fails a screen reader is not finished. We published the system as code teams could install, not as a PDF they had to interpret.
+
+Adoption was the real test. We paired with two pilot teams and joined their stand-ups. When a component did not fit a real service, we changed the component, not the service. We made contribution easy: a short proposal, a review with the core team, and a clear owner for each pattern. Small teams will not adopt a system that only a central group can change.
+
+We also had to be honest about what we would not do. We would not chase every edge case in version one. We would not mandate the system where a team had a justified reason to diverge, but we would ask them to record why, so the next team could learn from it. Governance stayed light: a fortnightly clinic, a public backlog, and decisions written down where anyone could find them.
+
+Six months in, several agencies were using the same foundations. Services looked more consistent, and teams spent less time arguing about spacing and more time on the problems only they understood. The system is still incomplete, and that is fine. A design system for government succeeds when small teams can pick it up on a Tuesday and ship something better by Friday. That is the standard we are holding ourselves to.

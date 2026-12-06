@@ -1,0 +1,15 @@
+Saturday began with eleven copies of the same invoice email in my inbox. I wrote the job queue that sent them, which meant there was nobody to blame but me, and no vendor status page to refresh while I waited.
+
+The queue is small: a Postgres table, a handful of worker processes, and a reaper that requeues anything whose lease has expired. I'd been running it for four months without incident. Eleven invoices said the incident had arrived.
+
+My first instinct was the fetch path. I checked the obvious thing — SELECT ... FOR UPDATE SKIP LOCKED, then an UPDATE to set the lease — and it was correct, wrapped in one transaction, exactly as the blog posts promise. I spent two hours proving that innocent code was innocent.
+
+The logs were the problem. Workers logged "claimed job" and "completed job" with timestamps, but the reaper only logged a count. "Requeued 3" tells you nothing about which three, or why. I added the job IDs and the lease timestamps, redeployed, and waited. By Saturday evening I had a reproduction: a job talking to a slow SMTP server ran nine seconds past its lease and got handed to a second worker while the first was still mid-send.
+
+So far, so expected — that's what at-least-once means. The real bug was in the completion path. The first worker finished and marked the job done by ID, blindly, clobbering the second worker's lease. Then the second worker finished and marked it done again. Two sends, one row, no evidence. Under load, with a retry in the mix, eleven.
+
+The fix was a fencing token. Every claim increments a counter; every completion and heartbeat has to match it. UPDATE jobs SET state='done' WHERE id=$1 AND lease_token=$2. Zero rows updated means you lost the lease, so you stop and log loudly instead of quietly declaring victory.
+
+Sunday went into a test that pauses a worker mid-job with a controllable clock and asserts the stale write is rejected. It fails on the old code. That's the part I should have written in month one.
+
+I still think building the queue was worth it. I just no longer think "it's only a table" means "it's only a simple thing."

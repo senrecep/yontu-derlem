@@ -1,0 +1,4 @@
+API: return 404 for unknown user ID instead of 500
+
+Previously, requesting an unknown user ID resulted in a 500 Internal
+Server Error. This change ensures the API properly returns 404 Not Found.

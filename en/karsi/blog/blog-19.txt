@@ -1,9 +1,17 @@
-I'd always said I would do it one day, and last week I finally did: I took the train from one coast to the other. No flights, no rental car, just me, a backpack, and a ticket that felt almost too cheap for three days of travel.
+For years, our technical interviews looked like everyone else's. A candidate stood at a whiteboard, marker in hand, and tried to reverse a linked list or find the longest palindromic substring while two of us watched in silence. We told ourselves this showed us how people think. Mostly, it showed us who had practiced puzzles recently.
 
-The first morning was all city: grey warehouses, graffiti on retaining walls, commuters glancing up from their phones. By lunch, though, the buildings thinned out and the fields took over. I found a seat in the observation car and basically lived there. Watching the world slide past at that speed is a special thing. It's fast enough to feel like you're going somewhere and slow enough to actually notice things. A kid waved from a level crossing. A hawk sat on a fence post like it owned the place.
+When we looked back at our hiring data, the pattern was hard to ignore. How well people did on puzzle rounds barely matched how well they did once they joined. Some of our best engineers had nearly been rejected after freezing on a dynamic programming question. Meanwhile, the real work of the job never came up in the interview. That work is reading unfamiliar code, debugging production issues and working through trade-offs with teammates.
 
-Sleeping was… an adventure. My tiny cabin rattled like a tin of mints, but by the second night the rocking felt oddly soothing. The dining car was better than I expected, too. I shared a table with a retired teacher on her way to see her grandkids. We talked for two hours about everything from bread recipes to the best way to get lost on purpose.
+So we rebuilt the process around three conversations.
 
-The mountains on day three were the highlight. I stopped reading, stopped scrolling, and just stared out the window while my coffee went cold.
+The first is a paired coding session on a small, realistic codebase. Candidates use their own laptop, their own editor and whatever documentation they would normally reach for. We ask them to fix a bug and then extend a feature. Finishing matters less to us than how they find their way around: what they read first, which questions they ask and how they test their assumptions.
 
-When we finally pulled into the last station, I honestly didn't want to get off. I'd booked the trip for the destination, but the train turned out to be the whole point. I'm already looking at routes for next spring.
+The second is a system design discussion based on a problem we have faced. There is no single right answer, and we say so up front. We want to hear how someone weighs consistency against latency, or simplicity against flexibility. We also want to see how they change course when we add a new constraint.
+
+The third is a conversation about past work. We ask candidates to walk us through a project they are proud of, including what went wrong. This tells us more about ownership and collaboration than any hypothetical scenario.
+
+Every interviewer uses a shared rubric. Each of us writes feedback alone before we discuss it, so the group is less likely to follow whoever speaks first.
+
+Candidates tell us the process feels fair, even when they don't get an offer. Our interviewers say they finally learn something useful in each session. And the people we hire get up to speed faster, because the interview already looked like the job.
+
+We still make mistakes, and we keep adjusting. But we no longer ask anyone to perform under conditions none of us would choose to work in.

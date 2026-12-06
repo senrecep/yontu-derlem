@@ -1,0 +1,3 @@
+Add --version flag to the command-line tool
+
+Expose the tool version from the CLI so users can check which build they are running without inspecting the binary or package metadata.

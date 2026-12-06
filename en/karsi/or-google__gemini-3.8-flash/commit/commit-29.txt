@@ -1,0 +1,3 @@
+Configure database connection pool size via environment variable
+
+Read the database connection pool size from an environment variable to allow flexible configuration across different deployment environments. A default value is used if the variable is not set.

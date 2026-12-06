@@ -1,0 +1,3 @@
+Add resource limits to Kubernetes deployment
+
+Define CPU and memory limits and requests for the main container to improve cluster stability and prevent resource starvation.

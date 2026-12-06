@@ -1,0 +1,3 @@
+Load fonts from package instead of repository
+
+Remove bundled font files from the codebase and import them directly from the package dependency instead, reducing repository size and centralizing asset management.

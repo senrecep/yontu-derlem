@@ -1,0 +1,6 @@
+Raise the default request timeout from 5 to 30 seconds
+
+Five seconds was too short for slower networks and heavier
+endpoints, so legitimate requests were failing before a
+response could arrive. Thirty seconds still bounds wait time
+while cutting down on those premature timeouts.

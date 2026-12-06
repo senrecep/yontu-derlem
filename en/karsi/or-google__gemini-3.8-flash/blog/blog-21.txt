@@ -1,0 +1,13 @@
+Last Tuesday, our team’s dashboard started crawling. A critical reporting endpoint that usually responded in 200 milliseconds was suddenly hovering around 4.5 seconds. Database metrics looked pristine, memory was stable, and the application logs revealed nothing extraordinary. The bottleneck was pure, unadulterated CPU churn. I decided it was finally time to stop avoiding flame graphs and actually learn how to read one.
+
+Until then, flame graphs had always intimidated me. I knew they visualized profiling data, but glancing at those dense towers of red, orange, and yellow made my eyes glaze over. My biggest initial mistake was assuming the horizontal axis represented time passing chronologically. It doesn't. 
+
+Once I loaded our profiling data into a viewer, the mental model finally clicked. The vertical axis represents call stack depth—parent functions below, child functions above. The horizontal axis is simply the population of CPU samples, arranged alphabetically to aggregate identical stacks together. The wider the box, the more time the CPU spent executing that specific function or its descendants. 
+
+Instead of scanning from left to right like a timeline, I learned to search for wide plateaus at the top of the towers. A wide flat top means a leaf function is chewing through CPU cycles directly, rather than delegating to deeper subroutines.
+
+Scanning our graph, I had expected to see complex data aggregation logic. Instead, I saw a massive, flat mesa occupying almost 65% of the total width. It wasn't our calculation engine at all; it was an inefficient, deeply nested date-parsing utility inside our JSON serializer. For every single row in the payload, the code was re-compiling a regex pattern to format UTC timestamps, repeating the work thousands of times per request. 
+
+The fix took three lines of code: compile the pattern once outside the serialization loop and reuse it. The endpoint's response time immediately plummeted to 180 milliseconds. 
+
+Staring at that visualization taught me that profiling isn't about guessing where the slow code lives. It is about visualizing reality without preconceptions. Once you understand that width equals time, the graph stops looking like abstract art and starts acting like a map pointing straight to your bug.

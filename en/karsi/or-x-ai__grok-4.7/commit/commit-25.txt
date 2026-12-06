@@ -1,0 +1,6 @@
+Fix a race that let two workers claim the same job
+
+The queue checked that a job was free and then marked it claimed in
+separate steps, with no lock or atomic update between them. Two workers
+could both see the job as available and both take it. Claim the job in
+one atomic step so only one worker can succeed.

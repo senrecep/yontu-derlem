@@ -1,0 +1,10 @@
+Fix crash on report screen when data set is empty
+
+The report view assumed the query always returned at least one row and
+accessed the first record directly to build the summary header. When the
+selected filters matched nothing, the result set was empty and that
+access failed before the screen could render, crashing the app instead
+of showing an empty report.
+
+Guard the empty case and fall back to the existing "no data" placeholder,
+so the summary is only computed when rows are present.

@@ -1,0 +1,4 @@
+Resize uploaded images larger than 4000px before saving
+
+Images exceeding 4000 pixels in width or height are now downscaled
+prior to storage to reduce file size.

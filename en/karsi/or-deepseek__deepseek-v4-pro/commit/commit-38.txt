@@ -1,0 +1,6 @@
+Fix incorrect first day of week in date picker for some locales
+
+The date picker was not respecting the locale-specific first day of the week,
+causing it to display an incorrect start day (e.g., Monday instead of Sunday)
+for certain regions. This fix ensures the correct first day is used based on
+the selected locale.

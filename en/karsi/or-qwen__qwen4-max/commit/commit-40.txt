@@ -1,0 +1,15 @@
+Defer location permission request until map is opened
+
+The app previously requested location access during startup, before the
+user had done anything that needed it. Without context, the prompt is
+easy to dismiss or deny, and on both iOS and Android the system dialog
+is effectively a one-shot opportunity: a denial at launch is expensive
+to recover from and leaves the map broken later.
+
+Users who never open the map were also being prompted for a permission
+the app had no immediate use for, which is confusing and unnecessary
+data access.
+
+The request now fires when the map screen is first displayed, so the
+prompt appears alongside a visible reason for it. All other flows are
+unaffected and continue to work without location access.

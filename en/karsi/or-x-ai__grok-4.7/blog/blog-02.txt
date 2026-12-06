@@ -1,0 +1,11 @@
+We spent two weeks visiting small farmers and watching them try our online grant form. We expected complaints about passwords and browsers. What we heard was quieter and more useful.
+
+Most people we met do not work at a desk. They opened the form on a phone in a yard, a cab, or a kitchen after the animals were fed. Several lost their place when the session timed out. One farmer had started the application three times and still had not sent it. The form asked for figures she keeps in a paper book, not a spreadsheet, and it would not let her save a draft and return later. She was not unwilling. She was interrupted, as farm work always interrupts.
+
+We had written the questions in the language of our policy team. Farmers read them as tests. “Eligible land area” meant different things on different holdings. People guessed, then worried they had guessed wrong. Two stopped rather than risk an answer that might delay payment or trigger a check they could not afford to fail. Trust mattered more than speed. They wanted to know who would see the information, how long we would keep it, and what a mistake would cost them.
+
+Not everything was broken. Farmers who had sat with an adviser found the later sections clearer, because someone could translate our terms into the words they use on the holding. Photos of livestock and boundaries were easier to provide than we had assumed, so long as the upload did not fail on a weak signal. Short labels beat long guidance notes that nobody scrolled to read.
+
+We are changing the form because of what we saw. People will be able to save and come back. We will rewrite questions in the words farmers used with us, and we will say what each answer is for. We will show progress, and we will make the service usable on a phone with a poor connection. We will test the new version with the same people before we release it.
+
+The interviews did not confirm our assumptions. They replaced them. That is the point of the work, and we will keep doing it.

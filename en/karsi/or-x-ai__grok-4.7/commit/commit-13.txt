@@ -1,0 +1,3 @@
+Tighten lint rules and fix new warnings
+
+Raise the configured lint strictness and resolve the warnings it surfaces so the codebase stays clean under the stricter checks.

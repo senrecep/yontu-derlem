@@ -1,0 +1,11 @@
+My home server runs a handful of things I actually depend on: Nextcloud, a Gitea instance, and a Home Assistant dashboard. All of it sits behind nginx, and since my ISP blocks port 80, I use a wildcard certificate issued through a DNS-01 challenge.
+
+The setup itself was straightforward. I installed certbot with the DNS plugin for my provider, dropped the API token into /etc/letsencrypt/dns.ini with mode 600, and let the packaged systemd timer handle the twice-daily renewal check. For the reload I added a deploy hook: `nginx -t && systemctl reload nginx`. Certbot only runs deploy hooks after a successful renewal, so nginx never sees a half-written certificate.
+
+Then I got impatient. `--dry-run` passed, but a dry run doesn't exercise the deploy hook, so I ran `certbot renew --force-renewal` for real. It worked. I ran it again after tweaking the hook's logging. Then a third time, because I wasn't sure the reload had actually happened. I'd already issued two certificates during the initial setup that week. Five identical certificates in a week is Let's Encrypt's duplicate limit, and I had just spent it on impatience.
+
+That alone wouldn't have hurt me — the cert was valid for another 89 days. What hurt was the cleanup. I deleted the lineage with `certbot delete` to get a tidy starting point, and restarted nginx to confirm it still loaded. It didn't. No certificate files, no server. And when I tried to reissue, I got a polite 429 telling me to come back in six days.
+
+The server was offline for most of a long weekend. I finally got it back by issuing a certificate for a slightly different name set — a new order, not a duplicate — and pointing nginx at that.
+
+Two rules now live in my notes: test hooks against the staging environment, and never delete a working certificate to make things look neat.

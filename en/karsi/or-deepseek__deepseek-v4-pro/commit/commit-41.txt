@@ -1,0 +1,3 @@
+Add health check endpoint for load balancer
+
+This introduces a dedicated health check endpoint so the load balancer can properly monitor service health and route traffic only to healthy instances.

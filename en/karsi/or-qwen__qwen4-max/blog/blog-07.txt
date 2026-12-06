@@ -1,0 +1,13 @@
+Our on-call rotation is week-long, with a primary who takes the pages and a secondary who takes the phone call when the primary doesn't answer in ten minutes. Eight engineers share it, which means roughly one week in eight, and we hand off on Tuesday mornings with a short written summary of anything still smoldering.
+
+That structure survived last winter. What didn't survive was our alerting.
+
+On a Thursday in February, the primary got 63 pages between 1:40 and 4:15 a.m. A cache cluster lost two nodes, latency climbed, and every dashboard that watched latency started shouting at once. Twelve of those pages were for the same underlying problem. Nine were for services that were merely downstream of it. Four were disk-space warnings on hosts that had been replaced two weeks earlier. By the time our colleague found the actual cause, they had been awake for two hours and had acknowledged forty-some alerts that meant nothing.
+
+We reviewed the night the following Monday, and the uncomfortable finding was that no one had done anything wrong. The system had behaved exactly as we'd configured it. We had just never audited what we'd configured.
+
+So we changed four things. Every paging alert now has to name a symptom users would notice and link a runbook with a first step; anything that couldn't clear that bar became a ticket or a dashboard, not a page. We replaced most threshold alerts with SLO burn-rate alerts, which collapsed those twelve duplicate pages into one. We added a hard rule that a page with no useful action after two occurrences gets deleted or rewritten within a week. And we made the secondary's job explicit: during any incident lasting more than thirty minutes, they take the coordination so the primary can think.
+
+We also stopped pretending that a rough night costs nothing: whoever gets woken between midnight and six takes the next morning off, no questions asked.
+
+Pages are down about 70 percent. The nights we do get woken are, at least, worth waking for.

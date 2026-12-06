@@ -1,9 +1,11 @@
-I started my balcony vegetable garden because I was tired of buying an entire bunch of basil just to use six leaves. Naturally, I came home from the garden center with basil, two tomato plants, a packet of radish seeds, and a watering can shaped like a duck.
+The first time I automated certificate renewal on my home server, I made it twelve minutes before I had to walk downstairs and plug in a keyboard. The certificate still had three weeks left on it. The problem was the script I’d written to make sure I never had to think about certificates again.
 
-My balcony gets about four hours of sun on a good day. I figured that out after planting everything, which gives you a pretty good idea of how I approached this project. I spent the first week moving pots around like deck chairs, trying to catch the patch of sunlight that slides past the railing around lunchtime.
+My original setup used Certbot in standalone mode. That meant Certbot needed to listen on port 80 to answer Let’s Encrypt’s challenge. Since Nginx already owned that port, I wrote a wrapper that stopped Nginx, ran `certbot renew`, and started Nginx again. I joined the three commands with `&&`, added a systemd timer, and felt pleasantly done.
 
-The radishes grew lovely leaves and almost no radishes. One tomato plant got so tall I had to tie it to the railing with an old shoelace. The other produced exactly three tomatoes, all of which I ate standing barefoot by the balcony door. They were warm from the sun. I’d planned to put them in a salad, but by the time I got back to the kitchen there was nothing left to chop.
+What I’d forgotten was that I’d closed port 80 on the router after issuing the original certificate. Certbot could listen just fine; Let’s Encrypt couldn’t reach it. Renewal failed, and because I’d used `&&`, the command to start Nginx never ran. My uptime monitor noticed before I did. The journal made the sequence painfully clear: one line saying Nginx had stopped, a timeout from Certbot, and then nothing.
 
-The basil, annoyingly, did fine. Once I stopped fussing over it, it grew enough that I started offering handfuls to my neighbor. Now I’m the person trying to get someone else to take an entire bunch of basil.
+I started Nginx manually and switched Certbot to webroot mode. Now Nginx serves the challenge files from a dedicated directory, and I forward port 80 so the challenge can actually reach it. Ordinary HTTP requests still redirect to HTTPS. After a successful renewal, a deploy hook checks the Nginx configuration and reloads it so it picks up the new certificate. There’s no stop command anywhere in the process.
 
-Next spring I’ll probably skip the radishes. The duck, obviously, is staying.
+I ran `certbot renew --dry-run` to check validation, then tested the reload hook separately. I also added a certificate-expiry alert, because an uptime check won’t tell me that renewal has quietly failed three times in a row.
+
+The part I’d missed wasn’t how to renew a certificate. It was deciding what should stay running when renewal failed.

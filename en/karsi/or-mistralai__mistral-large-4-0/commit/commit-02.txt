@@ -1,0 +1,3 @@
+Add pagination to user list
+
+Paginate the user listing to improve load times and usability when displaying large numbers of users.

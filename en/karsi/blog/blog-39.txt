@@ -1,9 +1,13 @@
-I'll be honest: when my alarm went off at 6:30 on Saturday, I seriously considered texting the food bank coordinator with a fake cold. I'm glad I didn't.
+Every engineer who joins us, or gets a fresh laptop, runs one command: ./bootstrap. For a long time, that command worked perfectly on exactly one machine: the one belonging to whoever last edited it. Here is how we stopped that from happening.
 
-I showed up in a hoodie and a sleepy fog, got handed a pair of gloves and a hairnet (very glamorous), and was pointed toward a mountain of donated cans. My job for the first few hours? Sorting. Beans with beans, soup with soup, and anything expired into a sad little bin. It sounds boring, but there's something weirdly satisfying about it, like a giant real-life puzzle.
+First, we test it the way it is actually used: from nothing. Every night, CI starts a clean macOS runner and a clean Ubuntu container, clones the repository and runs the script end to end. If it fails, the on-call engineer for developer tooling gets a ticket the next morning. A setup script that only runs when someone new arrives breaks silently; one that runs every night breaks loudly and early.
 
-The best part was the people. There was Linda, a retired teacher who's volunteered every week for nine years and still hums while she works. And a college kid named Marcus who kept the whole line laughing with terrible dad jokes.
+Second, we pin everything. Language runtimes, the database version and command-line tools all come from a single versions file that the script reads. "Install the latest" was the source of most of our surprises, because the latest version on Tuesday is not the latest on Friday.
 
-After lunch, we packed boxes for families picking up that afternoon. Watching a mom load groceries into her car while her toddler waved at us through the window kind of got me right in the chest.
+Third, the script is idempotent. Running it twice should do no harm, and running it on a half-finished setup should finish the job. That lets people rerun it after an update instead of debugging by hand, and it makes failures much less frightening.
 
-I went home tired, sore, and smelling faintly of cardboard. Totally worth it. I've already signed up for next month, and this time I'm not even thinking about that fake cold.
+Fourth, we make it check before it acts. The script begins by printing what it found: operating system, chip architecture, available disk space, shell. When something does go wrong, the first lines of output usually explain why, and bug reports arrive with that context attached.
+
+Finally, every new hire is a tester. On their first day, they run the script while we sit beside them, and anything confusing becomes a pull request, often their first one. Fresh eyes notice the steps the rest of us stopped seeing years ago.
+
+None of this is clever. It just treats onboarding as a feature that deserves tests.

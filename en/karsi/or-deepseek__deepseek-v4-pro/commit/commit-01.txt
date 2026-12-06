@@ -1,0 +1,3 @@
+Fix server error on empty password in login form
+
+The login page was returning a server error when the password field was left empty. The form now validates the input and shows a warning, preventing the error and improving feedback.

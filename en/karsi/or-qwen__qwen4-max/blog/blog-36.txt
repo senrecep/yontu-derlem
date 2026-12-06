@@ -1,0 +1,9 @@
+Last Saturday I spent three hours in the basement meeting room of my local library teaching Python to eleven people who had never opened a terminal. I had prepared forty slides. I used six.
+
+The first hour went to installation, and I had budgeted fifteen minutes for it. Three laptops were Chromebooks. One woman's account didn't have administrator rights because it was her daughter's old machine. A man in his sixties had downloaded the installer twice and couldn't find either copy. By the time everyone had a working interpreter, I'd learned that "just install Python" is the single most hostile sentence in beginner documentation. Next time: browser-based editor, no setup, install later as homework for the people who want it.
+
+The second thing I learned is that I speak a dialect nobody in that room spoke. I said "string" and watched faces go polite and blank. I said "run it" and realized nobody knew whether that meant pressing something, typing something, or waiting. When I switched to "put the words in quotes so the computer knows they're words," a woman named Pat said, "Oh — so it's like telling a child exactly what to do, and it will do exactly that, even the stupid parts." That was a better explanation than mine, and I stole it for the rest of the afternoon.
+
+The third thing surprised me. I'd planned a careful progression toward a small number-guessing game, and people kept derailing it — deliberately. Someone wanted the game to insult you when you lost. Someone else wanted it to lie about whether you were close. Every sidetrack was a variable, a conditional, or a loop, and they learned them faster because they wanted the joke to land.
+
+I finished tired and slightly embarrassed about my slides. Nine people left with something that ran. Two asked where to go next, and I didn't have a good answer ready. That's the homework I actually need to do.

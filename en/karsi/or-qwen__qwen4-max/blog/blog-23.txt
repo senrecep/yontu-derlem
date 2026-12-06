@@ -1,0 +1,13 @@
+Our first remote session with a farmer in the uplands lasted eleven minutes. The video froze, the screen share became a grey rectangle, and we lost her audio in bursts. We had planned forty minutes and eight tasks. We completed two.
+
+We had recruited well and designed the session badly — around our own office bandwidth rather than hers. Here is what we have changed since.
+
+We now treat video as optional and audio as the backbone. We ring the participant's phone, which works when nothing else does, and ask them to open the service on their own device and talk us through it. We follow the same journey on a test handset so we can ask precise questions without seeing their screen. We lose some detail, but we gain a session that finishes.
+
+We send links by text message the day before, not attachments and not app installs. Nothing in the session should require a download. We keep prototypes light, and we throttle our own connection to a slow 3G profile before every round so we feel the wait our participants feel.
+
+We also plan for interruption. We agree a signal-friendly time, sometimes a walk to the end of the lane. We reimburse mobile data as standard, because testing our service should never cost someone credit. Two of us join: one asks questions, one writes. We ask permission to record and fall back on notes when the line will not carry a usable recording. If the call drops, we ring back rather than reschedule, and we shorten our task list to the three things we most need to know.
+
+The findings have been worth the awkwardness. We watched a session time out while a participant waited for a confirmation text. We saw someone abandon a photo upload after ninety seconds and assume they had broken something. Neither problem appears on office wifi.
+
+Slow connections are not an edge case; for many of the people we serve they are the normal condition. We cannot fix rural coverage, but we can stop designing and testing as though it were already solved.

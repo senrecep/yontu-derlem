@@ -1,0 +1,3 @@
+Fix numeric sorting of the admin table price column
+
+Prices were compared as text, so values such as 10 sorted before 2. Compare the column as numbers instead.

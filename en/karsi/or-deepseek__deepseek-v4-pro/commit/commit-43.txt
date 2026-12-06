@@ -1,0 +1,5 @@
+config loader: report line number on syntax error
+
+The configuration loader now includes the line number in the error
+message when a syntax problem is detected, making it much easier to
+locate and fix the offending line.

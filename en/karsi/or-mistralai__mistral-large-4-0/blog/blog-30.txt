@@ -1,0 +1,7 @@
+When I first wanted to contribute to open source, I assumed I needed to ship a complex feature or fix a critical bug. I stared at the issue tracker for weeks, feeling like an impostor among contributors who seemed to speak fluent architecture. Then I noticed a "good first issue" label sitting on a documentation typo. It seemed almost too small, but I picked it up anyway.
+
+That tiny pull request changed how I approach unfamiliar codebases. Fixing that typo forced me to clone the repository, get the development environment running, and actually read the README instead of just skimming it. To verify the fix made sense, I had to trace the function it referenced, which led me down a rabbit hole of modules I would never have opened otherwise. Documentation isn't just text floating in a vacuum; it's a map of the code, and correcting the map requires you to walk the territory.
+
+Since then, I've used documentation as my entry point into several projects. I've clarified setup instructions that confused me, added missing code comments where the logic jumped, and fixed broken links that had rotted over time. Each small change demanded that I run the tests, understand the build process, and grasp how the pieces fit together. Maintainers welcomed these contributions warmly, and those early interactions built the trust I needed to tackle larger features later.
+
+If you're staring at a project you admire but don't know where to start, look at the docs. You'll learn the codebase faster than you expect, and you'll leave it a little clearer for the next person.

@@ -1,0 +1,3 @@
+Add --version flag to CLI
+
+Print the current version and exit, allowing users and scripts to easily identify which version of the tool is installed.

@@ -1,0 +1,11 @@
+Whenever I want to understand a large open-source project, my instinct used to be finding a "good first issue" and diving straight into the core logic. More often than not, this ended in frustration. Staring at thousands of interconnected files without context felt like trying to decipher an unfamiliar dialect.
+
+Recently, I changed my strategy: I start by reading the documentation and looking for things to fix.
+
+It sounds unglamorous, but it is the most effective on-ramp I have discovered. Documentation is the public contract of a codebase. When I read it actively, running through tutorials step by step, I almost always stumble across something outdated—a deprecated flag, a broken link, or a configuration setting that changed two releases ago.
+
+Fixing that outdated snippet forces me into the source code with a clear, narrow scope. To ensure my correction is accurate, I must trace how the code actually behaves. I grep the repository for the setting, find the parser, follow where it flows into the application, and verify the current output. Suddenly, I am reading the source code with a specific mission rather than wandering blindly through directories.
+
+This approach also introduces me to the project's contribution workflow. Submitting a doc fix lets me set up the local environment, test the CI pipeline, and interact with maintainers on a low-stakes pull request. Maintainers appreciate clear documentation, so these PRs are usually reviewed quickly and warmly.
+
+By the time my second or third documentation PR merges, the project no longer feels like an impenetrable black box. I know how the pieces fit together, where the entry points live, and I finally have the context needed to tackle real features.

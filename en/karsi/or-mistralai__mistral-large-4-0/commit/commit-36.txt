@@ -1,0 +1,3 @@
+Exit with error when nightly backup hits full disk
+
+When the destination disk ran out of space, write operations failed but the script still returned exit code 0, causing cron and monitoring to treat the nightly job as successful even though no backup was written. The script now detects the full-disk error and exits with a non-zero status so the failure is properly reported.

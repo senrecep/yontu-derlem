@@ -1,0 +1,11 @@
+For the past four years, my writing lived on a hosted platform. It was convenient at first: clean defaults, zero setup, and a built-in audience. But over time, the friction crept in. The interface kept shifting, intrusive popups begged visitors to download an app, and the looming threat of paywalls made me uncomfortable sharing links with colleagues. I realized I was building an audience on rented land, optimizing someone else’s metric instead of prioritizing my readers.
+
+Last weekend, I finally pulled the plug and migrated everything to a static site generator.
+
+The switch feels like coming home. My workflow is now entirely developer-native. Every post is a plain Markdown file sitting in a Git repository. When I push a commit to the main branch, a GitHub Action triggers a build, and my static assets deploy to the edge via Cloudflare Pages in less than twenty seconds. There are no databases to maintain, no runtime security vulnerabilities to patch, and no bloated tracking scripts slowing down page loads.
+
+Migrating the archive wasn't completely painless. Exporting years of posts meant dealing with messy, platform-specific HTML and broken image links. I spent a Saturday afternoon writing a quick Python script to sanitize the frontmatter and re-download assets locally. But that effort paid off immediately. The moment I ran the local development server and saw my digital garden render in milliseconds, the frustration evaporated.
+
+More than the blistering speed, what I cherish most is the sense of ownership. I control the styling, typography, and data. There are no banners demanding an email address, no algorithms deciding who gets to see my thoughts, and no corporate pivot that can erase my archive overnight.
+
+If you have been putting off building your own independent corner of the web, consider this your sign. It is remarkably liberating to reclaim your words.

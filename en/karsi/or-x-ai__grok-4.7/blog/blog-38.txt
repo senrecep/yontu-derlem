@@ -1,0 +1,13 @@
+We have published a decade of historical earthquake records as a downloadable dataset. The data covers seismic events recorded between 2014 and 2023, cleaned and structured so that researchers, journalists, local authorities and members of the public can use it without specialist tools.
+
+The original records lived in several systems. Formats differed, station codes were inconsistent, and some fields were missing or duplicated. Timestamps were stored in more than one timezone. Magnitude scales were not always labelled. Before we could publish, we had to make the data consistent, documented and safe to release.
+
+We started by mapping every source field to a single schema. We standardised event identifiers, converted all times to Coordinated Universal Time, and recorded the original timezone where it was known. We reconciled duplicate reports of the same event, keeping the most complete reading and noting where sources disagreed. We checked coordinates against known station locations and flagged records that fell outside plausible bounds. We did not invent missing values. Where a field could not be recovered, we left it blank and explained that choice in the documentation.
+
+Quality checks ran on every batch. We compared event counts month by month with the source systems, reviewed outliers with seismology colleagues, and sampled records by hand. A small number of events remain marked as provisional because the underlying measurement was itself uncertain. Those flags travel with the data so users can decide how to treat them.
+
+The dataset is available as CSV and as a compressed archive, with a data dictionary, a changelog and a short guide to known limitations. Each file has a checksum. We will update the series when new historical material is recovered or when we correct an error. Corrections will be versioned so that work based on an earlier release can be reproduced.
+
+Publishing this data is part of our commitment to make public information easier to find and reuse. Earthquake records inform building standards, emergency planning and public understanding of risk. They should not sit in formats that only a few teams can read.
+
+If you use the dataset, we would like to hear what you found difficult and what you built. Feedback will shape the next release and the way we publish related environmental records.

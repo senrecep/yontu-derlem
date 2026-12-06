@@ -1,0 +1,9 @@
+Last week, we hit pause on our regular sprint cycles across platform, product, and data engineering to host our quarterly hack week. With our daily backlogs temporarily shelved, the mandate was simple: form cross-functional teams, tackle ambitious problems, and ship a working prototype within four days. 
+
+The energy across our engineering hubs was palpable from day one. Breaking out of our standard silos led to surprising partnerships—backend engineers teamed up with mobile developers, while our infra team collaborated with UI specialists. Everyone was free to pursue passion projects that usually get deprioritized during typical feature delivery, ranging from internal developer tooling to bold, customer-facing AI prototypes.
+
+By Friday afternoon, we gathered for demo day. Seeing what four days of uninterrupted focus could produce reminded us of the sheer creative power our teams possess. In total, we saw fourteen demos, and the results exceeded our expectations. 
+
+First was an automated pull-request review bot powered by a lightweight LLM that catches subtle security vulnerabilities before CI even runs. Another group built a shared design-system visualizer that cuts front-end scaffolding time in half. But the standout project was a predictive caching layer for our core query engine, hacked together by a mixed squad of data and infrastructure engineers, which reduced latency by 35% in staging benchmarks.
+
+Beyond the working software, the true win was cultural. Hack week reminded us how quickly we can move when we strip away process and let engineers follow their curiosity. Three of the projects are already moving directly onto our Q3 production roadmap, while others provided valuable architectural insights for future platform initiatives. Giving ourselves the space to experiment didn’t just spark innovation; it reaffirmed our collaborative DNA. We are already counting down the days until the next one.

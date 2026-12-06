@@ -1,0 +1,13 @@
+For three years, our order data moved once a night. At 02:00, a batch job swept the orders table for rows changed since the previous run, then pushed them to the warehouse, the search index, and the fulfilment service. It was simple, cheap, and for a long time genuinely good enough.
+
+Then the business got faster. Same-day delivery meant a status could go from placed to delivered inside a single batch window, and our support tooling would show none of it. Agents were reading yesterday's orders to customers who were watching a courier on a map. Worse, the job's failure mode was silence: if it died at 02:14, we found out when someone asked why the dashboard hadn't moved.
+
+The watermark was the quieter problem. Selecting on `updated_at` assumes commits land in timestamp order, and under load they don't. A transaction that started before the cutoff but committed after it was skipped forever. We patched this with overlapping windows and deduplication, which is to say we were slowly rebuilding a stream with extra steps.
+
+So we inverted it. Now every state transition writes an order event to an outbox table in the same transaction as the order itself, and a relay publishes it to a Kafka topic partitioned by order ID. Consumers — search, fulfilment, analytics, notifications — subscribe independently and keep their own offsets. Adding a consumer no longer means editing a 900-line nightly script and hoping we don't break someone else's load.
+
+The costs were real. We had to make every consumer idempotent, keyed on order ID and version, because at-least-once delivery means duplicates on retry. We had to version our event schema and resist the temptation to treat it as an internal detail. Debugging moved from one log file to consumer lag across six services.
+
+We also kept one nightly job: a reconciliation pass that diffs each projection against the orders table and repairs drift. Batch turned out to be an excellent safety net and a poor transport. P95 propagation is now about 1.4 seconds instead of up to 24 hours, and staleness is a metric we alert on rather than a surprise we discover.
+
+If your nightly job is mostly a workaround for not having change events, we'd suggest reading the watermark logic closely. Ours was telling us what to build for months before we listened.

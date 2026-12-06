@@ -1,0 +1,8 @@
+Replace legacy payment module with new provider
+
+Remove the deprecated payment module and integrate the new provider for
+all payment processing. The old module is no longer maintained, lacks
+security patches, and cannot support required payment methods or current
+compliance standards. The new provider ensures ongoing PCI compliance,
+offers more robust error handling and transaction reliability, and
+eliminates the maintenance burden of the legacy codebase.

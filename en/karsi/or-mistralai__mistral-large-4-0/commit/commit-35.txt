@@ -1,0 +1,3 @@
+Persist sidebar collapsed state
+
+Remember the sidebar's collapsed state across page reloads and sessions.

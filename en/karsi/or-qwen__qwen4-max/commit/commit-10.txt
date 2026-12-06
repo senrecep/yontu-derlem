@@ -1,0 +1,13 @@
+Fix incorrect rounding of tax amount on invoice PDFs
+
+Reported by a customer whose invoice PDF showed a tax line one cent
+below the total displayed in the web UI. Rebuilding their invoice
+locally reproduced it: the PDF renderer truncated the tax value to two
+decimal places instead of rounding it, so any amount whose third decimal
+was 5 or greater came out too low. The stored value and the on-screen
+total were correct; only the PDF output was affected.
+
+The tax amount is now rounded half-up to two decimals before formatting,
+using the same helper as the invoice totals so both views agree. Added a
+regression test covering the reported amount and a half-cent boundary
+case.

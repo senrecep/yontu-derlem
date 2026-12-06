@@ -1,0 +1,3 @@
+Remove unused helper functions
+
+These helpers are no longer referenced anywhere in the codebase.

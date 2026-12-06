@@ -1,0 +1,13 @@
+Today we are publishing the source code of Contract Companion, the internal tool our teams use to buy low-value goods and services, under the MIT licence. The repository is public, the issue tracker is open, and we would like your help.
+
+We built it three years ago because procurement requests were arriving as email attachments and being tracked in spreadsheets. It now handles supplier checks, approval routing, spend categorisation and a searchable record of every purchase below our delegated threshold. Around 1,400 colleagues use it each month, and the median time from request to approval has fallen from nine days to two.
+
+None of that is unique to us. Every organisation with a finance function has some version of this problem, and several other departments have told us they are solving it again from scratch. Publishing the code is the cheapest way we know to stop paying for the same work twice. It also lets people outside our organisation read what we have built, question our assumptions and notice the things we have stopped seeing.
+
+In the repository you will find a Python and Postgres application, a documented API, a test suite with about 80 per cent coverage, and a Docker Compose setup that seeds fake data so you can run everything locally in a few minutes. We removed credentials and internal hostnames before publishing, and rewrote the commit history, so no real supplier or pricing data is included. Our architecture decisions are recorded as short notes in docs/adr.
+
+If you would like to contribute, start with CONTRIBUTING.md and the issues labelled "good first issue". We are especially interested in accessibility fixes, stronger tests around approval routing, and translations. Please open an issue before a large pull request so we can agree the approach first. We cannot promise to merge everything: we still run this service for our own users, and some changes will not fit. When we say no, we will explain why.
+
+Please do not report security vulnerabilities in public issues. Follow the process in SECURITY.md; we acknowledge reports within two working days.
+
+We know that publishing code is not the same as building a community, and we would rather earn contributors than announce them. If you work on procurement, finance or public sector tooling, clone the repo, run it, and tell us where it falls over. We will be in the issues, and we would genuinely like the company.

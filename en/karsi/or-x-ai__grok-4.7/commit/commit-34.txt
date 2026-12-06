@@ -1,0 +1,7 @@
+fix: update YAML parser dependency to address security advisory
+
+The pinned YAML parser is covered by a security advisory. Older releases
+can be abused when parsing untrusted input, including unsafe object
+construction and denial-of-service via deeply nested or highly
+repetitive documents. Move to a patched release so configuration and
+document loading no longer depend on the vulnerable version.

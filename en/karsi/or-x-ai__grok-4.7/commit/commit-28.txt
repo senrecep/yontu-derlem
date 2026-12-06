@@ -1,0 +1,3 @@
+Fix settings form losing unsaved changes on tab switch
+
+Keep the form state when switching tabs so edits are not discarded before save.

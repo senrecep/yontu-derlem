@@ -1,0 +1,5 @@
+There is a two-way mirror currently leaning against my guest room wall, silently judging me. Back in October, in a burst of caffeinated ambition, I decided I was going to build a custom smart mirror. You know the ones: you brush your teeth while a glowing display subtly shows the morning weather, your calendar, and maybe an inspiring quote. 
+
+The parts arrived fast. I had the Raspberry Pi, an old monitor stripped bare of its plastic casing, and grand plans to build a sleek wooden frame. For one glorious weekend, I was a digital craftsman. I even got the software running, happily watching the little clock interface tick away next to my soldering iron. 
+
+Then I hit a minor snag with the power wiring, stepped away "just for a few days," and... that was six months ago. Now it’s basically an expensive, dusty monument to my fleeting optimism, quietly mocking me whenever I grab a clean towel. Will I ever finish it? Probably not. But I suppose it still technically works as a regular mirror, so let’s call it an accidental success.

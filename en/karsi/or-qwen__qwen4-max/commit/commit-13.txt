@@ -1,0 +1,4 @@
+Tighten lint rules and fix the resulting warnings
+
+Raise the strictness of the lint configuration and resolve every new
+warning surfaced by the updated rules.

@@ -1,0 +1,5 @@
+Replace logging library with standard library logger
+
+Using the standard library logger eliminates an external dependency, simplifies the
+build and deployment process, and reduces the attack surface. The standard logger
+now covers all required functionality, making the extra abstraction unnecessary.

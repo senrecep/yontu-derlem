@@ -1,0 +1,11 @@
+We are planning to close our legacy email notification service, and we want to do it without losing the people who rely on it. The service has carried important updates for years, but it is costly to run, difficult to change, and no longer meets the standards we set for accessibility, reliability and data protection. Closing it is the right decision. Doing that carelessly would not be.
+
+Our first step is to understand who still uses the service and why. We are reviewing subscription records, open rates and the types of messages people receive. We are also speaking with teams that send notifications and with a sample of subscribers. We need to know which messages are still valued, which have become noise, and which could be delivered better through newer channels we already operate.
+
+We will not simply switch the service off and hope people find us again. Where a subscriber has a clear ongoing need, we will offer a direct route to an equivalent service before the old one ends. That might be an account-based notification, a different email list with clearer purpose, or a page they can check when they choose. We will explain the change in plain language, say what will stop, what will continue, and when. We will give people enough time to act, and we will remind them more than once.
+
+We are treating consent carefully. We will not move people onto a new list unless we have a sound basis to do so, and we will make it easy to opt out. We will also remove stale addresses and stop sending messages that no longer serve a purpose. Keeping subscribers is not the same as keeping every address on an old database.
+
+Throughout the transition we will measure what happens. We will track how many people take up the new route, how many ask for help, and how many we lose. If the numbers show that our plan is not working, we will adjust the timetable and the support we offer. We will publish what we learn so other teams can reuse it.
+
+Shutting down a legacy service is part of looking after a digital product responsibly. Our aim is a smaller, clearer set of notifications that people still trust, and a clean end for a system that has done its job.

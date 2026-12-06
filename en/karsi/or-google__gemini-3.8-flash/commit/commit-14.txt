@@ -1,0 +1,3 @@
+Prevent duplicate discount code application on cart page
+
+Fixes an issue where users could apply the same discount code multiple times on the cart. Added a validation check to ensure a coupon is not already applied before recalculating the cart totals.

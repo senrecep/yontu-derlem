@@ -1,0 +1,9 @@
+Three months ago, my library had forty stars and a handful of users I knew by name. Then a popular YouTuber mentioned it in a tutorial, and overnight it hit four thousand stars. I woke up to two hundred notifications, forty new issues, and a pull request that rewrote half the core API. That single week taught me more about software maintenance than three years of building features ever had.
+
+The first lesson was that popularity doesn't scale your time—it scales other people's expectations. Suddenly strangers were filing issues at 3 AM demanding new features, and I felt guilty for not responding immediately. I learned to label issues religiously, write a proper contributing guide, and, crucially, to close what I couldn't realistically maintain. Saying "no" or "not right now" turned out to be a feature, not a bug.
+
+Second, documentation became my first line of defense. Most of the frustrated issues weren't actually bugs; they were misunderstandings about how the edge cases worked. I spent a weekend writing examples instead of code, and the noise dropped by half almost immediately.
+
+Third, I had to let go of ownership. I merged my first community PR last month—something I would have rewritten myself a year ago—and it was objectively better than my version. The library stopped being mine and started being ours.
+
+Burnout is real, even for small projects. I now batch my maintenance to Sunday afternoons and mute notifications on weekdays. The code is still just a hobby, but the responsibility feels real. If you're maintaining something that's growing faster than you expected: protect your energy, document ruthlessly, and remember that a stable "no" is always kinder than a burnt-out "maybe later."

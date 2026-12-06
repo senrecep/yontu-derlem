@@ -1,0 +1,13 @@
+We redesigned our appointment booking page because people were struggling to finish the task. Calls to our contact centre and comments in user research told us the same thing: the old page asked for too much information too early, and the next step was not always clear.
+
+Before we launched the new design, we agreed what “helped people” would mean. We did not want a page that looked cleaner but left people stuck. We set three measures: more people completing a booking, fewer people abandoning the form, and fewer people needing to call us for help. We also looked at whether people could understand what they needed to bring to their appointment.
+
+We measured this in two ways. First, we ran moderated research with people who had recently tried to book. We watched them use both the old page and the new one, and we asked them to think aloud. Second, we compared live service data for four weeks before the change and four weeks after, using the same entry points and excluding known outages.
+
+The research showed that people found the new page easier to follow. They understood why we asked for each piece of information, and they were more confident they had chosen the right appointment type. A few people still hesitated over the date picker, so we noted that as a follow-up rather than treating the redesign as finished.
+
+The data supported what we saw in research. Completion rose from 62% to 74%. The share of people who left the page without booking fell from 31% to 19%. Calls about booking problems fell by about a fifth in the same period. Time on the page did not drop much, which we expected: some people read the clearer guidance instead of rushing and making mistakes.
+
+We were careful not to claim that the redesign caused every change. Other teams improved reminder emails during the same month, and seasonal demand shifted. We checked the figures by appointment type and channel so one busy service did not skew the result. The pattern held.
+
+Measuring help meant looking at outcomes for people, not just at a launch date. We will keep watching completion, drop-off and contact-centre contacts, and we will test the date picker with more users before we call this work done.

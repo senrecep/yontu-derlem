@@ -1,0 +1,13 @@
+When we launched our new benefits eligibility screener, we knew accessibility was a top priority. After all, the tool is designed to help people find out which benefits they might be able to claim, including those who may have disabilities or rely on assistive technology. To ensure it worked for everyone, we carried out usability testing with screen reader users.
+
+Our research team recruited five participants who use screen readers on a daily basis. We asked them to complete common tasks: entering personal information, answering questions about their circumstances, and understanding their results. Early in the sessions, it became clear that while the screener was technically accessible, there were significant usability barriers.
+
+One major issue was with dynamic content. When users selected certain options, new questions appeared further down the page. Screen readers often stayed at the top or jumped to unexpected places, leaving users disoriented. We realised we needed to manage focus carefully, moving users to newly revealed content when they made a selection.
+
+Another problem was the results screen. After completing the questions, users were presented with a list of benefits they might be eligible for. But the results were not announced automatically. Users had to navigate through several headings to find the summary, and some missed it altogether. We fixed this by adding an ARIA live region that reads out the number of benefits identified, and by restructuring the page so the main result is the first thing they encounter.
+
+Error messages also caused confusion. Our inline validation displayed error text next to fields, but it wasn’t associated programmatically. Screen reader users didn’t hear the error when they moved away. We added descriptive error IDs linked to fields via aria-describedby, and ensured the error summary at the top of the page notified users with an alert role.
+
+We also improved our form labels. Some fields used placeholder text as labels, which disappeared when users started typing. This made it hard for screen reader users to review their answers. We replaced placeholders with persistent visible labels, and used fieldset and legend elements for groups of radio buttons.
+
+The rounds of testing and iteration were invaluable. Each fix we made improved the experience not only for screen reader users, but for everyone. Since making these changes, we’ve seen a noticeable increase in completed applications from assistive technology users. It was a powerful reminder that accessibility is not a box to tick, but an ongoing process of learning and improving.

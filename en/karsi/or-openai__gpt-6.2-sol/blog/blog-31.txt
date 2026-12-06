@@ -1,7 +1,9 @@
-Last Friday, I had a few old friends over for board games. I’d cleared the kitchen table, but within ten minutes it was covered in coats, chips, and the contents of three game boxes nobody remembered bringing.
+We used to treat turning a feature flag on for everyone as the end of a rollout. Then we’d open the code six months later and find two paths, two sets of tests, and no one who remembered whether it was safe to delete either. Now we treat flag removal as part of shipping the feature.
 
-We started with a game we used to play in college. I insisted I remembered the rules, then confidently explained a rule from an entirely different game. Maya let me finish before silently sliding the booklet across the table. This is why it’s good to have friends who’ve known you for fifteen years.
+When we add a release flag, we record its owner, what it controls, and when we expect to remove it. We also open a cleanup ticket and link it from the rollout ticket. We do this in the same pull request that introduces the flag, while we still remember which code is temporary. If we can’t name an owner or describe what would let us remove the flag, we reconsider whether we need it.
 
-At some point, we got so caught up debating which of our old neighbors had kept a canoe in his living room that we forgot whose turn it was. (It was mine.) Dan won in the end, despite spending most of the evening making salsa runs to the kitchen.
+During rollout, we test both paths and check the metrics that would tell us to pause or roll back. Once we reach full rollout, we keep the flag through a short observation window. If the new behavior is stable and we no longer need the old path for rollback, we remove the flag checks and the old implementation, then simplify the tests around the behavior we’re keeping. We wait until that change is deployed everywhere before deleting the flag from our config system. Otherwise, a still-running version could fall back to a default we didn’t intend.
 
-I’d meant to kick everyone out by eleven because I had errands in the morning. Instead, we made toast at midnight and played one more round. The next morning, I found a little wooden sheep under my chair and sent a picture to the group chat. Maya asked if I’d finally read the rules.
+We review overdue flags in our weekly engineering sync. A missed date isn’t an instruction to delete a flag blindly; it’s a prompt to ask what’s blocking removal. Sometimes we need another week of data. Often we just need to pick up the cleanup ticket. We track longer-lived controls, like operational kill switches, separately so they don’t get mistaken for forgotten rollout flags.
+
+Our rule is simple: full rollout means our users have the feature. Cleanup means we’re done shipping it.

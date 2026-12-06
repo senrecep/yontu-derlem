@@ -1,0 +1,11 @@
+For years, our earthquake monitoring archive sat in filing cabinets and PDFs—ten years of seismic readings that told the story of our region's tectonic activity but were practically unusable for analysis. Last year, we decided to change that. We've now cleaned, standardized, and published a full decade of historical earthquake records as an open dataset anyone can download.
+
+The raw data came in dozens of formats. Early records existed only as scanned reports; later years mixed spreadsheets with database exports that used different column names for the same field. Magnitudes were recorded on different scales, timestamps used inconsistent time zones, and some entries contained typos that would have skewed any trend analysis. Our first step was digitizing the remaining paper records using optical character recognition, then manually reviewing every entry to catch the errors machines missed.
+
+Next, we built a consistent schema. We converted all magnitudes to the moment magnitude scale, standardized timestamps to UTC, and geocoded coordinates to a single projection. Where data was missing, we marked it explicitly rather than leaving blanks that could be misread as zeros. We also added metadata explaining collection methods, sensor upgrades over the decade, and known gaps in coverage.
+
+Validation took the longest. We cross-checked our cleaned dataset against international seismic catalogues and found agreement rates above 98% for events above magnitude 3.0. For smaller events, we documented detection thresholds so users understand the limits of the data.
+
+The dataset is now available as CSV and JSON downloads, with a data dictionary and API access for programmatic queries. We've published it under an open license so researchers, urban planners, and curious citizens can use it freely.
+
+This wasn't just a technical exercise. Emergency planners can now model risk with real historical patterns; teachers can use actual local data in classrooms; and journalists can hold us accountable with verifiable numbers. By turning a decade of archived records into structured, downloadable data, we've made our seismic history transparent and useful. We'll keep updating the dataset quarterly and welcome feedback on what else you'd like to see included.

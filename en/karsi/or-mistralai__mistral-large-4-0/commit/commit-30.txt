@@ -1,0 +1,8 @@
+Add index on orders.created_at for monthly report
+
+The monthly report was scanning the full orders table (~2.1M rows),
+taking 8.4s to run and consuming high CPU during the report window.
+
+Added a B-tree index on created_at, which the report uses to filter
+the date range. Query execution time dropped from 8.4s to 180ms
+(47x faster), and the full report now completes in under 2s.

@@ -1,0 +1,11 @@
+When we design public services, we must design for everyone—not just people with ultrafast urban broadband. Recently, our team conducted remote usability testing with participants living in remote rural communities across the country. Many of them rely on patchy 3G or erratic 4G mobile connections. Here is what we learned about running effective sessions when bandwidth is at a premium.
+
+First, we had to rethink our standard research toolkit. Bandwidth-heavy video conferencing tools simply do not work when a participant’s signal drops every few minutes. Live screen sharing often consumes whatever little capacity is available, freezing the prototype and frustrating the user. Instead, we separated the audio from the visual interaction. We conducted sessions over a standard mobile phone call while participants navigated the service on their handset.
+
+To observe what was happening without overwhelming their connection, we used lightweight, mobile-first tools that upload recordings asynchronously after the session. In cases where even that proved too demanding, we leaned entirely on think-aloud protocols: participants described what they saw, where they tapped, and what they expected to happen next. It required more active listening from our researchers, but it kept the interaction natural and low-stress.
+
+We also had to optimize our prototypes. We stripped out heavy assets, avoided external fonts, and tested page weight rigorously beforehand. If our prototype takes thirty seconds to load, the issue is not the user's connection—it is our design.
+
+These constraints proved invaluable. Observing how a service performs under genuine bandwidth constraints forced us to confront assumptions we often make from our well-connected desks. We saw how confusing partial page loads can be, how progress spinners fail silently, and how vital resilient session recovery is when data drops mid-transaction.
+
+Inclusive research requires meeting users where they are, on the infrastructure they actually use. By stripping back our research tech stack, we ensure that rural communities directly shape the public services they rely on.

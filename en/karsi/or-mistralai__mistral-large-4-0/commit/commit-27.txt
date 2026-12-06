@@ -1,0 +1,5 @@
+Fix Windows build by using portable path separator
+
+The build was broken because a '/' was hardcoded in the file path.
+Use os.path.join (or pathlib) instead so the correct separator
+is used on every platform, including Windows.

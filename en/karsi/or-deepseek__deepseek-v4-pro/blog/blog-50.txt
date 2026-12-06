@@ -1,0 +1,13 @@
+As our platform scaled, the volume of logs grew exponentially. What started as a simple debugging tool became a significant line item in our infrastructure budget. We needed to drastically reduce log storage costs without sacrificing the visibility we relied on for incident response and compliance.
+
+We began by analyzing our log usage patterns. It turned out that over 80% of our stored logs were never queried after the first 48 hours, and a large portion of them were verbose debug statements that carried little investigative value. This insight shaped our multi-pronged approach.
+
+The first and most impactful change was implementing tiered retention policies. We shifted hot storage (fast SSDs) to cover only the first two days of logs, where 95% of our debugging happens. After that, logs move to a compressed warm tier for 30 days, and finally to cost-efficient object storage for long-term archival. By tuning compression—using Zstandard with a custom dictionary trained on our log shapes—we achieved up to 70% size reduction before storing.
+
+Next, we tackled the volume problem at the source. We adopted structured logging across all services, which allowed us to enforce a strict schema. This meant we could sample or entirely drop certain high-cardinality, low-value fields. For example, we started sampling HTTP access logs: keeping 100% of 5xx errors and a fraction of 2xx requests. This cut our ingest rate nearly in half without harming anomaly detection.
+
+Another key lever was dynamic log verbosity. We built a lightweight feature-flag system that lets us temporarily bump up log levels on specific services during investigations, while keeping them at WARN or ERROR by default in production. This eliminated the need to run at INFO level "just in case."
+
+We also re-evaluated our log query patterns. By pre-aggregating metrics from logs and routing only unstructured events to the logging system, we reduced both the write and storage load. Using a columnar format for our cold storage further improved compression and allowed fast ad-hoc queries even on archived data.
+
+The result was a 62% reduction in our annual log storage and ingestion costs. More importantly, we retained full coverage for critical signals. Our incident response times didn't degrade because the right data was still readily available. This process taught us that log management isn't a set-and-forget task—it requires continuous attention, but the savings make it well worth the engineering effort.

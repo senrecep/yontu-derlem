@@ -1,0 +1,5 @@
+Add --version flag to command-line tool
+
+Users can now run the tool with --version to print the current version
+and exit, making it easier to check which build is installed and to
+report issues.

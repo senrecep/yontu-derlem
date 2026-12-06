@@ -1,0 +1,11 @@
+I've been running my blog on a hosted platform for the past three years, and while it served me well when I started out, I've finally made the leap to a static site generator. The decision wasn't made overnight, but once I committed, the migration felt almost cathartic.
+
+The appeal of owning my content completely won me over. On hosted platforms, you're at the mercy of algorithm changes and pricing shifts. With a static site, my words live in plain text files in a Git repository. I can deploy anywhere, version control every change, and sleep soundly knowing my writing isn't locked behind a proprietary system.
+
+Setting up the workflow took some adjustment. I chose Hugo for its speed, but the real learning curve was rethinking how I publish. Instead of clicking "publish," I now write in Markdown, run a build command, and deploy via git push. It sounds like more work, but it's liberating. I can draft locally, preview with a local server, and only push to production when I'm happy.
+
+Performance was another huge factor. My old platform's pages loaded sluggishly, weighed down by tracking scripts and database queries. Now my entire site is just HTML and CSS. Pages render in milliseconds, and readers on mobile connections definitely notice the difference.
+
+There were trade-offs, of course. Comments required a third-party service, and I lost the built-in analytics. But the control and simplicity are worth it. My hosting costs dropped to nearly zero, and I no longer worry about platform lock-in.
+
+If you're on the fence, my advice is simple: start small. Export your content, pick a generator that fits your style, and migrate gradually. You don't have to rebuild everything in a weekend. The peace of mind from knowing your blog is truly yours makes every minute of setup worthwhile.

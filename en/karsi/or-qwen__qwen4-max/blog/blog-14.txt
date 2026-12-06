@@ -1,0 +1,15 @@
+Last month we moved our residential building permit application online. It replaces a five-page paper form that people printed, filled out by hand, and carried to the permit counter on the second floor of City Hall, weekdays between 8:30 and 4. We launched quietly, without a press release, so we could fix problems before the volume arrived.
+
+We began with research rather than software. We interviewed 24 applicants — homeowners replacing a deck, contractors filing several permits a week, and the staff who check every submission. Two things came up again and again: people did not know which questions applied to them, and they had no idea what happened after they handed the form over.
+
+So the online service asks a few short questions first, then shows only the sections that apply. We rewrote the form in plain language, replacing terms like "lot coverage" and "setback" with explanations and examples. We tested every label with real applicants before we built anything.
+
+Applicants can save a draft and come back to it, upload plans from a phone on a job site, and check the status of their application without calling us. Staff see the same status, which has already reduced the "where is my permit?" calls to the counter.
+
+We kept the paper route open. Some people will always prefer it, and some do not have reliable internet or a device they are comfortable using for a long form. Counter staff now use the same online service alongside those applicants, so an in-person visit produces the same digital record as an online one. Assisted support is part of the service, not a fallback we apologise for.
+
+We tested with screen readers and keyboard-only navigation, and checked colour contrast, focus order and error messages. Accessibility was part of the build, not a review at the end.
+
+The early numbers are modest but encouraging: most applications now arrive complete, which means fewer return trips for applicants and less rework for staff. We are watching closely where people abandon the form, and we will publish what we find, including the parts that are not working.
+
+Next we are looking at the small commercial permit, which shares much of the same information but a longer review path. If you have used the new service, we would genuinely like to hear from you.

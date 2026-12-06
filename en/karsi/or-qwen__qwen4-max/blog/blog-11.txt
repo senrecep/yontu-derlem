@@ -1,0 +1,13 @@
+Our river gauges have reported levels every fifteen minutes for decades. Until last spring, most of that data reached the public through a page of tables we rebuilt each hour, and through a warning service aimed at people already at risk. In March we published the readings as an open API: no key, no registration, an open licence, and a documented rate limit.
+
+We expected the usual users — researchers, a few consultancies, other government teams. Those arrived. What we did not expect was how quickly the API found its way into places we would never have thought to build for.
+
+A rowing club built a small screen for its boathouse showing whether the stretch was safe to go out on. Flood wardens who had been phoning our duty officers started checking levels on their phones at 3am. A geography teacher set her class the task of charting a fortnight of rainfall against the response downstream. Someone wired the readings to a bell in a village hall. We still don't know quite how.
+
+The most useful thing we learned came from a canoe club that emailed to ask why a gauge had reported the same number for nine hours. It hadn't frozen. The sensor had failed, and we were serving the last good value without saying so. We added a quality flag and an observation timestamp to every reading, and documented what a null means. That change took a day and mattered more than anything else we shipped that quarter.
+
+We also learned that stability is the feature. People build on field names, not on our intentions. When we renamed a parameter during a tidy-up, three dashboards broke and we heard about all of them within a week. We reverted it, wrote a deprecation policy, and started a mailing list so changes are announced before they happen rather than after.
+
+Not everything is settled. We are still working out how to express uncertainty in a way that a boathouse screen and a hydrologist can both use, and how to keep the service honest during the storms when traffic rises tenfold and the data matters most. We have also had to be clearer about what a gauge reading is not: it is a measurement at a point, not a statement about whether anyone's kitchen is about to flood.
+
+But the direction feels right. We publish the readings once, in the open, with enough documentation to be trusted and enough warning to be depended on. Other people decide what they are for, and they are better at that than we are. That is a more sensible division of labour than us guessing.

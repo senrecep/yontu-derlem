@@ -1,0 +1,11 @@
+Exactly one year ago, I pointed my MX records to a fresh Debian VPS, determined to reclaim my digital sovereignty. Armed with Postfix, Dovecot, and an unhealthy amount of developer hubris, I declared independence from the email oligopoly. Today, I officially updated those records to point toward a managed provider, admitting defeat.
+
+Setting it up was actually the fun part. Nailing the configuration syntax, generating SSL certificates, and fine-tuning Rspamd felt like pure engineering. When I finally earned that coveted 10/10 score on Mail-Tester—with pristine SPF, DKIM, and DMARC alignments—I felt invincible. I was convinced that self-hosting email had an exaggerated reputation for difficulty.
+
+Then the slow grind of reality settled in.
+
+The first and most painful lesson was that email is no longer an open, federated protocol; it is an exclusive cartel. You can configure your stack strictly to specification, and Microsoft or Google will still silently drop your messages into the void simply because your clean IP address lacks an established “sending reputation.” I spent far more time filling out opaque deliverability forms and checking Spamhaus blocklists than I ever did writing actual code.
+
+The second lesson was the hidden cost of anxiety. An email server is not a hobby web app you can let crash over the weekend. Missed messages mean dropped opportunities, broken authentication flows, and stranded communications. Every time an important message didn't arrive instantly, I found myself obsessively tailing logs and wondering if my VPS provider's subnet had been blacklisted. The breaking point arrived when an invoice to an important client vanished without a bounce notification. I was tired of being on call for my own inbox.
+
+I don't regret the experiment. I now deeply understand the archaic plumbing of SMTP, the fragile mechanics of spam prevention, and the immense operational burden of running internet infrastructure. But developer time and peace of mind are scarce resources. Building your own mail server teaches you invaluable skills, but the most important lesson it taught me is that some battles simply aren't worth fighting alone.

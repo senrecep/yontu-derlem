@@ -1,0 +1,15 @@
+Five agencies, five teams of three to six people, and — as our audit showed — nine different ways of asking a user for their date of birth. None of the teams were doing anything wrong. They were shipping under pressure, and rebuilding a date input is faster than finding out whether someone else has already built one.
+
+That audit was the first thing we did, and we'd recommend it to anyone starting this work. We catalogued what existed before proposing anything new, which meant our first release was mostly a tidy-up of patterns teams had already tested with real users. We weren't asking anyone to trust our judgement. We were handing back their own work with the rough edges smoothed.
+
+The second decision was about technology. We publish plain HTML and CSS, with optional progressive enhancement, and we don't require a JavaScript framework. Two of the five teams work in legacy stacks that will never run React. If we'd built a component library that only worked in one of them, we'd have built a design system for ourselves and called it shared.
+
+We started with eleven components: buttons, form fields, error messages, tables, breadcrumbs, and a few others. Every page in the documentation opens with a working example and the markup you can copy out of it. We test with screen readers and keyboard-only navigation before anything ships, and we say which assistive technologies we tested with, because "accessible" on its own is a claim, not evidence.
+
+Contributions come through a short proposal form and a pairing session with one of us. We committed to a decision within two weeks, and we've missed that twice in eighteen months, both times because we were understaffed and said so publicly. Teams can also fork a component and run their own version; three have, and two of those forks came back as improvements.
+
+Nobody was told to adopt this. We asked each team for one page — usually a low-traffic form — and did the migration ourselves. That cost us about a fortnight of work and bought us credibility that no launch announcement would have.
+
+We got things wrong. We built a multi-step progress indicator that nobody asked for and nobody uses; it's still in the backlog for removal. Our first versioning scheme broke two teams' builds, and we now write upgrade notes that assume the reader has forty minutes, not four hours.
+
+Four of the five teams use the system in production. The fifth is waiting on a procurement decision, not a design one. We'd call that a start.

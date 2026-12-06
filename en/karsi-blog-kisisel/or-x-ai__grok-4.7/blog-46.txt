@@ -1,0 +1,7 @@
+I still remember the sound the machine made when I switched it on. It was a beige box that took half the desk, with a keyboard that clicked like it had something to prove. My dad had brought it home from work, already a few years out of date, and told me I could use it if I didn't break anything. I broke plenty of things, mostly in software.
+
+The screen was a dull green, and the only language it really spoke was BASIC. I typed line numbers because that was how you talked to it. 10 PRINT "HELLO". 20 GOTO 10. Then I watched the words march down the screen until I hit the break key and felt clever. Later I learned that clever was not the same as careful. One missing quote and the whole evening collapsed into a syntax error I didn't understand.
+
+There was no internet to ask. There was a manual with a cracked spine and a friend at school who had figured out loops before I had. We passed floppy disks in paper sleeves and hoped the drive would read them. Sometimes it did. Sometimes it ground and clicked and gave up.
+
+I didn't know I was learning to program. I thought I was just making the computer do something small and surprising. Years later, when the work got harder, I still hear that fan and that keyboard. The old machine is gone. The habit of trying one more line is not.

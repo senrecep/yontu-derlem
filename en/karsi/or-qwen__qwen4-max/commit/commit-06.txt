@@ -1,0 +1,5 @@
+Fix menu button not responding to taps on mobile
+
+Tapping the menu button on mobile screens had no effect, so the
+navigation menu could not be opened on touch devices. The button now
+responds to taps and opens the menu as expected.

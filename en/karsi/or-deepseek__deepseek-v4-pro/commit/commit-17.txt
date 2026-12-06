@@ -1,0 +1,3 @@
+Move slow tests to separate CI job
+
+Slow tests are now run in their own CI job to speed up the main pipeline and provide faster feedback for most changes.

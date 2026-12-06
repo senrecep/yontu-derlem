@@ -1,0 +1,4 @@
+Report line number on config syntax errors
+
+Include the line number when reporting syntax errors in the
+configuration loader so users can quickly locate the offending line.

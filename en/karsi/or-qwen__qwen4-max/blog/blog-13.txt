@@ -1,0 +1,13 @@
+Our cold start had crept up to 2.9 seconds at the median, and nobody could name the commit that caused it. Startup regressions arrive five milliseconds at a time, spread across a hundred pull requests, and every one of them looks harmless in isolation. Over six weeks we got that number to 1.4 seconds on our reference mid-tier device. Here's what actually worked.
+
+First we fixed our measurement. We had been timing launches with a stopwatch, which is neither reproducible nor honest. We built a Macrobenchmark harness that runs twenty cold-start iterations per build, resets profile state between runs, and reports both time-to-initial-display and the moment our first real content becomes interactive. It runs in CI against a per-PR budget, so regressions now fail the build rather than ship.
+
+Perfetto traces showed 640ms of work in Application.onCreate, almost none of which the first screen needed. Four libraries had installed eager androidx.startup initializers; we disabled them and moved analytics, remote-config prefetch, and the image loader's disk-cache scan behind a post-first-frame callback. Crash reporting stayed early, deliberately. Our DI graph was the next offender: it constructed 180ms of singletons at launch, including a database we don't touch until the second tab. Making those injections lazy cost us one afternoon.
+
+Then we hunted main-thread I/O. StrictMode in debug builds surfaced a 1.1MB JSON config parsed synchronously during splash, plus a SharedPreferences load that blocked on first access. We moved the parse to a background dispatcher and let the home screen render a skeleton until it resolved. Users see structure in 400ms instead of a spinner for a second.
+
+The single largest win was the cheapest: baseline and startup profiles. Generating them in CI and checking them into the release build gave us a 22% improvement on its own, because ART finally had the startup classpath compiled ahead of time instead of interpreting it on every fresh install.
+
+Two things didn't work. Throwing executors at the problem mostly bought us lock contention and a colder CPU cache. And a prettier splash screen improved the video recordings without improving anything a user could feel.
+
+We shipped at 1.4 seconds p50 and 1.9 at p90, down from 3.8. Session length rose 6%, which we'd love to claim as causation but won't. The durable change isn't any single optimization; it's that startup now has a budget, an owner, and a test that fails. Everything else we did would have rotted within two quarters without it.

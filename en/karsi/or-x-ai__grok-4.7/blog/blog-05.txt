@@ -1,0 +1,11 @@
+We retired our public records search after twenty years of service, and we redirected every user who still relied on it.
+
+The tool had outlived the assumptions it was built on. It searched a single database, rendered results in a layout designed for desktop monitors, and required people to know which record type they wanted before they started. Usage had fallen, but not disappeared. Journalists, researchers, solicitors and members of the public still arrived from old bookmarks, search engines and links in guidance published years ago. Switching it off without a path forward would have stranded them.
+
+We began by measuring what the tool still did that nothing else did. We reviewed twelve months of search logs, support tickets and referral sources. Most queries mapped cleanly onto newer services: company filings, court listings, planning applications and freedom-of-information releases. A smaller set did not. Those gaps became our migration list, not an argument for keeping the old system alive.
+
+We did not rebuild the tool. We mapped each common journey to the service that now owns that data, and we wrote plain redirects that explained the change in one sentence before sending people on. Where a one-to-one redirect was impossible, we built a short landing page that asked one question and offered the right next step. We kept the old web address. People should not have to hunt for a replacement because we changed a URL.
+
+We told users before we moved them. We published a notice on the tool itself six weeks ahead, emailed the organisations that linked to it, and updated our own guidance. On the day we switched the search off, the old pages became redirects. We watched error rates, support contacts and completion of the new journeys for a fortnight. A handful of edge cases needed manual routes; we fixed those within days.
+
+Retiring a service is part of running one. Leaving a twenty-year-old tool in place would have meant patching software nobody fully understood, and asking the public to trust results we could no longer stand behind. Redirecting users was the work that made retirement responsible rather than abrupt. The records are still public. The path to them is shorter, and it now leads somewhere we can maintain.

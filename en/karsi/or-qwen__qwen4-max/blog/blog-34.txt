@@ -1,0 +1,17 @@
+Last month we cleared the calendars of four engineering teams — about thirty of us — and ran a hack week. No roadmap tickets, no sprint commitments, one rule: whatever you build, you demo on Thursday.
+
+We spent Monday morning pitching. Anyone could propose anything, and people signed up for ideas rather than staying with their own squads. That was the part we were most nervous about and the part that worked best. Every group ended up mixed: a payments engineer pairing with someone from platform, a mobile dev digging into our ingest pipeline for the first time. Half the value of the week turned out to be people learning who to ask questions later.
+
+What came out of it:
+
+A flaky-test detector that quarantines repeat offenders automatically. It has been running in CI for three weeks and cut our rerun rate by roughly a third.
+
+A deploy timeline that stitches together our build logs, feature flags and incident channel. Two teams now keep it open all day.
+
+A rewritten onboarding script. It was nobody's favourite project and it removed forty minutes of manual setup per new hire.
+
+We also killed an internal tool. Someone spent three days trying to make it usable, concluded it wasn't worth saving, and wrote a two-page argument for deleting it. We count that as a win.
+
+Not everything survived contact with Friday. Two prototypes were demos and nothing more, and we've stopped pretending otherwise. The lesson we're taking into the next one is that a hack week project needs a named owner before it can become real work — enthusiasm on Thursday is not a maintenance plan. Three of ours got owners and slots in the following sprint. The rest are parked, honestly labelled.
+
+We'd do it again. The code was good. The conversations across team lines were better.

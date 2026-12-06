@@ -1,0 +1,13 @@
+We used to onboard backend engineers by handing them a wiki page and a laptop, then hoping for the best. It took most people six weeks to feel useful. Now we treat the first two weeks as a designed experience, with one goal: get a real change into production by day three.
+
+Before day one, we make sure accounts, permissions and hardware are waiting. Nothing kills momentum like spending Monday filing access tickets. Every new engineer gets a buddy — not their manager — whose job is to answer the questions that feel too small to ask out loud.
+
+Day one is environment setup and a fifteen-minute tour of the codebase. Our bootstrap script gets the service, database and queues running locally in under ten minutes; when it breaks, fixing it is the new hire's first contribution.
+
+Days two and three are pairing. The buddy picks a genuinely small bug, they write the fix together, and the new engineer opens the pull request, reviews the feedback and clicks deploy themselves. Watching your own code serve traffic does more for confidence than any architecture diagram.
+
+The rest of week one is reading code with a guide: two whiteboard sessions on how a request travels through our system, and where the sharp edges live. Any doc that misleads them becomes their next commit.
+
+Week two shifts to ownership. They take a ticket from the real backlog, size it, write the design note, and ship it with review rather than pairing. They also shadow on-call — no pager, just watching an incident channel and sitting in on the postmortem.
+
+On the last Friday we run a thirty-minute retro on the onboarding itself. Every stale doc they hit becomes a ticket. The process is a product, and our newest engineer is its first user.

@@ -1,0 +1,5 @@
+Make email comparison case-insensitive during signup
+
+The duplicate-address check now ignores case, so signing up with
+"User@Example.com" is treated as the same address as "user@example.com"
+instead of creating a second account.

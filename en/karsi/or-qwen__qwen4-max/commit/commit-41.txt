@@ -1,0 +1,5 @@
+Add health check endpoint for load balancer
+
+Expose a lightweight endpoint that reports whether the service is ready
+to receive traffic. The load balancer polls it to detect unhealthy
+instances and stop routing requests to them.

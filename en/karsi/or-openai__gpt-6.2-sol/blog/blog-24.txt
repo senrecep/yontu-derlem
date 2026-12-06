@@ -1,7 +1,9 @@
-Last winter I decided to make a little website that told me what to cook based on what was already in my fridge. This was mostly because I’d bought a third jar of mustard without realizing I had two at home. Apparently, building a website felt easier than opening the fridge before going shopping.
+I built a map of my town’s bike lanes because I wanted to answer a surprisingly hard question: could I ride to the library without spending half the trip on Main Street?
 
-I spent one Saturday getting the basics working. You could type in three ingredients and get a recipe suggestion, as long as your ingredients were eggs, rice, and frozen peas. Then I spent most of Sunday picking a shade of yellow for the buttons. I’m still pretty happy with the yellow.
+The town’s open data portal had a file called “Bicycle Facilities.” I downloaded it, opened it in QGIS, and immediately mistook a line through the park for a protected bike lane. It was a shared path. That sent me back to the data dictionary, where I learned that the town put painted lanes, protected lanes, shared paths, and streets with bike-route signs in the same dataset.
 
-The project stalled when I tried to add actual recipes. I’d get home from work, open my laptop, and realize I could either spend an hour figuring out how to handle “half an onion” or just fry the half onion and eat dinner. Dinner won every time.
+I kept those distinctions on the map. Protected lanes got a solid blue line, painted lanes a thinner one, and shared paths a dashed green line. I left signed routes off by default because a sign doesn’t tell me much about what it feels like to ride there. I exported the layer as GeoJSON and used Leaflet to display it over a muted basemap. The only controls I added were a layer toggle and a button to reset the view. I put the source link, license, and download date below the map.
 
-The folder is still on my desktop, optimistically named “fridge-app.” Every few months I open it, click the yellow button, and let it suggest fried rice. Which, honestly, is usually what I should make anyway.
+The best debugging happened on my bike. A lane that looked continuous on my screen disappeared for a block just before a busy intersection. When I zoomed in later, the gap was there in the original data; my lines had been thick enough to hide it. I made them narrower. I also added a note that an unmarked street might be perfectly rideable and that a marked lane might not feel comfortable.
+
+As for the library, I found a route that uses the park path and crosses Main Street instead of following it. It takes a few minutes longer. I’ve been taking it anyway, mostly because there’s a stretch along the creek where I can hear the water instead of traffic.

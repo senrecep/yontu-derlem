@@ -1,0 +1,13 @@
+Fix notification badge counting already-read messages
+
+The badge was driven by a running unread counter that the sync handler
+incremented for every incoming message. Opening a thread only flipped
+the per-message read flag in the local store; nothing decremented the
+counter, so every message stayed in the badge total for the lifetime of
+the session. Because the counter was persisted next to the sync cursor,
+the inflated number also survived a restart and could never be cleared
+by reading the backlog.
+
+Derive the badge from the messages that still have the read flag unset
+instead of maintaining a separate total, and drop the persisted counter
+so existing installs recover on upgrade.

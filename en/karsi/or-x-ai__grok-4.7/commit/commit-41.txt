@@ -1,0 +1,4 @@
+Add health check endpoint for load balancer
+
+Expose a lightweight health check so the load balancer can
+verify instance availability before routing traffic.

@@ -1,0 +1,5 @@
+Use case-insensitive email comparison on sign-up
+
+Ensure email addresses are compared without regard to case when users
+sign up. This prevents duplicate accounts differing only in letter
+casing, such as User@example.com and user@example.com.

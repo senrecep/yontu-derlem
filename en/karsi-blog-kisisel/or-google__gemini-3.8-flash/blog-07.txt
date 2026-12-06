@@ -1,0 +1,5 @@
+I finally did it. After nearly seven years of opening VS Code every single morning, I packed up my themes, abandoned my familiar setup, and moved over to a new editor. Honestly, it felt a bit like leaving a house you’ve lived in forever. You know exactly which floorboards creak, where every light switch is in the dark, and suddenly you’re fumbling around in a brand-new space wondering why your muscle memory is failing you.
+
+The first week was pure chaos. I lost track of how many times I instinctively reached for keyboard shortcuts that simply didn't exist anymore. My fingers desperately wanted to do their usual dance, and my brain had to pump the brakes every thirty seconds just to figure out how to split a window or find a file.
+
+Now that the dust has settled, though, it’s surprisingly refreshing. My workspace feels snappy and intentional again, stripped of the years of accumulated digital clutter. Sure, I still keep a cheatsheet pinned to my second monitor, but the friction is finally fading into genuine fun. Turns out, breaking a seven-year habit wasn't fatal—it just made coding feel like a brand-new hobby again.

@@ -1,0 +1,5 @@
+Return 404 instead of 500 for unknown user ids
+
+The API previously responded with an internal server error when a
+user id did not exist. Return 404 so clients can tell a missing user
+from a server failure.

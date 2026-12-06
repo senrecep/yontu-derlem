@@ -1,0 +1,11 @@
+Last Saturday I stood in front of twelve strangers in the basement of the downtown library, laptop connected to a projector that flickered ominously. I'd offered to teach a free "Introduction to Python" workshop, assuming I'd just breeze through the basics. I was wrong.
+
+The first hour shattered my assumptions. When I introduced variables, I said something like "think of it as a labeled box," and half the room went quiet while the other half nodded too quickly. It turns out that metaphor works for some brains and confuses others completely. I learned to ask "what does this remind you of?" instead of telling them what it should remind them of. One participant—a retired nurse—suggested we think of variables as medication bottles with labels. Her analogy stuck better than mine ever could.
+
+I also rediscovered how much I rely on muscle memory. When someone's code wouldn't run, I instinctively reached for the keyboard, but explaining *why* the indentation was wrong required me to actually articulate rules I'd followed blindly for years. Teaching forced me to name the invisible things.
+
+The library itself taught me something too. The Wi-Fi was spotty, the computers ran different operating systems, and three people had never used a mouse before. I had to abandon my slick slides and pivot to paper, to spoken examples, to patience. Progress wasn't linear; someone who struggled with loops at 10 AM had everyone laughing with their guessing game by noon.
+
+What stayed with me wasn't the code we wrote—it was watching a teenager help a senior citizen debug a print statement, the moment someone's eyes lit up when their first program ran, the reminder that programming isn't a talent you're born with but a skill you build slowly, together.
+
+I left exhausted but already planning the next session. I went to teach, but I ended up learning how much clearer I still need to become.

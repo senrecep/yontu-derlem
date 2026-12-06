@@ -1,0 +1,3 @@
+Return 404 instead of 500 for unknown user ID
+
+Update the user endpoint to return a 404 Not Found response when a requested user does not exist, rather than throwing an unhandled 500 Internal Server Error.

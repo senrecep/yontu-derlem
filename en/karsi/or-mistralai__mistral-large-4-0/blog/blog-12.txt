@@ -1,0 +1,9 @@
+Six months ago I stared at my terminal and watched my Ruby CLI take eight seconds to print its help text. Eight seconds. For a tool that just wraps a few API calls, that felt obscene. So I did what any reasonable developer would do at 2 AM: I rewrote the whole thing in Go.
+
+The rewrite took three weekends. Ruby's expressiveness made the original prototype fast to build, but distributing it was the nightmare. Users needed to have Ruby installed, the right version, the right gems, and occasionally they'd hit a native extension compile error that sent them down a Stack Overflow rabbit hole. I wanted a single binary they could download and run. Period.
+
+Go's static typing felt clunky at first. I missed Ruby's blocks and monkey-patching, and I spent an hour debugging a nil pointer that would have been a simple NoMethodError in Ruby. But the tool's logic was straightforward—parse flags, hit an endpoint, format JSON—so the verbosity paid for itself in clarity. There were no surprises at runtime.
+
+The payoff was immediate. Startup time dropped from eight seconds to under fifty milliseconds. The binary compressed to 8 MB, down from a Ruby install plus gem dependencies. Users stopped filing issues about installation failures; they just downloaded the file and it worked. Cold starts in CI pipelines became instant, which meant my test suite ran noticeably faster too.
+
+Was it worth the three weekends? Absolutely, but not for the performance alone. It was worth it because the friction disappeared. I wasn't maintaining a dependency tree anymore; I was maintaining one file that compiled to something bulletproof. If I had to do it again, I'd start with Go from day one for anything I expect strangers to run on their machines. Ruby is still my favorite for web apps and scripts, but for CLIs that need to "just work" everywhere, Go has earned its place in my toolbox.

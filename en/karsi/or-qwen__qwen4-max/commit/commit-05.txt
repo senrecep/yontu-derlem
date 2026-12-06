@@ -1,0 +1,6 @@
+Debounce search input to reduce redundant requests
+
+The search box fired a request on every key press, sending a query for
+each intermediate character. Add a short delay before dispatching so
+only the final input triggers a request, cutting load on the search
+endpoint and avoiding out-of-order results.

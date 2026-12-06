@@ -1,0 +1,11 @@
+Last week, we quietly turned off a service that had been running continuously since 2004. For two decades, the Public Records Search portal served journalists, legal researchers, and residents looking up historical filings. It processed millions of queries. But beneath its familiar, grey-table interface lay an aging web of unsupported code, vulnerability risks, and severe accessibility barriers.
+
+Replacing a twenty-year-old tool is rarely just a technical upgrade; it is an exercise in managing user trust. Our analytics showed that thousands of visitors had specific search URLs bookmarked. Legal clerks relied on deep muscle memory, and automated workflows fetched filings daily. Breaking those habits without warning was not an option.
+
+We started by building the replacement in the open. Designed against current accessibility standards and optimized for mobile devices, the new platform delivers results four times faster. Crucially, we ran it alongside the legacy tool for six months in public beta. We placed a clear banner across the old system, inviting users to test the new interface. Their feedback directly shaped our advanced filtering and bulk export options, helping regular users build confidence in the new tool before the old one vanished.
+
+When retirement day arrived, our focus shifted entirely to redirection. Dropping users onto a generic homepage would have caused immediate disruption. Instead, we mapped thousands of legacy URL patterns. If someone clicked a decade-old link to a specific land title, our routing logic parsed the legacy parameters and redirected them straight to that exact record in the modern database. For institutional partners running automated queries, we provided technical documentation and transitional endpoints well in advance.
+
+By sunset day, over 80 percent of daily traffic had already migrated organically. When we finally switched off the legacy servers, error rates barely registered. 
+
+Retiring legacy technology is often treated as the final cleanup step of a digital transformation. For our team, it proved that how you wind down an old service matters just as much as how you launch a new one. Public records remain uninterrupted, resilient, and ready for the next twenty years.

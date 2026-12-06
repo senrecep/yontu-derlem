@@ -1,0 +1,6 @@
+Remove deprecated v1 API endpoints
+
+The v1 endpoints have been removed following their deprecation period.
+Clients still calling these routes will now receive 404 responses and
+must migrate to the v2 API immediately. Refer to the migration guide
+for instructions on updating your integration.

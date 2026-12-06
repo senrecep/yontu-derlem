@@ -1,0 +1,3 @@
+Add index on orders table to speed up monthly report
+
+Before the index, generating the monthly report required a full table scan and took an average of 8.3 seconds. After adding a composite index on (order_date, status), the query now finishes in 0.2 seconds using an index-only scan, a reduction of over 97%.

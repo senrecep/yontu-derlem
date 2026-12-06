@@ -1,0 +1,13 @@
+Over the past six weeks we've visited 14 small farms to test the new online grant application form. We sat at kitchen tables, leaned on gate posts and, in one case, talked through the whole journey from a tractor cab. Farmers were generous with their time and blunt with their feedback. Here's what we learned.
+
+**Our words aren't their words.** We asked for "eligible expenditure" and "capital assets". Farmers talk about sheds, gates, slurry stores and the yard. Several people stopped at the first question because they weren't sure whether a second-hand handler counted. We've rewritten the guidance using the language we heard, with real examples and prices.
+
+**Connectivity is a design constraint, not an edge case.** Broadband at the farmhouse often didn't reach the buildings where people actually do their paperwork. Three farmers had timeouts mid-application and lost everything. We've added save-and-return that works on a weak connection, and we now show clearly what's been saved.
+
+**Nobody applies alone.** Almost every farmer we met got help: a daughter who typed it up, an agent, a neighbour who'd done it before. Our form assumed one person, one sitting, one device. We've made it possible to share a draft, and we've stopped asking people to re-enter information we already hold about their holding.
+
+**Timing matters more than we thought.** The window we proposed fell squarely in lambing and silage season. "You could put it online tomorrow," one farmer told us, "I still wouldn't read it until June." We're feeding this back to the policy team, because a well-designed form nobody has time to fill in isn't a working service.
+
+**Trust needs a phone number.** People wanted to know a human would pick up if something went wrong. We've put the helpline on every page, not just the footer.
+
+Next we're testing the revised form with five of the farmers who helped us first, and we'll publish what still isn't working.

@@ -1,0 +1,11 @@
+When my small library picked up a few thousand stars overnight, I assumed the hard work was finished. What I had not understood was that popularity changes the job. Maintenance stopped being a quiet hobby and became a public commitment.
+
+The first lesson was that issues are conversations, not tickets. Strangers arrived with runtimes, constraints, and expectations I had never tested. A crash on a CI image I did not recognize taught me more than another week at my own desk. I learned to reproduce before I replied, and to ask for the version, the runtime, and what they expected. The queue shrank once I stopped treating every message as an emergency and started treating it as evidence.
+
+The second lesson was scope. Feature requests arrived that would have turned the library into someone else's project. I learned to decline in public, with a reason, and to point at the design I was willing to keep. A small API I could explain in a paragraph survived. The clever additions I nearly merged did not. Most of maintenance is deciding what not to build.
+
+Documentation turned out to be the real product. The README I had written for myself failed anyone who landed from a search result at midnight. I rewrote the examples so they copied cleanly, listed the versions I actually tested, and put breaking changes where people would see them before they upgraded. That page cut support load more than any patch I shipped.
+
+I also learned I was a bus factor of one. I wrote a contributing guide, labeled good first issues honestly, and reviewed other people's patches even when rewriting them would have been faster. The project improved when it stopped being only mine.
+
+Popularity did not make the work easier. It made the costs visible. I am glad I kept the library small enough to understand, and glad I learned to treat it as a promise rather than a hobby that escaped.

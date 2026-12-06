@@ -1,0 +1,19 @@
+Replace legacy payment module with new provider
+
+The in-house payment module had become the main source of payment
+failures and support tickets. It talked to a deprecated gateway API,
+had no support for 3-D Secure 2 / SCA, and required us to maintain our
+own retry, reconciliation and webhook handling code. None of it was
+covered by meaningful tests, so every change carried a high risk of
+breaking checkout.
+
+The new provider gives us all of this out of the box: an actively
+maintained SDK, SCA-compliant authentication, automatic retries and
+signed webhooks. It also moves card data handling out of our systems,
+which reduces our PCI compliance scope.
+
+Keeping both implementations side by side would mean double the
+integration and testing effort for a module we no longer want to
+support, so the old code is removed rather than deprecated. All
+call sites now go through the provider adapter, and the legacy
+configuration options and dependencies are dropped.

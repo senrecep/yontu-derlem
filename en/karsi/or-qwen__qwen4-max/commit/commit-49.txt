@@ -1,0 +1,5 @@
+Add script to seed local database with sample data
+
+Introduce a seeding script that populates the local database with
+representative sample records, so developers can run and test the
+application without manually creating data.

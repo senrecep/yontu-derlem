@@ -1,0 +1,3 @@
+Add script to seed local database with sample data
+
+Introduce a seeding script to populate the local database with initial mock data, facilitating easier development, local testing, and onboarding.

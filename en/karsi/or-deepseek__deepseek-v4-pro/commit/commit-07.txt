@@ -1,0 +1,4 @@
+Mask password field in logs
+
+The password was previously being written to log output in plain text.
+It is now masked to prevent accidental exposure.

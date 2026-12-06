@@ -1,9 +1,13 @@
-For about a month, I slept terribly. I'd fall asleep fine, then wake up at 3 a.m. with my brain replaying every awkward thing I'd ever said. By week two I was drinking coffee at 4 p.m. just to stay upright. Looking back, that was not helping.
+I've been building a little habit-tracker app on weekends for about a year. Last month, after reading a thread from a developer who navigates entirely by keyboard, I unplugged my mouse and tried to use my own app for an evening. I lasted eleven minutes.
 
-I tried everything the internet suggested. Lavender spray. White noise. A podcast about trains so boring it was supposed to knock me out. Nothing stuck.
+The first problem showed up immediately. I pressed Tab and nothing visible happened. Focus was moving, technically, but years ago my CSS reset had stripped every focus outline because I thought the blue rings looked ugly. I put them back with :focus-visible and a style that actually matches my colors. Ten lines of CSS, and suddenly I could see where I was.
 
-What finally worked was embarrassingly simple. I stopped checking my phone in bed. Not "less," I actually stopped. The phone now charges in the kitchen, and I bought a cheap alarm clock that looks like it came from 1994. I also cut caffeine after noon and started going outside for ten minutes each morning, even when it was gray and miserable.
+The second problem was worse. My "Add habit" button wasn't a button. It was a div with a click handler, because I'd copied it from an old prototype. Tab skipped right over it. Swapping it for a real button element fixed focus, Enter, Space, and screen reader announcements in one go. I found seven more fake buttons after that, which was humbling.
 
-The first few nights were rough. I lay there bored and missed scrolling. But by the end of the week I was sleeping through until six. I was also waking up without that foggy, sandpaper feeling behind my eyes.
+Then came the modal. Opening it worked, but focus stayed on the page behind it, so tabbing wandered through content I couldn't even see. Escape did nothing. I ended up switching to the native dialog element, which handles most of the trapping for me, and wrote a small hook to return focus to the triggering button on close.
 
-I haven't stopped overthinking. But at least now I do it during the day, like a normal person.
+The calendar grid took the longest. Thirty-one cells, each tabbable, meant thirty-one presses to reach the save button. I implemented a roving tabindex so the grid is a single tab stop and the arrow keys move between days. It took me two evenings and a lot of reading of the ARIA Authoring Practices guide, but it feels great now.
+
+What surprised me most was how much better the app became for everyone. I added a keyboard shortcut for new habits along the way, and now I use it myself because it's faster. The code is simpler, too, since native elements replaced a pile of custom handlers.
+
+I won't claim the app is perfectly accessible. I haven't tested it properly with a screen reader yet, and that's next. But unplugging the mouse for one evening taught me more than any checklist did. If you have a side project, try it tonight.

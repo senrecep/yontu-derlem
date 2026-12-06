@@ -1,0 +1,15 @@
+Our ingestion service had been getting OOM-killed every thirty-six hours for a month, and we had collectively agreed to call that normal. A systemd restart, a shrug, a ticket nobody groomed. Last week I finally took the ticket.
+
+Monday was measurement. RSS started around 380 MB after boot and climbed roughly 60 MB an hour, linearly, regardless of traffic shape. That linearity was the first useful clue: it smelled like something accumulating per request rather than a cache warming up.
+
+Tuesday I turned on `tracemalloc` in staging and diffed snapshots twenty minutes apart. The top growth sites were all inside `json.loads` and our own row-normalisation function. Entirely true, entirely useless. I spent most of that day reading a decoder that was doing nothing wrong, because I'd confused the place memory was allocated with the place it was being held.
+
+Wednesday I switched to `objgraph.show_growth()` and got the actual answer in about four minutes. Traceback objects: +11,000. Frame objects: +44,000. Neither number should have been moving at all.
+
+Thursday was the fun part. I picked one live traceback with `gc.get_referrers` and walked up the chain until I hit a `deque`. Our internal HTTP client — a single module-level instance, alive for the process lifetime — had a retry wrapper that appended every caught exception to `self.recent_errors`, a deque with `maxlen=50`. Bounded, I'd assumed, therefore safe. But an exception carries its traceback, the traceback carries every frame from the raise down to the except, and those frames carry their locals. One of those locals was the decoded request payload. Fifty exceptions, fifty payloads, plus whatever those payloads referenced. Several hundred megabytes of "bounded" history.
+
+The fix was one line: store `repr(exc)` instead of `exc`. If you genuinely need the exception object, `exc.with_traceback(None)` detaches the graph. I also added a test asserting the deque holds strings, because the next person will do exactly what I did.
+
+RSS has been flat at 410 MB for three days.
+
+The lesson I'm keeping: an exception isn't a value, it's a reference graph with a friendly `__str__`. And a leak hunt is mostly the work of stopping yourself from reading the code you already suspect.

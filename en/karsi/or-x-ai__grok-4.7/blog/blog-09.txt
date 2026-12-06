@@ -1,0 +1,9 @@
+I had been renewing the certificate on my home server by hand for almost a year. Every couple of months I would SSH in, run the client, and paste the new files into the web server config. It worked until the week I was traveling and forgot. The browser warnings started the same afternoon my partner tried to reach the photo archive, and I decided that was the last time I wanted to do this manually.
+
+I installed the renewal client, pointed it at the existing certificate directory, and added a timer so the check would run twice a day. The dry run looked clean. The hook that reloads the web server also looked clean. I closed the laptop feeling unusually competent.
+
+The mistake was in the hook. I had written the reload command to stop the service, replace the certificate paths, and start it again. What I had not noticed was that the new paths were wrong on the first real renewal. The client wrote the files, the hook stopped the server, and the start command failed because the config now pointed at a directory that did not exist. From the outside, the host simply vanished. Port 443 never came back. My monitoring pinged me twenty minutes later, which was twenty minutes too late for the people already trying to load the site.
+
+I got home, opened a local console, and found the service in a failed state with a path error in the log. The certificates themselves were fine. I fixed the hook to test the config before it touched the running process, reloaded once, and watched the listener return. Then I added a second check that curls the local endpoint after every renewal and leaves the old process alone if that check fails.
+
+The outage lasted about three hours. Most of that was me being away from the house, not the repair itself. Automatic renewal is worth having, but only if the reload step can fail without taking the service with it. I still let the timer run twice a day. I just no longer trust a hook I have not watched fail on purpose.

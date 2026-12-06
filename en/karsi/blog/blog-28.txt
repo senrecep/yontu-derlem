@@ -1,9 +1,13 @@
-I'd lived in this town for almost six years and somehow never climbed Harlow Hill until last Saturday. It's right there behind the grocery store, and I've driven past the trailhead more times than I can count. Every time I'd think, "Someday." Well, someday finally showed up with clear skies and nothing on my calendar.
+When we first shipped our recommendation service, we retrained models whenever someone remembered to. That worked until a holiday catalog refresh left us serving suggestions for products that no longer existed. Since then, we have treated model freshness as an engineering problem rather than a calendar reminder, and this post describes how we keep things current.
 
-The trail starts out easy enough. It winds through a patch of oaks and a few stubborn blackberry bushes that kept grabbing at my sleeves. About twenty minutes in, though, it gets serious. The path narrows, the rocks get loose, and I kept stopping every few minutes to "admire the scenery." That's what I tell myself when I'm really just catching my breath. A retired couple passed me twice. I'm choosing not to think about that.
+Our starting point is a scheduled retraining pipeline. Every night, we pull the previous day's interaction logs, join them with the latest catalog snapshot, and train a candidate model from scratch on a rolling ninety-day window. We tried incremental updates early on, but they accumulated subtle biases toward popular items, and full retrains turned out to be cheap enough to justify the simplicity.
 
-Near the top, the trees thin out and the wind picks up. Then suddenly you're standing on a wide, grassy shoulder with the whole valley spread out below you. I could see the church steeple and the river curling lazily past the old mill. Farm fields stretched like a patchwork all the way to the hazy blue line of the mountains. Even my own street was down there somewhere, looking impossibly small and tidy.
+A fresh model is not automatically a better one, so every candidate passes through a gate before it reaches users. We compare it against the current production model on a held-out set of recent sessions, checking recall, coverage of the long tail, and a handful of fairness metrics across user segments. If any metric regresses beyond a set threshold, the pipeline stops and pages whoever is on call.
 
-I sat on a flat rock, ate a slightly squashed peanut butter sandwich, and just stayed there for a good half hour. No phone, no plans, just the view.
+Candidates that pass go to a shadow deployment for a few hours, where they score live traffic without affecting what users see. This catches problems offline evaluation misses, such as latency spikes or features that are populated differently in production than in training. Only after shadowing do we start a gradual rollout, moving from one percent of traffic to full exposure over a day while watching click-through and conversion dashboards.
 
-It's funny how something so close to home can feel like a little adventure. I'll definitely be back, maybe at sunrise next time.
+We also monitor for drift between retrains. A lightweight job compares the distribution of incoming features against the training data every hour. When a major sale or a new product category shifts behavior sharply, the job can trigger an out-of-cycle retrain instead of waiting for the night.
+
+Finally, we keep every model artifact versioned alongside the exact data snapshot and code commit that produced it. Rolling back takes one command, and we rehearse it regularly.
+
+None of this is exotic, but stitching it together has made stale recommendations a rare event rather than a recurring surprise.

@@ -1,0 +1,5 @@
+Replace legacy payment module with new payment provider
+
+The previous payment module has been removed in favor of a new provider. The legacy implementation relied on deprecated APIs, suffered from higher maintenance overhead, and lacked support for modern payment methods.
+
+Migrating to the new provider improves overall transaction reliability, simplifies PCI compliance, and provides a smoother checkout experience with expanded global payment options.

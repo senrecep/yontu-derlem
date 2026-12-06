@@ -1,0 +1,4 @@
+Fix incorrect first day of week in date picker for some locales
+
+The calendar hardcoded Sunday as the week start, ignoring regional
+settings. It now respects the active locale's first day of week.

@@ -1,13 +1,15 @@
-My first loaf of bread could have doubled as a doorstop. It was dense and pale, and somehow both burnt on the bottom and raw in the middle. I'd followed the recipe, more or less. Mostly less, as it turns out.
+For years, our order data moved on a schedule. Every night at 2 a.m., a set of batch jobs pulled the day's changes from the order database, transformed them, and pushed them out to billing, fulfillment, analytics, and customer support tools. It was simple, it was predictable, and for a long time it was good enough. Last quarter, we turned the last of those jobs off. Here is why.
 
-Here's what I learned the hard way. Yeast is alive, and it does not appreciate being drowned in water hot enough to make tea. My second attempt never rose at all. I stared at that sad, flat lump in the bowl for two hours, waiting for a miracle that wasn't coming.
+The first problem was latency. When a customer changed a shipping address at 10 a.m., the warehouse didn't see it until the next morning. Support agents answered questions using data that was up to a day old. We patched around this with one-off API calls between services, and each patch made the system harder to reason about.
 
-Loaf number three rose beautifully, then collapsed the moment I opened the oven to check on it. I may have yelled. The cat definitely left the room.
+The second problem was failure. A batch job either finishes or it doesn't, and when ours didn't, we found out at breakfast. Rerunning a failed job meant reprocessing hours of data, often while downstream teams waited. One bad record could block thousands of good ones. Our on-call rotation spent more time babysitting the nightly run than anything else.
 
-Then came the sourdough phase. I named my starter Gerald and fed him faithfully, and he still produced a loaf so sour my partner asked if something had gone off in the fridge. Gerald and I are still working on our relationship.
+The third problem was growth. As order volume increased, the batch window shrank. Jobs that once took forty minutes started brushing up against business hours. We could have kept buying bigger machines, but that only postponed the question.
 
-But somewhere around attempt number nine, something clicked. I stopped rushing. I learned to poke the dough and watch how slowly it springs back. I started weighing flour instead of scooping it, which, frankly, changed everything.
+So we moved to an event stream. Now, whenever an order is created, updated, or cancelled, the order service publishes an event describing what changed. Each consuming team subscribes to the events it cares about and processes them at its own pace. Fulfillment sees an address change within seconds.
 
-Last Sunday I pulled out a loaf with a crackly golden crust and an open, chewy crumb. I actually heard it singing as it cooled. I sat on the kitchen floor and ate a third of it, still warm, with far too much butter.
+The shift wasn't free. We had to design event schemas carefully and version them, because consumers depend on their shape. We had to make every consumer idempotent, since events can arrive more than once. We also had to accept that ordering is only guaranteed per order, not globally, and write our logic accordingly. Debugging moved from reading one job's log to tracing an event across several services, so we invested in correlation IDs and better dashboards.
 
-Will the next one turn out? No idea. But I've made peace with the failures. Each brick taught me something, and honestly, my neighbour's chickens have never eaten better.
+Still, the results have been worth it. Data reaches downstream systems in seconds instead of hours. Failures are isolated to a single event, which we can retry or park in a dead-letter queue without stopping everything else. And new consumers can join without asking us to build another export.
+
+Batch jobs aren't wrong; they were the right tool for us once. But our order data stopped being something we could wait on overnight.

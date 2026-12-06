@@ -1,0 +1,3 @@
+Add resource limits to the Kubernetes deployment
+
+Constrain CPU and memory so the workload stays within cluster capacity and does not contend with other pods.

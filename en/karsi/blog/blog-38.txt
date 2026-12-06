@@ -1,9 +1,13 @@
-Last weekend I finally tackled the closet I'd been avoiding since spring. You know the one. Behind the door was a bread maker I'd used twice, a stack of jackets that no longer fit my life, and a pair of hiking boots that had seen exactly one hill.
+For the past ten years, every earthquake our monitoring network detected has been logged somewhere. The trouble was that "somewhere" meant four different systems, three file formats and at least one spreadsheet that only a single colleague knew how to open. This month we finished pulling all of it together, and the full record is now available as a free, downloadable dataset.
 
-Instead of hauling it all to the curb, I decided to sell it online. Honestly, it was easier than I expected. I took photos by the window in natural light, wrote short, honest descriptions, and priced everything a little below what similar items were going for. The bread maker sold in under an hour. I'm still a bit embarrassed about how excited I got.
+We learned more from the messy middle than from the launch, so here's how we got there.
 
-I learned a few things along the way. Be upfront about scratches and wear, because buyers appreciate it and you avoid awkward returns. Meet in public places for local pickups. And don't get too attached to your asking price. A quick sale beats a cluttered shelf.
+The first job was simply finding everything. Older records lived in a legacy database that had been switched off but, thankfully, never deleted. Newer events came from our current platform, and a handful of years existed only as exported CSV files on a shared drive. Before we wrote any code, we sat down with the seismologists who had produced these records and asked them what each field actually meant. That conversation saved us weeks.
 
-The best part wasn't even the money, though the extra cash was nice. It was the feeling of space, both in my apartment and in my head. Someone else is baking bread now, and I've got room to breathe.
+Cleaning came next. We found duplicate events recorded by overlapping systems, timestamps stored in local time for some years and UTC for others, and magnitudes calculated using different scales without saying so. We resolved duplicates by matching location and time within agreed tolerances, converted every timestamp to UTC, and added a column stating which magnitude scale was used. Where we couldn't confidently fix a value, we left it in place and flagged it rather than guessing. We would rather users see an honest gap than a tidy fiction.
 
-Next up: the garage. Wish me luck.
+We also wrote everything down. Each change we made is recorded in a public changelog, and the dataset comes with a plain-English guide explaining every field, its limitations and how the data was collected.
+
+The dataset is available in CSV and GeoJSON, released under an open licence, and will be updated monthly as new events are recorded. Researchers, journalists, students and emergency planners have all asked us for this over the years, and we're glad to finally say yes.
+
+We know it isn't perfect. If you spot something that looks wrong, or there's a format that would make the data more useful to you, please tell us using the feedback link on the download page.

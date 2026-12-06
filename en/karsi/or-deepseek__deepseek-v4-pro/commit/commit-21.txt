@@ -1,0 +1,3 @@
+Update README install section for new package name
+
+The install instructions have been updated to reflect the new package name.

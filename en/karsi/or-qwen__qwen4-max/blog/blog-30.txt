@@ -1,0 +1,11 @@
+I used to believe the honest way into a new codebase was to find a bug and fix it. Documentation felt like the consolation prize — the thing you did when you couldn't handle the real work. Then I spent three weeks trying to fix a retry bug in an HTTP client library and understood almost nothing by the end of it, because I was reading one function in isolation and guessing at everything around it.
+
+So I changed tactics. I read the docs instead, with the source open beside them, and checked every claim.
+
+That turned out to be the most efficient reading I've ever done. The docs gave me an order: start where a user starts, follow the path they follow. When the quickstart showed a `Client(timeout=30)` call, I went looking for where that argument landed, and found a config object I hadn't known existed. When the page on retries described "exponential backoff with jitter," I went to verify it and discovered the jitter had been removed two releases earlier. My first pull request was four lines of Markdown. Writing those four lines required me to read the retry module, its tests, and the changelog entry that explained the removal.
+
+The other thing I underestimated was the review. A maintainer merged my patch and added a note: the backoff behavior was different for connection errors than for status codes, and the docs should say so. That one comment taught me more about the library's design than an afternoon of grepping had.
+
+I've kept doing it. Docs rot in exactly the places where the code changed recently, which means the stale paragraphs are a map of where the interesting decisions live. And unlike a speculative bug fix, a correction is almost never rejected — you're handing the maintainer something they already know they owe someone.
+
+It isn't glamorous. But I now know that library well enough to fix the retry bug, and I got there by editing prose.

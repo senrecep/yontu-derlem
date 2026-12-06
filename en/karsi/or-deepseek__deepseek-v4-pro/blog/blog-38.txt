@@ -1,0 +1,11 @@
+We recently completed a project to unlock a decade of seismic data: we’ve cleaned, standardised, and published over ten years of historical earthquake records as a free, downloadable dataset. For the first time, this information is available in a machine-readable format that developers, researchers, and emergency planners can use immediately.
+
+When we inherited the data, it was scattered across multiple legacy systems. Some records were missing coordinates, others used inconsistent date formats, and a surprising number had place names entered by hand—often with typos or local nicknames instead of official designations. We knew the information was valuable, but in that state, it wasn’t usable at scale.
+
+Our team worked closely with seismologists and data engineers to create a repeatable cleaning pipeline. We parsed every record into a common schema, geocoded locations where coordinates were absent, and validated each entry against national earthquake catalogs. We also standardised magnitude measurements to a single scale so users can compare events accurately across the entire decade. Whenever we had to make a judgement call—for example, disambiguating conflicting depth readings—we documented our methodology in the accompanying data dictionary.
+
+The result is a dataset of over 20,000 seismic events from 2013 to 2023. Each row includes an origin time, epicentre coordinates, depth, magnitude, and a reliability flag. We’ve released it under the Open Government Licence, and you can download the entire set as a CSV or GeoJSON file from our data portal.
+
+We’re already seeing the impact: a university research group used a preview to model ground-shaking scenarios for a major city, and a local authority is incorporating the data into its risk assessment maps. We hope this dataset will become a foundational layer for everything from academic research to public information apps.
+
+Our next step is to link the dataset to real-time feeds, so it stays current. If you build something with the data, let us know—we’d love to feature your work on this blog. In the meantime, go explore the data, and please share any feedback on the portal. We’re listening.

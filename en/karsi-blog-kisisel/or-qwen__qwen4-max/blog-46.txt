@@ -1,0 +1,9 @@
+There's a sound I haven't heard in twenty years: the clunk-whirr of a floppy drive deciding whether it liked the disk I'd fed it. That was my 486, a beige tower my uncle handed down in 1997 with a monitor the approximate weight of a small dog. It sat on a desk in the hallway because nobody else wanted a computer in their bedroom. Fair enough. It smelled like warm dust.
+
+It came with QBasic, and QBasic came with GORILLAS.BAS, and that was the whole ballgame. Two pixelated apes throwing exploding bananas across a skyline. I opened the source because I wanted the bananas bigger. That's it. That was my origin story. Not curiosity about computation, just a strong opinion about banana size.
+
+I remember typing PRINT "HELLO" a hundred times in a loop and watching it scroll until the screen looked like something out of a hacker movie, feeling enormously pleased with myself. I remember a typo that took me two evenings to find. I remember the specific disappointment of realizing my game had no graphics because I didn't know how to make graphics.
+
+That machine couldn't do anything. No internet, no sound card worth mentioning, 40 megabytes of hard drive that I filled with text files of half-finished programs. And I think that's exactly why it worked on me. There was nothing else in there to distract me. The computer was basically a blank page that talked back.
+
+I've got a laptop now that could simulate that 486 a thousand times over. I mostly use it to look at recipes.

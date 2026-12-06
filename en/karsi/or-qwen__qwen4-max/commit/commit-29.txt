@@ -1,0 +1,6 @@
+Make database pool size configurable via environment variable
+
+Read the connection pool size from the DB_POOL_SIZE environment
+variable instead of using a hard-coded value, so it can be tuned
+per deployment without a code change. Falls back to the previous
+default when the variable is unset or invalid.

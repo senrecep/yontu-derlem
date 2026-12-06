@@ -1,0 +1,13 @@
+Somewhere on my laptop there's a folder called "plantbot." It's three years old, and it has never watered a single plant.
+
+The idea was simple. I kept killing basil, so I'd wire a cheap moisture sensor to a Raspberry Pi, have it text me when the soil got dry, and maybe, eventually, run a tiny pump. I bought the parts on a Friday night with the confidence of someone who had watched exactly two tutorials.
+
+The first weekend went great. I got the sensor reading numbers. I made a little dashboard with a graph. I named the basil Gerald.
+
+Then I decided the dashboard needed a dark mode. Then a proper database instead of a CSV file. Then I spent an entire Sunday comparing message queues for a system that, I want to stress, had one sensor and one plant.
+
+Gerald died in week four. Not from neglect, exactly. I was watching his moisture graph drop in real time and kept thinking, I'll fix the alert logic tonight.
+
+I still open the folder sometimes. The code is not bad. But I've accepted what it really was: not a plant project, but a very elaborate way to feel productive while ignoring a thirsty herb on my windowsill.
+
+I water my plants by hand now. They're doing fine.

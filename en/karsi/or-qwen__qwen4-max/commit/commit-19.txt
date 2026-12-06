@@ -1,0 +1,6 @@
+Resize photos larger than 4000px before saving on upload
+
+Images exceeding 4000 pixels are now scaled down to fit within that
+limit before being written to storage. Previously they were saved at
+full resolution, which produced unnecessarily large files and slow
+page loads. Smaller images are left untouched.

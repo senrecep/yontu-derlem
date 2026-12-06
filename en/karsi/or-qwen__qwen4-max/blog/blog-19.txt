@@ -1,0 +1,15 @@
+Three years ago our loop ended with a whiteboard and a squeaky marker. We asked people to reverse a linked list or walk a grid, standing up, with no compiler and no tests. Then we compared those scores against how people actually did once they joined, and we couldn't defend what we found. Our best puzzle-solvers were usually the candidates who had spent the previous month practicing puzzles. That is a genuine skill. It just isn't this job.
+
+Our loop now has four stages, and each one exists to answer a single question.
+
+A thirty-minute call about something the candidate built. We ask what broke, what they'd do differently, and who they had to convince. We're listening for ownership, and for the ability to explain a decision to someone who wasn't in the room when it was made.
+
+A ninety-minute pairing session in a small, real repository — ours, cleaned up. There's a bug with a failing test and a feature request with a deliberately ambiguous requirement. We care about how they read unfamiliar code, what they ask us before they start typing, and whether they run the tests. Nobody finishes both tasks, and we tell them that up front. We don't send take-homes either; unpaid homework filters for free time, not ability.
+
+A forty-five-minute design conversation about a system they know well, not one we invent on the spot. We push on tradeoffs and failure modes. Mostly we want to see what happens when we hand them new information that contradicts their first answer.
+
+Thirty minutes with two teammates and no manager present, for their questions.
+
+Two rules hold the whole thing together. Everyone writes their assessment before the debrief, so the loudest opinion in the room doesn't set the anchor. And we score against a written rubric with concrete examples of each level, never against the other candidates in the pipeline.
+
+It costs us more engineering hours than the whiteboard ever did. We think that's the right trade. We're spending a few extra hours to avoid a mistake that would cost someone a year of their career, and cost us a year of ours.

@@ -1,0 +1,5 @@
+Add resource limits to Kubernetes deployment
+
+Configure CPU and memory requests and limits for the deployment
+containers to prevent resource contention and ensure predictable
+performance in the cluster.

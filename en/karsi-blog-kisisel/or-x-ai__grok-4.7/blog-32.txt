@@ -1,0 +1,7 @@
+I finally did the thing I had been putting off for months and shoved a home server into the hall closet. Not the tidy cable-management dream you see online. Just a quiet little box on a shelf next to the winter coats and a vacuum that has not been emptied since March.
+
+I picked the closet because it stays out of the way, runs reasonably cool, and keeps cables off the living room floor. I ran one ethernet line from the router, poked a small hole behind the shelf, and called it good. The machine is a used mini PC. It boots fast, sips power, and does not sound like a jet when the fan spins up, which matters when the bedroom is ten feet away.
+
+Setup was mostly patience. I installed a lightweight Linux, set a static address, and turned on the services I actually use: file backups, a media library, and a notes sync that used to live on someone else’s cloud. The first night it dropped offline because I forgot to disable sleep. Classic. I fixed that, labeled the power cable so future me does not unplug it while hunting for the iron, and stuck a login note inside the door. Not elegant. It works.
+
+Now I walk past and hear a faint hum, and the house feels a little more useful. Nothing fancy. Just mine, humming away behind the coats.

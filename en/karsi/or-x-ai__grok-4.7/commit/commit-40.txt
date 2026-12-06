@@ -1,0 +1,6 @@
+Defer location permission prompt until the map is opened
+
+Requesting location access at startup interrupted users who never
+open the map and made the permission feel unprompted. Ask only when
+the map is shown so the request matches a clear need and users who
+do not use location features are not prompted.

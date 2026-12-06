@@ -1,0 +1,8 @@
+Ignore node_modules in file watcher
+
+The file watcher was consuming 100% CPU on large projects because
+it recursively monitored all files, including the often massive
+node_modules folder. With thousands of dependency files, the watcher
+was overwhelmed by the number of inotify/kqueue events, leading to
+constant high CPU usage. Excluding node_modules avoids this overhead
+and restores normal resource consumption.

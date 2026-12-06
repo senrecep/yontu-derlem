@@ -1,9 +1,11 @@
-Every Saturday morning, I end up at the same little café on the corner of Elm Street. It's not fancy. There are maybe six tables, a chalkboard menu that's been half-erased for months, and a bell over the door that rings a little too loudly. I love all of it.
+Last month I spent six Saturday mornings in the community room of my neighborhood library, teaching a free intro to programming workshop. Twelve people signed up: a retired machinist, two high schoolers, a nurse thinking about a career change, and a handful of others who just wanted to know what "coding" actually meant. I expected to teach them Python. Mostly, they taught me.
 
-The owner, Marta, starts making my flat white the moment I walk in. I never asked her to. It just started around my third visit, and now it feels like a small, quiet agreement between us. I usually grab the seat by the window, the one with the wobbly leg I've learned to steady with a folded napkin.
+The first lesson came within ten minutes. I said "open your terminal," and half the room froze. I had forgotten how much invisible knowledge I carry around: what a file path is, why capitalization matters, where things go when you "save" them. None of that is programming, but all of it stands between a beginner and their first working line of code. I scrapped my slides and we spent the morning just finding files.
 
-What I like most is that nobody's in a hurry. There's an older man who does the crossword in pen, a couple who share one croissant and argue about who gets the last bite, and a student who seems to be writing the same essay every week. I don't know any of their names, but I'd notice if they stopped coming.
+The second lesson was about errors. Experienced developers read a stack trace like a weather report. Beginners read it like a verdict. Every red message felt personal to them, proof they weren't "computer people." So I started making mistakes on purpose on the projector, then reading the error out loud and fixing it. By week three, people were cheering when they found their own bugs.
 
-I bring a book, though I rarely read much of it. Mostly I just watch the street, sip slowly, and let the week settle.
+Third, I learned that small wins beat big plans. My original syllabus built toward a to-do app. What actually hooked people was a ten-line script that told the machinist how many days until his granddaughter's birthday. Personal, tiny, finished. That mattered more than any concept I could explain.
 
-It's an hour, nothing more. But it's become the part of my week I protect the most.
+Finally, I realized how rarely I explain things without jargon. Saying "a variable is a labeled box" forced me to examine whether I really understood what I was describing. A few times, I didn't, not completely.
+
+I've gone back to my day job with more patience for confused colleagues and better documentation habits. And the library already asked if I'll run it again in spring. I said yes before they finished the question.

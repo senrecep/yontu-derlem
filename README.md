@@ -17,7 +17,8 @@ Türkçe özet aşağıda.
 | `tr/prompts/` | The Turkish prompts, one per line: `<id>\t<prompt>` | |
 | `tr/tdk-etiket/` | Model labels for a sample of TDK spelling findings on the human texts (real mistake or false alarm). Written by language models, not checked by a person | |
 | `en/insan/` | English human texts: `docs`, `commit`, `blog`, by native writers and by writers whose first language is not English | |
-| `en/karsi/` | English model answers: 50 prompts per register, 3 registers | |
+| `en/karsi/` | English model answers: 50 prompts per register, 3 registers, 7 model families | |
+| `en/karsi-blog-kisisel/` | An earlier set of English blog answers, to prompts for personal lifestyle posts (`prompts.txt`). It was replaced because the human `blog` texts are technical and public-sector posts; kept for reuse, not used in the measurement | |
 | `en/prompts/` | The English prompts | |
 | `en/kaynaklar.tsv` | The English source list: repository, commit, path and line range of every English human text, with its sha256 | |
 | `LICENSES/` | The full text of every license used, named by SPDX id | |
@@ -35,10 +36,10 @@ Model answers: `path`, `register`, `lang`, `model` (the model id the provider re
 
 ## How it was made
 
-- Human texts come from public sources with a license, read at a fixed commit or date before 2022-11-30. The selection rules were fixed before any text was linted, and no text was picked or dropped because of how it reads. The texts are verbatim, typos included, so spelling rules can be measured. For English, the rules and the three audit rounds are recorded in `en/kaynaklar.tsv` and in yontu's `docs/calibration.md`. `scripts/derlem_en.py` in the yontu repository downloads the English texts again from `en/kaynaklar.tsv` and checks every hash.
+- Human texts come from public sources with a license, read at a fixed commit or date before 2022-11-30. The selection rules were fixed before any text was linted, and no text was picked or dropped because of how it reads. The texts are verbatim, typos included, so spelling rules can be measured. For English, the rules and the four audit rounds are recorded in `en/kaynaklar.tsv` and in yontu's `docs/calibration.md`. `scripts/derlem_en.py` in the yontu repository downloads the English texts again from `en/kaynaklar.tsv` and checks every hash.
 - Model answers were generated on 2026-12-05 and 2026-12-06. Claude answers came from Claude Code (`claude -p`, one turn, no tools); the other families through OpenRouter, each prompt sent once with default settings. The answer is stored as returned, with line endings made LF.
 - The English Claude answer to `docs-10` is missing: the model tried to look for a CSV file instead of answering, three times.
-- Some English model families are still being added; this repository is updated when they are done.
+- The English blog prompts were rewritten on 2026-12-06 to match the genre of the human blog texts (first-person posts on team engineering, government digital team and personal developer blogs); all 7 families answered the new prompts.
 
 ## Licenses
 

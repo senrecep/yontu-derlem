@@ -1,0 +1,3 @@
+Limit login attempts to five per minute
+
+Cap authentication attempts at five per minute to mitigate brute force attacks.

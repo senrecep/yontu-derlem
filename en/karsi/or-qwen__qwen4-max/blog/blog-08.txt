@@ -1,0 +1,11 @@
+When we built the eligibility screener for help with childcare costs, we wanted people to get an answer in under five minutes. Last month we sat down with five screen reader users to find out whether that was true for them too. Three used NVDA on Windows, one used JAWS, and one used VoiceOver on an iPhone. We ran hour-long remote sessions, asked people to complete the screener without help, and mostly kept quiet.
+
+The first problem was the results page. After pressing "Get your result", nothing was announced. Focus stayed on the button, so one participant waited, then pressed the down arrow several times and eventually assumed the service had broken. We had put the result in an `aria-live` region, which worked in our own testing and failed in theirs because the region was rendered at the same moment as the page. We removed the live region and moved focus to the `h1` on the new page. Now the result is the first thing people hear.
+
+The second problem was our conditional questions. When someone answered "yes" to paying for childcare, we revealed a follow-up question on the same page without telling anyone it had appeared. Two participants answered the next question twice. We changed the pattern to load a new page, which is slower to click through but gives a clear announcement and a predictable back button.
+
+We also fixed three smaller things: error summary links that scrolled the page but did not move keyboard focus; a currency field whose accessible name was "amount-1" rather than the visible label; and a heading structure that skipped from `h1` to `h3`, which made navigating by headings confusing.
+
+None of these were caught by our automated checks, and only one would have surfaced in a WCAG audit. That is the part we want to hold on to. An audit tells you whether markup is valid; watching someone use the service tells you whether it makes sense.
+
+We now test with assistive technology users at the end of each sprint rather than before release, when fixes are cheap. Next we plan to test with switch access users, and to revisit the results page wording, which two participants found unclear even once they could hear it.

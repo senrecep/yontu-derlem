@@ -1,0 +1,7 @@
+I finally did it. After months of hoarding old computer parts and bookmarking homelab tutorials I’d probably never finish, I officially set up my first home server. Its new home? The guest room closet, nestled right between my winter coats and a stack of spare pillows.
+
+Is it the most elegant setup? Absolutely not. But out of sight, out of mind, right? My partner was skeptical when I started routing a thirty-foot flat Ethernet cable along the baseboards, but the promise of an ad-free home network and our own private streaming library won her over. 
+
+The hardest part wasn’t actually installing Linux or configuring Docker containers—it was cable management and thermal paranoia. A closet is basically a dark, fabric-lined oven. I spent an embarrassing amount of time checking CPU temperatures through SSH every twenty minutes, convinced a rogue fleece jacket was going to suffocate my little machine. Thankfully, after tweaking the fan curves and leaving the door cracked just a sliver, everything is humming along nicely at a cool forty degrees. 
+
+Right now, it’s mostly just handling media streaming and nightly backups, but the slippery slope of home automation is already calling my name. Next weekend, I might tackle smart home integrations, or maybe just buy a proper shelf so it isn't literally sitting on an old shoe box. For now, though, hearing that faint, rhythmic hum through the closet door feels like a small, quiet victory.

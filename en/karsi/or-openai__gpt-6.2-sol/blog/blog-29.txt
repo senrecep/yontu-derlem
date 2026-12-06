@@ -1,7 +1,11 @@
-For the past month, I’ve been trying to drink less coffee. Not quit, because I genuinely like the stuff. I just wanted to get to a point where making a second cup felt like a choice rather than something my hand did while I was still half asleep.
+When we ask people about their income, we’re asking them to turn a complicated part of their lives into a number. Our job is to make clear which number we need, where they can find it and what to do if their situation doesn’t fit the form.
 
-My rule was simple: one cup in the morning, then see how I felt. The first few afternoons, I mostly felt annoyed. At around three, I’d wander into the kitchen, open a cupboard, and remember that I didn’t actually want anything in there except coffee. I tried peppermint tea. It was fine, in the way that a substitute teacher is fine.
+We start with the decision the service needs to make. If we only need income from work, we don’t ask for “total income”. If we need income before tax and other deductions, we say that next to the question rather than relying on the label “gross income”. We also say whose income to include. “Household income” can leave people guessing whether to count a partner, an adult child or a housemate.
 
-By the third week, I’d stopped thinking about it so much. Sometimes I went for a quick walk instead. Sometimes I just had the second coffee. On a rainy Saturday, I made another pot and drank a mug on the couch while it was still hot, which almost never happens during the workweek.
+We give a specific date range and make clear whether we mean money received or money earned. For example, if the service needs pay received in a calendar month, we could ask: “How much were you paid before tax and other deductions from 1 to 31 May?” If a payslip can help, we tell people which figure to look for. We check that any examples follow the same rules as the question.
 
-I’m going to stick with one cup most days. Mostly, I’m glad I can leave the house now without mentally calculating how soon I’ll be near a kettle again.
+We don’t assume everyone gets the same amount each month or has a payslip. We give people a clear next step if they’re self-employed, have irregular earnings or had no income. We only suggest an estimate if the service accepts one. We keep essential instructions beside the field so people don’t have to open a help panel to find out what counts.
+
+We explain why we ask for income and how we’ll use it. If someone makes a mistake, we tell them how to fix it: “Enter an amount in pounds, for example £250 or £250.50” is more useful than “Invalid amount”.
+
+Finally, we test the questions with people whose income comes in different ways. We ask them to show us how they found their answer. That tells us more than asking whether the wording seems clear.

@@ -1,0 +1,5 @@
+Fix date field shifting by one day due to timezone offset
+
+Date-only values were being parsed as midnight UTC (00:00:00Z). When rendered in client environments with negative UTC offsets, the timestamp shifted back into the previous evening, causing the displayed date to appear one day earlier than intended. 
+
+This is resolved by handling the date as a local date string without converting it through UTC midnight, preventing unintended timezone adjustments.

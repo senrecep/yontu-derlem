@@ -1,9 +1,13 @@
-Saturday mornings have a rhythm of their own around here, and it starts with the market. I wander down a little after eight, coffee in hand, still half asleep, and the street has already been transformed. Awnings in faded stripes, folding tables, crates stacked like building blocks.
+Three years ago, our monolith was the best decision we had ever made. Last year, it became the thing slowing every team down. Deploys took forty minutes, a change to invoicing could break search, and nobody could say with confidence who owned what. We decided to split it, but we also decided not to do it all at once. Here is how we approach it, one bounded context at a time.
 
-The first thing that hits me is always the smell: warm bread from the bakery stall, then oranges, then something earthy from the mushroom guy, who insists on telling me which forest each batch came from. I never remember, but I love that he tells me.
+We start with the map, not the code. Before anyone writes a service, we run a short event-storming session with engineers, product managers and support staff. We look for places where the language changes, such as where "order" means one thing to fulfillment and another to billing. Those seams are our candidate boundaries. A boundary drawn around a shared vocabulary tends to hold. One drawn around a database table rarely does.
 
-I don't really go with a list. I go with a bag and a vague idea of dinner, and let the stalls decide. This week it was tomatoes so ripe they practically begged to be eaten on the spot, a wedge of sharp cheese, and a bunch of tulips I definitely didn't need.
+Next, we pick the first context carefully. We look for something with clear ownership, few inbound dependencies and a real pain point. Notifications was our first extraction. We didn't choose it because it was the most important. We chose it because it was the safest place to learn, and we wanted our mistakes to be cheap.
 
-The best part, honestly, is the people. The old man who sells honey and always rounds down. The kids trailing behind their parents, clutching free apple slices. Neighbours I only ever see here, catching up between the leeks and the potatoes.
+Inside the monolith, we draw the boundary before we move anything. We create a module with an explicit interface and route every call through it. We also add a lint rule that fails the build if code reaches around that interface. It is unglamorous work. If a context cannot live behind an interface inside the monolith, it will not survive as a separate service.
 
-By ten it's busy and loud, and I head home with heavy arms and a light head. Not a bad way to start a weekend.
+Data comes next. We give the new context its own schema while it still runs in the same process. Then we stop other modules from reading its tables directly. When another part of the system needs that data, we publish events or expose a query through the interface. Shared tables are the strongest coupling we have, so cutting them is the real milestone.
+
+Only then do we extract the service. We deploy it alongside the monolith, put the old module behind a feature flag and shift traffic gradually while comparing results. When the numbers match for two weeks, we delete the old code. Deleting is part of the definition of done. A strangler fig that never strangles is just a second system to maintain.
+
+We have extracted four contexts so far, and the monolith is still running. That is fine. Our goal was never to get rid of the monolith completely. It was to have teams that can ship independently. Some contexts may stay inside for years. Now we can make that decision on purpose instead of by accident.

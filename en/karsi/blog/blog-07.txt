@@ -1,11 +1,17 @@
-For almost seven years, I opened the same editor every morning without thinking about it. My fingers knew every shortcut. My config file was a small museum of plugins I'd installed once and never touched again. It wasn't perfect, but it was home.
+Every engineer on our team joins the on-call rotation after their first two months. Shifts run one week, Monday to Monday, with a primary and a secondary. The primary carries the pager. The secondary takes the page if the primary doesn't acknowledge within ten minutes, and is also the person you call when you're out of your depth. Handoff happens in a short Monday meeting where the outgoing primary walks through anything still open.
 
-Then, a few weeks ago, a coworker showed me their setup, and I got curious. I told myself it was just a weekend experiment. That wasn't true.
+For a long time, that setup felt good enough. Then came a Thursday in March.
 
-The first few days were rough. I kept hitting the wrong keys and closing tabs I still needed. Simple things, like jumping to a file, suddenly took real thought. I felt like a beginner again, which was humbling and a little annoying.
+Starting just after midnight, our primary got paged forty-one times in five hours. Most of the alerts came from a single disk-usage check on a batch cluster that was filling and draining exactly as designed. Buried among them were two pages that actually mattered: a failing certificate renewal and a queue backing up behind it. By the time our primary found those two, they'd been awake for hours, clicking "acknowledge" on noise. Customers noticed before we did.
 
-But somewhere around day five, something clicked. The new editor felt lighter. I stopped hunting for plugins and just wrote code. I even deleted half the settings I'd carried over, because I didn't actually need them.
+Nobody did anything wrong that night. The system made it nearly impossible to do the job well. So we changed the system.
 
-I'm not here to tell you to switch. Your old editor is probably fine. Still, it's refreshing to shake up a habit you'd stopped noticing. It reminded me that comfort and progress aren't always the same thing.
+First, we audited every alert that could page a human. Each one now has to answer a simple question: does this need someone to act right now? If not, it goes to a daytime queue instead. That cut our paging alerts by about sixty percent.
 
-Now, if only my fingers would stop reaching for the old shortcuts.
+Second, every page links to a runbook. If an alert has no runbook, it can't page.
+
+Third, we made rough nights visible. If the primary is paged more than three times after midnight, the secondary takes over for the rest of the night, and the primary starts the next day late, no questions asked.
+
+Finally, we review pager load every Monday alongside the handoff. Noisy alerts get a ticket and an owner that week, not someday.
+
+Our pager is quieter now, but the bigger change is in how we think about it. A bad night is no longer something you quietly survive. It's a bug, and we fix it together.

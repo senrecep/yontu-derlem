@@ -1,0 +1,11 @@
+We didn't adopt property-based testing because we read a paper. We adopted it because the same bug reached production three times in one quarter, each time with a slightly different payload.
+
+Our binary framing module had thorough EUnit coverage and a growing pile of regression cases. Every incident added another example: a payload with an embedded length prefix, a payload that was exactly 65535 bytes, a payload that wasn't. We were enumerating the ways our decoder could be wrong instead of describing what it should do.
+
+Two of us spent a Friday with PropEr. The first property was the obvious one: for any binary, decode(encode(X)) equals X. It failed in under a second. Shrinking turned a 4 KB random payload into a three-byte counterexample we could read at a glance — and that we had never thought to write by hand. That was the moment the argument ended.
+
+The harder win came from proper_statem. We modelled our session gen_server as a list of commands — open, renew, expire, lookup — with a plain map as the model state and postconditions comparing the model against the real server. PropEr generated a 40-command sequence, shrank it to three, and showed us that renewing an expired session silently resurrected it. No amount of example-based testing had found that ordering.
+
+We were honest with ourselves about the costs. Generators are production-grade code: they need review, they rot, and a bad generator quietly tests nothing. Modelling stateful systems took days, not hours, and the model itself can be wrong. So we agreed on a few rules. Properties live next to the module, in the same review. Pull-request CI runs 100 iterations; a nightly job runs 5,000 and logs the seed, because a failure you can't replay is a failure you'll ignore. We keep the shrunken counterexamples as permanent EUnit cases.
+
+We deliberately did not mandate a rewrite. We started with codecs, serialisers and pure data structures — anywhere an invariant was easier to state than an example — and only then moved to stateful models. Six months in, roughly a fifth of our test code is properties, and the framing module hasn't paged us since.

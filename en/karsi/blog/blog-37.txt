@@ -1,13 +1,11 @@
-I've been meaning to write about this for a few weeks, mostly because I needed time to stop cringing.
+For years, certificate management at our company was a patchwork. Some of our roughly 600 internal services used certificates from a legacy internal CA, and people renewed them by hand when a calendar reminder fired. Others relied on scripts that one engineer wrote in 2019 and nobody fully understood. Twice last year, an expired certificate took down an internal API, and both times the fix took longer to find than to apply. We decided it was time to treat certificates as infrastructure, not chores.
 
-Last month I interviewed for a product role I really wanted. I'd read the company blog, rehearsed my stories, even ironed a shirt. I felt ready. Then the first question landed: "Walk me through a project that failed." And my brain just... left the building.
+Our goal was simple to state: every service should get short-lived certificates automatically, with no human in the renewal path. We chose to run our own ACME-compatible issuer backed by an intermediate CA. We distribute certificates through cert-manager in Kubernetes and through a lightweight agent on our remaining VMs. Lifetimes dropped from one year to seven days.
 
-I mumbled something about a launch that went "a bit sideways," then spent five minutes blaming a vendor, a tight deadline and, at one point, the weather. The interviewer nodded politely in that way people do when they've already made up their mind. By the time we reached the technical part, I was so rattled I forgot the name of a tool I use every single day.
+The hard part wasn't the technology. It was the inventory. We started by scanning every listening port across our networks and matching what we found against our service catalog. That turned up more than forty certificates nobody claimed and a handful of services pinning specific certificates. It also found several clients with hard-coded trust stores that would reject our new chain.
 
-I didn't get the job. Honestly, I wouldn't have hired me either.
+We migrated in waves. First we moved our own services, which let us find rough edges before anyone else did. Next, we invited volunteer teams and paired with them during cutover. Only after about a third of the fleet had moved did we make the new system the default for new services and set a deadline for the rest. Throughout, we trusted both chains in parallel, so any team could roll back by changing a single annotation.
 
-But here's what I took away from it. First, I'd prepared answers for the interview I wanted, not the one I was likely to get. I had polished success stories and zero honest failure stories. Second, blaming circumstances sounds a lot worse out loud than it does in your head. What they wanted was ownership: what went wrong, what I did, what I'd change.
+A few lessons stood out. Visibility into our certificates mattered more than automation: a dashboard showing every certificate's expiry date and issuer gave teams confidence and gave us leverage. Short lifetimes exposed bugs fast, which was uncomfortable but healthy; we found three services that only read certificates at startup. And clear documentation beat clever tooling every time.
 
-So now I keep a little "mistakes" note on my phone. Every time something flops, I jot down what happened and what I learned. It's oddly comforting.
-
-Next interview, I'm hoping someone asks about failure. I've got plenty of material.
+Six months later, everything except a handful of legacy appliances runs on the new system. We haven't had a certificate-related outage since, and renewals now happen thousands of times a month without anyone noticing. That silence is exactly what we wanted.

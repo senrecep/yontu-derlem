@@ -1,0 +1,5 @@
+Fix notification badge incorrectly counting read messages
+
+The query calculating the badge count retrieved all active messages within the fetch window but omitted the `is_read = false` condition. As a result, messages that had already been read were still included in the total unread tally whenever the badge updated.
+
+Added the missing read-status filter to the count query so only genuinely unread messages are counted.

@@ -1,0 +1,3 @@
+Fix numeric sorting for price column in admin table
+
+Prices were previously sorted lexicographically as strings, causing values to sort in the wrong order (e.g., 10 appearing before 2). Update the comparator to parse and sort price values numerically.

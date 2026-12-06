@@ -1,0 +1,3 @@
+Fix incorrect tax rounding on invoice PDF
+
+The tax amount displayed on the invoice PDF was being rounded using floor instead of standard rounding, causing it to be off by one cent for certain totals. This was discovered during a manual audit of generated invoices when a customer reported a mismatch between the line-item totals and the final tax amount shown.

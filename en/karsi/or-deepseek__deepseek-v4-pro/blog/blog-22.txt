@@ -1,0 +1,13 @@
+Last Tuesday, a database failover that should have taken under a minute instead lasted nearly 12 minutes, causing a partial outage. We’re sharing the details here because we believe in transparency and learning from our mistakes.
+
+We operate a primary-replica database topology with automated failover. At 14:32 UTC, our primary database became unresponsive. The orchestration tool immediately promoted a replica, but the new primary refused all writes. We initially debugged a potential network issue, but the real cause was subtler: the promoted replica had an updated authentication plugin, while the corresponding user credentials hadn’t been refreshed. This meant our application couldn’t authenticate against the new primary.
+
+Once we identified the mismatch, the fix was quick—we manually updated the credentials and restarted the connection pool. But by then, 11 minutes and 43 seconds had passed. During that window, every operation that required a database write—placing an order, updating a profile—failed. Our users were understandably frustrated.
+
+The root cause was a missed step in our recent database upgrade. We were supposed to refresh the authentication plugin configuration on all replicas, but two out of five were skipped. Compounding this, our failover tests only validated same-version failovers; we never verified that an upgraded replica could serve production traffic with real credentials.
+
+Since the incident, we’ve closed these gaps. A post-upgrade smoke test now runs against every replica, validating write acceptance with production credentials before the node is marked healthy. We also enhanced our orchestrator’s pre-failover checks to confirm authentication compatibility, so it won’t promote a node that can’t actually serve traffic. We added more granular alerts to detect configuration drift across replicas.
+
+We’re also addressing the human factor. During the outage, we relied heavily on a single engineer who happened to be available and knew the authentication internals. We’re now cross-training the team and building troubleshooting runbooks for this class of failure.
+
+We know reliability is about more than just keeping servers running; it’s about delivering a seamless experience. This incident was a tough but valuable lesson. We’re confident the measures we’ve put in place will prevent this exact scenario, and we continue to invest in making our systems more resilient.

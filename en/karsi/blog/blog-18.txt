@@ -1,11 +1,13 @@
-My parents finally decided to downsize, which meant someone had to tackle the attic. That someone, apparently, was me. I climbed up last Saturday with a flashlight, a box of trash bags, and the naive belief I'd be done by lunch.
+For about five years, every side project I started began the same way: scaffold a new app with a big frontend framework, install a router, a state library, a form library, and a build pipeline I only half understood. By the time I wrote my first real line of code, I already had four hundred dependencies and a config file I was afraid to touch.
 
-I was not done by lunch.
+Last spring I stopped. Not out of some grand philosophical stance, but because I noticed a pattern: I wasn't finishing things. My weekend hours went to upgrading packages, chasing breaking changes, and reading migration guides for tools I didn't choose so much as inherit. When I came back to a project after three months, it often wouldn't even build.
 
-The first thing I found was a wall of my dad's old National Geographic magazines, stacked by year and tied with twine like he was preparing for some kind of yellow-spined apocalypse. Behind those sat three broken lamps, a fondue set still in its box, and a suitcase full of my mom's wedding shoes. Nobody can explain why there were four pairs.
+So I tried something boring. Server-rendered HTML, a single stylesheet, and small sprinkles of plain JavaScript where I actually needed interactivity. For the handful of dynamic bits, I reach for a tiny library that fits in one script tag. No bundler unless I genuinely need one.
 
-Then things got personal. There was a shoebox labeled "KIDS — DO NOT TOSS" in my mom's handwriting. Inside was my first-grade report card (apparently I "talked too much during quiet time," which, fair). There was also a lopsided clay ashtray I made for a dad who never smoked, plus a stack of birthday cards I'd drawn in crayon. I sat on a dusty trunk and read every single one.
+The results surprised me. My pages load almost instantly, even on my old phone. I can open a project I haven't touched in a year and it just runs. Debugging means reading the code I wrote, not stepping through layers of abstraction. And I've shipped more in the last six months than in the two years before that.
 
-The best find, though, was a cassette tape with "Summer '89" scribbled on it. We dug out an old boom box and pressed play. It was my parents singing badly in the car on a road trip, years before I was born. My mom laughed so hard she cried.
+I want to be fair: heavy frameworks exist for good reasons. At work, with a team of twelve and a complex, stateful interface, I'm glad we have one. Shared conventions and a mature ecosystem matter when many people touch the same codebase.
 
-We filled eleven trash bags in the end. But the shoebox came home with me, and so did the tape. Some things you just don't throw away.
+But my side projects aren't that. They're a recipe tracker, a reading log, a tool that reminds me to water my plants. They deserve tools sized to their problems.
+
+If you feel more like a dependency manager than a builder lately, try going small for one project. You might not go back.

@@ -1,0 +1,13 @@
+fix(watcher): skip node_modules to avoid 100% CPU usage
+
+The recursive watch descended into node_modules, which on a typical
+project holds tens of thousands of files and directories. Registering
+a watch on every entry made the initial scan expensive, and any
+install or rebuild inside the dependency tree emitted a burst of
+events that each triggered another rescan, keeping one core pegged
+indefinitely.
+
+node_modules is now excluded during traversal, so its contents are
+never watched and dependency churn no longer generates events.
+Application sources are unaffected, since dependency changes are
+already picked up through the lockfile and manifest.

@@ -1,0 +1,9 @@
+We ran a hack week across several engineering teams last month. The idea was simple: set aside five days, pause most roadmap work, and let people form cross-team groups around problems they actually wanted to solve. We did not require a pitch deck or a sponsor. We asked only that each group write down a problem, a constraint, and what done would look like by Friday.
+
+About forty engineers joined, from platform, product, data, and infrastructure. Some groups were pairs who had never shipped together. Others were larger and messier, which turned out to be useful. We kept standups short and optional. The only shared ritual was a Wednesday checkpoint, where each group said whether they were still on the original problem or had changed course. Several changed course, and we treated that as a feature rather than a failure.
+
+By Friday we had eight demos. Two are already on a path to production. One traces requests across services during an incident, built by people on opposite sides of the on-call rotation. Another is a small internal tool that turns flaky test failures into a short, searchable history so we stop re-investigating the same noise. A third prototype, a helper for a legacy config migration, is not ready to ship, but it exposed an assumption we had worked around for years.
+
+Not everything landed. Two groups ran out of time. One found that the problem was organizational, not technical, and wrote that down instead of forcing a demo. We are glad they did. That note is now part of how we talk about ownership between teams.
+
+What we want to keep is not the spectacle. It is the habit of letting people who do not share a backlog spend a week on a shared constraint. We will run it again next quarter, with the same light rules and a clearer handoff for prototypes that other teams will have to live with.

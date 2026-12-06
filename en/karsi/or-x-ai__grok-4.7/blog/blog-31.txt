@@ -1,0 +1,11 @@
+We treat feature flags as temporary scaffolding, not permanent architecture. Every flag we ship has an owner, an expiry date, and a written reason to exist. That discipline is what keeps our codebase from filling up with half-forgotten conditionals that nobody dares to delete.
+
+When we introduce a flag, we open a cleanup ticket in the same pull request. The ticket names the flag, the owner, and the date by which the experiment or rollout should be finished. If the date slips, the owner has to extend it explicitly. Silence is not an extension. Our flag service surfaces anything past its expiry in a weekly digest that goes to the owning team and to engineering leads, so stale flags cannot hide in a dashboard nobody checks.
+
+We also limit what a flag is allowed to do. A flag should gate one behavior, not a maze of nested branches. If a change needs more than one flag, we ask whether we are really shipping one feature or three. Nested flags are a smell we call out in review, because they make cleanup harder and make production behavior harder to reason about.
+
+Rollouts follow a short path: internal, then a small percentage, then everyone, then removal. Once a flag is at one hundred percent and the metrics look stable, the cleanup ticket becomes the next piece of work, not a someday task. Removing the flag means deleting the branch, the configuration, and the tests that only existed to cover the off state. We do not leave the constant behind just in case.
+
+Automation helps, but ownership matters more. Our CI job fails if a new flag is added without an expiry and an owner. A nightly script lists flags that have been fully rolled out for more than two weeks. None of that replaces a human deciding that the experiment is over.
+
+The payoff is a codebase we can still read. Flags let us ship safely. Cleaning them up is how we keep that safety from becoming debt.

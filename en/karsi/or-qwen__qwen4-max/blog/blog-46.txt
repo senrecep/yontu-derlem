@@ -1,0 +1,11 @@
+For a long time, the fastest way to find a table in our warehouse was to ask whoever had been on the team longest. We had eleven tables with `orders` in the name, three competing definitions of an active user, and a new analyst who spent her first week doing Slack archaeology instead of analysis. That week was the argument that finally got a data catalog funded.
+
+Our first attempt was a wiki. It was accurate for about six weeks. The lesson we took from it was blunt: documentation that nobody is required to maintain is documentation nobody maintains. So we rebuilt the catalog as a pipeline rather than a page.
+
+A nightly job now harvests metadata from three places: `information_schema` for structure and freshness, our dbt manifest for descriptions and lineage, and the warehouse query logs for actual usage. Every table gets a page whether or not anyone has written a word about it. That baseline matters, because an empty page with a correct owner and a last-loaded timestamp is already more useful than a beautifully written wiki entry for a table that was dropped in March.
+
+The query logs turned out to be the most valuable input. Search ranking weighted by distinct users, join frequency, and recency beats alphabetical order every time; when someone types "orders," they almost always want the table forty other people queried yesterday. We added a certification badge for tables with a named owner, a freshness expectation, and a reviewed description, and we made ownership a build requirement — a model without an owner fails CI.
+
+We also stopped expecting people to visit the catalog. Table pages are linked from our BI tool, from a Slack unfurl, and from dbt docs. Meeting analysts where they already work did more for adoption than any launch announcement.
+
+The results are real but partial. Median time to a first trusted query for new analysts fell from roughly four days to under one. Certified tables now cover about 70% of query volume. Descriptions are still thin, and column-level semantics remain the hard part — we are experimenting with generated drafts that owners review, which is faster than asking them to write from scratch. Column-level lineage is next.

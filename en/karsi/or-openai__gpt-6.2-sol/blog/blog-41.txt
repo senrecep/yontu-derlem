@@ -1,9 +1,9 @@
-The storm that hit our town last year arrived just as I was draining the pasta. The kitchen went dark, the wind slammed the back door shut, and I stood there holding a colander, wondering whether we owned a flashlight that actually worked.
+We knew how to ship a feature. We were less good at noticing when we’d shipped the wrong one. In one planning meeting, we spent forty minutes debating how to build a bulk edit tool before anyone asked what our customers needed to change in bulk. When we watched a customer do the work, we learned that the edits were quick. Finding the right records was what took all afternoon.
 
-We did not.
+That was the gap we wanted our first dedicated product designer to help us close. We didn’t need someone to make our existing backlog look better. We needed a partner who could help us decide what belonged on it.
 
-I ate my pasta by the light of my phone until my neighbor, Jo, knocked with a camping lantern in one hand and a tub of ice cream in the other. “Freezer’s off,” she said. “We’ve got maybe twenty minutes.” So we sat at the kitchen table, passing the tub back and forth and jumping every time a branch scraped the window.
+We changed our interview to reflect that. Instead of asking candidates to redesign a screen at home, we brought a messy problem from our backlog to a live working session. We shared what we knew, including the parts we disagreed about. We paid attention to what candidates asked before they sketched, how they handled a constraint from an engineer, and what they’d want to learn before committing to a direction. We also left time for them to ask how decisions actually got made. As a team that had never worked with a dedicated designer, we had to earn their confidence, too.
 
-By morning, the big maple on our street had come down. It missed every house but landed squarely on Mr. Patel’s wheelie bin, which he’d been trying to get the council to replace for months. He stood on the sidewalk in his slippers and said, “Well, now they’ll have to.”
+Once our designer joined, we resisted the urge to send over a queue of screens. We picked one upcoming project, joined customer calls together, and brought rough sketches to planning before we’d written tickets. Our designer got to see which technical constraints were real; we got to see how many of our “requirements” were guesses.
 
-The power came back around lunchtime. I reset the oven clock, texted Jo to say thanks, and went out to buy batteries. I got ice cream too. It felt rude not to.
+The biggest change is that engineers now bring questions to design earlier. Sometimes we leave a conversation with a prototype to test. Sometimes we leave with less software to build. We still care about moving quickly. We’ve just gotten better at checking where we’re headed before we pick up speed.

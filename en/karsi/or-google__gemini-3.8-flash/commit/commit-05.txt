@@ -1,0 +1,3 @@
+Debounce search input to reduce request frequency
+
+Previously, a network request was dispatched on every keystroke. Added a short debounce delay to wait until the user pauses typing before querying, reducing unnecessary API calls and server load.

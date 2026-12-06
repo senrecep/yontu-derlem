@@ -1,0 +1,17 @@
+We're closing one of our oldest services: the email alert system that has told people about new publications, consultation deadlines and service changes since 2011. It still works, but it runs on software we can no longer patch, and it sits apart from the platform every other notification uses.
+
+Switching off the servers is the easy part. The hard part is the 84,000 people subscribed to it.
+
+We've seen shutdowns done badly. A final email arrives, the link points at a form nobody completes, and a mailing list built over a decade vanishes in a fortnight. So we've set ourselves a test: on the day the old service stops, at least as many people should be receiving our alerts as when we began.
+
+That has shaped the plan in three ways.
+
+First, we're cleaning the list before we move anyone. About a fifth of addresses have hard-bounced in the past year. Carrying them over would flatter our figures and disguise the losses that matter.
+
+Second, we're asking rather than assuming. A subscription given to one system in 2013 isn't permission to add someone to another. Everyone gets a short invitation to subscribe again: one click, no account, no form, and a clear explanation of what's changing and why.
+
+Third, both services will run together for six months, with duplicate suppression so nobody gets two copies. We'll send two reminders to people who haven't moved, not weekly nudges, and we'll stop writing to anyone who tells us to stop.
+
+We'll publish the migration numbers each month, including the ones that embarrass us. We expect a dip: some subscribers have left the sector, some addresses are dead, and some people simply won't re-subscribe. A smaller, genuine list is worth more than a large one we've quietly presumed consent for.
+
+If you run a service like this, we'd like to hear what worked. We'll write again before the switchover.

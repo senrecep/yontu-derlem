@@ -1,0 +1,11 @@
+Fix race condition allowing duplicate job claims in worker queue
+
+Workers claimed jobs using a non-atomic check-then-act pattern: they
+first queried for a pending job and then updated its status in a
+separate step. When two workers ran concurrently, both could observe
+the same job as pending before either committed the status change,
+causing the job to be processed twice.
+
+Make the claim atomic—e.g., with a single `UPDATE ... WHERE status =
+'pending' RETURNING id` or `SELECT ... FOR UPDATE SKIP LOCKED`—so that
+only one worker can successfully take each job.

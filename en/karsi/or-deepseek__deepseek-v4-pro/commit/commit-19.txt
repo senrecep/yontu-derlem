@@ -1,0 +1,3 @@
+Resize uploaded images exceeding 4000px before saving
+
+Automatically downscale photos with a width or height larger than 4000 pixels to that maximum dimension prior to storage, reducing file sizes and improving load times.

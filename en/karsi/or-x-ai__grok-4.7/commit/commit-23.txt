@@ -1,0 +1,4 @@
+Quote CSV fields that contain commas
+
+Fields with embedded commas were written unquoted and could be split
+as extra columns. The exporter now wraps those fields in quotes.

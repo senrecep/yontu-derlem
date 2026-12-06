@@ -1,11 +1,13 @@
-Maya called me last night at 11:40, which is 8:40 in the morning for her. She was eating cereal. I was in bed with the lights off. We talked for two hours about nothing in particular: her neighbor's new parrot, my broken dishwasher, whether pineapple belongs on pizza (it does, and she's wrong).
+When our team all worked in one office, code review was easy: you tapped someone on the shoulder. Now we work from Lisbon, Toronto and Singapore, and a pull request opened at the end of one person's day lands in the middle of someone else's night. Here is what we have learned about keeping reviews moving without asking anyone to stay up late.
 
-We've been doing this for nine years now. We met in a hostel kitchen in Lisbon, both trying to figure out the same confusing stove. Somehow that turned into a friendship that has survived three moves, two breakups, one pandemic and an ocean between us.
+First, we write every pull request for a reader who can't ask us questions. Each description explains what changed, why it changed, and how we tested it. If we made a tricky decision, we say which alternatives we rejected. A reviewer eight hours away should never have to wait a full day just to get the context they need.
 
-People sometimes ask how it works. Honestly, I don't totally know. We're not perfect at it. There have been months where we barely texted, when life got loud and the time difference felt like a wall. But one of us always comes back with a random voice note, a photo of a dog that looks like her old dog, or a "saw this and thought of you."
+Second, we keep changes small. A two-hundred-line diff gets reviewed in one sitting, but a two-thousand-line diff gets put off. When a feature is large, we split it into a stack of focused pull requests that can each be approved on its own.
 
-If there's a secret, I think it's that we never made it complicated. We don't keep score of who called last. We don't apologize for the quiet stretches. We just pick up where we left off, as if the conversation never really ended and only paused.
+Third, we treat the handoff as a deliberate moment. Before logging off, each of us checks the review queue and leaves comments on anything waiting. We label feedback clearly: "blocking" for issues that must be fixed, "suggestion" for ideas the author can take or leave, and "question" for things we simply want to understand. That way, an author who wakes up to ten comments knows which three actually matter.
 
-We've seen each other in person exactly four times. Every single time, that first hug feels like coming home.
+Fourth, we agree on a response window rather than a response time. Our rule is that every pull request gets a first review within one working day, measured on the reviewer's local clock. Nobody has to answer right away, but nothing gets forgotten.
 
-So if you've got a friend far away, send them something today. It doesn't have to mean anything. Mine just sent me a blurry picture of her cereal.
+Finally, we save live conversation for when it really helps. If a thread goes back and forth more than twice, we book a short call during the hour when our time zones overlap. Then we write the outcome back into the pull request so the record stays complete.
+
+None of this is complicated. But writing it down, and holding each other to it, has made our reviews faster and kinder, and far less dependent on who happens to be awake.

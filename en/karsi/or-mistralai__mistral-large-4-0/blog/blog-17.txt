@@ -1,0 +1,13 @@
+We started with five teams and one problem: five different versions of the same button. Each small agency team had built its own components to ship quickly, which made sense when they were working alone. But when citizens moved between services, the inconsistency showed. We needed a shared design system, but we knew that top-down mandates rarely work for small teams with limited capacity. So we built one that teams actually wanted to use.
+
+Our first decision was to meet the teams where they were. We didn’t start by writing rules; we started by listening. We sat with each team, looked at their codebases, and asked what slowed them down. The answer was rarely “we need more design consistency.” It was usually “we need to ship faster” or “we need to meet accessibility standards without hiring specialists.” So we designed components that solved those immediate pains first.
+
+We kept the core small. Instead of trying to cover every possible screen, we built a tight set of accessible, well-tested components—buttons, forms, navigation—that covered eighty percent of use cases. Everything else could stay local. This meant teams could adopt the system piece by piece rather than rewriting their entire product. We shipped the components as web components, so they worked with whatever framework each team already used—React, Vue, or plain HTML.
+
+Documentation mattered as much as code. We wrote guidance in plain language, with copy-paste examples and clear “do this, not that” advice. We hosted monthly show-and-tell sessions where teams could show what they’d built with the system, which turned adoption into a community effort rather than a compliance exercise. When a team saw another team save two weeks using the shared form validation, they wanted in.
+
+Accessibility wasn’t an add-on. Every component met WCAG 2.2 AA standards out of the box, which meant small teams could pass audits without becoming experts themselves. That alone made the system indispensable for agencies with limited legal and technical resources.
+
+Eighteen months later, four of the five teams have adopted at least some of the system, and the fifth is using the patterns even if they haven’t pulled in the code yet. Citizens now get a more coherent experience across services, and developers spend less time reinventing form fields and more time solving real user problems.
+
+The lesson for us was simple: a design system succeeds when it serves the teams using it, not when it controls them. Build with them, not for them, and adoption follows.

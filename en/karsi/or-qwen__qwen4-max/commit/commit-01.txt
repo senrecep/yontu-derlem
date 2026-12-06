@@ -1,0 +1,5 @@
+Show a validation warning for empty passwords on login
+
+Submitting the login form with an empty password field caused a
+server error. The form now validates the field client-side and
+displays a warning instead of sending the request.

@@ -1,0 +1,3 @@
+feat: add dark theme option to settings page
+
+Allow users to switch between light and dark themes via the settings page.

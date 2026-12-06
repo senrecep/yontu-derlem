@@ -1,0 +1,11 @@
+We’re a fully distributed engineering team working across five time zones, from California to Warsaw. Code review is the backbone of how we maintain quality and share knowledge, but traditional, synchronous review rituals don’t scale when your teammates are asleep during your workday. Over time, we’ve shaped a set of practices that turn our timezone spread into a genuine advantage.
+
+An async-first mindset is our foundation. Every pull request includes a clear problem statement, design rationale, and a detailed test plan. We attach screenshots, screen recordings, and even brief video walkthroughs for complex changes so that a reviewer eight hours ahead can absorb the full context without a live handoff. We also lean heavily on automation: linters, static analysis, and a robust CI pipeline catch the mechanical issues, freeing human reviewers to focus on architecture and long-term maintainability.
+
+We never simply toss a PR over the fence. Our tooling lets us request reviews from specific people, and a lightweight Slack integration nudges reviewers at the start of their day. Many of us block out a “review hour” first thing each morning to clear the queue, which means authors frequently wake up to thoughtful, actionable feedback. Deep work is sacred, so we batch reviews and don’t expect instant replies unless something is explicitly flagged as urgent.
+
+Team agreements make expectations predictable. Our target is an initial review within twelve business hours; if a reviewer needs more time, a quick emoji reaction signals that the PR is seen and not forgotten. For particularly tricky conversations, we hold optional drop-in office hours during our overlapping windows, but we always try to resolve discussions asynchronously first.
+
+Culture is the glue. We overuse emojis and deliberate praise to soften written feedback, and we intentionally phrase observations as questions or suggestions rather than commands. Assuming positive intent keeps our threads constructive even when we’re never online simultaneously.
+
+Reviewing across time zones has taught us to communicate with extra precision and empathy. The payoff is a more resilient team, a healthier feedback culture, and the quiet joy of merging a well-examined PR while half the team is still dreaming.

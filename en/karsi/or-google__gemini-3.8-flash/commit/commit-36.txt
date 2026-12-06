@@ -1,0 +1,3 @@
+Exit with error when disk is full in nightly backup script
+
+Previously, write errors caused by an out-of-space disk were not caught, allowing the script to complete silently with a successful exit code despite the backup failing. The script now checks the write operation status and terminates with a non-zero exit code if the disk is full.

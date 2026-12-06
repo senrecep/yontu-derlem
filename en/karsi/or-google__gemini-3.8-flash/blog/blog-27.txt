@@ -1,0 +1,9 @@
+When I started building my latest side project, I hit the classic database crossroads: do I spin up a PostgreSQL instance, or do I just keep it simple with SQLite? For a hobby app, this decision usually comes down to friction versus future-proofing.
+
+Postgres is my default at work. It is an absolute powerhouse. You get robust concurrency, rich data types like JSONB, powerful extensions (hello, pgvector), and the peace of mind that it can handle virtually any workload. But with that power comes operational overhead. Even for a toy app, choosing Postgres means managing network connections, connection pooling, and either running a Docker container locally or paying for managed hosting. It adds moving parts to a project that might never make money.
+
+SQLite, on the other hand, is sheer developer joy. It is a single file sitting directly alongside application code. There are no users to configure, no ports to expose, and zero network latency. Deploying it to a cheap virtual server with a mounted volume is dead simple, especially when paired with Litestream for continuous S3 backups.
+
+The trade-off, naturally, is scale and concurrency. SQLite locks the database for writes. WAL mode helps a lot, but you cannot easily scale horizontally across multiple app instances without complex distributed setups. You also lose some of the advanced analytics functions native to Postgres.
+
+In the end, I chose SQLite. For a side project, momentum matters more than theoretical scale. Removing the mental weight of database operations allowed me to focus entirely on building the core experience. If my write volume ever crashes SQLite, that means the app is successful—and that is a migration problem I would love to have.

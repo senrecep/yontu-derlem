@@ -1,9 +1,15 @@
-I didn't plan on going to a museum last Saturday. I was supposed to be buying a birthday present for my sister, but it started raining. The nearest dry doorway happened to belong to a tiny local history museum I'd walked past a hundred times without noticing.
+At 7:40 on a Tuesday morning, our monitoring dashboard turned an unfamiliar shade of red. A regional measles outbreak had made the morning news, and a broadcaster had shared a link to our vaccination guidance page. Within twenty minutes, traffic to that one page was forty times its usual peak.
 
-Admission was four dollars. The woman at the desk looked genuinely delighted to see me, which made me suspect I was the first visitor of the day. It was two in the afternoon.
+We want to share what happened next. Partly that's because it went reasonably well, and partly it's because it showed us some things we need to fix.
 
-Honestly? It was wonderful. There was a whole room of old typewriters, and you were allowed to actually type on one. I typed my name and felt weirdly emotional about the clack. Upstairs, someone had collected decades of handwritten recipe cards from people in town, complete with grease stains and notes like "too much salt, ask Margaret." I read way more of those than I'd like to admit.
+The first thing we did was resist the urge to change everything at once. Our on-call engineer opened a call, and within ten minutes we had a developer, a content designer, a product manager and a colleague from the health department's communications team on the line. Having policy and content people there early mattered more than we expected.
 
-There was no crowd, no audio guide, no gift shop pushing tote bags. Just creaky floors and the rain tapping on the windows.
+Our technical response was simple. The page is mostly static, so we raised the cache lifetime on our content delivery network from five minutes to an hour. That alone took most of the load off our servers. The only dynamic part of the page, a postcode lookup for nearby clinics, was struggling. We swapped it for a plain link to a downloadable list until the surge passed.
 
-I left an hour later with no birthday present and a strange, cozy feeling. My sister got a gift card. I'm going back next month.
+Meanwhile, our content designer looked at what people were actually searching for. Most visitors wanted to know one thing: whether they needed a second dose. That answer was buried in the fourth paragraph. With the department's approval, we moved it to the top of the page and wrote it in plain language. Over the next hour, calls to the helpline dropped noticeably.
+
+By lunchtime, traffic had settled at around ten times normal, and the page was handling it without trouble.
+
+Looking back, a few lessons stand out. We had a load testing plan, but it had never covered one page getting most of the traffic. We're fixing that. We had chosen our caching settings to make publishing convenient, not to make the page resilient. Now we have a documented "surge mode" that we can switch on in minutes. We also learned that sometimes the fastest way to take pressure off a service is to make the answer easier to find.
+
+Public health information is only useful if people can reach it when they need it most. That Tuesday reminded us why we build simple, sturdy pages, and why the people who write them belong in the room when things get busy.

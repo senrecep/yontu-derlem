@@ -1,0 +1,9 @@
+Our team spans Lisbon, Bengaluru, and Seattle. There is no hour when all of us are awake, and for our first few months we pretended there was: reviews stalled for two days because someone was waiting for a second approval from a person who had gone to bed. The fix was not more meetings. It was treating code review as a written, asynchronous conversation by default.
+
+Everything now starts with the pull request description. We ask authors to write the why, the alternatives they rejected, and the two or three files where they most want scrutiny. Authors also do a self-review pass and leave comments on their own diff — "this looks wrong but it matches the existing helper" saves a reviewer twenty minutes of puzzling. We keep diffs under roughly four hundred lines, because a large PR is a scheduling problem disguised as a code problem.
+
+Comments carry prefixes: blocking:, question:, nit:. Only blocking: holds a merge. That one convention removed most of our latency, because a reviewer in Bengaluru no longer has to guess whether a suggestion is a veto, and an author in Seattle no longer waits twelve hours to learn that a naming quibble was optional. Authors merge once they have one approval and have answered every question.
+
+At the end of a shift we leave a handoff note in the PR: what we checked, what we did not, what we are unsure about. It makes follow-the-sun review real rather than aspirational; the next person picks up the thread instead of restarting it. Our expectation is a first response within one business day in the reviewer's time zone, not the author's.
+
+We track review latency and stale PRs in our weekly retro, and we have quietly stopped requiring consensus. A patch that waits for everyone is a patch that never ships. We would rather be slightly wrong on a Tuesday than perfectly blocked until Friday.

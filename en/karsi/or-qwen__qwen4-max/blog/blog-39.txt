@@ -1,0 +1,11 @@
+For years, our setup script worked on exactly one kind of machine: the one belonging to whoever last edited it. New hires would hit a Homebrew path issue, or a Python version nobody had pinned, and lose their first afternoon to archaeology. We fixed that by treating the script as a product with users, not a convenience we tolerated.
+
+The first rule is that the script is the only documented way to get started. Our README says: clone the repo, run `./script/bootstrap`, and if it fails, file a bug. No parallel list of manual steps to drift out of date, no wiki page of tribal knowledge. When something breaks, the fix lands in the script, never in a Slack reply.
+
+The second rule is that we test on machines we don't own. A nightly CI job runs the script on clean macOS and Ubuntu runners, then runs the test suite to prove the result actually works. Pinning matters here: we install language runtimes through a version manager reading checked-in version files, so a runner and a laptop resolve the same thing.
+
+Third, the script is idempotent and loud. Running it twice should be boring. Every step checks before it acts, and every failure prints the command that failed plus a link to the runbook. We also ship a `doctor` command that verifies the finished state (ports, credentials, database migrations), so people can diagnose drift without re-running everything.
+
+Finally, onboarding is our best integration test. Each new teammate runs the script on a fresh laptop with a buddy watching and notes every stumble. Those notes become issues, and bootstrap breakage gets triaged like a broken build: someone owns it that day.
+
+The payoff isn't elegance. It's that a new engineer's first commit lands on day one, and rebuilding a laptop is an errand rather than a project.

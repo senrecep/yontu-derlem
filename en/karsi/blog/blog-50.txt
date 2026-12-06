@@ -1,13 +1,15 @@
-I thought my last day would feel dramatic. It didn't, really. It felt like a slightly weird Friday where nobody expected much from me, which, honestly, was kind of great.
+Last spring, our observability bill crossed a line nobody wanted to defend in a budget review. Log ingestion and retention had grown faster than traffic. When we dug in, the reason was uncomfortable: we never read most of what we stored. Here is how we cut log storage costs by roughly 60 percent and still kept the logs that matter during an incident.
 
-I got in a little later than usual and made coffee in the office kitchen one last time. The machine still made that awful grinding noise, and I realized I was going to miss it, which tells you something about my emotional state.
+We started by measuring, not deleting. For two weeks we tagged every query against our log platform with the service, the log level, and the age of the data it touched. The pattern was stark. Over 80 percent of queries hit data less than 72 hours old. Almost all of them targeted warnings, errors, or a handful of structured audit events. Debug and info logs from healthy services made up nearly half our volume, and almost nobody queried them.
 
-Most of the morning went to handover notes. I'd been putting them off for a week, so I sat down and wrote out everything I knew about the projects I was leaving behind: the quirks, the passwords that live in the shared vault, the client who only answers emails after 4 p.m. My replacement got a very long document and a sincere apology.
+That data shaped three changes.
 
-At lunch, the team took me to the noodle place around the corner. Someone gave a short speech, someone else cried a little (not me, I swear), and I got a card full of inside jokes I'll probably still understand in ten years.
+First, we introduced tiered retention. Hot storage now holds seven days of fully indexed logs. After that, logs move to compressed object storage, where they stay searchable through a slower query path for ninety days. Audit and security events follow a separate policy set by compliance requirements, not cost. Engineers can still reach old logs when they need them. They just wait a few minutes instead of a few seconds.
 
-The afternoon was mostly returning things. Laptop, badge, the stapler I'd borrowed in 2023 and never given back. IT wiped my accounts while I watched, which felt oddly final.
+Second, we moved sampling into our collectors. They now keep every error and warning but sample routine info logs at ten percent, with one important exception: when a request produces an error, we keep every log line that shares its trace ID. Because of this tail-based approach, the context around a failure survives even when the successful requests around it are thinned out.
 
-Before I left, I walked around and said proper goodbyes instead of sending a mass email. It took longer than planned, but it was worth it.
+Third, we cleaned up the logs themselves. A surprising share of our volume came from a few noisy sources: health checks, retry loops that logged full payloads, and stack traces repeated thousands of times per minute. We added deduplication with counters and stripped oversized fields. We also gave each team a weekly report of its top log producers. That visibility did more than any mandate, and teams fixed their own noise within a month.
 
-Then I walked out into the evening, no badge, lighter bag, and grabbed a pizza on the way home. New job starts Monday. Tonight, I'm doing absolutely nothing.
+We also made a rule that any change to sampling or retention needs a rollback switch. Twice during incidents, we temporarily raised sampling to 100 percent for a single service, and both times the switch took effect in under a minute.
+
+The lesson for us was simple. Cutting costs is not about logging less. It is about knowing what you read, keeping that close, and making everything else cheap to store and easy to recover.

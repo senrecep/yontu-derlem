@@ -1,0 +1,11 @@
+When a new engineer joins our team, their first task isn't writing code—it's running our bootstrap script. We treat this script like production code, because if it breaks on a new laptop, we lose a full day of productivity per hire. Here's how we keep it reliable across every MacBook, Linux box, and Windows machine that walks through the door.
+
+First, we never let the script drift. It lives in the same repository as our main application, and every pull request that touches it triggers a full CI run. We spin up clean virtual machines for macOS, Ubuntu, and Windows in GitHub Actions, then execute the script from scratch on each one. If any step fails—even on just a single platform—the PR goes red. This catches missing dependencies, broken download URLs, and permission issues before they ever reach a human laptop.
+
+Second, we pin everything. Homebrew formulas, Node versions, Python packages, Docker images—if a tool can change, we lock it. We use lockfiles where possible and explicit version numbers everywhere else. When we do need to upgrade, we do it in a dedicated PR, test it across all three CI environments, and merge only when green. No "works on my machine" surprises from unpinned tools.
+
+Third, we document the why, not just the how. Inline comments explain why we need a specific version of PostgreSQL or why we symlink a particular config file. When a new hire hits an edge case—say, a corporate proxy blocking a download—they add the workaround to the script and a note to our runbook, so the next person doesn't trip over the same rock.
+
+Finally, we review the script quarterly. Dependencies age and operating systems ship breaking updates, so every three months one of us volunteers to run a fresh install on the oldest supported laptop model we keep in the office, just to prove it still works end-to-end from a blank drive.
+
+The result? Onboarding takes thirty minutes instead of two days, and every developer starts with an identical, working environment.

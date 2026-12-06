@@ -1,0 +1,13 @@
+Three years ago I wrote a small CLI in Ruby that generates changelogs from git history. It was about 250 lines, it used `Enumerable` the way it was meant to be used, and I loved it. Last month I shipped the same tool rewritten in Go. Here's the honest accounting.
+
+The reason wasn't performance, at least not the kind I expected. My changelog generator spends most of its life waiting on `git log`. Shaving milliseconds off the parsing step was never going to matter. What mattered was startup: Ruby plus Bundler plus a handful of gems cost roughly 300ms before my code ran at all. In a git hook, that's noticeable. The Go binary starts in about 4ms.
+
+The real reason was distribution. Every bug report I got started with the same paragraph: which Ruby version, whether they used rbenv or asdf, whether `nokogiri` had built its native extension. I was maintaining a Ruby environment troubleshooting guide instead of a changelog tool. Now I run `goreleaser`, and there are static binaries for five platforms plus a Homebrew tap. Nobody has asked me about a runtime since. That alone would have justified the rewrite.
+
+The costs were real, though. 250 lines became roughly 750. Some of that is Go's error handling, some is me writing helper functions for things Ruby hands you for free — grouping, partitioning, stable sorting by a derived key. I spent three weekends on it, and I reintroduced two bugs that the Ruby version had fixed years ago, including one about non-UTF-8 commit messages. Rewrites don't inherit scar tissue.
+
+Would I do it again? For this tool, yes, without hesitation. It's small, its behavior is stable, and its users are strangers on the internet who should not have to care what language I like.
+
+For the internal scripts at work, absolutely not. Those run in a controlled environment, change every other week, and are read more often than they're executed. Ruby is still the better tool there, and I've stopped feeling like that's a confession.
+
+The lesson I keep relearning: pick the language that makes your users' lives easiest, not the one that makes your diff prettiest.

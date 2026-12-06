@@ -1,0 +1,5 @@
+Remove deprecated v1 endpoints
+
+The v1 API endpoints have been removed and are no longer available.
+Clients still calling these endpoints must migrate to the current API;
+requests to the old paths will now fail.

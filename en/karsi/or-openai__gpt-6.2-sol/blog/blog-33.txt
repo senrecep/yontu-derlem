@@ -1,7 +1,11 @@
-The power went out halfway through making my first cup of coffee. The kettle clicked off, the fridge stopped humming, and for a second I just stood there holding my mug, waiting for the kitchen to come back to life.
+On Saturday morning, I opened my laptop to figure out why my little job queue had sent the same “your export is ready” email twice. By noon, I had rewritten the retry loop, added six log lines, and made the bug impossible to reproduce. I felt pretty good about that until I took the log lines out and got another duplicate.
 
-Outside, it had snowed enough to cover the tire tracks from the night before. My neighbor was already shoveling in pajama pants and enormous boots. He saw me at the window and raised his shovel. I raised my empty mug, which felt like a fair summary of how things were going on my side of the street.
+I’d built the queue around a simple idea: a worker claims a job for thirty seconds, and if it disappears, another worker can pick up where it left off. The trouble was that a worker didn’t have to disappear. It could just be slow. In the logs, worker A took thirty-one seconds to finish an export. By then, worker B had claimed the same job. When A finally reported success, the queue accepted it because the job was marked “running.” It never checked *who* was running it.
 
-I put on a second pair of socks and dug out the thermos I’d taken on a walk the day before. There was about half a cup of coffee left in it, still faintly warm. I drank it on the couch with a blanket over my knees and read three chapters of a library book I’d already renewed twice.
+The embarrassing part was that I’d been staring at a timeline with only one row per job. Every time I added a log line, I printed the job ID and its status. On Sunday morning, I added the claim ID. Suddenly, what had looked like one job changing its mind was two workers making perfectly reasonable decisions with different information.
 
-When the power came back, the kettle picked up right where it had left off. I made a fresh cup, reset the microwave clock, and went back to the couch. It was a Saturday. I could finish the book.
+I gave each claim a fresh token and made completion a conditional update: mark the job done only if the token still matches. Then I wrote the test I should have started with. Instead of sleeping for thirty-one seconds and hoping the scheduler cooperated, I used a fake clock and paused the first worker just before completion. I advanced the clock, let the second worker claim the job, and released the first. The old completion was rejected every time.
+
+That fixed the queue’s bookkeeping, not the duplicate email. A worker can still send mail and crash before recording success. I ended up using the job ID as an idempotency key with the mail provider, which was a separate fix and took about ten minutes.
+
+I’d planned to spend Sunday adding a dashboard. Instead, I spent it learning to read three timestamps in the right order. The dashboard can wait. When I do build it, it’s getting one row per attempt.

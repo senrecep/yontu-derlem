@@ -1,0 +1,15 @@
+Fix date shifting one day earlier due to time zone conversion
+
+Date-only values such as "2024-03-15" were parsed with `new Date()`,
+which interprets them as midnight UTC. The formatting code then read
+the value back with local-time getters (`getDate()`, `getMonth()`,
+`getFullYear()`). For any zone behind UTC, midnight UTC falls on the
+previous evening locally, so the rendered date was one day earlier
+than the stored one. The stored value was correct; only the display
+was off, which made the bug appear only for users in negative-offset
+zones.
+
+Parse date-only strings into their year/month/day components and
+format those components directly, without round-tripping through a
+UTC instant. Values that genuinely carry a time are still converted
+to the local zone as before.

@@ -1,0 +1,3 @@
+ci: bump Go version to latest release
+
+Update the Go version used in CI workflows to the current stable release.

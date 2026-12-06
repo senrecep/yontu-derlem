@@ -1,0 +1,5 @@
+Fix notification badge counting already-read messages
+
+The badge total was taken from the full message list and never
+excluded items already marked read, so the count stayed high after
+those messages were opened.

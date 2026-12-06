@@ -1,0 +1,14 @@
+Add index on orders(created_at) for monthly report
+
+The monthly report filters orders by a created_at range, which forced a
+sequential scan of the whole table. Add a btree index on created_at so
+the range predicate can be served by an index scan.
+
+Measured on [environment / dataset, e.g. staging copy of prod, N rows],
+average of [N] runs of the monthly report query:
+- before: [X] ms
+- after:  [Y] ms
+- plan:   Seq Scan on orders -> Index Scan using idx_orders_created_at
+
+Query and report output are unchanged; only the access path differs.
+Write overhead on inserts measured at [Z]% (within noise / acceptable).

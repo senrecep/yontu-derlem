@@ -1,0 +1,5 @@
+Fix tax amount rounding on invoice PDF
+
+The tax amount displayed on generated invoice PDFs was being rounded prematurely during calculation, leading to an off-by-one-cent discrepancy in the displayed total.
+
+This bug was identified during the monthly financial audit when accounting noticed minor discrepancies between the reported ledger sums and the totals rendered on customer-facing invoice PDFs.

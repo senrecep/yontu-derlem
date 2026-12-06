@@ -1,7 +1,11 @@
-I bought a new laptop yesterday, and the first thing I did after setting it up was open the same twelve tabs I’d left on my old one. Not exactly a fresh start, but at least this time the fan didn’t sound like a hair dryer.
+We moved our video streaming backend to managed Kubernetes because we wanted to spend less time maintaining the cluster and more time improving playback. We expected the move to be mostly a matter of applying the same manifests to a new cluster. The manifests worked. Some of the assumptions behind them didn’t.
 
-The keyboard is my favorite thing so far. The keys have a little bounce to them, and I ended up answering a few emails I’d been putting off just because typing felt nice. The screen is bright enough that I can sit by the window without spending half my time looking at my own reflection. I’m less sold on the trackpad. It’s huge, which looks great until I brush it with my palm and suddenly find myself typing in the middle of a completely different sentence.
+We built the new cluster alongside the old one, deployed the same application versions, and sent a small share of production traffic to it. Our smoke tests passed: viewers could start a stream, fetch segments, and seek. Then we increased traffic and saw playback failures that our API dashboards barely registered.
 
-I got through an afternoon of browsing, writing, and watching videos without reaching for the charger. That’s not much of a battery test, but I did leave the charger upstairs and forget about it, which never happened with my old laptop.
+The first problem was connection draining. On the old cluster, our ingress setup gave in-flight requests enough time to finish during a rollout. On the new one, a pod could stop accepting connections before the load balancer had finished taking it out of rotation. Most segment requests were short enough to escape the race, but at peak traffic enough failed to make players exhaust their buffers. We paused the cutover, aligned the load balancer’s deregistration delay with the pod shutdown sequence, and tested rollouts with real players running.
 
-The only downside is that now I’m out of excuses for why I haven’t finished sorting my photos. I’ll probably find one.
+The second problem looked like a slow origin. The new cluster’s outbound traffic came from different addresses, which weren’t on the origin’s allowlist. Cache hits hid the issue during the canary; once we sent more viewers to the new cluster, cache misses started returning authorization errors. We rolled traffic back, added the new egress addresses alongside the old ones, and reran the canary with an empty cache.
+
+For the final cutover, we watched startup time, rebuffering, and segment errors at each traffic step. We kept the old cluster ready to take traffic until the new one had handled a full evening peak and a deployment under load.
+
+We no longer run the Kubernetes control plane, which is what we set out to achieve. But the most useful thing we took from the migration was a better test: instead of asking whether a stream starts, we now ask whether it keeps playing while we change something underneath it.

@@ -1,0 +1,5 @@
+Report line number in config syntax errors
+
+The configuration loader now includes the line number where parsing
+failed in its error message, so users can jump straight to the offending
+entry instead of scanning the whole file by hand.

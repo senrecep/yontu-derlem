@@ -1,0 +1,5 @@
+Fix date field off-by-one caused by time zone conversion
+
+A date-only value was stored as midnight and then shifted by the
+local offset, so it rendered as the previous day. Parse and keep the
+value as a calendar date so the time zone no longer changes the day.

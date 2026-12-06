@@ -1,0 +1,4 @@
+Show a form warning when the login password is empty
+
+An empty password field previously caused the login page to return a
+server error. Validate the field and display a warning instead.

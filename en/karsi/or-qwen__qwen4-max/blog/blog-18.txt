@@ -1,0 +1,11 @@
+Last spring I opened a side project I hadn't touched in fourteen months. It was a small habit tracker, maybe six screens. I ran the dev server and got a wall of peer dependency errors. Forty minutes later I had upgraded three packages, deleted a lockfile, and learned that the router I'd used had a new API. I never actually opened the app.
+
+That was the moment I noticed the pattern. My side projects don't die from hard problems. They die from friction — the twenty-minute tax I pay every time I come back after a few weeks away. A framework I use a few hours a month is a framework I'm constantly relearning.
+
+So for the last year I've been writing plain JavaScript. Server-rendered HTML where I can, a few hundred lines of DOM code where I can't. No build step. I open a file, I edit it, I refresh the browser. If I disappear for two months, the project is exactly where I left it, and it still runs.
+
+The things I expected to miss, I mostly don't. Reactivity is genuinely useful, but at the scale I work at, "re-render the whole list" is a fine strategy and takes one line. I write a bit more boilerplate for forms. I've caught myself hand-rolling a tiny state helper twice, which is the honest cost.
+
+I'm not arguing anyone should rip React out of a product with five engineers and a design system. Shared conventions are worth a lot when a team has to read each other's code, and I still use frameworks at work without complaining.
+
+But my side projects have one user, one maintainer, and maybe four hours a month. What I need isn't scale. It's a codebase that's still legible to me in a year, and cheap enough to reopen that I actually do.

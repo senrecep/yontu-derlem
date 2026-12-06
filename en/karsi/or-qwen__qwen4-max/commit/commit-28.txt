@@ -1,0 +1,6 @@
+fix(settings): keep unsaved form edits when switching tabs
+
+The settings form state was scoped to the active tab, so switching tabs
+discarded any edits the user hadn't saved yet. Lift the draft state above
+the tab panels so it survives tab switches and is restored when the user
+returns to the tab.

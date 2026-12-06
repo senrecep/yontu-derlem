@@ -1,0 +1,9 @@
+For years, my side project routine was predictable. I would get a spark of inspiration, open a terminal, and immediately spin up a heavy React setup. Before writing a single line of business logic, I was already drowning in state management libraries, hydration mismatches, and thousands of dependencies in `node_modules`. I was building small utility tools, yet treating them like enterprise software.
+
+The breaking point came a few months ago. I sat down to add a simple bookmarking feature to a personal project I hadn't touched in half a year. Instead of shipping in an hour, I spent my entire Saturday untangling dependency conflicts, breaking framework changes, and a broken build pipeline. My code was fine, but the scaffolding holding it up had rotted away.
+
+I realized heavy frontend frameworks were killing my velocity. The cognitive overhead of client-side routing, synthetic state, and constant updates drained my creative energy before I could even validate an idea. Framework fatigue is real, especially when you are the sole maintainer working in your spare time.
+
+So, I quit them cold turkey. For recent projects, I stripped everything back to basics: server-rendered HTML, a sprinkle of HTMX or vanilla JavaScript, and modern CSS. 
+
+The difference has been liberating. Pages load instantly, deployments are trivial, and I spend my precious free time writing actual product features instead of debugging bundlers. Best of all, I know these apps will still run five years from now without an `npm audit` panic attack. Side projects should be about shipping ideas and rediscovering the joy of programming, not flexing how much architectural complexity you can endure on a Sunday afternoon.

@@ -1,0 +1,11 @@
+As our company scaled, so did our data. What began as a handful of Postgres tables soon ballooned into hundreds of tables spread across multiple databases, data warehouses, and even third-party APIs. Analysts and data scientists were spending more time hunting for the right dataset than actually analyzing it. They’d ask in Slack, sift through old dashboards, or guess which table might have the needed fields—often using stale or incorrect data.
+
+We knew we needed a single source of truth for data discovery. After evaluating a few open-source solutions, we decided to build a lightweight internal data catalog tailored to our stack. Our primary goal was to let anyone answer two questions quickly: “What data exists?” and “Which table should I use?”
+
+We started by extracting metadata from our data warehouse and our dbt project. dbt already contained rich descriptions, tests, and lineage information for our transformed models, so we made that the backbone. We wrote a simple crawler in Python that runs nightly, syncs table schemas, column descriptions, and dbt exposures, and pushes everything into a small Postgres instance. For the frontend, we built a minimal Flask web app where users can search, filter by tags, and see each table’s owner, freshness, and sample queries.
+
+One key decision was to prioritize human input alongside automation. We added a lightweight review feature that lets analysts upvote useful tables and flag deprecated ones. This social layer helps surface the most trusted datasets without requiring a dedicated data steward.
+
+The impact was immediate. Analysts now find the right table in seconds instead of hours. We also noticed fewer duplicate tables and a drop in queries hitting outdated data sources. Onboarding new team members became simpler: the catalog is their first stop for understanding our data landscape.
+
+Building the catalog wasn’t just a technical project—it was a cultural shift toward treating data as a product. We’re now working on automated lineage and integrating with our Airflow DAGs to show data freshness. But even in its initial form, the catalog has become an essential part of how we work.

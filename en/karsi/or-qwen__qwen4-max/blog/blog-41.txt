@@ -1,0 +1,9 @@
+For four years, design at our company meant an engineer with good instincts, a component library, and whatever we could copy from products we admired. It worked longer than we expected. Then we shipped a settings redesign that three separate users described, unprompted, as "confusing," and we realised we had no one whose job it was to notice.
+
+Our first job description was wrong. We asked for someone to "own the UI," which is a request for decoration. What we actually needed was someone to own the questions we kept skipping: who is this for, what are they trying to do, and why does our data model keep leaking into the screen? Rewriting the posting around those questions changed the candidates who applied, and it changed what we asked them.
+
+We dropped the take-home exercise. Instead we paid candidates for two hours to critique a real flow in our product, then paired with an engineer to sketch a fix. We learned more from watching someone argue with our constraints than from any portfolio. The person we hired told us, politely, that our onboarding was solving a problem we had invented.
+
+The first quarter was uncomfortable. Design work does not fit neatly into two-week sprints, and we kept treating our designer as a service desk that tickets went to. We fixed that by putting them in planning from the start, with the authority to say a feature was not ready to build. Twice they killed something we had already estimated. Both times we were glad.
+
+If we did it again, we would budget for research as well as the salary, protect a day a week for talking to users, and stop measuring design output in shipped screens. We are still an engineering-led team. We are just no longer guessing about the parts our users actually touch.

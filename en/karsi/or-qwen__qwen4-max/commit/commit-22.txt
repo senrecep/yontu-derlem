@@ -1,0 +1,13 @@
+Increase default request timeout from 5s to 30s
+
+The 5-second default was too aggressive for real-world conditions.
+Requests that hit a cold backend, traverse a slow mobile network, or
+return a larger payload were routinely aborted client-side even though
+the server eventually responded successfully. This surfaced as spurious
+failures and retries, which added load and made the errors harder to
+diagnose.
+
+30 seconds gives slow-but-healthy requests room to complete while still
+bounding how long a caller can hang on an unresponsive endpoint. Callers
+that need tighter latency guarantees can continue to override the
+timeout per request.

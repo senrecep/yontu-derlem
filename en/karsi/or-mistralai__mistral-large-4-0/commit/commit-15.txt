@@ -1,0 +1,11 @@
+Rename user_roles table and add migration
+
+BREAKING CHANGE: The `user_roles` table has been renamed. A
+migration is included to rename the existing table and preserve
+all data.
+
+If your application references `user_roles` directly—via raw SQL,
+ORM table mappings, database views, triggers, or external scripts—
+update those references to the new table name before deploying.
+Any queries using the old `user_roles` name will fail once this
+migration is applied.

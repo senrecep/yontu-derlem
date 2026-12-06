@@ -1,0 +1,7 @@
+I used the same code editor for eight years. It was the first thing I opened in the morning and the last thing I closed at night. The shortcuts lived in my hands. I could find a file, rename a symbol, and jump to a definition without thinking. People kept telling me to try something newer, and I kept saying I was fine.
+
+Then a project got messy enough that fine stopped being true. A friend sat next to me for an afternoon and showed me their setup. I expected a sales pitch. What I got was a quieter screen, faster search, and a way of moving through a large codebase that felt less like fighting the tool. I installed it that night, mostly out of curiosity.
+
+The first week was clumsy. I reached for old shortcuts and hit the wrong keys. I missed little features I had stopped noticing until they were gone. I almost switched back twice.
+
+What kept me there was not one dramatic feature. It was the small relief of fewer interruptions. After a month, the new editor stopped feeling new. My hands caught up. I still miss a couple of things from the old one, and that feels honest. Switching was not a conversion. Comfort and fit are not always the same.

@@ -1,0 +1,4 @@
+Sort admin table price column numerically
+
+The column was previously sorted as text, causing values like '100'
+to appear before '20'. Convert prices to numbers before comparing.

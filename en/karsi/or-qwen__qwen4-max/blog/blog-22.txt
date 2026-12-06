@@ -1,0 +1,19 @@
+On Tuesday at 09:14 UTC, the primary node of our orders database lost network connectivity. Our failover automation did exactly what we designed it to do: it detected the failure, fenced the old primary, and promoted a replica in 31 seconds. Writes were unavailable for 21 minutes. That gap between 31 seconds and 21 minutes is the whole subject of this post.
+
+We had rehearsed this failure. In our game days, promotion plus client reconnection took under a minute, and we had quietly turned that number into an SLO we never actually measured in production. The rehearsal environment had four services talking to Postgres. Production has thirty-one.
+
+Three things went wrong, and only one of them involved the database.
+
+First, our Java services cached DNS forever. Somewhere in a base image, `networkaddress.cache.ttl` had been set to `-1` years ago to work around a resolver outage. Those JVMs kept resolving the old primary's address until they were restarted. Second, a legacy reconciliation worker had the primary's IP hardcoded in a config file that predates our service discovery work. It failed silently and kept retrying against a fenced host. Third — and this is what turned a partial outage into a full one — the services that *did* reconnect all did so at once, with no jitter, and exhausted `max_connections` on the new primary. The poolers spent the next several minutes in a cycle of connect, reject, retry.
+
+By 09:22 we had identified the DNS problem and began a rolling restart. By 09:29 we had capped pool sizes at the pooler level to stop the retry storm. Writes recovered at 09:35. No committed data was lost; replication was synchronous, and we verified that afterward.
+
+What we are changing:
+
+- We are measuring **time to restored writes**, not time to promotion. Our old alert fired on successful promotion, which is why nobody was paged for the twenty minutes that actually hurt.
+- The base image DNS setting is gone, and we have added a lint rule that fails builds reintroducing it.
+- We are sweeping every config repo for hardcoded database addresses. We found two more.
+- All client pools get jittered exponential backoff and a hard connection ceiling, enforced at the pooler rather than trusted to each service.
+- Our next game day will run against a production-shaped service inventory, not a four-service sandbox.
+
+The uncomfortable lesson is that our failover was fast and our *recovery* was not, and we had only ever tested the first one.

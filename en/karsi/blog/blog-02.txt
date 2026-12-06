@@ -1,11 +1,11 @@
-I finally did it. After months of saying "we should go camping sometime," I threw a tent, a sleeping bag, and way too many snacks into the car on Friday afternoon and drove two hours north to a little lakeside campground I'd bookmarked ages ago.
+Over the past six weeks, we sat down with 23 small farmers across four regions to watch them use the online application form for the Rural Resilience Grant. We met people at kitchen tables, in farm offices and, once, in the cab of a tractor. Here is what we learned.
 
-Setting up the tent took longer than I'd like to admit. There was a pole I was convinced was extra until the whole thing sagged sideways. Lesson learned. By the time I got it standing, the sun was dropping behind the pines and the lake had turned this soft orange color that made me forget I was annoyed.
+First, the form assumed a desk and a reliable connection. Most of the farmers we spoke to fill in paperwork in short bursts, often on a phone, between jobs that cannot wait. When the signal dropped, the form timed out and lost their answers. Several people told us they had started the application three or four times before giving up. We are now adding automatic saving and a clear way to return to a half-finished application.
 
-Dinner was nothing fancy: hot dogs, a can of beans warmed right on the fire, and a s'more or three. I sat there until the embers faded, just listening. No notifications, no traffic, only frogs and the occasional splash of something I chose not to think too hard about.
+Second, our language was not their language. We asked for "agricultural holding identifiers" and "eligible capital expenditure". Farmers talked about "my holding number" and "the new shed roof". One farmer read a question aloud twice, then asked us what it meant. If a question needs explaining, the question is the problem, not the user. We have rewritten every question in plain English and tested the new wording with the same group.
 
-Saturday was slow in the best way. I made terrible camp coffee, hiked a loop trail around the lake, and spent the afternoon reading in a hammock until I dozed off. A family of ducks paddled by like they owned the place, which, honestly, they kind of did.
+Third, people were worried about getting it wrong. Many believed a single mistake would disqualify them, so they phoned a neighbour, an adviser or their accountant before answering anything about money. Some paid for that help. We are adding short guidance next to the questions that cause the most anxiety, and making it clear that applicants can check and change their answers before submitting.
 
-The night got colder than I expected, so I learned another lesson: pack the warmer sleeping bag. Still, waking up to mist rolling off the water on Sunday morning was worth every shiver.
+Finally, we learned that not everyone wants to apply online, and that is fine. A digital service should be the easiest route, not the only one. We are keeping the phone and paper options and making sure they connect properly to the same system.
 
-Driving home, I felt lighter. Nothing dramatic happened, and that was exactly the point. I'm already planning the next trip, this time with an extra blanket.
+None of this was surprising to the farmers. It was only surprising to us because we had not asked. We will keep asking.

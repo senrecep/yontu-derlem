@@ -1,0 +1,6 @@
+Add retry with exponential backoff to webhook sender
+
+Failed webhook deliveries are now retried instead of being dropped on
+the first error. Each attempt waits twice as long as the previous one,
+reducing load on the receiver while it recovers and improving delivery
+success during transient outages.

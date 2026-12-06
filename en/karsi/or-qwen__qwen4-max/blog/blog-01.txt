@@ -1,0 +1,11 @@
+For three years we ran our own Kubernetes cluster on bare VMs: etcd backups, control-plane upgrades, a CNI we compiled ourselves. It worked, but every upgrade cost us a weekend. Last quarter we moved our video streaming backend — ingest, transcode scheduling, and HLS packaging — to a managed cluster. The manifests barely changed. The assumptions underneath them did not.
+
+We cut over with weighted DNS, keeping the old cluster warm for two weeks. Within an hour, three things broke.
+
+First, the MTU. Our old CNI ran an overlay at 1450; the managed one used the VPC's native routing and advertised 9001. TCP streams negotiated their way down to a working size, so HLS looked fine. Our SRT ingest, which is UDP, negotiated nothing. Large packets vanished silently, and viewers saw macroblocking on every high-bitrate contribution feed. We pinned the pod MTU explicitly and added a packet-size check to our ingest smoke tests.
+
+Second, client IP addresses disappeared. We had been reading source IPs off the socket for geo-blocking and per-IP rate limits. The managed load balancer put everything behind a proxy, so every request appeared to come from a handful of internal addresses. Rate limiting quietly became a global limit, and one abusive client throttled an entire region. We switched to PROXY protocol and taught our edge to trust it — but only from the load balancer's CIDR.
+
+Third, node upgrades. The managed node pool replaced nodes on its own schedule, and our terminationGracePeriodSeconds was 30. That is fine for stateless APIs; it is not fine for a transcoder forty minutes into a live event. We lost two broadcasts. Now we set a one-hour grace period, add PodDisruptionBudgets, and cordon nodes with active sessions rather than draining them until the event ends.
+
+None of these were exotic failures. They were the places where our old cluster's quirks had quietly become undocumented features. Managed Kubernetes removed the toil we wanted removed; it also removed the accidents we had built on. Our advice to anyone doing the same: inventory your assumptions, not just your workloads.

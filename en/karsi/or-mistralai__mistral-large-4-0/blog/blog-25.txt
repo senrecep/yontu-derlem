@@ -1,0 +1,13 @@
+We started with a monolith that had grown for eight years. Every deploy took forty minutes, tests ran overnight, and a schema change in one area could break three unrelated features. We knew we couldn't rewrite everything at once, so we decided to carve out services one bounded context at a time.
+
+The first step was mapping. We gathered the team and drew the seams on a whiteboard, looking for places where the language shifted—where "account" meant something different in billing versus support. Those linguistic boundaries became our candidate bounded contexts. We picked the one with the clearest edges and the least coupling to the rest of the system: notifications.
+
+We didn't try to extract the database first. Instead, we identified the public API of that context inside the monolith—the methods, events, and data shapes that other parts of the system depended on. We exposed those behind a thin HTTP layer while keeping the code where it was. This gave us a stable contract to build against.
+
+Next came the strangler fig pattern. We routed new notification traffic to a separate service skeleton, leaving the old code path in place for existing flows. For a few weeks we ran both, writing to the monolith and the new service in parallel, comparing results to build confidence. When the metrics matched, we flipped the switch and stopped calling the old code. The monolith shrank by one bounded context, but its behavior stayed identical.
+
+Data was the hardest part. We couldn't just split tables; foreign keys crossed context boundaries. We introduced domain events—when an order changed, the monolith published an event that the new service consumed and stored in its own schema. This turned distributed transactions into eventual consistency, which required us to rethink our error handling and retry logic. It was uncomfortable at first, but it forced us to make the context boundaries explicit.
+
+We repeated this process with inventory, then pricing, then search. Each extraction took two to four weeks. Some contexts were messier than others, and we occasionally had to roll back a cut-over, but the pattern held. By the end of the year we had five services and a monolith that was half its original size, deploying in minutes instead of hours.
+
+The lesson we keep coming back to is that bounded contexts are social as much as technical. Splitting code without aligning teams just moves the coordination cost. We now organize squads around the same seams we cut in the code, and every new service starts with a conversation about language, not just infrastructure.

@@ -1,9 +1,13 @@
-I still laugh about how unprepared I was for last year's storm. The forecast said "strong winds," which in our town usually means a few garden chairs end up in the neighbor's yard. So I made tea, put on a movie, and figured I'd sleep through it.
+For our first four years, every screen in our product was designed by whoever happened to be building it. That worked better than it sounds. Our engineers talk to customers, read support tickets and care about the details. But by last spring we had three different date pickers and two competing ideas of what a "workspace" was. Our onboarding only made sense if you had written it yourself. We decided it was time to hire our first dedicated product designer.
 
-Around eleven, the power went out with a sad little click. Then the rain started hitting the windows sideways, like someone was throwing gravel at the house. I dug out the one candle I own, which smelled aggressively of vanilla, and sat on the couch listening to the old oak out front groan.
+The hire changed us more than we expected, so we want to share what we learned.
 
-By morning, the street looked like a giant had shaken it. Branches everywhere, a trampoline wrapped around a lamppost, and Mrs. Patel's recycling bin was somehow on my porch. Nobody had power for two days.
+First, we had to admit what we were actually hiring for. Our first job description asked for someone to "make things look polished." That was the wrong brief. Polish was never our real problem. Coherence was. We rewrote the role around understanding user problems before any code exists, and the candidates who applied changed to match.
 
-Honestly, though, that's the part I remember fondly. Everyone came outside. We dragged branches together, shared coffee from someone's camping stove, and swapped leftovers before the fridges gave up. I met neighbors I'd only ever waved at.
+Second, we changed how we interviewed. Engineers sat in on portfolio reviews, but we asked them to listen for reasoning rather than judge the visuals. The best signal came from a paired session where each candidate worked through a real, messy feature with one of our developers. We learned quickly who could negotiate trade-offs and who needed a finished spec before they could start.
 
-These days I keep a proper flashlight and extra batteries in the drawer. But I kind of hope the next storm brings the block party back too.
+Third, we expected friction, and it came. Our designer asked why we were building things we had already committed to. Some of us found that uncomfortable, but it was exactly the point. We now hold short problem-framing sessions before writing any ticket that will take more than a few days, and our designer runs them.
+
+What surprised us most was how much engineering benefited. We rebuild fewer features after launch. Pull requests have fewer debates about spacing and copy. Our shared component library had been neglected for years, and now it has an owner who argues for it in planning.
+
+If your team is engineering-led and thinking about the same step, our advice is simple. Hire for judgment, give the designer real authority early and expect them to slow you down at first. That slowdown is where the value starts.
