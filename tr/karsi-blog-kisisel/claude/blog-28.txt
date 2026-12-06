@@ -1,0 +1,9 @@
+Yıllardır her sabah aynı haber sitesine girip aynı otomatik oynayan videoyu kapatıyordum. Bir gün kendime "Bunu neden ben yapıyorum ki?" diye sordum ve o akşam ilk tarayıcı eklentimi yazmaya oturdum.
+
+Açıkçası gözümde çok büyütmüştüm. Karmaşık bir kurulum ve anlaşılmaz belgeler bekliyordum. Oysa işin özü bir manifest dosyası ve birkaç satır JavaScript'ten ibaretmiş. Manifest'e eklentinin adını, hangi sayfalarda çalışacağını ve hangi izinlere ihtiyaç duyduğunu yazdım. Sonra sayfaya eklenen küçük bir betikle o sinir bozucu videoyu bulup durdurdum.
+
+Tabii ilk denemede hiçbir şey çalışmadı. Video sayfa yüklendikten sonra geliyormuş, betiğim ise o sırada çoktan işini bitirmiş oluyordu. Biraz araştırınca sayfadaki değişiklikleri izleyen bir gözlemci eklemem gerektiğini öğrendim. Geliştirici modunda eklentiyi yeniden yükleyip sayfayı yeniledim. Videonun sessizce durduğunu gördüğüm o an çocuk gibi sevindim.
+
+Şimdi düşünüyorum da, bu küçük projenin bana kattığı şey birkaç saniyelik bir rahatlıktan ibaret değil. Kullandığım araçları aslında değiştirebileceğimi hatırlattı. Tarayıcım artık biraz daha benim.
+
+Sırada reklam kutularını gizleyen ve okuma süresini gösteren bir özellik var. Sizin de canınızı sıkan küçük bir şey varsa bir akşamınızı ayırın derim. Düşündüğünüzden çok daha kolay.

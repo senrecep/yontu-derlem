@@ -1,5 +1,15 @@
-Geçen hafta, yıllar önce amatörce hazırladığım ilk kişisel web siteme denk geldim. Karşılaştığım manzara tam anlamıyla bir zaman makinesiydi; göz yoran neon renkler, 2010’lardan kalma kayan yazılar ve tabii ki mobilde tamamen dağılan bir düzen... Bir an nostaljiyle gülümseyip geçsem de hemen ardından içimdeki meraklı ruh beni dürttü. Bu emektar sayfaya hak ettiği değeri vermenin zamanı çoktan gelmişti.
+Web geliştirmeye ilk başladığım günleri hatırlıyorum; tasarımın tam ortasında durması gereken bir kutu yüzünden saatlerce ekran başında saç baş yolmuştum. "CSS ile bir div'i ortalamak" internetin en popüler yazılımcı şakalarından biridir ya, inan bana o şakaların arkasında gerçek bir acı yatıyor. Eskiden float, margin hesapları, table-cell hileleri ya da absolute konumlandırma gibi karmaşık yöntemlerle boğuşurduk. Neyse ki CSS Flexbox hayatımıza girdi ve bu çileyi sadece üç satırlık modern bir çözüme dönüştürdü.
 
-Kolları sıvayıp işe koyuldum. İlk adımım, o günlerden kalan karmaşık ve hantal kod yığınını tamamen çöpe atmak oldu. Minimalist bir yaklaşımla, sade çizgiler ve gözü yormayan modern tipografiler seçtim. Sayfanın her ekranda pürüzsüz akması için responsive yapıyı sıfırdan kurdum. Gece yarılarına kadar süren bu telaş, bana aslında web tasarımına ilk aşık olduğum günleri hatırlattı. Kahve fincanlarının biri boşalıp diğeri dolarken, sitenin her pikselinde kendimi yeniden buldum.
+Bugün seninle, herhangi bir HTML öğesini hem dikeyde hem de yatayda tereyağından kıl çeker gibi nasıl ortalayacağını paylaşmak istiyorum.
 
-Sonuç mu? Eski heyecanını kaybetmemiş ama günümüzün modern hızına ayak uyduran, pırıl pırıl bir dijital köşe ortaya çıktı. İnsanın kendi sanal geçmişini temizleyip yenilemesi, uzun süredir kilitli duran tozlu bir odayı havalandırmak gibi ferahlatıcıymış meğer. Artık yeni yazılarımı bu taze sayfada paylaşmak için sabırsızlanıyorum!
+Flexbox mantığı temelde son derece basittir: Her şey bir kapsayıcı (parent) ve onun içindeki çocuk (child) öğe arasındaki ilişkiye dayanır. Ortalamak istediğin öğeyi bir kutu, onu çevreleyen alanı da dış kutu olarak düşünebilirsin. Yapman gereken tek şey, dış kutuyu esnek bir kapsayıcıya dönüştürmektir.
+
+Diyelim ki bir `container` sınıfına sahip kapsayıcımız ve içinde `box` sınıfına sahip bir kutumuz var. Kapsayıcımıza şu üç sihirli kuralı yazıyoruz:
+
+İlk olarak `display: flex;` diyerek kapsayıcının esnek kutu modelini kullanacağını belirtiyoruz. Ardından `justify-content: center;` ekleyerek içindeki öğeyi ana eksende, yani varsayılan olarak yatay eksende tam ortaya çekiyoruz. Son olarak `align-items: center;` kuralıyla çapraz ekseni, yani dikey doğrultuyu merkeze kilitliyoruz.
+
+İşte bütün büyü bu kadar! Ancak burada geliştiricilerin sıklıkla atladığı küçük bir püf noktası var: Kapsayıcının yeterli bir yüksekliği yoksa, dikeyde ortalandığını gözünle fark edemeyebilirsin. Bu yüzden genellikle kapsayıcıya `min-height: 100vh;` gibi bir değer veririz ki ekranın tamamını kaplasın ve ortalama görsel olarak netleşsin.
+
+Sana bir de bonus ipucu vereyim: Kapsayıcıya sadece `display: flex;` verip, ortalamak istediğin içteki öğeye `margin: auto;` yazarsan da aynı kusursuz sonucu alırsın. Flexbox, arta kalan boşluğu hesaplayıp öğeyi tam merkeze iter.
+
+Gördüğün gibi, bir zamanların kabusu olan dikey ve yatay ortalama problemi artık sadece birkaç saniyemizi alıyor. Bir sonraki projende bu dertle uğraşırken eski hileleri bir kenara bırak ve Flexbox'ın konforunun tadını çıkar.

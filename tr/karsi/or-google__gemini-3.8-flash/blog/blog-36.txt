@@ -1,5 +1,15 @@
-Geçen akşam yağmur usul usul cama vururken, tamamen tesadüf eseri karşıma çıkan bir albüme bıraktım kendimi. Hani bazen hiçbir beklentiniz olmadan bir çal tuşuna basarsınız ve ilk saniyelerden itibaren o müzik sizi tüm karmaşanızdan çekip alır ya, tam olarak öyle bir şey yaşadım. Albümün adı bende saklı kalsın ama hissettirdikleri öyle kolayca unutulacak gibi değil.
+Yazdığın o "harika" sorgu, veri tabanındaki kayıt sayısı yüz binleri aştığında birden dakikalarca sürmeye başladı mı? Çoğumuzun ilk refleksi backend koduna koşup optimizasyon aramak olur. Ancak asıl çözüm genellikle SQL Server seviyesinde, doğru bir indeks ve sorgu planı okuma stratejisinde gizlidir.
 
-Gitarın o yumuşak tınıları, arka plandaki hafif puslu piyano ve vokalin sanki hemen yanımda, sadece bana fısıldarmış gibi konuşan sakinliği beni ilk şarkıdan itibaren büyüledi. Şarkılar arasında gezinirken zamanın nasıl geçtiğini, kahvemin ne ara soğuduğunu hiç fark etmedim bile. Özellikle üçüncü parçadaki o ani yükseliş ve ardından gelen derin sessizlik içimde öyle tanıdık bir yerlere dokundu ki, bir an gözlerimi kapatıp sadece nefes aldığımı hissettim. Uzun zamandır bir albümün baştan sona böylesine tutarlı, böylesine samimi bir hikâye anlattığına şahit olmamıştım. 
+İndeksleri, kalın bir teknik kitabın arkasındaki fihrist gibi düşünebilirsin. Kitabın her sayfasını tek tek çevirmek yerine, fihristten konunun sayfa numarasını bulup doğrudan oraya atlarsın. SQL Server'da varsayılan olarak Primary Key üzerinde bir "Clustered Index" bulunur; veriler diske bu sırayla dizilir. Ancak WHERE veya JOIN koşullarında sıklıkla kullandığın diğer kolonlar için "Non-Clustered Index" oluşturman gerekir. Örneğin, kullanıcıları sürekli e-posta adresine göre sorguluyorsan:
 
-Modern hayatın o gürültülü hengamesinde ruhumun biraz dinlenmeye ihtiyacı varmış meğer. Eğer siz de son günlerde her şeyden biraz yorulduysanız, ışıkları kapatıp kulaklığınızı takın ve bu dingin yolculuğa kendinizi teslim edin. Bana çok iyi geldi, eminim sizin de içinizi ısıtacaktır.
+CREATE NONCLUSTERED INDEX IX_Kullanicilar_Email ON Kullanicilar(Email);
+
+komutuyla sorgunu ciddi oranda rahatlatabilirsin.
+
+Peki, oluşturduğun bu indeksin gerçekten çalıştığını nasıl anlarsın? İşte burada devreye "Execution Plan" (Sorgu Planı) giriyor. SQL Server Management Studio (SSMS) üzerinde `Ctrl + M` kısayoluyla "Include Actual Execution Plan" seçeneğini aktif edip sorgunu çalıştırdığında, sonuçların yanında görsel bir plan sekmesi açılır.
+
+Bu grafikte araman gereken iki temel terim var: "Scan" ve "Seek". Eğer planda "Table Scan" ya da "Index Scan" görüyorsan, SQL Server aradığı veriyi bulmak için tüm tabloyu baştan sona tarıyor demektir; bu da performansın katilidir. Bizim hedefimiz her zaman "Index Seek" görmektir. Seek, SQL Server'ın doğrudan ilgili kayda nokta atışı ulaştığını simgeler.
+
+Planı incelerken grafiği sağdan sola doğru okumalısın. Operatörler arasındaki okların kalınlığı aktarılan veri miktarını, kutucukların altındaki yüzdeler ise o adımın toplam maliyetteki payını gösterir. Hatta SQL Server bazen planın en üstünde yeşil renkle "Missing Index" uyarısı vererek sana hangi indeksi eklemen gerektiğinin hazır script'ini bile sunar.
+
+Yine de sana tavsiyem, her gördüğün kolona körü körüne indeks eklememendir. İndeksler okuma (SELECT) işlemlerini hızlandırırken; her INSERT, UPDATE ve DELETE işleminde yeniden güncellendikleri için yazma maliyetini artırır. Bu dengeyi korumak için kararlarını daima sorgu planını analiz ederek vermelisin.

@@ -1,9 +1,11 @@
-Geçen hafta uzun süredir ertelediğim kararı sonunda verdim ve yeni bir dizüstü bilgisayar aldım. Eski makinem yedi yılını doldurmuştu; açılması kahve demlemekten uzun sürüyordu, fanı da sanki kalkışa hazırlanan bir uçak gibi bağırıyordu.
+Commit geçmişim, çoğu zaman bir işi bitirirken tuttuğum dağınık bir günlüğe benzer. "Düzeltme", "tekrar düzeltme", "şimdi oldu galiba" gibi mesajlarla dolu bir dalı ana dala göndermek istemem. İşte tam bu noktada etkileşimli rebase imdadıma yetişiyor ve sana da aynı rahatlığı yaşatabileceğini düşünüyorum.
 
-Kutuyu açtığım an biraz çocuk gibi heyecanlandım, itiraf edeyim. İlk dikkatimi çeken şey hafifliği oldu. Çantama koyduğumda içinde olup olmadığını kontrol etmek için iki kez baktım. Ekranı ise gerçekten çok parlak ve renkler canlı; akşamları dizi izlerken kendimi küçük bir sinema salonundaymış gibi hissediyorum.
+Başlamak için terminalde `git rebase -i HEAD~4` yazman yeterli. Bu komut son dört commit'i bir metin düzenleyicide listeler. Her satırın başında varsayılan olarak `pick` kelimesi bulunur ve bu kelimeyi değiştirerek Git'e ne yapmasını istediğini söylersin. Listenin en eski commit'ten en yeniye doğru sıralandığını unutma; ilk kez kullandığımda bu ayrıntı kafamı epey karıştırmıştı.
 
-Klavyeye alışmam birkaç gün sürdü. Tuşlar eskisine göre daha sığ, ilk günlerde sürekli yanlış harflere bastım. Şimdi ise yazarken çıkardığı o yumuşak tıkırtıyı sevmeye başladım bile.
+En sık başvurduğum komut `squash`. Bir satırı `squash` ya da kısaca `s` yaparsan, o commit bir üstündekiyle birleşir ve Git senden yeni bir mesaj yazmanı ister. Mesajı hiç görmek istemiyorsan `fixup` işini görür. Yalnızca mesajı düzeltmek için `reword`, commit'in içeriğini değiştirmek için `edit` kullanabilirsin. Satırların yerini değiştirerek commit'leri yeniden sıralamak, bir satırı silerek de o commit'i tamamen atmak mümkün.
 
-Pil ömrü beni en çok şaşırtan kısım oldu. Sabah evden çıkıp bütün günü kafede çalışarak geçirdim, akşam döndüğümde hâlâ yüzde otuz şarjı vardı. Şarj aletini yanımda taşımadan dışarı çıkabilmek bana tuhaf bir özgürlük hissi veriyor.
+Düzenleyiciyi kaydedip kapattığında Git adımları sırayla uygular. Bir çakışma çıkarsa paniğe kapılma: dosyaları düzelt, `git add` ile ekle ve `git rebase --continue` komutunu çalıştır. İşler iyice karıştıysa `git rebase --abort` her şeyi başladığın noktaya geri döndürür.
 
-Tabii her şey kusursuz değil. Bağlantı noktaları az olduğu için şimdiden bir çoğaltıcı almak zorunda kaldım, kamerası da beklediğim kadar net değil. Yine de genel olarak çok memnunum. Bakalım birkaç ay sonra da aynı şeyleri düşünecek miyim?
+Sana vereceğim en önemli tavsiye şu: başkalarıyla paylaştığın, uzak depoya gönderilmiş commit'leri yeniden yazmaktan kaçın. Rebase commit'lerin kimliğini değiştirdiği için ekip arkadaşlarının geçmişiyle seninki ayrışır. Kendi dalında çalışıyorsan ve gönderme zorunluluğu varsa `git push --force-with-lease` kullan; düz `--force` seçeneğine göre çok daha güvenli.
+
+Bir de küçük bir ipucu: commit atarken `git commit --fixup <hash>` yazarsan, sonra `git rebase -i --autosquash main` komutu bu düzeltmeleri otomatik olarak doğru yere yerleştirir. Bu alışkanlık bana her hafta dakikalar kazandırıyor. Temiz bir geçmiş, altı ay sonra kodu okuyan kişiye, yani çoğu zaman kendine yapacağın en güzel iyiliktir.

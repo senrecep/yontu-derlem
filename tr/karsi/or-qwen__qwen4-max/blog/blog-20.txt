@@ -1,7 +1,11 @@
-Geçen ay dolabın arkasında toz tutan eski masaüstünü görünce satmaya kıyamadım. Sekiz yıllık, fanı traktör gibi ses çıkaran bir makine; ama içinde hâlâ sekiz gigabayt RAM duruyor. Bir akşam oturdum, üstüne Debian kurdum ve hayatımda ilk kez kendi sunucumu çalıştırdım.
+Angular'da ilk bileşenlerimi yazdığımda her şeyi component içinde toplardım: HTTP çağrıları, veri dönüşümleri, iş kuralları… Sonra aynı mantığı ikinci bir bileşende tekrar yazmak zorunda kalınca servislerin neden var olduğunu gerçekten anladım.
 
-İlk iş olarak fotoğraf arşivimi taşıdım. Her seferinde kabloyla bilgisayara fotoğraf aktarmak yerine, artık eve girince telefonumdakiler kendiliğinden yedekleniyor. Sonra küçük bir medya sunucusu ekledim; akşamları salonda film izlerken dosyalar o gürültücü kutudan geliyor.
+Sana da aynı yolu öneriyorum. Önce `ng generate service services/product` komutuyla servisi oluşturuyorum. Angular sınıfın başına `@Injectable({ providedIn: 'root' })` dekoratörünü ekliyor; bu satır sayesinde servisi hiçbir modülün providers dizisine yazmak zorunda kalmıyorum. Uygulama genelinde tek bir örnek (singleton) oluşuyor ve Angular onu ihtiyaç duyulan anda yaratıyor.
 
-Kurulum sırasında iki kez vazgeçecek gibi oldum, forumlarda sabahladım ama değdi. Elektrik faturası korkuttuğu için güç tasarrufu ayarlarını epey kurcaladım, ekran kartını da çıkardım. Şimdi çekmecede değil, koridorda bir rafın üstünde duruyor.
+Servisin içine sadece iş mantığını koyuyorum. HttpClient'ı constructor'da enjekte edip getProducts() gibi metotlar yazıyorum; observable döndürmek bana iptal, önbellek ve birleştirme gibi konularda esneklik bırakıyor.
 
-En güzel yanı ne biliyor musunuz? Bir şeyi bozduğumda kimseye hesap vermiyorum. Eski bilgisayarlar çöp olmuyor, sadece biraz sabır istiyor. Sizin de evde böyle bir kutu varsa, hafta sonunu ona ayırın.
+Bileşene geçerken iş çok basit: constructor'a `private productService: ProductService` yazmam yeterli. TypeScript'in tip bilgisinden Angular hangi token'ı arayacağını anlıyor. Yeni projelerde inject() fonksiyonunu da kullanıyorum; constructor yazmadan aynı sonucu alıyorsun. ngOnInit içinde servisi çağırıp sonucu bileşenin alanına atıyorum, şablon gerisini hallediyor.
+
+Dikkat etmeni istediğim iki nokta var. Birincisi, bileşende state tutmaya çalışırken serviste de aynı veriyi kopyalamak; ikisi birbirinden ayrışınca hata ayıklamak zorlaşıyor. Servisi tek doğruluk kaynağı yap, bileşen sadece göstersin. İkincisi, servisi bileşenin providers dizisine eklersen o bileşene özel yeni bir örnek doğar; çoğu zaman istediğin bu değil.
+
+Bir de küçük bir alışkanlık: constructor'da HTTP çağrısı yapma, ngOnInit'i kullan. Test yazarken servisi sahte bir sürümüyle değiştirmek böylece çok daha kolay oluyor.

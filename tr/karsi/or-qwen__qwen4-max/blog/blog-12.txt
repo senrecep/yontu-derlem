@@ -1,13 +1,15 @@
-Perşembe akşamı başladım, pazar sabahı buldum. Aradaki üç günü kimse bana geri veremez.
+Bir projede aynı yetki kontrolünü altıncı action'ın başına kopyalarken durdum ve kendime sordum: bu satırlar gerçekten burada mı yaşamalı? Cevap hayırdı. ASP.NET MVC tam bu durum için action filter'ları sunuyor ve bir kez yazmaya alışınca controller'larınız gözle görülür şekilde inceliyor. Aşağıda en çok işime yarayan iskeleti ve dikkat ettiğim noktaları anlatıyorum.
 
-Hata masum görünüyordu: birkaç kullanıcının aylık raporu boş geliyordu. Birkaçının. Kendi hesabımda her şey tıkır tıkır çalışıyordu, staging'de de öyle. Ekran görüntüsünü gönderen adama "bende çalışıyor" yazmanın utanç verici tarafı, gerçekten çalışıyor olması.
+Action filter, bir action çalışmadan hemen önce ve hemen sonra araya giren bir kancadır. Model binding tamamlandıktan, action çalışmadan önce `OnActionExecuting`; action bittikten sonra `OnActionExecuted` çağrılır. View'ın render edilmesini de kapsayan daha geniş bir halka isterseniz `OnResultExecuting` ve `OnResultExecuted` da elinizin altında. Ben çoğu zaman ilk ikisiyle yetiniyorum.
 
-Cuma günü loglara gömüldüm. Cumartesi sabahı sorguyu baştan yazdım, çünkü tabii ki suçlu veritabanıydı. Öğleden sonra cache'i kapattım, sonra Redis'i suçladım, sonra kendi yazdığım serializer'dan şüphelendim. Bir ara kodun doğru olduğundan, sorunun kullanıcının tarayıcısında olduğundan emin oldum. Bu, insanın kendine söylediği en tehlikeli yalan.
+Kendi filter'ınızı yazmak için `ActionFilterAttribute` sınıfından türetmek yeterli:
 
-Cumartesi gecesi masadan kalkarken kendimden nefret ediyordum. Kod yazmayı sevdiğimi sanıyordum; o gece sadece inat ediyordum. Bir de kahve. Dört fincan kahve, hiçbir işe yaramayan dört fincan. Eşim ikinci kez "hâlâ mı?" diye sordu, cevap vermedim.
+Buradaki en güçlü detay `filterContext.Result`. `OnActionExecuting` içinde bu özelliğe bir değer atarsanız pipeline kısalır: action hiç çalışmaz, verdiğiniz sonuç doğrudan döner. Yetkisiz bir istek için `new HttpStatusCodeResult(403)` ya da bir `RedirectToRouteResult` atamak, controller'a hiç dokunmadan isteği sonlandırmanızı sağlar. Yani filter sadece gözlem yapmaz, akışı da yönetir.
 
-Pazar sabahı, dişimi fırçalarken aklıma geldi. Tarih filtresi. Sunucu UTC'de çalışıyordu, kullanıcılar Türkiye'deydi. Ayın ilk günü gece yarısı ile üç arasında oluşturulan kayıtlar, benim sorgumda bir önceki aya düşüyordu. Rapor boş değildi; ben yanlış ayı soruyordum. Hepsi bu. Tek satır.
+Hata tarafı da var: `OnActionExecuted` içinde `filterContext.Exception` doluysa action fırlatmış demektir. `ExceptionHandled = true` deyip bir `Result` atayarak hatayı yutabilirsiniz; ama bunu yalnızca gerçekten telafi edebildiğiniz durumlarda yapın, yoksa sorunları halının altına süpürmüş olursunuz.
 
-Düzeltmeyi yazmak on dakika sürdü. Üç günün karşılığı on dakika. Commit mesajına ne yazacağımı bilemedim, sonunda sadece "fix timezone boundary in monthly report" yazdım, utancımı koda gömdüm.
+Kullanımı alıştığınız gibi: `[SureOlc]` etiketini tek bir action'a, bütün bir controller'a ya da `FilterConfig` içinde `filters.Add(...)` ile global olarak ekleyebilirsiniz. Global filter'larda sıra önemli; `Order` özelliği ve `FilterScope` ile bu sırayı kontrol edebilirsiniz. Kimlik doğrulama filter'ınızın loglama filter'ınızdan önce çalışmasını istiyorsanız, sıralamayı şansa bırakmayın.
 
-Şimdi o filtreyi her gördüğümde içim burkuluyor. Ama öğrendiğim şey şu: hata hiçbir zaman kodun içinde değildi, benim "burası kesin doğru" dediğim yerdeydi. Bir de artık takvimle iş yapan her fonksiyona test yazıyorum. Zaman dilimi, sessizce bekleyen en sinsi tuzak.
+İki noktada tökezledim, siz tökezlemeyin. Birincisi, attribute parametreleri derleme zamanı sabiti olmak zorunda; yani bir servisi constructor'dan bekleyen klasik dependency injection alışkanlığınız burada çalışmaz. MVC filter örneklerini kendisi üretir; bağımlılık gerekiyorsa `DependencyResolver.Current.GetService<T>()` ile çözün ya da property injection kullanın. İkincisi, filter instance'ları yeniden kullanılabilir; içlerinde istek başına durum tutan alanlar bırakmayın, `HttpContext.Items` sizin dostunuz.
+
+Son tavsiyem: filter'ı küçük tutun. Loglama, ölçüm, cache header'ı, basit yetki kontrolü gibi kesitsel işler için harika; iş kuralı saklamak için değil. Bir filter'ın ne yaptığını tek cümlede anlatamıyorsanız, muhtemelen olması gereken yer controller ya da servis katmanıdır.

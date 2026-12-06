@@ -1,9 +1,17 @@
-Geçen sonbahar bir akşam, elimde soğumuş bir çayla Python öğrenmeye karar verdim. Yıllardır "bir gün başlarım" deyip duruyordum ama o gün içimden bir ses "ya şimdi ya hiç" dedi. Bilgisayarı açtım, ilk dersi buldum ve ekrana o meşhur "Merhaba Dünya" yazısını bastırdım. İtiraf edeyim, uzaya roket fırlatmışım gibi sevindim.
+Uzun süre üç sütunlu sayfa düzenlerini float'larla, sonra da flexbox'la kurmaya çalıştım. İşe yarıyordu ama her seferinde ya negatif bir margin ya da bir clearfix hilesi gerekiyordu. CSS Grid'e geçince bu karmaşanın büyük kısmı ortadan kalktı. Bugün sana klasik "sol menü, içerik, sağ kenar çubuğu" düzenini Grid ile nasıl kurduğumu anlatacağım.
 
-İlk haftalar tahmin ettiğimden hem kolay hem zor geçti. Değişkenler, döngüler, koşullar... Kâğıt üzerinde her şey mantıklı görünüyordu. Ama kendi başıma küçük bir hesap makinesi yazmaya kalkınca işler karıştı. Bir girinti hatası yüzünden yarım saat ekrana bakıp durduğumu hatırlıyorum. Bence en büyük dönüm noktam, hata mesajlarını okumayı öğrenmek oldu. Onları düşman gibi görmeyi bırakıp birer ipucu olarak okumaya başlayınca her şey değişti.
+Önce HTML'i sade tutuyorum:
 
-En çok zorlandığım şey sabırdı. İnternette herkes birkaç ayda uygulama geliştirmiş gibi görünüyordu, ben ise bir listeyi sıralamakla uğraşıyordum. Bir noktada kendimi başkalarıyla kıyaslamayı bıraktım. Yarım saat bile olsa her gün kod yazacağıma kendime söz verdim. Bu küçük alışkanlık beni şaşırtıcı derecede ileri taşıdı.
+Asıl iş CSS tarafında:
 
-Şimdi geriye dönüp baktığımda, öğrendiğim en değerli şeyin dilin kendisi olmadığını fark ediyorum. Asıl kazancım, bir problemi küçük parçalara bölmeyi ve takıldığımda pes etmemeyi öğrenmek oldu. Hâlâ bilmediğim çok şey var, her gün yeni bir hatayla karşılaşıyorum. Ama artık o hatalar beni korkutmuyor, tam tersine merakımı kamçılıyor.
+En sevdiğim kısım `grid-template-areas`. Düzeni neredeyse bir çizim gibi okuyabiliyorsun. Hangi öğenin nereye oturduğunu görmek için kodu satır satır izlemen gerekmiyor. Ortadaki `1fr` kalan bütün alanı içeriğe veriyor. Yani yan sütunlar sabit kalırken ana bölüm ekranla birlikte genişleyip daralıyor.
 
-Sen de "bir gün başlarım" diyorsan, o gün bugün olsun. Soğumuş bir çay ve biraz cesaret yeter.
+`grid-template-rows: auto 1fr auto` satırı da ayrıca işe yarıyor. Bu satır sayesinde içerik kısa olsa bile alt bilgi sayfanın en altında kalıyor.
+
+Mobil tarafı unutmamak lazım. Üç sütun dar bir ekranda kesinlikle sıkışır. Bu yüzden bir medya sorgusuyla düzeni tek sütuna indiriyorum:
+
+Dikkat edersen HTML'e hiç dokunmadım, sadece alan haritasını yeniden çizdim. İstersen kenar çubuğunu içerikten önce göstermek için sırayı burada da değiştirebilirsin. Yalnız erişilebilirliği göz önünde tut. Ekran okuyucu kullananlar içeriği HTML'deki sırayla dinler, bu yüzden görsel sıranın kaynak sırasından fazla uzaklaşmamasına dikkat et.
+
+Son bir ipucu vereyim: Sabit piksel genişlikleri yerine `minmax(180px, 250px)` gibi değerler kullanırsan yan sütunlar orta boy ekranlarda daha esnek davranır. Ben genellikle böyle başlıyorum, sonra tasarıma göre ince ayar yapıyorum.
+
+Grid'i bir kez böyle kurduğunda üç sütunlu düzen dert olmaktan çıkıyor ve birkaç satırlık bir ayara dönüşüyor. Bir sonraki projende sen de denemelisin.

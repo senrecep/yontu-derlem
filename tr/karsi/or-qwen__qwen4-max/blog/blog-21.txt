@@ -1,9 +1,13 @@
-Saat gece yarısını geçmişti ve ben yine elimde telefon, boş boş ekranı kaydırıyordum. Sonra nedense belgeseli açtım: Ahtapot Öğretmenim. Baştan sıkıcı bulacağımı sanıyordum; bir adamın her gün denize dalıp bir ahtapotla arkadaş olmasını izlemek kulağa pek bir şey vaat etmiyordu.
+Cuma akşamı sekizde tema açıklandı: "tek tuş". Kahvemi doldurdum, boş bir Godot projesi açtım ve kendime tek bir kural koydum: kırk sekiz saat sonra elimde oynanabilir bir şey olacak, mükemmel bir şey olmayacak.
 
-Ama kırk dakika sonra elimin tersiyle gözümü sildiğimi fark ettim.
+İlk iki saati fikir elemeye harcadım. Aklıma gelen altı fikirden beşini "bunu iki günde bitiremem" diye çöpe attım. Kalan tek şey şuydu: tek tuşla zıplayan, duvarlara tutunan ve her tutunuşta yön değiştiren bir karakter. Mekaniği bir cümleyle anlatabiliyorsan doğru yoldasın; anlatmak için üç paragraf gerekiyorsa kapsamı kısman gerekiyor.
 
-Adam bir yıl boyunca aynı ahtapotu ziyaret ediyor. Hayvan önce saklanıyor, sonra alışıyor, sonunda uzanıp parmağını tutuyor. O sahnede tuhaf bir şey oldu: kendimi o soğuk suyun içinde hayal ettim ve uzun zamandır hiçbir şeye bu kadar sabırla yaklaşmadığımı düşündüm. Her şeyi hızlı tüketiyorum; dizileri iki kat hızda, sohbetleri yarım, insanları da öyle galiba.
+Cumartesi sabahı ilk prototip çalışıyordu ve berbattı. Zıplamanın hiçbir hissi yoktu, karakter kâğıt gibiydi. Burada yaptığım şeyi sana da öneririm: yeni özellik eklemek yerine otuz dakika boyunca sadece zıplama eğrisiyle oynadım. Yerçekimi katsayısı, tutunma süresi, kameranın gecikmesi... Oyunun "iyi" hissettirmesi bir özellikten değil, üç sayının doğru olmasından geliyormuş.
 
-Belgesel bitince mutfağa gidip bir bardak su içtim, pencereden dışarı baktım. Karşı apartmanın birkaç ışığı yanıyordu. Bir yıl boyunca her gün aynı şeyi merak etmeyi, bir canlıya bu kadar dikkat kesilmeyi özlediğimi anladım. Meğer özlemek de mümkünmüş böyle şeyleri.
+Akşam grafikçi arkadaşım sekiz karelik bir animasyon gönderdi, ben de birkaç ses efekti ekledim. Gece üçte uyudum, altı saat. Uykusuz kod yazmanın hata oranını ikiye katladığını deneyimle öğrendim; sabaha karşı yazdığım çarpışma kontrolünü gündüz baştan yazmak zorunda kaldım.
 
-Ertesi sabah sahile gittim. Ahtapot bulmadım tabii ama kırk dakika boyunca sadece denizi izledim. Telefon çantada kaldı. Bence o da bir başlangıç.
+Pazar günü asıl düşman geldi: kapsam. Listemde kalan on maddeden yedisini sildim. Skor tablosu yok, ayarlar menüsü yok, ikinci seviye yok. Sadece tek bir ekran, giderek artan hız ve öldüğünde yeniden başlatan bir tuş. Son üç saati menü yazmaya değil, ölüm animasyonunu tatmin edici hale getirmeye harcadım.
+
+Yedi buçukta itch.io'ya yükledim. Yükleme on dakika sürdü, çünkü web sürümünü daha önce hiç almamıştım. Ders net: dağıtım hattını ilk gün kur, son güne bırakma.
+
+Kırk sekiz saatte otuz yedi kişi oynadı, dokuzu yorum yazdı. Kimse eksik özellikleri sormadı; herkes zıplamanın hissini konuştu. Senin de bir jam'e katılmanı isterim. Bitmiş küçük bir oyun, yarım kalmış büyük bir projeden çok daha fazla şey öğretiyor.

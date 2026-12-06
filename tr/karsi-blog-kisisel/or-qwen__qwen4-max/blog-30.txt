@@ -1,0 +1,5 @@
+Dün akşam ilk teknik sunumumu yaptım ve hâlâ ellerimin titremesini hatırlıyorum. Konu basitti aslında: iki yıldır uğraştığım bir caching katmanı. Aynanın karşısında o kadar prova yapmıştım ki komşum çoktan ezberlemiştir. Ama salona girip o yirmi kişiyi görünce, üç haftada hazırladığım her şey buharlaştı. İlk slaytta sesim çatladı, ikincide suyu devirdim. Sonra arka sıradan biri "Biraz daha yüksek konuşabilir misin?" diye sordu ve ben güldüm. O gülüş beni kurtardı. Meğer insanlar kusursuz bir anlatıcı değil, işini seven birini dinlemek istiyormuş.
+
+Kırk dakika boyunca kod anlattım, hata yaptım, düzelttim, "şimdi hatırlamadım, slayta bakayım" dedim. Kimse yüzüme bakıp "bu adam bilmiyor" demedi. Bitince üç kişi soru sordu; biri kendi projesinde aynı sorunu yaşadığını anlattı. O an anladım: sunum bir sınav değil, sohbetmiş.
+
+Eve dönerken otobüste notlarımı açtım, düzelteceğim on yedi şey yazdım. Korkum geçmedi ama artık korkunun işin parçası olduğunu biliyorum. Sonraki etkinlik için şimdiden gönüllü oldum.

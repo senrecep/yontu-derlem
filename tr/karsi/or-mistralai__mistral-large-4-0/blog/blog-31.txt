@@ -1,5 +1,13 @@
-Gece yarısıydı ama uyku aklımdan bile geçmiyordu. Bilgisayarın başında otururken, kahve fincanımın buharı burnuma değiyor, ekranda ise kırmızı "42 saat kaldı" yazısı yanıp sönüyordu. Hackathon salonunda ilk kez böyle bir atmosferin içindeydim ve midemde hem heyecandan hem de korkudan bir düğüm vardı.
+Kendi projelerimde sık sık karşılaştığım bir sorun var: yüzlerce liste öğesine veya tablo satırına tek tek olay dinleyicisi eklemek zorunda kalmak. Eskiden her `<li>`, her `<button>` için ayrı ayrı `addEventListener` yazardım ve kodum hızla karmaşıklaşıyordu. Ama sonra olay yetkilendirmesini, yani event delegation'ı öğrendim ve bu yaklaşım benim için her şeyi değiştirdi.
 
-Takımımız sabah bulmuştu birbirini. Ahmet kod yazarken ben aklımdaki fikri anlatmaya çalışıyor, Elif ise sunum slaytlarını hazırlıyordu. Uyku? O lüksü göze alamazdık. Cumartesi sabahı saat 06.00'da kalktığımda ellerim heyecandan titriyordu. Projemiz başta basit görünüyordu ama detaylara indikçe karmaşıklaşıyordu. Bir ara her şey ters gitti, kod çöküp duruyor, biz de kahkahalarla karışık sinir krizleri yaşıyorduk. O an pes etmek istemedik.
+Olay yetkilendirmesi aslında çok basit ama güçlü bir prensibe dayanır: olayların kabarcıklanma yani bubbling özelliği. Sen bir öğeye tıkladığında veya bir tuşa bastığında, olay önce o öğede tetiklenir, sonra üst öğeye geçer, sonra onun üst öğesine... ta ki `document` nesnesine kadar çıkar. İşte ben bu mekanizmayı kullanarak, tek bir üst öğeye yerleştirdiğim dinleyici ile altındaki yüzlerce öğeyi aynı anda yönetebiliyorum.
 
-Pazar günü öğleden sonra nihayet demoyu tamamladık. Jüri karşısında sunarken kalbim yerinden çıkacak gibiydi. Sonuçlar açıklandığında... İkinci indik. Önemli değildi aslında. Önemli olan o 48 saat boyunca tanımadığım insanlarla bir aile gibi çalışmak, yorulmak ama bir an bile vazgeçmemekti. Salondan çıkarken midemdeki düğüm yerini tarifi zor bir gurura bırakmıştı.
+Diyelim ki sayfanda dinamik olarak yüklenen bir listen var ve her `<li>` öğesine tıklanınca bir aksiyon gerçekleşmesini istiyorsun. Geleneksel yöntemde her öğeye ayrı ayrı dinleyici eklersin, bu hem yorucu hem de belleği tüketir. Bunun yerine, tek bir `<ul>` kapsayıcısına bir dinleyici koyarım:
+
+Burada kritik nokta `e.target`: bu özellik senin gerçekten tıkladığın, yani olay kaynağı olan öğeyi gösterir. `e.currentTarget` ise dinleyicinin bağlı olduğu kapsayıcıyı ifade eder. Bu ayrımı iyi kavradığında, hangi öğeye tıklandığını kolayca tespit edebilirsin.
+
+Bu yöntemin en büyük avantajlarından biri, sonradan DOM'a eklenen yeni öğelerin de otomatik olarak çalışması. Yeni bir `<li>` eklediğinde veya AJAX ile veri yüklediğinde ekstra kod yazmana gerek kalmaz; üst kapsayıcıdaki dinleyici zaten tüm alt öğeleri kapsar.
+
+Ayrıca performans açısından da büyük fark yaratır. Bin öğeye bin ayrı dinleyici eklemek yerine, tek bir dinleyici kullanmak bellek kullanımını önemli ölçüde azaltır ve sayfanın daha akıcı çalışmasını sağlar. Özellikle mobil cihazlarda bu fark hissedilir.
+
+Sen de bir sonraki projende bu yöntemi denemelisin. Listeleme, tablo veya grid yapılarında özellikle hayat kurtarıyor. Başta mantığını kavramak biraz zaman alabilir, ama alıştığında olay yetkilendirmesi senin vazgeçilmez araçlarından biri olacak. İnan bana, bir kere alışınca onsuz yazmak istemeyeceksin.

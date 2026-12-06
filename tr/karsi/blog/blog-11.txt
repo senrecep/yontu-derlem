@@ -1,9 +1,11 @@
-Geçen kış bir pazar sabahı, fırından yeni çıkmış ekmek kokusuyla uyanmanın hayalini kurarken buldum kendimi. "Ne kadar zor olabilir ki?" dedim. Meğer epey zormuş.
+Yıllar önce ilk pull request'imi açtığımda kodumun kusursuz olduğundan emindim. Ekipteki kıdemli bir arkadaşım on dört yorum bıraktı. İtiraf edeyim, o gün biraz bozuldum. Bugün dönüp baktığımda ise o yorumların, aylar sürecek bir öğrenmeyi bana bir öğleden sonraya sığdırdığını görüyorum.
 
-İlk denemem tam bir felaketti. Mayayı fazla sıcak suyla açtığım için hamur hiç kabarmadı, ortaya taş gibi, yassı bir şey çıktı. Eşim nazikçe "kraker gibi olmuş" dedi, ama ikimiz de gülmekten kendimizi alamadık.
+Kod incelemesini çoğu zaman bir hata avı olarak düşünürüz. Elbette hataları da yakalar: gözden kaçan bir null kontrolü, yanlış yazılmış bir sorgu ya da unutulmuş bir sınır durumu canlıya çıkmadan fark edilir. Ama bence asıl değeri başka yerde yatıyor: bilgiyi ekibe yayması.
 
-Pes etmedim. Videolar izledim, kitaplar karıştırdım, mutfak tartısı aldım. Unu bardakla değil, gramla ölçmenin ne kadar fark yarattığını o zaman anladım. Sonra ekşi mayaya merak sardım. Kavanozdaki o küçük canlıya isim bile verdim: Hamdi. Her sabah onu beslemek, kabarcıklarını izlemek garip bir şekilde huzur veriyordu.
+Siz bir değişikliği incelediğinizde, kodun o bölümünü artık yalnızca yazan kişi bilmez. Biri tatile çıktığında ya da ekipten ayrıldığında sistemin o köşesi karanlıkta kalmaz. Yeni katılan bir geliştirici de birkaç hafta incelemeleri okuyarak ekibin isimlendirme alışkanlıklarını, mimari tercihlerini ve "burada neden böyle yaptık" sorusunun cevaplarını kendiliğinden öğrenir.
 
-Onuncu denemede bir şey değişti. Fırının kapağını açtığımda karşımda çıtır kabuklu, altın rengi, içi delik delik bir somun duruyordu. Kesince çıkan o çıtırtı sesini hiç unutmayacağım. Mutfakta tek başıma sevinç çığlıkları attım.
+Bir de ortak sorumluluk meselesi var. İncelenmiş kod artık "benim kodum" değil, "bizim kodumuz" olur. Bu duygu suçlama kültürünü zayıflatır. Bir hata çıktığında parmaklar tek bir kişiyi göstermez, ekip birlikte çözüme odaklanır.
 
-Şimdi haftada iki kez ekmek yapıyorum. Hâlâ her seferinde mükemmel olmuyor; bazen fazla ekşi, bazen biraz yoğun. Ama artık biliyorum ki ekmek yapmak sabır işi. Hamuru acele ettiremezsiniz, beklemeyi öğrenmek zorundasınız. Belki de bu maceradan öğrendiğim en değerli şey buydu.
+Tabii bunun bir şartı var: incelemeyi nasıl yaptığınız. Yorumlarınızda kişiyi değil, kodu konuşun. "Bunu neden böyle yazdın?" diye sormak yerine "Burada şu yaklaşımı denesek okunabilirlik artar mı?" diye sorduğunuzda aynı fikir çok daha verimli bir sohbete dönüşür. Değişikliklerinizi küçük tutun, çünkü bin satırlık bir pull request'i kimse dikkatle okuyamaz. Beğendiğiniz bir çözüm gördüğünüzde de bunu söylemekten çekinmeyin. Övgü de bir geri bildirimdir ve doğru davranışı pekiştirmenin en kolay yoludur.
+
+İnceleme yapmanın zaman aldığını biliyorum. Sprint sonunda bekleyen bir pull request insanı sabırsızlaştırır. Ama o yarım saat, ileride saatler sürecek bir hata ayıklama oturumunu önleyebilir. Size önerim şu: bir sonraki incelemenize denetçi gibi değil, meslektaş gibi yaklaşın. Bundan hem kodunuz hem ekibiniz kazançlı çıkacak.

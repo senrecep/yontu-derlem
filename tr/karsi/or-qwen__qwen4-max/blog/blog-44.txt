@@ -1,11 +1,15 @@
-Geçen cuma akşamı, saat on birde, elimde soğumuş bir çayla ekrana bakarken Discord'a bir mesaj düştü: "48 saatlik game jam başlıyor, tema: yankı." Normalde böyle şeylere "bir dahaki sefere" der, kenardan izlerim. Bu sefer bilmiyorum, parmaklarım klavyede "ben varım" yazdı bile.
+Yıllardır yazılım geliştiriyorum ve bana en sık sorulan soru hâlâ aynı: "Hangi dille başlamalıyım?" Cevabım uzun süredir değişmedi: Python. Bunu moda olduğu için söylemiyorum; yeni başlayan birinin ilk haftalarında yaşadığı hayal kırıklıklarını defalarca izlediğim için söylüyorum.
 
-İlk altı saat tam bir felaketti. Kafamda dev bir platform oyunu vardı; gölgeler yankılanacak, ses dalgaları haritayı çizecekti. Sonra fark ettim ki ben ne shader yazmayı biliyorum ne de o kadar vaktim var. Gece üçte her şeyi sildim. Sıfırdan, küçücük bir fikirle başladım: karanlık bir odada, sadece ses çıkararak yolunu bulan bir karakter.
+Python'ın en büyük avantajı, seni dilin kendisiyle değil, çözmek istediğin problemle uğraştırması. Süslü parantezler, noktalı virgüller, tip bildirimleri, derleyici ayarları... Bunların hiçbirini ilk gün öğrenmek zorunda değilsin. Kod neredeyse İngilizce cümle gibi okunuyor. Bir listeyi döngüyle gezip ekrana yazdırmak iki satır. Başka bir dilde aynı iş için önce sınıf yapısını, main fonksiyonunu ve derleme adımlarını anlaman gerekir.
 
-Cumartesi günü evin hâlini anlatamam. Masada üç boş kahve fincanı, yerde not kâğıtları, kardeşim arada bir kapıdan kafasını uzatıp "hâlâ o kare mi zıplıyor?" diye soruyor. En güzel an, karakterin attığı adımın duvardan sekip geri gelmesini sağladığım andı. Kulaklığı takmıştım, o küçük "tak" sesini duyunca kendi kendime gülmeye başladım. Yirmi saatlik uykusuzluktan sonra insanı ayakta tutan şey böyle küçük şeyler işte.
+Kurulum da gözünü korkutmasın. python.org'dan indir, VS Code'u kur, bir .py dosyası oluştur ve terminalden çalıştır. İlk yarım saatte ekranda kendi yazdığın bir metni görmek, motivasyon açısından sandığından çok daha önemli. Öğrenmeyi bırakmaların çoğu, sıkıcı kurulum süreçlerinde ya da anlaşılmaz sözdizimi hatalarında oluyor.
 
-Pazar akşamı son iki saatte menü ekledim, bir de oyunu bitirince çıkan minik bir mesaj. Sonra yükledim, ellerim titriyordu resmen.
+Hata mesajları konusunda da Python sana yardımcı olur. Traceback'i yukarıdan aşağı okumayı öğren; hangi dosyada, hangi satırda, ne olduğunu söyler. Başta bu satırlar korkutucu görünür, ama bir hafta sonra onları dost gibi okumaya başlarsın. Bu arada girinti zorunluluğu seni kızdırabilir; bana kalırsa bu bir kusur değil, düzenli kod yazma alışkanlığı kazanmanın en ucuz yolu.
 
-Sonuçlarda ilk ona giremedim, dokuzuncu olduk aslında, ama yorumlarda biri "sesini kapatıp oynadım, yine de hissettim" yazmıştı. Bütün hafta o cümleyi okuyup durdum.
+Bir diğer sebep: Python'la başladığın yerde bitmek zorunda değilsin. Web tarafında Django ve Flask, veri tarafında pandas, otomasyonda küçük betikler, yapay zekâ tarafında geniş bir ekosistem seni bekliyor. Temelleri öğrendikten sonra ilgi alanın değişse bile dili değiştirmek zorunda kalmazsın.
 
-Bir daha katılır mıyım? Şimdiden takvime not düştüm bile.
+Dürüst olmam gereken yerler de var. Python hızlı değildir; performans kritik işlerde, mobil uygulamalarda ya da tarayıcıda çalışan arayüzlerde ilk tercih olmaz. Ama ilk yılının amacı hız değil, düşünme biçimini öğrenmek. Döngüler, fonksiyonlar, veri yapıları ve hata ayıklama her dilde aynıdır; ikinci dili öğrenmek birincinin yarısı kadar sürer.
+
+Sana tavsiyem şu: iki üç hafta temel konularla uğraş, sonra kendine küçük bir proje seç. Harcamalarını kaydeden bir betik, bir klasördeki dosyaları yeniden adlandıran bir araç, basit bir kelime oyunu... Ne olduğu fark etmez, yeter ki senin işine yarasın. Eğitim videolarını arka arkaya izleyip hiçbir şey yazmamak, bu işin en yaygın tuzağı.
+
+Altı ay boyunca dil değiştirme, kıyaslama yazıları okuyup kafanı karıştırma. Python'da kal, bir şeyler yap, boz, düzelt. Bir yıl sonra dönüp baktığında doğru seçimi yaptığını göreceksin.

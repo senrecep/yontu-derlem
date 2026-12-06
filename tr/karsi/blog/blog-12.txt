@@ -1,13 +1,15 @@
-Geçen hafta beni neredeyse delirtecek bir hatayla tanıştım. Uygulamamız sadece bazı kullanıcılarda, sadece bazen, siparişleri iki kez kaydediyordu. Ne zaman, neden, kimde? Hiçbir fikrim yoktu.
+Bir projede her action'ın ne kadar sürdüğünü ölçmem gerektiğinde ilk aklıma gelen şey, her metodun başına bir Stopwatch koymaktı. Üç controller sonra bu yaklaşımın ne kadar yorucu ve hataya açık olduğunu fark ettim. Aynı kodu onlarca yere kopyalamak yerine ASP.NET MVC'nin sunduğu action filter mekanizmasına yöneldim. Bu yazıda sana kendi filtreni nasıl yazacağını adım adım anlatmak istiyorum.
 
-İlk gün kendimden emindim. Logları açtım, birkaç satır kod okudum, "Tamam, şuradadır" dedim. Değildi. İkinci gün veritabanını suçladım, üçüncü gün ağ katmanını. Kahve üstüne kahve içtim. Her akşam bilgisayarı kapatırken "yarın kesin bulurum" diyordum ama sabah yine aynı boşluğa bakıyordum.
+Action filter, bir action metodu çalışmadan hemen önce ve çalıştıktan hemen sonra araya girmeni sağlayan bir yapı. Loglama, yetkilendirme kontrolü, önbellekleme ya da hata yakalama gibi kesişen ilgiler (cross-cutting concerns) için biçilmiş kaftan. MVC'de kendi filtreni yazmanın en kolay yolu `ActionFilterAttribute` sınıfından türetmek. Bu sınıf dört sanal metot sunuyor: `OnActionExecuting`, `OnActionExecuted`, `OnResultExecuting` ve `OnResultExecuted`. İhtiyacın olanları override etmen yeterli.
 
-En kötüsü, hatayı kendi makinemde bir türlü tekrarlayamamamdı. Testler yeşildi, kod temiz görünüyordu ama canlı ortamda arada bir o çift kayıt beliriyordu. Bir noktada kodun bana inat ettiğini düşünmeye başladım.
+Benim süre ölçen filtrem şöyle görünüyor:
 
-Dördüncü gün pes etmek üzereyken bir kullanıcının şikâyet mailini tekrar okudum. "Butona bastım, bir şey olmadı, bir daha bastım" yazıyordu. O cümle kafamda bir şeyi tıklattı. Yavaş bağlantılarda istek geç dönüyor, kullanıcı sabırsızlanıp tekrar basıyor, biz de iki isteği de kabul ediyorduk. Butonu kilitleyen tek bir satır bile yoktu.
+Burada dikkatini çekmek istediğim bir nokta var: Stopwatch'ı sınıfın bir alanında değil, `HttpContext.Items` içinde saklıyorum. Bunun sebebi, MVC'nin filtre örneklerini istekler arasında yeniden kullanabilmesi. Durumu bir alanda tutarsan, aynı anda gelen iki istek birbirinin sayacını ezebilir. İlk denememde bu hatayı ben de yaptım ve loglarda anlamsız sürelerle karşılaştım. İsteğe özel veriyi her zaman isteğin kendi bağlamında tutmanı öneririm.
 
-Düzeltme toplam üç satırdı. Dört gün, üç satır. Gülsem mi ağlasam mı bilemedim.
+Filtreyi üç farklı şekilde kullanabilirsin. Tek bir action'a uygulamak istiyorsan metodun üstüne `[SureOlcFilter]` yazman yeterli. Bütün bir controller'ı kapsamak için aynı attribute'u sınıfın üstüne koyabilirsin. Uygulamanın tamamında çalışmasını istiyorsan da `App_Start` altındaki `FilterConfig` sınıfında global olarak kaydedebilirsin:
 
-Bu hikâyeden kendime şunu not ettim: Bazen hata kodun derinliklerinde değil, kullanıcının ekranın başında yaşadıklarında saklanıyor. Logları okumak kadar insanları dinlemek de işin bir parçası. Bir de "basit bir şeydir" diye başladığım her araştırmaya biraz daha alçakgönüllü yaklaşmayı öğrendim.
+Filtre, action'ın çalışıp çalışmayacağına da karar verebilir. `OnActionExecuting` içinde `filterContext.Result` özelliğine bir değer atarsan action hiç çalıştırılmaz. Örneğin belirli bir header yoksa doğrudan `HttpStatusCodeResult` döndürmek, basit erişim kontrolleri için oldukça pratik bir yöntem.
 
-Şimdi o üç satıra her baktığımda hem utanıyorum hem de garip bir gurur duyuyorum.
+Birden fazla filtre kullanıyorsan `Order` özelliğiyle çalışma sırasını belirleyebileceğini de unutma. Sıra sanıldığından daha önemli olabilir. Mesela süre ölçen filtrenin diğerlerinden önce başlamasını isteyebilirsin.
+
+Action filter'lar bana kod tekrarından kurtulmanın ve controller'larımı sade tutmanın en zarif yollarından birini sundu. Sen de projende tekrar eden bir kalıp görüyorsan onu bir filtreye taşımayı dene. İlk filtreni yazdıktan sonra eski yönteme dönmek istemeyeceğinden eminim.

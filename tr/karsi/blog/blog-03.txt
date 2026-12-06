@@ -1,9 +1,18 @@
-Evden çalışmaya başladığımda aklımda hep özgürlük vardı. Sabah trafiği yok, takım elbise yok, kahvemi istediğim saatte içiyorum. İlk birkaç hafta gerçekten tatil gibiydi. Pijamayla toplantıya girip kamerayı kapatmak bana küçük bir zafer gibi geliyordu.
+Geçen hafta lokalde sorunsuz çalışan bir ASP.NET uygulamasını sunucudaki IIS'e yükledim. Tarayıcıda beni koca bir "500 - Internal Server Error" karşıladı. Ne stack trace vardı ne de anlamlı bir mesaj. Sen de bu ekranı gördüysen ilk tavsiyem şu: panik yapmadan önce web.config dosyana bak.
 
-Sonra günlerimin birbirine karışmaya başladığını fark ettim. Kahvaltıyı atlıyor, öğle yemeğini bilgisayarın başında yiyor, akşam dokuzda hâlâ e-postalara cevap veriyordum. Ev ile ofis arasındaki o görünmez çizgi silinmişti.
+Önce hatanın ayrıntısını görmem gerekiyordu. Siteyi sunucunun kendisinde localhost üzerinden açınca IIS çok daha açıklayıcı bir sayfa gösterdi: "HTTP Error 500.19 - Internal Server Error". Buradaki alt kod önemli, çünkü 500.19 neredeyse her zaman yapılandırma dosyasının okunamadığını gösterir. Sayfada bir de 0x8007000d hata kodu vardı. Bu kod, IIS'in web.config içinde tanımadığı bir bölüme rastladığını söyler.
 
-Bugün alışkanlıklarım bambaşka. Sabahları kısa bir yürüyüşe çıkıyorum, sanki işe gidiyormuşum gibi. Mutfağın köşesine küçük bir çalışma alanı kurdum. Mesai bitince oradan kalkıp ışığı kapatıyorum. Bu basit hareket, beynime "tamam, bugünlük bu kadar" demenin en etkili yolu oldu. Telefonumdaki iş bildirimlerini de akşam yedide kapatıyorum.
+Benim durumumda suçlu, web.config içindeki `<rewrite>` bölümüydü. Geliştirme makinemde URL Rewrite modülü kuruluydu ama sunucuda yoktu. IIS bu bölümü görünce ne yapacağını bilemedi ve uygulamayı hiç başlatmadı. Modülü kurduğum anda site açıldı.
 
-Bir de hiç beklemediğim bir şey oldu: yemek yapmayı sevdim. Öğle arasında sebze doğramak artık toplantılar arasındaki en güzel molam. Komşularımı tanıdım, balkondaki saksılarım ilk kez canlı kaldı.
+Bu hatayla karşılaşırsan şunlara bakmanı öneririm:
 
-Tabii özlediğim şeyler de var. Koridorda iş arkadaşlarımla yaptığım plansız sohbetleri, birlikte içtiğimiz çayları arıyorum. Haftada bir gün kafede çalışarak bu boşluğu biraz olsun dolduruyorum. Ama sanırım asıl öğrendiğim şu: Nerede çalıştığım değil, kendime nasıl bir düzen kurduğum önemliymiş.
+- web.config içindeki XML'in geçerli olduğundan emin ol. Kapanmamış tek bir etiket bile her şeyi bozabilir.
+- Kullandığın modüllerin sunucuda kurulu olduğunu doğrula (URL Rewrite, ASP.NET Core Hosting Bundle gibi). ASP.NET Core uygulamalarında Hosting Bundle eksikse `<aspNetCore>` bölümü de aynı 0x8007000d hatasına yol açar.
+- Aynı ayar hem üst seviye yapılandırmada hem de senin dosyanda tanımlı olabilir. Çakışan bölümler de 500.19'a neden olur.
+- Hata kodu 0x80070005 ise sorun izinlerdedir. Uygulama havuzu kimliğinin klasörü okuyabildiğinden emin ol.
+
+Ayrıntılı hata mesajlarını uzaktan görmek istersen `system.webServer` altına geçici olarak `<httpErrors errorMode="Detailed" />` ekleyebilirsin. İşin bitince bunu mutlaka geri al, çünkü üretim ortamında hata ayrıntılarını dışarıya açmak güvenlik açısından iyi bir fikir değil.
+
+Olay Görüntüleyicisi'ni (Event Viewer) de unutma. IIS'in tarayıcıda söylemediğini çoğu zaman orada açıkça bulursun.
+
+Bu deneyimden çıkardığım ders basit: 500 hatası görünce önce koda değil, yapılandırmaya bak. Sorun çoğu zaman tek bir satırdadır.

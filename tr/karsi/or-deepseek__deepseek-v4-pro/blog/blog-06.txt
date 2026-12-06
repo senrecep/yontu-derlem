@@ -1,5 +1,24 @@
-Geçen hafta sonu, 2015’ten kalma eski blogumu açtım ve ekrana birkaç saniye öylece bakakaldım. Yanıp sönen GIF’ler, üst üste binmiş yazı tipleri, koyu gri fonda siyah yazılar… O siteyi kurarken ne kadar heyecanlı olduğumu hatırlıyorum ama dürüst olmak gerekirse şimdi bana yalnızca dijital bir baş ağrısı gibi göründü. İlk dürtüm tamamen silmek oldu. Sonra vazgeçtim; yeniden tasarlamaya karar verdim. İyi ki de vermişim.
+CSS ile elementleri ortalama konusu, özellikle yeni başlayanlar için uzun süre kafa karıştırıcı oldu. Ben de yıllar önce ilk web sayfamı yaparken, bir kutuyu hem yatay hem dikey olarak ortalamak için saatlerce uğraşırdım. O zamanlar tablo kullanırdık, sonra inline-block ve dikey hizalama numaraları, derken mutlak konumlandırma ve eksi marj. Ama neyse ki şimdi Flexbox var ve işimiz çok kolay. Gelin size bu süper gücü nasıl kullanacağınızı anlatayım.
 
-Süreç, eski bir evi tadilat yapmaya benziyordu aslında. Duvarları yıkmaya başladığınızda, altından hiç beklemediğiniz hatıralar çıkıyor. Arşiv klasöründe, yıllardır adını dahi hatırlamadığım bir projenin taslak resimlerini buldum mesela. Onları görünce bir kahve molası verip epeyce gülümsediğim doğru. Teknik kısmı ise tam bir sabır sınavıydı. Bir satır CSS kodu yüzünden saatlerce uğraştığımı söylesem yeridir. En büyük savaşı, “biraz daha hafif, biraz daha sade” olması için gereksiz her şeyle inatlaşırken verdim. O cafcaflı slider’ı kaldırmak, yazıları rahat okunan bir düzene sokmak tahminimden çok daha fazla vaktimi aldı.
+Flexbox ile bir elementi ortalamak için temel fikir, ebeveyn konteynere esnek davranış kazandırmaktır. Yani, içindeki öğeleri hizalamak istediğiniz div’e (veya herhangi bir HTML elementine) şu CSS’i yazıyorsunuz:
 
-Şimdi karşımda duran şey, gösterişsiz ama tamamen bana ait, ferah bir alan. Valla eski gürültülü halini hiç aramadım. Bazen en karmaşık hissettiren şeylerin çözümü, biraz temizlik ve sadelikte saklı oluyor galiba. Bu sefer kendime çok daha yalın, çok daha sakin bir köşe yaptım ve tahmin edin ne oldu? İçime en çok sinen, en iyi yaptığım iş bu oldu.
+display: flex;
+justify-content: center;
+align-items: center;
+
+Bu kadar basit. display: flex ile konteyner bir esnek kutu haline geliyor. justify-content, ana eksen boyunca (varsayılan olarak yatay) hizalama yapar; center değeri ile içerik tam ortaya gelir. align-items ise çapraz eksende (dikey) hizalama yapar ve center ile dikeyde de ortalarsınız. Bu iki satır sayesinde, içindeki bir ya da daha fazla element, kabının tam ortasında konumlanır.
+
+Dikkat etmeniz gereken bir nokta: Eğer konteynerın belirli bir yüksekliği yoksa (örneğin, yükseklik içeriğe bağlıysa) dikey ortalama çalışmaz. Çünkü ortalanacak boş alan olmaz. Bu yüzden genellikle konteynere min-height: 100vh veya sabit bir yükseklik değeri veririz. Örneğin, tam sayfa ortasında bir modal veya yükleme göstergesi için:
+
+.modal-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+Peki ya sadece belirli bir çocuk elementi ortalamak isterseniz? O zaman da flex özellikleri çocukta kullanabilirsiniz. Örneğin, diğer öğeler (varsa) normal akışta kalsın ama siz bir tanesini ortalamak istiyorsunuz. İşte burada margin: auto cankurtaran oluyor. Esnek bir konteyner içindeki bir çocuk elemente margin: auto verdiğinizde, kalan boşluk otomatik olarak dağıtılır ve element her iki eksende ortalanır. Bunu kullanmak için konteynerde mutlaka display: flex olması gerekir, fakat justify-content veya align-items kullanmanıza gerek kalmaz.
+
+Flexbox’ın gücü burada bitmiyor. Eski yöntemlerin aksine, içerik boyutu bilinmediğinde bile mükemmel çalışır. Artık genişlik ve yükseklik hesaplamalarıyla uğraşmıyorsunuz. Ayrıca tarayıcı desteği konusunda içiniz rahat olsun; tüm modern tarayıcılar ve hatta IE10 bile Flexbox’ı temel olarak destekliyor.
+
+Ben bugün neredeyse tüm projelerimde hizalama ve dağıtım işleri için Flexbox’a güveniyorum. Karmaşık ızgara sistemlerine ihtiyaç duymadığınız durumlarda, birkaç satırla işinizi halletmek gerçekten büyük konfor. Eğer hala eski alışkanlıklarla float veya position: absolute kullanıyorsanız, bu yazıyı okuduktan sonra hemen projenizde deneyin. Göreceksiniz ki, CSS ile ortalama artık sizin için bir sorun olmaktan çıkacak.

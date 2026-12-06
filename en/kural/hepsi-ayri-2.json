@@ -1,0 +1,482 @@
+{
+ "EAI-14 docs gelistirme": {
+  "human": [
+   8,
+   0.184
+  ],
+  "counter": [
+   66,
+   2.021,
+   273
+  ],
+  "ratio": 11.0,
+  "auc": 0.579,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 2.43,
+   "openai/gpt-6.2-sol": 1.54,
+   "google/gemini-3.8-flash": 2.86,
+   "deepseek/deepseek-v4-pro": 2.01,
+   "qwen/qwen4-max": 1.32,
+   "mistralai/mistral-large-4-0": 2.13,
+   "x-ai/grok-4.7": 1.82
+  }
+ },
+ "EAI-14 docs ayrilmis": {
+  "human": [
+   7,
+   0.466
+  ],
+  "counter": [
+   8,
+   0.952,
+   76
+  ],
+  "ratio": 2.0,
+  "auc": 0.507,
+  "families": 6,
+  "fam2x": 2,
+  "fam": {
+   "claude-opus-5-5": 0.85,
+   "openai/gpt-6.2-sol": 0.87,
+   "google/gemini-3.8-flash": 1.68,
+   "deepseek/deepseek-v4-pro": 1.72,
+   "qwen/qwen4-max": 0.0,
+   "mistralai/mistral-large-4-0": 0.8,
+   "x-ai/grok-4.7": 0.77
+  }
+ },
+ "EAI-15 commit gelistirme": {
+  "human": [
+   3,
+   0.17
+  ],
+  "counter": [
+   26,
+   2.737,
+   231
+  ],
+  "ratio": 16.1,
+  "auc": 0.553,
+  "families": 6,
+  "fam2x": 6,
+  "fam": {
+   "claude-opus-5-5": 1.52,
+   "openai/gpt-6.2-sol": 8.19,
+   "google/gemini-3.8-flash": 1.58,
+   "deepseek/deepseek-v4-pro": 0.0,
+   "qwen/qwen4-max": 2.35,
+   "mistralai/mistral-large-4-0": 0.85,
+   "x-ai/grok-4.7": 8.98
+  }
+ },
+ "EAI-15 commit ayrilmis": {
+  "human": [
+   2,
+   0.268
+  ],
+  "counter": [
+   7,
+   1.216,
+   119
+  ],
+  "ratio": 4.5,
+  "auc": 0.523,
+  "families": 5,
+  "fam2x": 5,
+  "fam": {
+   "claude-opus-5-5": 0.84,
+   "openai/gpt-6.2-sol": 2.27,
+   "google/gemini-3.8-flash": 0.0,
+   "deepseek/deepseek-v4-pro": 0.0,
+   "qwen/qwen4-max": 0.76,
+   "mistralai/mistral-large-4-0": 2.62,
+   "x-ai/grok-4.7": 3.57
+  }
+ },
+ "EAI-16 blog gelistirme": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   71,
+   0.705,
+   280
+  ],
+  "ratio": null,
+  "auc": 0.616,
+  "families": 6,
+  "fam2x": 6,
+  "fam": {
+   "claude-opus-5-5": 1.41,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 0.99,
+   "deepseek/deepseek-v4-pro": 0.6,
+   "qwen/qwen4-max": 0.92,
+   "mistralai/mistral-large-4-0": 0.64,
+   "x-ai/grok-4.7": 0.39
+  }
+ },
+ "EAI-16 blog ayrilmis": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   16,
+   0.641,
+   70
+  ],
+  "ratio": null,
+  "auc": 0.607,
+  "families": 5,
+  "fam2x": 5,
+  "fam": {
+   "claude-opus-5-5": 0.55,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 0.61,
+   "deepseek/deepseek-v4-pro": 0.52,
+   "qwen/qwen4-max": 1.7,
+   "mistralai/mistral-large-4-0": 1.15,
+   "x-ai/grok-4.7": 0.0
+  }
+ },
+ "EAI-17 blog gelistirme": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   63,
+   0.625,
+   280
+  ],
+  "ratio": null,
+  "auc": 0.568,
+  "families": 6,
+  "fam2x": 6,
+  "fam": {
+   "claude-opus-5-5": 1.54,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 0.91,
+   "deepseek/deepseek-v4-pro": 0.4,
+   "qwen/qwen4-max": 0.42,
+   "mistralai/mistral-large-4-0": 0.92,
+   "x-ai/grok-4.7": 0.19
+  }
+ },
+ "EAI-17 blog ayrilmis": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   19,
+   0.761,
+   70
+  ],
+  "ratio": null,
+  "auc": 0.579,
+  "families": 5,
+  "fam2x": 5,
+  "fam": {
+   "claude-opus-5-5": 2.46,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 1.22,
+   "deepseek/deepseek-v4-pro": 0.52,
+   "qwen/qwen4-max": 0.57,
+   "mistralai/mistral-large-4-0": 0.58,
+   "x-ai/grok-4.7": 0.0
+  }
+ },
+ "EAI-18 blog gelistirme": {
+  "human": [
+   3,
+   0.053
+  ],
+  "counter": [
+   53,
+   0.526,
+   280
+  ],
+  "ratio": 9.9,
+  "auc": 0.56,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 0.81,
+   "openai/gpt-6.2-sol": 0.29,
+   "google/gemini-3.8-flash": 0.38,
+   "deepseek/deepseek-v4-pro": 0.73,
+   "qwen/qwen4-max": 0.85,
+   "mistralai/mistral-large-4-0": 0.43,
+   "x-ai/grok-4.7": 0.19
+  }
+ },
+ "EAI-18 blog ayrilmis": {
+  "human": [
+   1,
+   0.058
+  ],
+  "counter": [
+   5,
+   0.2,
+   70
+  ],
+  "ratio": 3.5,
+  "auc": 0.497,
+  "families": 3,
+  "fam2x": 3,
+  "fam": {
+   "claude-opus-5-5": 0.82,
+   "openai/gpt-6.2-sol": 0.29,
+   "google/gemini-3.8-flash": 0.0,
+   "deepseek/deepseek-v4-pro": 0.26,
+   "qwen/qwen4-max": 0.0,
+   "mistralai/mistral-large-4-0": 0.0,
+   "x-ai/grok-4.7": 0.0
+  }
+ },
+ "EAI-19 blog gelistirme": {
+  "human": [
+   3,
+   0.053
+  ],
+  "counter": [
+   74,
+   0.734,
+   280
+  ],
+  "ratio": 13.8,
+  "auc": 0.592,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 0.74,
+   "openai/gpt-6.2-sol": 0.93,
+   "google/gemini-3.8-flash": 0.53,
+   "deepseek/deepseek-v4-pro": 1.0,
+   "qwen/qwen4-max": 1.2,
+   "mistralai/mistral-large-4-0": 0.5,
+   "x-ai/grok-4.7": 0.26
+  }
+ },
+ "EAI-19 blog ayrilmis": {
+  "human": [
+   7,
+   0.403
+  ],
+  "counter": [
+   18,
+   0.721,
+   70
+  ],
+  "ratio": 1.8,
+  "auc": 0.543,
+  "families": 6,
+  "fam2x": 3,
+  "fam": {
+   "claude-opus-5-5": 0.82,
+   "openai/gpt-6.2-sol": 0.29,
+   "google/gemini-3.8-flash": 0.0,
+   "deepseek/deepseek-v4-pro": 0.79,
+   "qwen/qwen4-max": 0.85,
+   "mistralai/mistral-large-4-0": 1.44,
+   "x-ai/grok-4.7": 0.8
+  }
+ },
+ "EAI-20 blog gelistirme": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   40,
+   0.397,
+   280
+  ],
+  "ratio": null,
+  "auc": 0.561,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 0.4,
+   "openai/gpt-6.2-sol": 0.07,
+   "google/gemini-3.8-flash": 0.15,
+   "deepseek/deepseek-v4-pro": 0.73,
+   "qwen/qwen4-max": 0.28,
+   "mistralai/mistral-large-4-0": 0.64,
+   "x-ai/grok-4.7": 0.45
+  }
+ },
+ "EAI-20 blog ayrilmis": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   5,
+   0.2,
+   70
+  ],
+  "ratio": null,
+  "auc": 0.536,
+  "families": 4,
+  "fam2x": 4,
+  "fam": {
+   "claude-opus-5-5": 0.27,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 0.31,
+   "deepseek/deepseek-v4-pro": 0.52,
+   "qwen/qwen4-max": 0.0,
+   "mistralai/mistral-large-4-0": 0.29,
+   "x-ai/grok-4.7": 0.0
+  }
+ },
+ "EAI-21 blog gelistirme": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   33,
+   0.328,
+   280
+  ],
+  "ratio": null,
+  "auc": 0.552,
+  "families": 5,
+  "fam2x": 5,
+  "fam": {
+   "claude-opus-5-5": 0.87,
+   "openai/gpt-6.2-sol": 0.14,
+   "google/gemini-3.8-flash": 0.0,
+   "deepseek/deepseek-v4-pro": 0.2,
+   "qwen/qwen4-max": 0.78,
+   "mistralai/mistral-large-4-0": 0.0,
+   "x-ai/grok-4.7": 0.26
+  }
+ },
+ "EAI-21 blog ayrilmis": {
+  "human": [
+   0,
+   0.0
+  ],
+  "counter": [
+   8,
+   0.32,
+   70
+  ],
+  "ratio": null,
+  "auc": 0.557,
+  "families": 4,
+  "fam2x": 4,
+  "fam": {
+   "claude-opus-5-5": 0.55,
+   "openai/gpt-6.2-sol": 0.29,
+   "google/gemini-3.8-flash": 0.0,
+   "deepseek/deepseek-v4-pro": 0.0,
+   "qwen/qwen4-max": 1.13,
+   "mistralai/mistral-large-4-0": 0.0,
+   "x-ai/grok-4.7": 0.27
+  }
+ },
+ "EAI-22 blog gelistirme": {
+  "human": [
+   1,
+   0.018
+  ],
+  "counter": [
+   48,
+   0.476,
+   280
+  ],
+  "ratio": 26.9,
+  "auc": 0.572,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 0.87,
+   "openai/gpt-6.2-sol": 0.65,
+   "google/gemini-3.8-flash": 0.15,
+   "deepseek/deepseek-v4-pro": 0.13,
+   "qwen/qwen4-max": 0.78,
+   "mistralai/mistral-large-4-0": 0.35,
+   "x-ai/grok-4.7": 0.39
+  }
+ },
+ "EAI-22 blog ayrilmis": {
+  "human": [
+   2,
+   0.115
+  ],
+  "counter": [
+   8,
+   0.32,
+   70
+  ],
+  "ratio": 2.8,
+  "auc": 0.498,
+  "families": 5,
+  "fam2x": 5,
+  "fam": {
+   "claude-opus-5-5": 0.27,
+   "openai/gpt-6.2-sol": 0.58,
+   "google/gemini-3.8-flash": 0.61,
+   "deepseek/deepseek-v4-pro": 0.0,
+   "qwen/qwen4-max": 0.28,
+   "mistralai/mistral-large-4-0": 0.58,
+   "x-ai/grok-4.7": 0.0
+  }
+ },
+ "EAI-23 blog gelistirme": {
+  "human": [
+   2,
+   0.035
+  ],
+  "counter": [
+   50,
+   0.496,
+   280
+  ],
+  "ratio": 14.0,
+  "auc": 0.564,
+  "families": 7,
+  "fam2x": 7,
+  "fam": {
+   "claude-opus-5-5": 0.81,
+   "openai/gpt-6.2-sol": 0.22,
+   "google/gemini-3.8-flash": 0.08,
+   "deepseek/deepseek-v4-pro": 0.66,
+   "qwen/qwen4-max": 0.78,
+   "mistralai/mistral-large-4-0": 0.35,
+   "x-ai/grok-4.7": 0.52
+  }
+ },
+ "EAI-23 blog ayrilmis": {
+  "human": [
+   4,
+   0.23
+  ],
+  "counter": [
+   15,
+   0.601,
+   70
+  ],
+  "ratio": 2.6,
+  "auc": 0.475,
+  "families": 6,
+  "fam2x": 4,
+  "fam": {
+   "claude-opus-5-5": 1.09,
+   "openai/gpt-6.2-sol": 0.0,
+   "google/gemini-3.8-flash": 0.31,
+   "deepseek/deepseek-v4-pro": 0.52,
+   "qwen/qwen4-max": 1.42,
+   "mistralai/mistral-large-4-0": 0.58,
+   "x-ai/grok-4.7": 0.27
+  }
+ }
+}

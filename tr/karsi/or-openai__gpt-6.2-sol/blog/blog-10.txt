@@ -1,5 +1,11 @@
-Geçen pazar kahvemi alıp blogu yeni platforma taşımaya oturdum. En fazla iki saat sürer diye düşünmüştüm. Akşam olduğunda hâlâ eski bir yazıdaki fotoğrafı arıyordum. Fotoğrafı bulamadım ama o yazının altına yıllar önce bırakılmış bir yorumu yeniden okudum. Birinin, benim çoktan unuttuğum bir cümleyi defterine not ettiğini öğrenmek, bütün o taşıma telaşının en güzel yanı oldu.
+Yanlışlıkla `main` dalına bir commit gönderdiğimi fark ettiğimde ilk refleksim onu geçmişten silmekti. Ama paylaşılan bir dalda `reset` ve ardından `push --force` kullanmak, ekip arkadaşlarımın çoktan çektiği geçmişi değiştirebilir. Bu yüzden normalde `git revert` kullanıyorum: Yanlış commit yerinde kalıyor, değişikliklerini tersine çeviren yeni bir commit oluşuyor.
 
-Eski bloguma alışmıştım. Hangi ayarın nerede olduğunu gözüm kapalı buluyordum ama telefondan bir yazı düzeltmek istediğimde çoğu zaman vazgeçiyordum. Burada dün otobüs beklerken bir taslağı açıp iki paragraf yazdım. Otobüs gelince de ilk kez “Keşke biraz gecikseydi,” dedim.
+Önce çalışma dizinimin temiz olduğundan emin oluyorum. Ardından `main` dalını güncelliyor ve geri alacağım commit’in kimliğini doğruluyorum:
 
-Her şeyi olduğu gibi taşımadım. Bazı yazıları okurken “Ben bunu gerçekten yayımlamış mıyım?” diye güldüm. Birkaçını olduğu gibi bıraktım, birkaçını da kendime sakladım. Bir süre sağda solda çalışmayan bağlantılar çıkabilir; denk gelirseniz bana haber verin. Ben de bu arada ana sayfanın rengini bir daha değiştirmemeye çalışacağım. Dün de aynı sözü vermiştim gerçi.
+Buradaki `abc1234` örnek bir commit kimliği. Son commit’in benimki olduğunu varsaymıyorum; ben fark edene kadar bir başkası `main` dalına yeni bir commit göndermiş olabilir. `git show` çıktısında geri almak istediğim değişikliği gördükten sonra `git revert abc1234` çalıştırıyorum.
+
+Çakışma çıkarsa dosyaları düzenliyor, çözdüğüm dosyaları `git add` ile hazırlama alanına ekliyor ve `git revert --continue` ile devam ediyorum. Yanlış commit’i seçtiğimi bu sırada fark edersem `git revert --abort` ile işlemi iptal ediyorum. İşlem tamamlandığında `git show HEAD` ile yeni commit’i inceliyor ve ilgili testleri çalıştırıyorum.
+
+Doğrudan gönderim serbestse `git push origin main` yeterli. Dal korumalıysa güncel `main` üzerinden ayrı bir dal açıp geri alma işlemini orada yapıyorum ve bir pull request oluşturuyorum. Açıklamasına da hangi commit’i neden geri aldığımı yazıyorum.
+
+Bir istisna var: Yanlış commit bir parola veya erişim anahtarı içeriyorsa `revert` onu geçmişten silmez. Böyle bir durumda önce açığa çıkan bilgiyi geçersiz kılıyor, gerekiyorsa geçmişi temizlemek için ekiple koordineli hareket ediyorum.

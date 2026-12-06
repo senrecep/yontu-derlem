@@ -1,11 +1,11 @@
-Mülakattan bir gün önce anneme "Bu sefer olacak," dedim. Annem de her zamanki gibi "Olur inşallah," dedi; sesindeki o ince temkin payını hiç sevmem ama kadın haklıydı.
+Kod tabanımızda `StringHelper.Truncate(x, 40)` tarzı çağrılar birikmeye başlayınca, yardımcı sınıfların okumayı ne kadar zorlaştırdığını fark ettim. Extension method'lara geçtiğimde çağrı noktaları bir anda kendi kendini anlatır hale geldi.
 
-Ofis binasına on beş dakika erken girdim. Asansörde aynaya bakıp saçımı düzelttim, sonra saçımın düzeltilmeye ihtiyacı olmadığını fark edip elimi indirdim. Bekleme salonunda benden önce üç kişi vardı. Hepimiz aynı şeyi yapıyorduk: telefonumuza bakıp bakmadığımızı kontrol ediyorduk. Görevli bana bir bardak su getirdi; içmedim, sadece bardağı tutup elim titriyor mu diye test ettim.
+Yazması çok basit: static bir sınıf içinde static bir metod tanımlıyorum ve ilk parametrenin başına `this` yazıyorum.
 
-İçeri girdiğimde karşımda iki kişi oturuyordu. Genç olan gülümsedi, diğeri gülümsemedi. "Bize kendinizden bahsedin," dediler. Bu soruya hazırlanmıştım, evde aynanın karşısında üç kez prova etmiştim. Ama ağzımı açınca lisede katıldığım tiyatro kulübünden bahsetmeye başladım. Nereden çıktığını hâlâ bilmiyorum. O gece çıkardığım üç sayfa notun tek satırı aklıma gelmedi; aklımda kalan tek şey odadaki klimanın uğultusuydu.
+Bu kadar. Artık `title.Truncate(40)` yazabiliyorum. Derleyici bunu `StringExtensions.Truncate(title, 40)` çağrısına çeviriyor; sihir yok, sadece sözdizimi şekerlemesi.
 
-Sonra teknik sorular geldi. Birini bildim, birini yarım bildim, üçüncüsünde "Bunu bilmiyorum ama nasıl öğrenirdiğimi anlatabilirim," dedim. Sesim titredi. Gülümsemeyen adam ilk kez başını kaldırdı ve "Güzel yaklaşım," dedi.
+Dikkat etmeni istediğim birkaç nokta var. Birincisi, sınıfın bulunduğu namespace'i `using` ile içe almadıysan metod görünmez; IntelliSense'te çıkmıyorsa önce bunu kontrol et. İkincisi, tipin zaten aynı imzaya sahip bir instance metodu varsa o kazanır, extension'ın hiç çağrılmaz. Üçüncüsü, bu bir static çağrı olduğu için null referans üzerinde bile çalışır: `value` parametresine pekâlâ null gelebilir, o yüzden girişte kontrol yapmakta fayda var.
 
-Çıkışta kendimi berbat hissediyordum. Kapıda genç olan elimi sıktı, "iyi şanslar" dedi; o cümleyi duyunca sonucu az çok anlamıştım. Metroda camdaki yansıma bana baktı, ben ona bakmadım. Eve gidip ayakkabılarımı bile çıkarmadan koltuğa oturdum.
+Ben extension method'ları özellikle sahiplenmediğim tipler için kullanıyorum: `string`, `DateTime`, `IEnumerable<T>`, bazen de dış kütüphanelerin sınıfları. Kendi yazdığım sınıfta bir davranışa ihtiyaç duyuyorsam onu doğrudan sınıfa ekliyorum; extension method orada tembellik oluyor.
 
-İşi alamadım. İki hafta sonra gelen mailde "başka bir adayla ilerledik" yazıyordu. Ama o "bilmiyorum" cümlesini kurabildiğim için hâlâ biraz gururluyum. Meğer mülakatın bana öğrettiği şey mükemmel görünmek değil, eksik olduğum yerde dürüst kalabilmekmiş.
+Son olarak şunu hatırlatayım: LINQ'nin tamamı bu teknikle yazılmış. `Where`, `Select`, `OrderBy`... Hepsi `IEnumerable<T>` üzerine yazılmış extension method'lar. Yani öğrendiğin şey küçük bir sözdizimi detayı değil, .NET'te en çok kullandığın API'nin temelini kuran desen.

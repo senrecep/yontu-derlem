@@ -1,9 +1,13 @@
-Dün akşam kapıya gelen kargoyu görünce çocuk gibi sevindim. Üç haftadır karşılaştırma videoları izleyip durduğum dizüstü sonunda elimdeydi. Kutuyu açarken o yeni elektronik kokusu burnuma geldi; bilirsin, insanı garip bir şekilde mutlu eden bir koku.
+Bir süre önce ekip arkadaşımın pull request'ine baktığımda tam on dört commit gördüm: "düzeltme", "typo", "şimdi oldu", "gerçekten şimdi oldu". Kod iyiydi ama geçmişi okumak işkenceydi. O günden beri branch'imi paylaşmadan önce etkileşimli rebase ile geçmişi temizliyorum ve sana da aynısını öneririm.
 
-İlk dokunduğumda alüminyum gövdenin serinliği beni şaşırttı. Beklediğimden ince, beklediğimden hafif. Çantama attım, omzuma binen yükü fark etmedim bile. Klavyeye bastığım ilk birkaç dakika biraz tuhaftı, tuşlar eski bilgisayarımdan daha sığ; ama şu satırları yazarken alıştım sayılır.
+Başlangıç noktası basit: git rebase -i HEAD~5. Bu komut son beş commit'ini bir editörde listeler. Her satırın başında pick yazar; o kelimeyi değiştirerek ne yapılacağına karar verirsin. Ben en çok squash ve fixup kullanıyorum. İkisi de commit'i bir öncekiyle birleştirir; squash mesajları birleştirirken sana düzenleme şansı verir, fixup eski mesajı sessizce çöpe atar. Küçük düzeltmeler için fixup yeter. Mesajı kötü yazılmış bir commit varsa reword, commit'i hiç istemiyorsan drop, içini ikiye bölmek istiyorsan edit yaz.
 
-Ekranı açtığımda sesli sesli "vay be" dedim. Renkler o kadar canlı ki eski fotoğraflarımı yeniden keşfettim. Açılışta on beş saniyede masaüstünü görmek beni benden aldı; eski makinemde o sürede çay koyup gelirdim. Fan sesi neredeyse yok, en azından şimdilik. Pil konusunda henüz bir şey söyleyemem, üreticilerin vaatlerine inanmayı bıraktım ama tam şarjla altı saat çıkarsa razıyım.
+Satırların sırasını değiştirmek de serbest. İlgili iki commit'i yan yana getirip birleştirmek, dağınık bir hikâyeyi toparlamanın en hızlı yolu. Böylece her commit tek bir mantıklı değişiklik anlatıyor, inceleme yapan kişi de adımları sırayla takip edebiliyor. Bir commit'i ikiye bölmek istediğinde edit'te durup git reset HEAD^ çalıştırıyorum; değişiklikler working directory'de kalıyor, ben de parça parça yeniden commit'liyorum.
 
-Bir de dokunmatik yüzeyi var ki parmağım üstünde kayıyor resmen. Küçük bir kusur: parmak izi mıknatısı gibi. Her dokunuşta iz kalıyor, bezle silmekten yoruldum bile.
+Bir alışkanlık daha: git commit --fixup=<hash> ile düzeltmeyi işaretleyip sonra git rebase -i --autosquash origin/main çalıştırıyorum. Git, sıralamayı ve komutları benim yerime hazırlıyor.
 
-İlk günkü heyecan geçince gerçek testler başlar, biliyorum. Bakalım bu balayı ne kadar sürer. Şimdilik mutluyum.
+Rebase sırasında çakışma çıkarsa panikleme. Dosyayı düzelt, git add ile sahneye al, git rebase --continue de. İşler sarpa sararsa git rebase --abort seni başladığın yere geri götürür. Kaybolduğunu sandığın commit'ler ise neredeyse her zaman git reflog içinde duruyor. İlk denememde bu komutu bilmediğim için branch'i silip baştan yazmıştım; meğer kurtarmak bu kadar kolaymış.
+
+Tek kuralım şu: paylaşılmış bir branch'in geçmişini yeniden yazmıyorum. Mecbursam git push --force-with-lease kullanıyorum, düz --force değil; böylece arkadaşımın araya giren commit'ini ezmiyorum.
+
+Commit geçmişi, kodu altı ay sonra okuyacak kişiye yazdığın bir mektup. Onu okunur tutmak, birkaç dakikanı alır.

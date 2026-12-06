@@ -1,7 +1,9 @@
-Her şey, ofiste yan masadaki arkadaşımın klavyesinden gelen o tok tıkırtıyla başladı. "Ne biçim klavye bu?" diye sordum, gülümseyip "mekanik" dedi. O akşam eve gidip saatlerce video izledim. Switch sesleri, tuş kapakları, yağlama... Meğer ben yıllarca sessiz sedasız, ruhsuz bir plastiğe basıyormuşum.
+İlk birim testlerimi yazarken kendimi yavaşlamış hissediyordum. Beş dakikada yazdığım bir fonksiyonun testleri yarım saatimi alıyordu; üstelik ortada henüz bir hata bile yoktu. O günlerde testi bir lüks, yetiştirilmesi gereken angarya gibi görüyordum.
 
-İlk klavyemi aldığımda elimden bırakamadım. Kahverengi switch, gri-bej tuş kapakları. Yazı yazmak birden keyifli bir ritüele dönüştü. Sabah kahvemi koyup masaya oturuyor, sırf o sesi duymak için gereksiz yere paragraflar yazıyordum. Arkadaşlarım bana gülerken ben tuşların altındaki yayları anlatmaya çalışıyordum.
+Sonra bir cuma akşamı, ödeme hesabındaki küsurat hatası beni buldu. Düzeltmesi iki dakikaydı; hangi kodun bozulduğunu bulmak iki saatimi aldı. Ertesi gün aynı fonksiyon için yazdığım test, o sohbeti bir daha yaşamamı engelledi. Maliyeti o akşam anladım: test yazmak zaman kaybetmek değil, ödemeyi sonraya bırakmak yerine peşin yapmak.
 
-Şimdi çekmecemde üç klavye, bir poşet dolusu yedek switch ve hiç kullanmadığım bir lehim havyası var. Eşim "yeter artık" diyor, haklı da. Ama geçen gece bir forumda el yapımı ahşap kasa gördüm ve kendimi yine sepete ürün eklerken buldum.
+Yine de sana testlerin bedava olduğunu söylemeyeceğim. Test kodu da üretim kodu kadar bakım ister. Uygulamanın iç yapısına sıkı sıkıya bağlanan testler, her yeniden düzenlemede kırılır ve seni cezalandırır. Basit erişim metotlarının, tek satırlık sarmalayıcıların testi çoğu zaman gürültüdür. Yanlış yere yazılmış test, hiç yazılmamış testten pahalıya gelir.
 
-Bu bir hobi değil, galiba tatlı bir hastalık. Ve ben tedavi olmak istemiyorum.
+Bir de şu var: kapsamlı bir test paketiyle kodu yeniden düzenlerken korkmuyorum. Eskiden çalışan koda dokunmaya çekinirdim; şimdi değişiklikten sonra saniyeler içinde "hâlâ ayakta" cevabını alıyorum. Bu güven, kodu iyileştirmenin önündeki en büyük engeli kaldırıyor.
+
+Getiriyi en çok iki yerde gördüm: davranışı tanımlayan sınır durumlarında ve karmaşık iş kurallarında. Bir de beklenmedik bir yerde: tasarımda. Test yazmakta zorlandığım bir sınıf, genellikle çok fazla iş yapan bir sınıftı; test bana bağımlılıklarımı gösterdi. Sana tavsiyem, kapsam yüzdesine değil riskin nerede olduğuna bakman. Bugün hesabım şöyle: bir hatanın canlıda bulunma maliyeti, onu yakalayacak testin maliyetinden yüksekse testi yazıyorum. Çoğu zaman yüksek oluyor.

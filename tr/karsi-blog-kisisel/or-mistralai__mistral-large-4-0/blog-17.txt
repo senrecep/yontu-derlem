@@ -1,0 +1,7 @@
+Geçen hafta sonunda, uzun zamandır ertelediğim bir şeyi nihayet yaptım: ilk açık kaynak katkımı. GitHub'da saatlerce dolandım, "good first issue" etiketli projelere baktım ama hep bir bahane buldum. "Yeterince bilgim yok", "İngilizcem zayıf", "ya kodum kalitesiz çıkarsa", "ya reddederlerse ne olur?" diyerek kendimi geri çekiyordum.
+
+Sonra bir C# projesinde basit bir dokümantasyon hatası gördüm. Sadece iki satırlık bir düzeltmeydi ama kalbim yerinden oynadı. Hemen forkladım repoyu, kendi bilgisayarımda yeni bir branch açtım, değişiklikleri yaptım. Commit mesajını on kere değiştirdim. "fix: typo in README" yazmak çok basit geldi, "docs: corrected spelling error in installation guide" daha profesyonel duruyordu sanki.
+
+Pull request'i açtığımda ellerim terledi, midem bulanıyordu. Sanki bir sınava giriyordum ve tüm sınıf beni izliyordu. Ama birkaç saat sonra maintainer'dan gelen bildirimi görünce havaya uçtum: "Teşekkürler katkın için! Merge ediyorum." İşte o an, yazdığım kodun başkaları tarafından kullanılacağının farkına vardım. Sadece benim için değil, o projeyi kullanan binlerce insan için bir şeyler düzeltmiştim.
+
+Şimdi geriye dönüp bakınca, o ilk katkının ne kadar küçük olduğunun farkındayım. Ama önemli olan başlamakmış. Artık "ilk açık kaynak katkımı yaptım" diyebiliyorum ve bu beni bir sonraki projeye heveslendiriyor. Belki yarın başka birine "nasıl başlanır" diye detaylı bir rehber yazarım, kim bilir? Belki de bir sonraki katkım bir bug fix olur. Önemli olan o ilk adımı atmış olmak.

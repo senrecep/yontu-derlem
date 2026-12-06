@@ -1,7 +1,13 @@
-Yıllardır kullandığım editörden ayrılmanın zamanı geldiğini hissetmeye başladım. Sekiz yıldır her sabah açtığım, kısayollarını ezbere bildiğim, hatta bazen rüyamda bile kod yazdığım o tanıdık pencere... Artık bana dar gelmeye, yetersiz kalmaya başladı. Her yeni proje başlarken aynı eski arayüzle karşılaşmak içimi sıkmaya başlamıştı.
+Bugün seninle birlikte Node.js ve Express kullanarak ilk REST API'mi yazacağım. Eğer daha önce backend geliştirme yapmadıysan endişelenme; adım adım ilerleyeceğim ve kodun her satırını sana açıklayacağım.
 
-Geçen hafta cesaret edip yeni bir editör indirdim ve ilk açtığımda tuhaf hissettim. Parmaklarım refleks olarak eski kısayollara gitti, panik oldum, her şey yabancıydı. Ama birkaç gün içinde ellerimin yeni düzene, yeni sekmelere alışmaya başladığını fark ettim. Bu, uzun süredir sevdiğim bir alışkanlıktan vazgeçmek gibiydi; biraz hüzünlüydü ama aynı zamanda tazelenmiş, hafiflemiş hissettim.
+Öncelikle bilgisayarında Node.js'in kurulu olduğundan emin olmalısın. Terminale `node -v` yazarak bunu kontrol edebilirsin. Ardından yeni bir proje klasörü oluştur ve `npm init -y` komutuyla package.json dosyasını oluştur. Express'i yüklemek için `npm install express` komutunu çalıştırman yeterli olacak.
 
-Yeni editör beklediğimden çok daha hızlı, daha sade ve akıllıca. Eski editörümün eksik yanlarını, o hantal yapısını şimdi daha iyi görüyorum; ne kadar kördüğüm! Şimdi kod yazarken parmaklarım dans ediyor sanki, daha az yoruluyorum ve çok daha fazla üretiyorum.
+Şimdi `app.js` adında bir dosya oluştur ve içine şu kodu yaz:
 
-Değişiklik her zaman zordur, hele ki sekiz yıllık bir bağlılık söz konusuysa. Ama bazen büyümek, ilerlemek için eski kalıpları kırmak, konfor alanından çıkmak gerekir. Yeni editörüm şimdiden vazgeçilmezim oldu bile. İyi ki cesaret etmişim.
+Bu kodda ne yaptığımı göreceksin. Önce Express'i projeye dahil ediyorum ve uygulama örneği oluşturuyorum. `app.use(express.json())` satırı gelen JSON verilerini otomatik parse etmemi sağlıyor; POST isteğinde gelen veriyi okumak için buna ihtiyacım var. Bu middleware kavramının temel örneği.
+
+Sonra basit bir bellek içi veri dizisi oluşturuyorum. Gerçek projelerde veritabanı kullanırsın, ama şimdilik bu yeterli. `app.get` ile `/users` endpoint'ine gelen istekleri karşılıyor, tüm kullanıcıları JSON olarak dönüyorum. `app.post` ile yeni kullanıcı ekliyorum; veriyi `req.body` üzerinden alıp 201 durum koduyla yanıt veriyorum.
+
+Uygulamayı `node app.js` komutuyla başlat. Tarayıcında `localhost:3000/users` adresine gittiğinde JSON verisini göreceksin. Yeni kullanıcı eklemek için Postman veya curl kullanabilirsin; body olarak `{"name": "Mehmet"}` göndermen yeterli.
+
+Gördüğün gibi, birkaç satır kodla çalışan bir API'm var. Bir sonraki yazıda güncelleme ve silme işlemleri eklemeyi göstereceğim. Sen de bu örneği genişletmeye çalış; ne kadar çok pratik yaparsan o kadar hızlı öğrenirsin. Unutma, öğrenmenin en iyi yolu kod yazmaktır.

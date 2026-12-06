@@ -1,11 +1,13 @@
-Geçen ay, yıllardır dokunmaya cesaret edemediğim kişisel sitemi sonunda baştan tasarlamaya karar verdim. Açıkçası eski hâline bakınca biraz utanıyordum: kalabalık menüler, okunması zor yazı tipleri ve telefonda bambaşka görünen sayfalar.
+Web geliştirmeye başladığım ilk yıllarda beni en çok uğraştıran işlerden biri, bir kutuyu sayfanın tam ortasına yerleştirmekti. Kenar boşluklarıyla oynar, mutlak konumlandırmayla negatif margin hesapları yapardım. Sonunda da ekran boyutu değişince her şeyin dağıldığını görürdüm. Flexbox'ı öğrendiğimde bu derdin birkaç satırlık bir koda indiğini fark ettim. Bugün bu yöntemi sana adım adım anlatmak istiyorum.
 
-İşe kâğıt ve kalemle başladım. Sitede gerçekten neye ihtiyacım olduğunu yazdım ve listenin kısalığı beni şaşırttı. Yazılarım, birkaç projem ve bana ulaşılabilecek bir sayfa. Gerisi sadece kalabalıktı.
+Önce temel fikri oturtalım. Flexbox'ta ortalama, ortalamak istediğin öğeye değil, onu saran kapsayıcıya uygulanır. Kapsayıcıya `display: flex` verdiğinde içindeki öğeler esnek bir düzenin parçası olur. Böylece iki eksen üzerinde kontrol kazanırsın: ana eksen ve çapraz eksen.
 
-En zor kısım, vazgeçmekti. Bir zamanlar saatler harcadığım animasyonları, kimsenin tıklamadığı arşiv sayfalarını silerken içim cız etti. Ama her sildiğim parçayla site biraz daha nefes almaya başladı.
+Burada `justify-content` ana eksendeki hizalamayı, `align-items` ise çapraz eksendeki hizalamayı belirler. Varsayılan yön satır olduğu için ana eksen yatay, çapraz eksen dikeydir. Yani bu iki satır birlikte öğeni hem yatayda hem dikeyde ortalar.
 
-Renk seçiminde günlerce kararsız kaldım. Sonunda sade, krem rengi bir arka planda ve koyu lacivert yazılarda karar kıldım. Yazı tipini de okunabilirliğe göre seçtim, gösterişe göre değil.
+Dikkat etmen gereken en önemli nokta yükseklik. Kapsayıcı yalnızca içeriği kadar yüksekse dikey ortalama gözle görülür bir fark yaratmaz, çünkü ortada paylaştırılacak boş alan yoktur. Bu yüzden örnekte `height: 100vh` kullandım. Sen de kendi projende sabit bir yükseklik, `min-height` ya da üst öğeden gelen bir yükseklik kullanabilirsin.
 
-Mobil görünümü bu kez en başta düşündüm. Eskiden masaüstü için tasarlayıp telefonu sonradan yamamaya çalışırdım; bu sefer tam tersini yaptım ve farkı hemen hissettim.
+`flex-direction` değerini `column` yaptığında eksenlerin yer değiştirdiğini de unutma. Bu durumda `justify-content` dikey, `align-items` ise yatay hizalamadan sorumlu olur. Neyse ki ortalama için ikisine de `center` verdiğimizden sonuç değişmez. Yine de başka hizalamalarla çalışırken bu ayrım seni şaşırtabilir.
 
-Yeni siteyi yayına aldığım akşam, eski bir arkadaşım mesaj attı: "Sonunda okunuyor!" Gülümsedim. Belki mükemmel değil, ama artık bana ait ve beni anlatıyor. Bir sonraki adım ise daha sık yazmak.
+Daha da kısa bir yol arıyorsan, kapsayıcıya `display: flex` verdikten sonra çocuk öğeye `margin: auto` yazman yeterli. Flex düzeninde otomatik kenar boşlukları kalan alanı her yöne eşit paylaştırır ve öğe kendiliğinden ortaya oturur. Tek bir öğeyi ortalarken bu yöntemi ben de sık kullanırım.
+
+Son olarak, Grid ile `place-items: center` yazarak tek satırda ortalama yapabileceğini de duymuş olabilirsin. O da harika bir seçenek. Ama Flexbox'ın mantığını iyice kavrarsan hizalama konusunda çok daha esnek düşünmeye başlarsın. Bir sonraki projende bu satırları dene. Eski hesap kitap yöntemlerine geri dönmek istemeyeceğinden eminim.

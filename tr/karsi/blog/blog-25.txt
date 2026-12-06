@@ -1,7 +1,9 @@
-Her şey birkaç yıl önce bir arkadaşımın masasında duyduğum o tok "tık" sesiyle başladı. O güne kadar klavye benim için sadece yazı yazmaya yarayan sıradan bir aletti. Sonra bir baktım, gece yarısı switch karşılaştırma videoları izliyorum.
+Yıllarca birim testini bir lüks olarak gördüm. Teslim tarihi yaklaşırken ilk feda ettiğim şey hep testlerdi. Sonra bir gün, üç satırlık masum bir değişikliğin ödeme modülünü sessizce bozduğunu müşteriden öğrendim. O gün hesabı yeniden yapmaya başladım.
 
-İlk klavyem mavi switch'li, ucuz bir modeldi. Ev arkadaşım sesinden şikâyet edince kahverengiye, oradan da lineer switch'lere geçtim. Şimdi masamda üç klavye var ve hâlâ "son olacak" diye yenisine bakıyorum. Kimseye söylemeyin ama tuş kapaklarına ayırdığım bütçe bazı aylar market alışverişimi geçiyor.
+Maliyeti küçümsemeyeceğim, çünkü gerçek. Test yazmak zaman alır; bazen asıl kodun yarısı kadar, bazen daha fazla. Test edilebilir kod yazmak için bağımlılıkları ayırmanız, tasarımı yeniden düşünmeniz gerekir. Üstelik testler de bakım ister: davranışı değiştirdiğinizde onları da güncellersiniz. Kötü yazılmış, uygulama ayrıntısına sıkı sıkıya bağlı testler ise yardımcı olmaktan çok ayağınıza dolanır.
 
-En sevdiğim kısım ise hafta sonları klavyeyi söküp switch'leri tek tek yağlamak. Kulağa sıkıcı gelebilir ama benim için bir tür meditasyon. Ellerim meşgulken kafam boşalıyor.
+Peki karşılığında ne alıyorsunuz? Benim için en büyük kazanç cesaret oldu. Arkamda sağlam bir test takımı varken yeniden düzenleme yapmaktan korkmuyorum. Hata, kodu yazdığım dakikada yakalanıyor; üretimde, gece yarısı gelen bir telefonla değil. Testler ayrıca yaşayan bir belge işlevi görüyor: yeni katılan bir ekip arkadaşı, bir fonksiyonun ne yapması gerektiğini testlerine bakarak anlayabiliyor.
 
-Bazen kendime soruyorum: Gerçekten bu kadar uğraşmaya değer mi? Sonra sabah ilk kahvemi alıp yazmaya başladığımda o yumuşak, tatmin edici sesi duyuyorum ve cevabı zaten biliyorum.
+Bence asıl mesele "test yazmalı mıyım" değil, "nereye yazmalıyım" sorusu. Her getter için test yazmanıza gerek yok. İş kurallarının yoğunlaştığı, sık değişen ve bozulduğunda pahalıya patlayan yerlerden başlayın. Önce en çok korktuğunuz kodu test edin. Yüzde yüz kapsama peşinde koşmak yerine, sizi gerçekten koruyan testlere odaklanın.
+
+Kendi deneyimimden söyleyebilirim: test yazmanın maliyetini bugün ödersiniz, yazmamanın maliyetini ise faiziyle birlikte yarın. Hangisini seçeceğiniz elbette size kalmış, ama ben artık faiz ödemek istemiyorum.

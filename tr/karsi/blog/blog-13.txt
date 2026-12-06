@@ -1,9 +1,19 @@
-Çocukluğumu düşündüğümde aklıma ilk gelen şey, babamın odasındaki o hantal bilgisayarın açılırken çıkardığı vızıltı oluyor. Okuldan eve koşarak gelir, çantamı kapının önüne fırlatır, annemin "Önce ödev!" uyarısını duymazdan gelirdim.
+Python'a ilk başladığımda bir listeyi doldurmak için hep aynı kalıbı kullanırdım: boş bir liste oluştur, bir for döngüsü kur, her adımda `append` çağır. Çalışıyordu ama kod gereğinden uzundu. Sonra liste üreteçleriyle (list comprehension) tanıştım ve bir daha o kalıba dönmedim.
 
-İlk aşkım Prince of Persia'ydı. O dikenli tuzaklara kaç kez düştüğümü hatırlamıyorum ama prensesi kurtardığım gün evde bayram havası esmişti. Sonra Age of Empires geldi hayatıma. Mahalledeki arkadaşlarla kimin daha hızlı kale yapacağına dair saatlerce tartışırdık. Hile kodlarını bir deftere özenle yazar, o defteri hazine gibi saklardım.
+Şu örneğe bakın:
 
-Bir de Need for Speed vardı tabii. Klavyenin ok tuşlarına o kadar sert basardım ki yukarı ok bir gün yerinden fırladı. Babamın yüzündeki ifadeyi hâlâ unutamam.
+Tek satırda, okunaklı bir şekilde 0'dan 9'a kadar sayıların karelerini elde ediyoruz. İsterseniz bir koşul da ekleyebilirsiniz:
 
-Şimdi dönüp bakınca o oyunların grafikleri bugünün yanında çok sade kalıyor. Ama hiçbir yeni oyun bana o heyecanı tam olarak yaşatamadı. Belki de mesele oyunlar değildi; kardeşimle tek bir sandalyeyi paylaşmak, sıramı beklerken ekrana dikkatle bakmak, kaybettiğimde bile gülebilmekti.
+Buraya kadar her şey güzel. Ancak liste üreteçlerinin bir bedeli var: Bütün sonuçları bir kerede belleğe yüklerler. On elemanlık bir listede bunu fark etmezsiniz. Milyonlarca satırlık bir log dosyasını işlerken ise hem de acı bir şekilde fark edersiniz.
 
-Bazen eski bir oyunu açıp birkaç dakika oynuyorum. Parmaklarım hâlâ hangi tuşa basacağını hatırlıyor. Kalbim de öyle.
+İşte generator ifadeleri burada devreye giriyor. Yazımı neredeyse aynı, tek fark köşeli parantez yerine normal parantez kullanmak:
+
+Bu satır anında çalışır, çünkü henüz hiçbir şey hesaplanmadı. Değerler siz onları istedikçe tek tek üretilir. Bu yüzden veri ne kadar büyük olursa olsun bellek kullanımı sabit kalır.
+
+Generator ifadelerini özellikle `sum`, `max` ya da `any` gibi fonksiyonlarla birlikte kullanmayı seviyorum:
+
+Fonksiyona tek argüman verirken fazladan parantez yazmanıza bile gerek kalmıyor.
+
+Peki hangisini ne zaman seçmeli? Benim kuralım basit: Sonuca birden fazla kez erişeceksem, indeksle bir elemana ulaşacaksam ya da uzunluğunu bilmem gerekiyorsa liste üreteci kullanırım. Veriyi yalnızca bir kez baştan sona dolaşacaksam generator ifadesini tercih ederim. Şunu da unutmayın: Bir generator tüketildikten sonra boşalır. Üzerinde ikinci kez döndüğünüzde hiçbir şey elde edemezsiniz.
+
+Son bir tavsiye: Okunabilirliği feda etmeyin. İç içe üç döngü ve iki koşul barındıran bir üreteç yazdıysanız, muhtemelen klasik bir for döngüsü daha anlaşılır olacaktır. Kısa kod her zaman iyi kod değildir.

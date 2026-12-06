@@ -1,11 +1,13 @@
-Her şey pandeminin ilk haftasında, marketin ekmek reyonu boş kalınca başladı. "Ekmek dediğin un, su, tuz" diye düşünmüştüm. Ne kadar yanılmışım.
+Kod incelemesini uzun süre bir angarya olarak gördüm. Bir özelliği bitirir, pull request'i açar, onay gelene kadar beklerdim. Oysa bugün ekibimde en çok değer verdiğim alışkanlık bu; sana nedenini anlatmak istiyorum.
 
-İlk denemem tuğla gibiydi. Gerçekten. Kesmeye çalıştım, bıçak kaydı, tezgâhta bir çizik kaldı. İkincisinin içi çiğ, dışı kömürdü. Üçüncüsünü komşuya verdim, kadıncağız teşekkür ederken gözlerini kaçırdı.
+İlk fark ettiğim şey, hataların erken yakalanmasıydı. Kendi kodumu gözden geçirirken beynim beni kandırıyor: ne yazmak istediğimi hatırlıyor, ekranda ne olduğunu değil. Bir arkadaşımın gözleri bu körlüğü kırıyor. Eksik bir null kontrolü, yanlış sırada çağrılan bir fonksiyon, unutulmuş bir index... Bunların hiçbiri production'a gitmek zorunda değil.
 
-Ekşi maya bile edindim, adını Pamuk koydum. Bir hafta onu besledim, sonra sıcak suyla haşlayıp öldürdüm. Yasını tuttum, yenisini kurdum.
+Ama asıl kazanç bundan fazlası. Kod incelemesi, ekibin bilgisini ortak bir havuza dönüştürüyor. Ödeme akışını yalnızca Ayşe biliyorsa, o izin aldığında ekip durur. İnceleme sayesinde ben de o akışı okuyorum, soru soruyorum, bir sonraki sefer dokunabiliyorum. Bilgi tek bir kişinin kafasında kalmıyor.
 
-Ama bırakamadım. Hamur canlı bir şeymiş meğer; sabah kalktığında kâsenin içinde kabarmış, seni bekliyor. Bir süre sonra anladım ki mesele tarifte değil, sabırda. Acele ettiğim her seferinde ekmek bana inatlaştı. Onu değil, kendimi beklemeyi öğrenmem gerekti.
+İşin bir de hız tarafı var. Küçük pull request'ler açmayı öğrendiğimizden beri incelemeler aynı gün içinde bitiyor. İki bin satırlık bir değişiklik ise günlerce bekliyor, sonunda kimse dikkatle okumuyor. Değişikliği böl, incelemeyi kolaylaştır.
 
-Dördüncü hafta, fırının kapağını açtığımda o sesi duydum: kabuğun çıtır çıtır çatlaması. Kesince gözenekler vardı, buhar çıkıyordu. Bir dilime tereyağı sürdüm ve mutfakta, ayakta yedim.
+Bir de dil meselesi var. Zamanla ekibin kendine ait bir üslubu oluşuyor: isimlendirme, hata yönetimi, test yazma biçimi. Bu kuralları bir dokümana yazıp kimsenin okumamasını bekleyebilirsin; ya da her incelemede küçük küçük öğretebilirsin. İkincisi çalışıyor.
 
-Şimdi haftada iki ekmek yapıyorum. Kimseye göstermiyorum, fotoğraf da çekmiyorum. Geçen gün annem geldi, ilk sorusu "ekmek var mı?" oldu. Gururumdan havalara uçtum. Bir de o koku için yapıyorum zaten; evin bir anlığına çocukluğumun mutfağına dönmesi için.
+Yeni başlayan biri için inceleme, en hızlı öğrenme alanı. Kıdemli birinin nasıl düşündüğünü, hangi soruları sorduğunu görüyorsun. Ben ilk işimde aldığım sert ama gerekçeli yorumlardan, okuduğum kitaplardan daha çok şey öğrendim.
+
+Sana bir önerim var: yorumların kişiyi değil, kodu hedef alsın. "Bu yanlış" yerine "burada şu durumda ne olur?" diye sor. Gerekçeni yaz, alternative öneriyi göster, beğendiğin bir çözümü de açıkça takdir et. Böylece inceleme bir sınav değil, bir sohbet olur. Ve ekip, birbirinin kodunu okumaktan korkmayan, hataları saklamak yerine paylaşan bir ekip haline gelir.

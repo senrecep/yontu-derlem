@@ -1,11 +1,15 @@
-Geçen perşembe iş çıkışı Mert'le kahve içmeye oturduk. "Yarım saat" dedik, kalktığımızda saat dokuzu geçmişti.
+jQuery'nin modası geçti diyenleri sık duyuyorum, ama bakımını üstlendiğim projelerin hatırı sayılır bir kısmı hâlâ onunla çalışıyor. Sayfayı yeniden yüklemeden sunucudan veri çekmek gibi küçük işlerde jQuery'nin AJAX yardımcıları hâlâ çok pratik. Bu yazıda bunu en sade hâliyle nasıl yaptığımı göstereceğim.
 
-Önce her zamanki gibi işten konuştuk: biten projeler, ertelenen toplantılar, bitmeyen e-postalar. Sonra bir yerde konu kaydı. Mert bana neden bu mesleği seçtiğimi sordu. Durdum, çünkü uzun zamandır kimse sormamıştı, ben de kendime sormamıştım.
+Senaryomuz şu: Sayfada bir buton var. Butona tıklandığında sunucudan kullanıcı listesini alıp sayfadaki bir listeye yazdıracağız. Önce HTML'i hazırlayalım:
 
-Anlatırken fark ettim ki ilk yıllardaki o merakı epeydir hissetmiyorum. Bir şeyi çözdüğümde eskiden içim kıpır kıpır olurdu; şimdi sadece listeden bir maddeyi siliyorum. Mert gülümsedi, kendisinin de geçen yıl aynı yerden geçtiğini söyledi. Ona iyi gelen şey küçük bir yan projeymiş, kimseye hesap vermediği, sadece eğlenmek için uğraştığı bir şey.
+Asıl işi yapan kod da şu:
 
-Konuşma oradan çocukluğumuza, ilk bilgisayarlarımıza, hep ertelediğimiz yolculuklara uzandı. Garsonun masaları toplamaya başladığını ikimiz de geç fark ettik.
+Burada birkaç noktaya dikkatini çekmek istiyorum. İlki, `success` ve `error` seçenekleri yerine `done` ve `fail` zincirini kullanmam. `$.ajax` Promise benzeri bir nesne döndürüyor. Bu yüzden bu yazım hem daha okunaklı hem de ileride `always` gibi ek adımlar eklemeyi kolaylaştırıyor.
 
-Eve yürürken kafam garip biçimde hafiflemişti. Sorunlarım çözülmemişti tabii, ama yalnız olmadığımı bilmek iyi geliyordu. Bazen bir meslektaşın "Ben de öyleydim" demesi, onlarca motivasyon yazısından daha fazla işe yarıyor.
+İkincisi, `dataType: 'json'` yazdığımda jQuery gelen yanıtı benim yerime ayrıştırıyor. Senin ayrıca `JSON.parse` çağırmana gerek kalmıyor.
 
-Bu hafta sonu ben de küçük bir şeye başlayacağım. Ne olacağını henüz bilmiyorum, ama önemli olan da bu sanırım.
+Üçüncüsü ve bence en önemlisi: Veriyi sayfaya yazarken `.html()` yerine `.text()` kullandım. Sunucudan gelen içeriğe her zaman güvenemezsin. Bir kullanıcı adının içine zararlı bir HTML parçası gizlenmişse `.html()` onu sayfaya işler ve içindeki kod çalışabilir. `.text()` ise içeriği düz metin olarak basar ve seni XSS açıklarına karşı korur. Hata mesajında `.html()` kullanmamın sakıncası yok, çünkü oradaki içerik tamamen benim kontrolümde.
+
+`empty()` çağrısını da unutma. Kullanıcı butona birkaç kez tıklarsa liste her seferinde temizlenip yeniden dolar. Bu çağrı olmazsa aynı isimleri alt alta tekrar tekrar görürsün. İstek sürerken butonu devre dışı bırakıp `always` içinde yeniden etkinleştirmek de art arda gönderilen istekleri engellemenin şık bir yolu.
+
+Basit GET istekleri için `$.getJSON` gibi kısayollar da var, ama ben `$.ajax` ile başlamanı öneririm. Tüm seçenekleri tek yerde görmek, POST isteğine geçtiğinde ya da isteğe başlık eklemen gerektiğinde işini çok kolaylaştıracak. Sonraki adım olarak bir formun verisini sunucuya göndermeyi denemeni tavsiye ederim.

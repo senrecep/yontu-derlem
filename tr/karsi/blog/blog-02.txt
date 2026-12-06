@@ -1,9 +1,15 @@
-Cuma akşamı işten çıkar çıkmaz arabaya atladım. Bagajda çadır, uyku tulumu, küçük bir ocak ve annemin zorla verdiği bir kavanoz reçel vardı. Hedefim şehirden iki saat uzaktaki, çam ağaçlarıyla çevrili küçük bir göl kenarıydı. Yolda radyoyu kapattım; sadece camdan gelen rüzgârın sesini dinlemek istedim.
+Salonun ışıkları karardığında elimde hâlâ yarım kalmış bir kahve vardı. Sabahın erken saatinde kayıt kuyruğunda kırk dakika beklemiştim. Açılış konuşmasının ilk beş dakikasında buna değdiğini anladım. Sizin için not aldım. Beni heyecanlandıran yenilikleri de biraz kuşkuyla baktıklarımı da sırayla anlatayım.
 
-Vardığımda hava kararmak üzereydi. Çadırı kurmak sandığımdan uzun sürdü, çünkü kazıkların birini evde unutmuşum. Bir dal parçasıyla idare ettim ve kendimle gurur duydum, itiraf edeyim. Akşam yemeği basitti: ateşte ısıttığım sucuk, ekmek ve bol çay. Yıldızlar öyle parlaktı ki boynum ağrıyana kadar gökyüzüne baktım.
+İlk büyük duyuru, editöre gömülü yeni kod asistanıydı. Artık yalnızca satır tamamlamakla kalmıyor. Bir hata kaydını yapıştırdığınızda ilgili dosyaları kendisi buluyor, bir değişiklik öneriyor, testleri çalıştırıp sonucu gösteriyor. Sahnedeki demoda, üç servise yayılmış bir zaman aşımı hatası yaklaşık iki dakikada çözüldü. Etkileyiciydi, kabul ediyorum. Ama demo ortamlarının ne kadar temiz olduğunu hepimiz biliyoruz. Yıllanmış, belgelenmemiş bir monolitte de aynı başarıyı gösterir mi? Bunu kendi projelerimde deneyip size yazacağım.
 
-Gece biraz soğuk geçti. Uyku tulumunun içinde büzülüp sabahı bekledim, ama şikâyet etmiyorum. Gün doğarken gölün üzerinde ince bir sis vardı ve o sessizlikte kahvemi demlemek, haftanın bütün yorgunluğunu alıp götürdü. Telefonum çekmiyordu; ilk başta tuhaf geldi, sonra bunun ne büyük bir lüks olduğunu fark ettim.
+İkinci duyuru beni daha çok sevindirdi: derleme ve dağıtım hattı baştan yazılmış. Derleme önbelleği artık tüm ekipte paylaşılıyor. Yani ekip arkadaşınızın derlediği bir modülü sizin yeniden derlemeniz gerekmiyor. Sunulan rakamlara göre orta ölçekli projelerde derleme süreleri yarıya iniyor. Her sabah kahvemi derlemenin bitmesini beklerken içen biri olarak, bunu duyunca alkışa ilk katılanlardan oldum.
 
-Cumartesi gölün etrafında uzun bir yürüyüş yaptım. Yolda bir sincapla göz göze geldik, ikimiz de bir süre kıpırdamadan durduk. Öğleden sonra bir kayanın üstüne uzanıp kitap okudum, sonra farkında olmadan uyuyakaldım. Uyandığımda yüzüm güneşten hafif kızarmıştı.
+Üçüncü başlık güvenlikti. Bağımlılık taraması artık paketi eklediğiniz anda, daha commit atmadan çalışıyor. Bilinen bir açığı olan sürümü eklemeye çalıştığınızda editör sizi uyarıyor. Ayrıca güvenli sürüme geçmenin mevcut kodunuzu ne kadar bozacağını da tahmin ediyor. Küçük bir özellik gibi görünse de gece yarısı gelen acil yama çağrılarını önleyebilir.
 
-Pazar sabahı toparlanırken içimde garip bir hüzün vardı. Sadece iki gece kalmıştım ama sanki çok daha uzun bir tatilden dönüyormuşum gibi hissettim. Eve dönünce ilk iş bir sonraki kamp için takvime tarih koydum. Bu sefer kazıkları saymayı unutmayacağım.
+Son olarak, gözlemlenebilirlik araçlarına yeni bir panel eklendi. Üretimdeki bir isteği uçtan uca izleyip doğrudan ilgili kod satırına atlayabiliyorsunuz. Log, metrik ve iz verilerinin tek ekranda buluşmasını uzun zamandır bekliyorduk.
+
+Peki her şey güzel mi? Konuşma boyunca aklımda bir soru dolaştı: fiyatlandırma. Sahnede neredeyse hiç konuşulmadı, "yakında açıklanacak" denip geçildi. Bu duyuruların gerçek değerini, araçların küçük ekipler ve bağımsız geliştiriciler için ne kadar erişilebilir olacağı belirleyecek. Önizleme sürümlerinin ne zaman kararlı hâle geleceği de henüz belli değil.
+
+Yarın atölyelere katılacağım. Özellikle kod asistanının yerel bir modelle çalışıp çalışmadığını soracağım. Sizin de merak ettiğiniz bir şey varsa yorumlara yazın. Fırsat bulursam ekibe doğrudan sorar, cevabını bir sonraki yazıda paylaşırım.
+
+İlk günün özeti şu: vaatler büyük, demolar parlak. Gerçek sınav ise pazartesi sabahı, kendi kod tabanımızda olacak.

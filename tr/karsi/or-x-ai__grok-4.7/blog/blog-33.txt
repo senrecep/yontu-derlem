@@ -1,11 +1,21 @@
-Sabahları mutfağa girdiğimde ilk işim suyu kaynatmak oluyor. Kahve benim için sadece bir içecek değil; günün ritmini kuran küçük bir tören. Evde birkaç yöntem denedim ve her birinin kendine göre bir huyu var.
+Bir REST API'den veri çekmek, günlük işimin en sık yaptığım işlerden biri. Python'da bunun için requests kütüphanesini tercih ediyorum çünkü sade, okunaklı ve ihtiyacım olan her şeyi karşılıyor.
 
-French press ile başladım. Öğütülmüş kahveyi demliğe koyup sıcak suyu döküyorum, dört dakika bekliyorum. Sonuç dolgun, biraz yağlı ve tok bir fincan. Acele ettiğim sabahlarda bile bana yavaşlamayı hatırlatıyor.
+Önce kütüphaneyi kuruyorum. Terminalde pip install requests yazmam yeterli. Sonra dosyamın başına import requests ekliyorum. Bu kadar basit bir başlangıç, beni çoğu zaman uzun hazırlıklarla uğraşmaktan kurtarıyor.
 
-Sonra V60’a geçtim. İnce öğütüm, dairesel döküş, kağıt filtre… Biraz daha dikkat istiyor ama fincanda çiçeksi ve temiz bir tat bırakıyor. Su sıcaklığını ve döküş hızını değiştirdikçe aynı çekirdeğin bambaşka konuştuğunu fark ettim.
+Bir endpoint'e istek atmak için requests.get kullanıyorum. Örneğin bir kullanıcı listesi döndüren bir adrese istek gönderdiğimde, cevap bir Response nesnesi olarak geliyor. İlk işim status_code'a bakmak oluyor. 200 görürsem devam ediyorum; 404 veya 500 gibi bir kod alırsam hatayı loglayıp akışı durduruyorum. response.raise_for_status() da bu kontrolü tek satırda yapmama yardımcı oluyor.
 
-Moka pot ise ocakta ıslık çaldığında evi dolduran o yoğun kokusuyla favorilerim arasında. Kıvamı espresso’ya yakın, sütle de çok iyi anlaşıyor.
+Gelen gövdeyi JSON olarak okumak için response.json() çağırıyorum. Bu metot, metni Python sözlüğüne veya listesine çeviriyor. Sonrasında anahtarlarla geziniyor, ihtiyacım olan alanları ayıklıyorum. Bazen API sayfalama kullanıyor; o zaman next bağlantısını veya page parametresini döngüyle takip ediyorum.
 
-Aeropress’i işe giderken kullanıyorum. Birkaç dakika, az ekipman, tutarlı sonuç. Yanlış yapması zor; doğru yaptığında ise şaşırtıcı derecede dengeli.
+Kimlik doğrulama gerektiğinde headers içine Authorization ekliyorum. Token'ı koda gömmüyorum; ortam değişkeninden okuyorum. Böylece repoyu paylaşsam bile gizli bilgi sızmıyor.
 
-Hangi yöntemi seçersem seçeyim, asıl mesele acele etmemek. Çekirdeği taze tutmak, suyu dinlendirmek ve ilk yudumda durup bugüne merhaba demek yeterli. Kahve, evin içinde küçük bir mola.
+Zaman aşımı da önemli. timeout parametresi vermezsem, cevap vermeyen bir sunucu programımı sonsuza kadar bekletebilir. Genelde birkaç saniyelik bir sınır koyuyorum.
+
+Hata yönetiminde try-except ile requests.exceptions.RequestException yakalıyorum. Ağ kopması, DNS hatası veya zaman aşımı bu sınıfa düşüyor. Kullanıcıya anlaşılır bir mesaj gösterip işlemi nazikçe sonlandırıyorum.
+
+Parametre geçmek istediğimde URL'yi elle birleştirmiyorum. params sözlüğünü veriyorum; requests sorgu dizesini kendisi oluşturuyor ve özel karakterleri doğru kodluyor. Bu, özellikle filtre ve arama uçlarında beni sürpriz hatalardan koruyor.
+
+Cevap başlıklarına da bakıyorum. Content-Type application/json değilse json() çağırmadan önce durup gövdeyi metin olarak inceliyorum. Bazı servisler hata durumunda HTML döndürüyor ve bunu fark etmezsem anlamsız bir ayrıştırma hatasıyla vakit kaybediyorum.
+
+Son olarak tekrar eden istekler için bir Session açıyorum. Bağlantı havuzu sayesinde ardışık çağrılar daha hızlı tamamlanıyor ve ortak başlıkları her seferinde yeniden yazmıyorum. Küçük bir düzen, büyük bir fark yaratıyor.
+
+Sen de aynı kalıbı kendi projene uyarlayabilirsin. Küçük bir script ile başla, status kodunu kontrol et, JSON'u ayrıştır ve hataları yakala. Bu dört adım, çoğu REST entegrasyonunun omurgasını oluşturuyor. İhtiyaç büyüdükçe oturum yönetimi, yeniden deneme ve önbellek ekleyebilirsin; temel aynı kalır.

@@ -1,0 +1,5 @@
+Geçen pazar, çalışma masasının altında yıllardır toz toplayan eski bilgisayarımı çıkardım. En son ne zaman açtığımı bile hatırlamıyordum. Güç düğmesine basınca fan öyle bir uğuldadı ki bir an fişi geri çekmeyi düşündüm. Neyse ki kasayı açıp tozunu alınca ses epey azaldı.
+
+Bilgisayara hafif bir Linux dağıtımı kurdum, sonra da onu Ethernet kablosuyla modeme bağladım. İlk işim, evdeki fotoğraflar için ortak bir klasör açmak oldu. Salondaki dizüstünden o klasöre ilk kez girip yıllar önce çektiğim bir tatil fotoğrafını açınca, bütün öğleden sonramı buna harcadığıma değdiğini hissettim. Şimdilik sunucuya yalnızca ev ağından erişiyorum. Fotoğrafların bir kopyasını da harici diskte tutuyorum; ne de olsa o eski diskin emekliliği çok uzak olmayabilir.
+
+Tek hesabım, bilgisayarı sürekli açık bırakmanın elektrik faturasına ne kadar yansıyacağı. Şimdilik ihtiyacım olduğunda açıyorum. Bir de kasanın üstüne “KAPATMA” diye not yapıştırdım. Evde o notu en çok benim unutmam da işin komik tarafı.

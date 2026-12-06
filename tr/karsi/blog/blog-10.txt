@@ -1,7 +1,13 @@
-Uzun zamandır ertelediğim bir işi sonunda hallettim: blogumu yeni bir platforma taşıdım. Açıkçası eski sistemle yıllarca idare ettim ama her yazı eklediğimde bir eklentinin güncellenmesi, bir temanın bozulması derken yazmaktan çok bakım yapar olmuştum. Bir noktada fark ettim ki asıl sevdiğim şeyden, yani yazmaktan uzaklaşıyordum.
+Geçen hafta bir özellik dalında çalıştığımı sanıyordum ama commit'imi doğrudan main'e gönderdim. Terminalde "main -> main" satırını gördüğüm an midem düğümlendi. Sen de aynı durumdaysan önce derin bir nefes al, çünkü bu hata düzeltilebilir.
 
-Yeni platformu seçerken tek kriterim sadelikti. Yazılarımı düz metin dosyaları olarak tutabileyim, istediğim zaman başka yere götürebileyim istedim. Taşıma süreci tahmin ettiğimden uzun sürdü; eski yazılardaki kırık bağlantıları, kaybolan görselleri tek tek düzelttim. Bir hafta sonumu tamamen buna verdim, kahve tüketimimi saymıyorum bile.
+Kendine soracağın ilk soru şu: Başkaları bu değişikliği çekmiş olabilir mi? Ana dal herkesin kullandığı bir dal olduğu için cevap çoğu zaman "evet" olur. Bu durumda en güvenli yol `git revert`. Bu komut hatalı commit'i silmez. Onun yaptığı değişiklikleri tersine çeviren yeni bir commit oluşturur:
 
-Ama sonuç gerçekten içimi rahatlattı. Sayfalar artık çok daha hızlı açılıyor, tasarım temiz ve en önemlisi yazı yazarken önümde hiçbir engel yok. Şu an okuduğunuz bu yazı, yeni evimde yazdığım ilk yazı.
+Böylece geçmiş yeniden yazılmaz, ekip arkadaşlarının yerel kopyaları bozulmaz. Kimin neyi ne zaman geri aldığı da kayıtta kalır. Ben de geçen hafta tam olarak bunu yaptım.
 
-Eğer bir şeyler ters görünürse, bir bağlantı çalışmıyorsa ya da bir görsel eksikse bana haber verin lütfen. Burası benim küçük köşem ve onu yeniden canlandırmaktan çok mutluyum.
+Peki kimsenin henüz çekmediğinden eminsen? O zaman commit'i tamamen ortadan kaldırabilirsin:
+
+Burada `--force` yerine `--force-with-lease` kullanmanı özellikle öneririm. Uzak dalda senin bilmediğin yeni bir commit varsa bu seçenek gönderimi reddeder. Böylece başkasının emeğini yanlışlıkla ezmezsin. Ayrıca `--hard` commit'lenmemiş değişikliklerini de siler. Commit'teki kodu kaybetmek istemiyorsan reset'ten önce `git branch ozellik-dalim` ile yeni bir dal açman yeterli.
+
+Bir uyarı daha: Birçok ekip main dalını korumaya alır ve force push'a izin vermez. Öyleyse elinde zaten tek seçenek kalır: revert.
+
+Bu hatayı tekrarlamamak için de kendime iki alışkanlık edindim. Commit atmadan önce `git status` ile hangi dalda olduğuma bakıyorum. Depo ayarlarında da main'e doğrudan gönderimi kapattım. Hata yapmak kaçınılmaz. Önemli olan, onu ekibe zarar vermeden toparlamayı bilmek.

@@ -1,9 +1,17 @@
-Uzun süre aynı araçla çalıştım. Sabah ilk işim onu açmak, akşam son bakışım yine ona dönmekti. Başta her şey yolundaydı. Notlarım, görevlerim, yarım kalan fikirlerim tek bir yerde duruyordu. Düzen bana güven veriyordu.
+Docker konteynerindeki uygulamam bilgisayarımdaki veri tabanına bağlanamadığında ilk refleksim uygulama kodunu suçlamak oldu. Logda connection refused ya da timeout görüyorsan sen de muhtemelen aynı yere bakıyorsun. Oysa sorun çoğu zaman kodda değil, konteynerin ağı nasıl gördüğündedir.
 
-Zamanla o güven yerini bir tür yorgunluğa bıraktı. Araç benden daha çok şey istemeye başladı. Her yeni özellik bir vaat gibi geliyordu, sonra bir yükümlülüğe dönüşüyordu. Basit bir not yazmak için üç menü, iki etiket, bir şablon seçmem gerekiyordu. Düşünmek yerine düzenlemeye başladım. Yazmak yerine sınıflandırıyordum.
+Konteynerin içindeki localhost, senin makinen değil. 127.0.0.1 konteynerin kendi loopback adresidir. Uygulama oraya giderse, yan odada çalışan Postgres'i değil, boş bir kapıyı çalar. Bağlantı dizesinde host olarak localhost bırakmışsam, dışarıda port açık olsa bile içeriden erişemem.
 
-Bir gün fark ettim ki asıl işim aracın içinde kaybolmuş. Metinler kısa notlara, notlar listelere, listeler de hiç bitmeyen bir düzene dönüşmüştü. Üretmek istediğim şey, kutuların arasında sıkışıp kalmıştı. Kapatıp açtığım her seferinde biraz daha az hevesle dönüyordum.
+Docker Desktop kullanıyorsan host.docker.internal çoğu kurulumda ana makineyi gösterir. Linux'ta bu isim kendiliğinden gelmeyebilir. docker run ya da Compose tarafında --add-host=host.docker.internal:host-gateway vermen gerekir. Ben bunu eklemeden isim çözümlemesi bile başlamadı. Çözülmeyen bir host, yanlış şifreyle karışır; hata mesajı her zaman nedeni söylemez.
 
-Bırakma kararını bir anda vermedim. Önce kullanımımı azalttım. Sonra önemli dosyalarımı dışarı aldım. En zor kısmı alışkanlığı kesmekti, çünkü elim otomatik olarak aynı simgeye gidiyordu. İlk hafta boşluk hissettim. İkinci hafta o boşluğun aslında nefes alanı olduğunu anladım.
+Dinleme adresi ikinci tuzak. Veri tabanı yalnızca 127.0.0.1 üzerinde dinliyorsa, konteynerden gelen paket ona ulaşmaz. Postgres için listen_addresses, MySQL için bind-address ayarına bak. Geliştirme makinesinde 0.0.0.0 işe yarar. Bunu olduğu gibi sunucuya taşıma. Güvenlik duvarı da Docker bridge ağından gelen bağlantıyı kesebilir. Portu yalnızca kendi makinede açık sanmak yetmez.
 
-Şimdi daha sade bir düzende çalışıyorum. Her şey daha yavaş, ama daha benim. Aracı kötülediğim yok. Bana bir dönem çok şey kattı. Sadece artık bana uymadığını kabul ettim. Arkadaşlarım hâlâ aynı aracı kullanıyor, bazen ekran görüntüleri atıyorlar. İçimden bir parça özlem geçiyor, sonra hatırlıyorum: o ekran bana ait değildi, beni kendine uyduruyordu. Bazen bir şeyi bırakmak, onu sevmeyi bırakmak değildir. Sadece yolun değiştiğini görmektir.
+Kimlik doğrulamayı atlama. Yerel soket için trust, TCP için parola isteyen bir pg_hba.conf çok yaygın. Konteyner her zaman TCP ile gelir. Docker ağının adres aralığını kurala eklemezsen authentication failed alırsın ve bunu ağ kesintisi sanırsın. Ben bir akşamı buna harcadım. Şifre doğruydu, kural yanlıştı.
+
+Teşhisi konteynerin içinden yap. docker exec ile shell aç, host adını çöz, porta nc veya benzeri bir araçla bak. Connection refused ile timeout aynı şey değil. Biri servisin dinlemediğini, diğeri paketin yolunu bulamadığını söyler. Bu ayrım sana hangi dosyayı açacağını gösterir.
+
+Son kontrol ortam değişkenleri. .env değişti diye çalışan konteyner yeni değeri görmez. Compose kullanıyorsan environment ve env_file alanlarını doğrula, sonra konteyneri yeniden oluştur. docker compose up -d --force-recreate bazen tek eksik adımdır. Eski süreç eski adrese bağlanmaya devam eder ve sen kodu üçüncü kez okursun.
+
+Ağ modunu da karıştırma. Bridge varsayılandır ve izolasyon sağlar, bu yüzden ana makineye özel bir yol gerekir. Host ağ modu Linux'ta konteyneri makinenin ağına yapıştırır ve localhost yeniden işe yarar, ama taşınabilirliği bozar ve her yerde aynı davranmaz. Ben geliştirmede bridge'de kalıp host adını açık yazmayı tercih ediyorum. Böylece yarın aynı imajı başka bir bilgisayarda çalıştırdığımda sürpriz azalıyor.
+
+Bu sırayı izlediğimde bağlantı kısa sürede düzeldi. Bir dahaki sefere önce localhost varsayımını sorgula. Sonra dinleme adresi, kimlik doğrulama kuralı ve gerçekten enjekte edilmiş ortam değişkeni. Kod en son kalsın.

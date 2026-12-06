@@ -1,11 +1,15 @@
-Geçen hafta posta kutumu açtığımda beklediğim zarfı buldum. Üç aydır her salı ve perşembe akşamı katıldığım veri analizi kursunun sertifikası nihayet elimdeydi. İtiraf edeyim, zarfı açarken ellerim biraz titriyordu.
+Duyarlı tasarımla ilk tanıştığımda, her ekran boyutu için ayrı bir site yazmam gerektiğini sanıyordum. Neyse ki işler öyle yürümüyor. CSS medya sorguları, tek bir HTML dosyasını telefonda, tablette ve geniş masaüstü ekranlarında düzgün göstermenin en sade yolu. Bu yazıda sana kendi projelerimde izlediğim yaklaşımı anlatacağım.
 
-Aslında bu kursa başlarken pek emin değildim. Gün boyu işte yorulduktan sonra bir de akşamları ekran başında ders dinlemek gözümü korkutuyordu. İlk haftalarda birkaç kez bırakmayı bile düşündüm. Özellikle istatistik konularına geldiğimizde, okul yıllarımdan kalma o eski matematik korkusu yeniden ortaya çıktı. Ödevleri yaparken gece yarısını geçtiğim, kahvemi üçüncü kez ısıttığım akşamlar oldu.
+İşe her zaman sayfanın head bölümüne viewport etiketini ekleyerek başlıyorum. Bu satır olmazsa mobil tarayıcılar sayfayı masaüstü genişliğinde çizip küçültüyor. Böyle olunca yazdığın medya sorgularının hiçbiri beklediğin gibi çalışmıyor:
 
-Ama sonra bir şey değişti. Bir gün kendi harcamalarımı içeren küçük bir tabloyu analiz ederken öğrendiklerimin gerçekten işe yaradığını fark ettim. O an içimde bir kıvılcım çaktı. Artık derslere zorunluluktan değil, merakla gidiyordum.
+Ardından önce mobili düşünüyorum. Temel stilleri en dar ekrana göre yazıyorum, ekran genişledikçe de `min-width` ile yeni kurallar ekliyorum. Bu yaklaşımın en büyük faydası, CSS'in sade ve okunur kalması oldu. Basit bir kart ızgarası düşünelim:
 
-Kursun en güzel yanlarından biri de tanıştığım insanlar oldu. Farklı şehirlerden, farklı mesleklerden gelen arkadaşlarla aynı sorunlara kafa yormak bana yalnız olmadığımı hissettirdi. Hâlâ bir mesaj grubumuz var ve birbirimize yeni kaynaklar önermeye devam ediyoruz.
+Telefonda kartlar alt alta diziliyor, tablette ikili, masaüstünde üçlü bir düzene geçiyor. Kırılma noktalarını seçerken popüler cihazların ölçülerini ezberlemeye çalışma. Ben tarayıcı penceresini yavaşça daraltıp genişletiyor, tasarımın bozulmaya başladığı yeri not alıyorum. Kırılma noktası, içeriğin zorlanmaya başladığı yerdir.
 
-Şimdi sertifikam çalışma masamın üstündeki duvarda asılı. Biliyorum, sonuçta bir kâğıt parçası. Ama ona her baktığımda bana vazgeçmediğim o yorgun akşamları hatırlatıyor. Kendime verdiğim bir sözü tuttuğumun kanıtı gibi.
+Örnekte piksel yerine `em` kullandığımı fark etmişsindir. Kullanıcı tarayıcı ayarlarından yazı boyutunu büyüttüğünde `em` tabanlı sorgular da buna uyum sağlıyor. Bu, erişilebilirlik açısından küçümsenmeyecek bir kazanç.
 
-Sırada ne var, henüz bilmiyorum. Belki daha ileri seviye bir kurs, belki de iş yerinde küçük bir proje. Ama şunu öğrendim: Bir şeye başlamak için hazır hissetmeyi beklemek gerekmiyor. Bazen sadece ilk adımı atmak yetiyor.
+Medya sorguları yalnızca genişlikle sınırlı değil. `prefers-color-scheme` ile karanlık tema sunabilirsin. `prefers-reduced-motion` ile de animasyonlardan rahatsız olan kullanıcılar için hareketi azaltabilirsin. Artık her projede bu ikisini de ekliyorum, çünkü birkaç satır kod kullanıcı deneyimini gözle görülür biçimde iyileştiriyor.
+
+Son olarak test meselesine geleyim. Geliştirici araçlarındaki cihaz modu işinin çoğunu görür ama mutlaka gerçek bir telefonda da dene. Dokunmatik düğmelerin ne kadar küçük kaldığını ya da yatay kaydırma çubuğunun nereden çıktığını çoğu zaman ancak cihaz elindeyken fark ediyorsun.
+
+Duyarlı tasarım bir kerede bitip giden bir iş değil. İçerik büyüdükçe kırılma noktalarını yeniden gözden geçirmen gerekecek. Ama temeli sağlam atarsan, sonraki her değişiklik çok daha kolay olur.

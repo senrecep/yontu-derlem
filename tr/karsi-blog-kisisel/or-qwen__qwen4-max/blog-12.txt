@@ -1,0 +1,13 @@
+Perşembe akşamı başladım, pazar sabahı buldum. Aradaki üç günü kimse bana geri veremez.
+
+Hata masum görünüyordu: birkaç kullanıcının aylık raporu boş geliyordu. Birkaçının. Kendi hesabımda her şey tıkır tıkır çalışıyordu, staging'de de öyle. Ekran görüntüsünü gönderen adama "bende çalışıyor" yazmanın utanç verici tarafı, gerçekten çalışıyor olması.
+
+Cuma günü loglara gömüldüm. Cumartesi sabahı sorguyu baştan yazdım, çünkü tabii ki suçlu veritabanıydı. Öğleden sonra cache'i kapattım, sonra Redis'i suçladım, sonra kendi yazdığım serializer'dan şüphelendim. Bir ara kodun doğru olduğundan, sorunun kullanıcının tarayıcısında olduğundan emin oldum. Bu, insanın kendine söylediği en tehlikeli yalan.
+
+Cumartesi gecesi masadan kalkarken kendimden nefret ediyordum. Kod yazmayı sevdiğimi sanıyordum; o gece sadece inat ediyordum. Bir de kahve. Dört fincan kahve, hiçbir işe yaramayan dört fincan. Eşim ikinci kez "hâlâ mı?" diye sordu, cevap vermedim.
+
+Pazar sabahı, dişimi fırçalarken aklıma geldi. Tarih filtresi. Sunucu UTC'de çalışıyordu, kullanıcılar Türkiye'deydi. Ayın ilk günü gece yarısı ile üç arasında oluşturulan kayıtlar, benim sorgumda bir önceki aya düşüyordu. Rapor boş değildi; ben yanlış ayı soruyordum. Hepsi bu. Tek satır.
+
+Düzeltmeyi yazmak on dakika sürdü. Üç günün karşılığı on dakika. Commit mesajına ne yazacağımı bilemedim, sonunda sadece "fix timezone boundary in monthly report" yazdım, utancımı koda gömdüm.
+
+Şimdi o filtreyi her gördüğümde içim burkuluyor. Ama öğrendiğim şey şu: hata hiçbir zaman kodun içinde değildi, benim "burası kesin doğru" dediğim yerdeydi. Bir de artık takvimle iş yapan her fonksiyona test yazıyorum. Zaman dilimi, sessizce bekleyen en sinsi tuzak.

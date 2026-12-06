@@ -1,7 +1,13 @@
-Sabahları alarm çaldığında ilk yaptığım şey pencereyi açmak oldu. Hava serinse içim rahatlıyor, çünkü artık işe bisikletle gidiyorum. İlk gün biraz çekinmiştim; trafikten, terlemekten, geç kalmaktan korkuyordum. Kaskımı takıp selesi oturttuğum anda o kaygı bir anda dağıldı.
+Git'te çalışırken sık sık şöyle bir an yaşarım: bir özellik üzerinde yarım kalmış değişikliklerim vardır, ama acil bir hata düzeltmesi için başka bir dala geçmem gerekir. Commit atmak istemem, çünkü kod henüz derli toplu değildir. İşte tam bu noktada stash komutu imdadıma yetişir.
 
-Yolun ilk kısmı yokuş. Nefesim kesiliyor, bacaklarım yanıyor, yine de durmuyorum. Tepeyi geçince şehir bir anda açılıyor. Kaldırımlardaki çınarlar, fırından yükselen ekmek kokusu, köşe başında selamlaştığım çiçekçi… Otobüste ekrana gömülürken hiçbirini fark etmezdim. Şimdi her sabah aynı sokaktan geçsem de yol bana yeni bir şey gösteriyor.
+Stash, çalışma alanındaki ve staging alanındaki değişiklikleri geçici olarak bir kenara koyar. Ben genellikle git stash push komutunu açıklayıcı bir mesajla kullanırım. Böylece haftalar sonra listeye baktığımda neyi neden kenara aldığımı hatırlarım. Mesaj vermezsen de çalışır, ama ben mesajı alışkanlık haline getirdim.
 
-İşe vardığımda yanaklarım kızarmış, zihnim berrak oluyor. Masaya oturmadan önce su içip derin bir nefes alıyorum. Toplantılar başlamadan kendimi toplamış hissediyorum. Akşam dönüşü daha yavaş pedal çeviriyorum. Gün bitmiş, şehir ışıkları yanmış, ben de kendi ritmimi bulmuşum.
+Sakladıktan sonra çalışma alanın temizlenir ve rahatça dal değiştirebilirsin. Acil işi bitirip geri döndüğümde git stash list ile sakladıklarımı görürüm. En sonuncuyu geri almak için git stash pop kullanırım. Pop, değişiklikleri uygular ve kaydı listeden siler. Emin değilsem git stash apply tercih ederim. Böylece kopya listede kalır ve bir sorun çıkarsa aynı kaydı yeniden deneyebilirim.
 
-Bisiklet beni sadece bir yerden bir yere götürmüyor. Sabahları kendime ait küçük bir zaman dilimi veriyor. Belki her gün mükemmel olmuyor; yağmur yağıyor, lastik iniyor, bazen geç kalıyorum. Yine de ertesi sabah yine biniyorum. Çünkü o kısa yol, günün en dürüst kısmı gibi geliyor bana.
+Çakışma olursa panikleme. Git, birleştirme sırasında olduğu gibi çakışan dosyaları işaretler. Ben önce çakışmaları çözer, sonra git add ile dosyaları işaretlerim. Pop kullanmışsam ve çakışma olduysa kayıt listede durmaya devam eder. Bu aslında işime yarar, çünkü çözümü bitirmeden sakladığın değişiklik kaybolmaz.
+
+Dikkat etmeni istediğim bir nokta daha var. Stash varsayılan olarak izlenmeyen dosyaları almaz. Yeni bir dosya oluşturduysan ve onu da saklamak istiyorsan u bayrağını eklemelisin. Ben bunu unuttuğum için bir kez neredeyse yanlış dalda commit atacak hale gelmiştim. O günden beri yeni dosya varsa bu bayrağı kontrol ederim.
+
+Stash bir yedekleme aracı değildir. Uzun süre orada bırakılan kayıtlar kafa karıştırır ve hangi değişikliğin güncel olduğunu unutturur. İşim bittiyinde git stash drop ile gereksiz olanları silerim. Ara sıra git stash clear ile listeyi tamamen temizlerim. Ama bu komutu ancak listede gerçekten hiçbir şeye ihtiyacım kalmadığından emin olduktan sonra kullanırım.
+
+Sana da aynı alışkanlığı öneririm. Yarım işi aceleye getirip commit etme. Stash ile sakla, kısa bir mesaj yaz, işin bitince geri al ve listeyi şişirme. Böylece dallar arasında temiz geçiş yapar, yarım kalan işini de kaybetmezsin.

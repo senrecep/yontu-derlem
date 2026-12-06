@@ -1,7 +1,9 @@
-On yıl önce bugün, oda arkadaşım uyurken ilk yazımı yayımladım. Kimse okumayacak diye düşünmüştüm; nitekim ilk altı ay boyunca tek yorum, annemin "Eline sağlık canım" mesajıydı. Yine de yazmayı bırakmadım.
+Geçen hafta saatlerimi alan bir hatayı anlatmak istiyorum: konsolda kırmızı kırmızı beliren o meşhur CORS mesajı. Fetch ile API'ye istek atıyordum, Postman'da her şey çalışıyordu ama tarayıcıda yanıt bir türlü elime geçmiyordu. Bir süre backend'i suçladım; meğer sorun kodumda değil, tarayıcının güvenlik politikasındaymış.
 
-O günden bugüne çok şey değişti. Şehirler değiştirdim, iş değiştirdim, iki kez saçımı kısa kestirip pişman oldum. İlk yazılarımı okumaya hâlâ cesaret edemiyorum, o kadar. Ama bu köşe hep aynı kaldı: sabah kahvemi alıp oturduğum, kendime sesli düşündüğüm yer.
+Şunu öğrenince rahatladım: istek çoğu zaman sunucuya ulaşıyor, sunucu yanıtı da dönüyor. Yanıtı okumamı engelleyen şey tarayıcının kendisi. Farklı bir origin'e giden isteklerde (protokol, domain veya port değişirse origin değişir) tarayıcı, sunucudan `Access-Control-Allow-Origin` başlığını bekliyor. Bu başlık yoksa ya da benim origin'ime izin vermiyorsa yanıtı bana hiç göstermiyor.
 
-Burada tanıştığım insanlardan bahsetmeden geçemem. Yıllar önce bir yazının altına uzun uzun itiraz eden biriyle sonra aynı masada çay içtik. Bir başkası, en zor yılımda bana mektup yazdı. Blog tutmanın en güzel yanı buymuş meğer: yazdıkların değil, yazarken yanına gelenler kalıyor.
+İşin preflight kısmı da var. `Content-Type: application/json` ile POST attığımda ya da özel bir `Authorization` başlığı eklediğimde tarayıcı önce bir OPTIONS isteği gönderiyor. Sunucu bu isteği 404 veya 401 ile karşılıyorsa asıl isteğim hiç yola çıkmıyor. Loglarda sadece OPTIONS satırları görünce sebebini nihayet anlamıştım.
 
-Onuncu yıl için büyük planlarım yok. Yine kahvemi alacağım, yine oturacağım. On yıl daha yazar mıyım bilmem; ama bu akşam kesinlikle yazacağım. Siz de arada uğrayın, kapı hep açık.
+Çözüm tarafında öğrendiğim en önemli şey şu: CORS bir frontend ayarı değil. Başlıkları sunucunun göndermesi gerekiyor; fetch'e `mode: 'no-cors'` yazmak işi çözmüyor, sadece içeriğini okuyamadığım opak bir yanıt veriyor. Geliştirme ortamında Vite proxy'si kullanıyorum, üretimde ise backend'de izin verilen origin'leri açıkça tanımlıyorum. Cookie gönderiyorsam wildcard yerine tam origin yazmak ve credentials ayarını iki tarafta da yapmak şart.
+
+Tarayıcıyı `--disable-web-security` ile açmayı deneme sakın; o yalnızca senin makinende çalışır, kullanıcınınkinde çalışmaz. Ben artık bu hatayı bir engel değil, hangi başlığın eksik olduğunu söyleyen bir ipucu olarak okuyorum.

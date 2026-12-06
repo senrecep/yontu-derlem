@@ -1,9 +1,11 @@
-On yıl önce, bir kış gecesi, ne yazacağımı bilmeden bu blogu açtım. İlk yazım üç paragraftı ve sanırım onu sadece annem okudu. Şimdi geriye dönüp bakınca, o çekingen cümleleri kuran kişiye hem gülümsüyor hem de teşekkür ediyorum.
+Geçen hafta yeni bir ön yüz projesinde ilk API isteğimi attığımda konsolda o tanıdık kırmızı satırı gördüm: "has been blocked by CORS policy". Postman'de aynı istek tıkır tıkır çalışıyordu ama tarayıcı inatla reddediyordu. Eminim sen de bu duyguyu yaşamışsındır.
 
-Bu on yılda çok şey değişti. Şehir değiştirdim, iş değiştirdim, birkaç kez de fikir değiştirdim. Bazı yazılarımı okurken utanıyorum, bazılarını okurken ise "bunu gerçekten ben mi yazmışım?" diye şaşırıyorum. Ama hiçbirini silmedim. Çünkü hepsi, o günkü halimin dürüst bir fotoğrafı.
+Önce şunu netleştirelim: CORS bir hata değil, bir güvenlik mekanizması. Tarayıcılar, bir sayfanın başka bir kökene (origin) yaptığı istekleri varsayılan olarak kısıtlar. Köken; protokol, alan adı ve porttan oluşur. Yani localhost:3000'den localhost:8080'e giden istek bile farklı köken sayılır. Sunucu yanıtında "Access-Control-Allow-Origin" başlığı yoksa tarayıcı yanıtı JavaScript'e teslim etmez. Postman'in sorunsuz çalışmasının sebebi de bu; o bir tarayıcı değil, bu kurala uymak zorunda da değil.
 
-En çok da sizi düşünüyorum. Yorumlarda tanıştığım, sonra gerçek hayatta kahve içtiğimiz insanlar oldu. Zor günlerimde bir yabancının bıraktığı iki satır beni ayağa kaldırdı. Blog yazmanın yalnız bir iş olduğunu sanırdım; meğer en kalabalık yanım burasıymış.
+Asıl çözüm her zaman sunucu tarafında. Backend'in izin verdiği kökenleri açıkça belirtmesi gerekiyor. Express kullanıyorsan cors paketiyle, ASP.NET Core'da AddCors ile, Spring'de @CrossOrigin ile birkaç satırda halledebilirsin. Yalnız aklına "her yere izin vereyim" deyip yıldız koymak gelirse dur. Çerez ya da kimlik bilgisi gönderiyorsan yıldız zaten çalışmaz. Çalışsa bile kapıyı herkese açmış olursun.
 
-Bazen bırakmayı düşündüm, itiraf edeyim. Sonra yine bir gece, yine ne yazacağımı bilmeden bu sayfayı açtım.
+Bir de preflight meselesi var. PUT, DELETE ya da özel başlık içeren isteklerde tarayıcı önce bir OPTIONS isteği gönderir. Sunucun buna doğru yanıt vermiyorsa asıl istek hiç yola çıkmaz. Ağ sekmesinde OPTIONS satırını görüyorsan ilk oraya bak.
 
-Sanırım on yıl daha böyle devam edeceğim.
+Geliştirme ortamında hızlı bir çıkış istiyorsan Vite ya da webpack'in proxy özelliğini kullanabilirsin. Böylece istekler aynı kökenden çıkıyormuş gibi görünür. Ama bunu kalıcı çözüm sanma.
+
+Benim tavsiyem şu: CORS'la savaşma, onu anla. Mantığını bir kez kavradığında o kırmızı satır seni artık korkutmayacak.

@@ -1,7 +1,13 @@
-Dün akşam Selin'le ofiste kaldık, saat sekizde herkes gitmişti, biz hâlâ mutfaktaki o dandik makinenin başında dikiliyorduk. Kahve bahane, aslında ikimizin de eve gitmeye niyeti yoktu.
+Bir sayfada butona basınca tüm sayfanın yenilenmesi bana hep gereksiz gelmiştir. jQuery ile AJAX istekleri göndermeyi öğrendiğimde bu dertten kurtuldum; sana da aynı yolu göstereyim. Mantık basit: tarayıcı arka planda sunucuya bir istek atıyor, gelen cevabı alıp DOM'da istediğin yere yerleştiriyorsun. Kullanıcı hiçbir şeyin yenilendiğini fark etmiyor bile.
 
-Önce iş konuştuk, mecburen. Projenin neden tıkandığını, o toplantıda kimsenin söylemediği şeyleri. Sonra konu kendiliğinden kaydı. Selin on yıl önce mimar olmak istiyormuş, ben de bir ara ciddi ciddi gitar dersleri vermeyi düşünmüşüm. İkisi de gülünecek şeyler gibi duruyor ama gülerken biraz sustuk.
+Ben genellikle `$.ajax` ile başlıyorum, çünkü tüm ayarları tek yerde görmek işimi kolaylaştırıyor. HTML tarafında bir buton ve boş bir liste olduğunu varsayalım:
 
-Bana "sen hiç yorulmuyor musun?" diye sordu. Cevap vermeden önce bardağa baktım, uzun uzun. Yoruluyorum tabii. Ama yorgunluğun adını koyamamak daha çok yoruyor insanı. Bunu ilk kez birine söylemiş oldum. O da anlattı: sabahları ofise girmeden önce arabada on dakika oturup bekliyormuş, sırf kimse bir şey istemesin diye. On yıldır aynı koridorda karşılaştığımız kadını o akşam tanıdım galiba.
+Buradaki `.empty()` çağrısını atlama; yoksa butona her bastığında aynı liste uzayıp gidiyor. Bunu ilk projemde yaşadım ve epey şaşırmıştım.
 
-Çıkarken yağmur durmuştu. Otobüse binmedim, yürüdüm. Eve vardığımda hiçbir şey çözülmüş değildi ama kafamın içinde bir oda havalandı sanki. Yolda Selin'e "iyi ki konuşmuşuz" yazdım. "İyi ki" diye cevap geldi, o kadar. Bazen doğru saatte doğru kişiyle içilen bir kahve, uzun uzun anlatmaktan daha çok işe yarıyor.
+Bir noktaya özellikle dikkat etmeni istiyorum: sunucudan gelen metni `.html()` ile basmak cazip görünüyor, ama içeriğin kaynağı kullanıcıysa XSS kapısını aralıyorsun. Mümkün olduğunca `.text()` kullanıyorum; HTML gerekiyorsa önce temizliyorum.
+
+Kod kısa olsun istiyorsan `$.get("/api/yazilar", function (veri) { ... }, "json")` da aynı işi görüyor. Hatta sunucu doğrudan HTML parçası döndürüyorsa `$("#sonuclar").load("/api/yazilar")` tek satırda her şeyi hallediyor. Yine de hata yönetimi ve istek başlığı eklemek gerektiğinde `$.ajax`'ın esnekliğine geri dönüyorum.
+
+Kullanıcı deneyimi için iki küçük dokunuş: isteği gönderirken butonu kilitleyip bir "yükleniyor" göstergesi açmak, `.always()` içinde kapatmak. Ayrıca `timeout: 5000` gibi bir değer vermeni öneririm; aksi halde yavaş bir sunucuda kullanıcı sonsuza kadar bekliyor.
+
+Son olarak dürüst olayım: bugün yeni bir projeye başlıyorsam `fetch` ve `async/await` tercih ediyorum, çünkü tarayıcı desteği artık sorun değil. Ama mevcut bir jQuery projesinde çalışıyorsan bu kalıpları bilmek hâlâ çok işine yarayacak. Sen hangisini kullanırsan kullan, asıl mesele aynı: isteği gönder, cevabı doğrula, sayfayı sadece gerektiği kadar güncelle.

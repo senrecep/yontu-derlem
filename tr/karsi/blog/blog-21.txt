@@ -1,9 +1,11 @@
-Geçen hafta bir pazar akşamı, sırf zaman geçsin diye bir belgesel açtım. Bir adamın her gün aynı soğuk sulara dalıp bir ahtapotla kurduğu tuhaf dostluğu anlatıyordu. İtiraf edeyim, ilk yarım saat telefonuma bakıp durdum. Sonra bir an geldi, ahtapot kolunu uzatıp adamın eline dokundu ve ben telefonu bir kenara bıraktım.
+Cuma akşamı saat yedide tema açıklandığında elimde ne bir fikir vardı ne de bir plan. Tema "Geri Sar"dı. Kafamda yüz tane parlak oyun canlandı ve hepsi 48 saate sığmayacak kadar büyüktü. Sana ilk tavsiyem tam burada başlıyor: aklına gelen ilk büyük fikri bir kenara yaz, sonra onu üçte birine küçült.
 
-O sahneden sonra içimde bir şey değişti. Adam aylarca sabırla aynı yere gitmiş, hiçbir şey beklemeden sadece izlemiş. Ben en son ne zaman bir şeye o kadar dikkatle baktım, hatırlamıyorum. Hep bir yere yetişmeye çalışıyorum. Yürürken bile kafamda yapılacaklar listesi dönüyor.
+Ben de öyle yaptım. Zamanı geri sarabilen bir robotun tek ekranlık bulmacaları çözdüğü küçük bir platform oyunu. Hepsi bu. İlk gece yalnızca hareket ve geri sarma mekaniğini yazdım. Grafik yoktu, ses yoktu; gri kareler gri bir zeminde zıplıyordu. Ama oynanabiliyordu ve bu, ertesi sabah uyandığımda bana inanılmaz bir güven verdi.
 
-Belgesel bittiğinde uzun süre ekranın karşısında oturdum. Ağladım mı? Biraz, evet. Ama üzüntüden değil, daha çok özlemden. Kaybettiğimi fark etmediğim bir merakı özlemişim galiba.
+Cumartesi en uzun gündü. Oyuncunun konumunu her karede bir diziye kaydedip geriye doğru oynatmak kâğıt üzerinde basitti. Pratikte ise fizik motoruyla kavga etmek demekti. Öğleden sonra iki saatimi tek bir hataya verdim: geri sarınca robot zeminin içine gömülüyordu. Çözüm, hızı da kaydetmekti. Böyle anlarda bilgisayarın başından kalkıp biraz yürümeni öneririm. Bu fikir aklıma buzdolabının önünde geldi.
 
-Ertesi sabah işe giderken her zamanki yoldan değil, sahil tarafından yürüdüm. Martıları, kayalara vuran dalgaları, yosunları izledim. Beş dakika geç kaldım ama umurumda olmadı.
+Pazar sabahı kendime bir kural koydum: yeni özellik yok. Sadece cilalama, bölüm tasarımı ve hata ayıklama. Beş bölüm hazırladım, ücretsiz bir ses paketinden efektler ekledim, menüyü toparladım. Teslimden üç saat önce oyunu web için derledim ve bir arkadaşıma oynattım. Onu izlemek, iki gün boyunca yaptığım testlerden daha öğreticiydi. İlk bulmacada takıldı, çünkü geri sarma tuşunu hiç fark etmemişti. Ekrana tek satırlık bir ipucu ekledim ve sorun çözüldü.
 
-Şimdi kendime küçük bir söz verdim: her gün en az on dakika, hiçbir şey beklemeden bir şeye bakmak. Bir ağaca, bir kediye, gökyüzüne. Belki bir ahtapot dostum olmaz ama dünyayla aramdaki o ince bağı yeniden kurabilirim diye umuyorum.
+Oyunu son yirmi dakikada yükledim. Mükemmel değildi ama bitmişti. Bir maratonun asıl ödülü de bu: bir işi bitirmenin ne demek olduğunu bizzat yaşamak.
+
+Sen de ilk maratonunu düşünüyorsan şunu bil: kimse senden başyapıt beklemiyor. Küçük düşün, oyunu erkenden oynanabilir hale getir, uykunu ihmal etme ve mutlaka birine oynat. Pazartesi sabahı yorgun ama tuhaf bir şekilde enerjik uyanacaksın. Kendini bir sonraki maratonun tarihini ararken bulduğunda beni hatırla.

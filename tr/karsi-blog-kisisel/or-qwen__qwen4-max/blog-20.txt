@@ -1,0 +1,7 @@
+Geçen ay dolabın arkasında toz tutan eski masaüstünü görünce satmaya kıyamadım. Sekiz yıllık, fanı traktör gibi ses çıkaran bir makine; ama içinde hâlâ sekiz gigabayt RAM duruyor. Bir akşam oturdum, üstüne Debian kurdum ve hayatımda ilk kez kendi sunucumu çalıştırdım.
+
+İlk iş olarak fotoğraf arşivimi taşıdım. Her seferinde kabloyla bilgisayara fotoğraf aktarmak yerine, artık eve girince telefonumdakiler kendiliğinden yedekleniyor. Sonra küçük bir medya sunucusu ekledim; akşamları salonda film izlerken dosyalar o gürültücü kutudan geliyor.
+
+Kurulum sırasında iki kez vazgeçecek gibi oldum, forumlarda sabahladım ama değdi. Elektrik faturası korkuttuğu için güç tasarrufu ayarlarını epey kurcaladım, ekran kartını da çıkardım. Şimdi çekmecede değil, koridorda bir rafın üstünde duruyor.
+
+En güzel yanı ne biliyor musunuz? Bir şeyi bozduğumda kimseye hesap vermiyorum. Eski bilgisayarlar çöp olmuyor, sadece biraz sabır istiyor. Sizin de evde böyle bir kutu varsa, hafta sonunu ona ayırın.

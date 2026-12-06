@@ -1,7 +1,18 @@
-Geçen hafta bir akşam, işten yorgun argın döndüğümde kulaklığımı taktım ve uzun zamandır ertelediğim bir şeyi yaptım: Radiohead'in In Rainbows albümünü baştan sona, hiç durmadan dinledim. Yıllardır parça parça dinlediğim bir albümdü ama bütün olarak hiç oturup dinlememiştim. Meğer neler kaçırıyormuşum!
+Yıllarca SQL Server'da yavaş çalışan sorgularla uğraştıktan sonra şunu öğrendim: Sorunun çoğu sunucunun gücünden değil, verinin nasıl bulunduğundan kaynaklanıyor. Bu yazıda sana indeks oluşturmayı ve sorgu planını okumayı kendi deneyimlerimden yola çıkarak anlatmak istiyorum.
 
-"15 Step" ile başlayan o tuhaf ritim beni hemen içine çekti. Sonra "Nude" geldi ve itiraf edeyim, Thom Yorke'un sesinde bir an kaybolup gittim. Ama asıl beni yakalayan "Weird Fishes/Arpeggi" oldu. Gitarlar birbirine dolanırken kendimi gerçekten suyun altında, ışığa doğru yüzüyormuş gibi hissettim. Odamda tek başıma oturmuş, gözlerimi kapatmış bir hâlde, şarkı bitince geri sardım.
+İndeksi bir kitabın arkasındaki dizin gibi düşünebilirsin. Dizin yoksa aradığın kelimeyi bulmak için bütün sayfaları çevirirsin. SQL Server'da buna "table scan" deniyor. Diyelim ki Siparisler tablonda müşteri numarasına göre sık sık arama yapıyorsun. Şöyle bir indeks işini çok kolaylaştırır:
 
-Albümün en sevdiğim yanı, hüznü ağır bir yük gibi değil de sıcak bir battaniye gibi sunması. "Reckoner"ı dinlerken içim burkuluyor ama bir yandan da garip bir huzur buluyorum. "Videotape" ile gelen kapanış ise beni sessizliğe gömdü; kulaklığı çıkarınca birkaç dakika hiçbir şey yapmadan öylece oturdum.
+Buradaki INCLUDE kısmı önemli. Sorgunun ihtiyaç duyduğu ek sütunları indeksin yaprak düzeyine eklediğinde SQL Server ana tabloya geri dönmek zorunda kalmıyor. Bu geri dönüşe "Key Lookup" deniyor ve büyük tablolarda ciddi bir maliyet yaratabiliyor.
 
-Bazı albümler arka planda çalar, bazıları ise sizi durdurur. In Rainbows benim için ikincisi oldu. Bu hafta sonu yine dinleyeceğim, bu sefer plak çalarda, yavaş yavaş.
+Peki indeksin gerçekten işe yarayıp yaramadığını nasıl anlarsın? Burada sorgu planı devreye giriyor. Management Studio'da sorgunu çalıştırmadan önce Ctrl+M tuşlarına basarak "Include Actual Execution Plan" seçeneğini aç. Sorgu bittiğinde planı ayrı bir sekmede göreceksin.
+
+Planı okurken sağdan sola doğru ilerliyorum, çünkü veri akışı sağdan başlar. Her operatörün üzerinde bir maliyet yüzdesi görürsün. Darboğaz genellikle en yüksek yüzdeye sahip operatörlerdedir. Dikkat etmeni istediğim birkaç işaret var:
+
+- Index Seek gördüğünde genellikle sevinebilirsin. Bu, SQL Server'ın doğrudan ihtiyaç duyduğu satırlara gittiğini gösterir.
+- Index Scan veya Table Scan, indeksin hiç olmadığını ya da kullanılamadığını gösterebilir.
+- Key Lookup görüyorsan eksik sütunları INCLUDE ile eklemeyi düşün.
+- Okların kalınlığı, operatörler arasında taşınan satır sayısını gösterir. Beklenmedik kalınlıkta bir ok, tahminlerin yanlış olduğuna işaret edebilir.
+
+Bir operatörün üzerine geldiğinde "Estimated Number of Rows" ile "Actual Number of Rows" değerlerini karşılaştırmayı alışkanlık haline getir. Aralarında büyük bir fark varsa istatistikler güncel olmayabilir. Bu durumda `UPDATE STATISTICS` komutunu çalıştırmak çoğu zaman planı düzeltir.
+
+Son olarak bir uyarı: Her sütuna indeks eklemek çözüm değil. Her indeks INSERT, UPDATE ve DELETE işlemlerini yavaşlatır ve disk alanı tüketir. Ben indeksi yalnızca sık çalışan ve gerçekten yavaş olan sorgular için ekliyorum, o da planı inceledikten sonra. Senin de aynı kuralı benimsemeni öneririm: Önce ölç, sonra karar ver.

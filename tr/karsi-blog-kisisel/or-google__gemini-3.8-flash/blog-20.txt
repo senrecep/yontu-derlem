@@ -1,0 +1,5 @@
+Dolabın derinliklerinde yıllardır tozlanan emektar laptopumu çöpe atmaya bir türlü kıyamıyordum. Geçen hafta sonu ani bir kararla onu hayata döndürmeye karar verdim ve kolları sıvadım. Güzelce temizleyip hafif bir Linux dağıtımı kurdum. Amacım aylık abonelik parası döktüğüm bulut servislerinden kurtulup kendi kişisel sunucumu yapmaktı.
+
+Biraz terminal komutlarıyla boğuştum, yalan yok; ağ ayarları ve port yönlendirmeleri beni biraz terletti. Ama sonunda Nextcloud ve Plex kurulumunu tamamladığımda aldığım hazzı tarif edemem. Artık bütün fotoğraflarım, dizi arşivim ve yedeklerim evin köşesinde sessizce çalışan bu küçük makinede güvende. Üstelik dışarıdayken bile cep telefonumdan tek tıkla dosyalarıma erişebiliyorum. 
+
+Eski donanımlara ikinci bir şans vermek inanılmaz bir tatmin hissi yaratıyor. Çöpe gidecek olan bir alet, şu an evin dijital kalbi oldu resmen. Eğer sizin de bir köşede yatan eski bir bilgisayarınız varsa, mutlaka bu maceraya atılın derim.

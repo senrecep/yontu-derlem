@@ -1,7 +1,9 @@
-Kürk Mantolu Madonna'yı ilk kez lise yıllarında okumuştum ve açıkçası o zaman pek bir şey anlamamıştım. Geçen kış elime tekrar aldığımda ise sanki bambaşka bir kitapla karşılaştım. Raif Efendi'nin sessizliği, içine kapanıklığı, hayatın kıyısında yaşayıp gidişi bana tuhaf bir şekilde tanıdık geldi. Kim bilir, belki de yaşım ilerledikçe insan o suskunluğun ardındaki fırtınayı daha iyi görebiliyor.
+Yıllarca her yeni projeye başlarken ilk iş bir ORM kurardım. Entity Framework, Hibernate, Prisma… Hangisi olursa olsun, sanki projenin olmazsa olmazıymış gibi davranırdım. Bir gün küçük bir raporlama servisi yazarken fark ettim ki tabloları sınıflara eşlemek için harcadığım zaman, asıl işi yapmaya harcadığım zamandan fazlaydı. O gün kendime şu soruyu sordum: Bu araca gerçekten ihtiyacım var mı?
 
-Beni en çok etkileyen şey, Maria Puder'in Raif'e söylediği o cümleler oldu. İki insanın birbirini gerçekten anlamasının ne kadar zor, ama bir o kadar da değerli olduğunu hatırlattı bana. Okurken defalarca durdum, pencereden dışarı baktım, kendi kaçırdığım fırsatları düşündüm.
+Dürüst olmak gerekirse ORM'ler harika şeyler sunuyor. Tekrarlayan CRUD kodlarından kurtarıyor, veritabanı değişikliklerini migration'larla yönetmeyi kolaylaştırıyor ve ekibe ortak bir dil kazandırıyor. Karmaşık bir alan modeliniz varsa, onlarca ilişkili tabloyla uğraşıyorsanız ORM size ciddi zaman kazandırır.
 
-Sabahattin Ali'nin dili o kadar sade ki, bazen bir cümleyi yüksek sesle okuma ihtiyacı hissettim. Süslü kelimeler yok, ama her satır insanın içine işliyor.
+Ama her şeyin bir bedeli var. ORM, ürettiği sorguları sizden gizler. N+1 problemiyle bir gece yarısı karşılaştığınızda bunu çok iyi anlarsınız. Bir de öğrenme eğrisi var; aracın kendine özgü kurallarını öğrenmek de zaman ister. Performansın kritik olduğu, ağır raporlama yapan ya da veritabanına özgü özellikleri yoğun kullanan projelerde düz SQL veya hafif bir sorgu kütüphanesi çoğu zaman daha doğru seçimdir.
 
-Eğer henüz okumadıysanız, acele etmeyin. Bu kitabı sakin bir akşam, bir fincan çayla, kendinize zaman ayırarak okuyun. Bence buna değer.
+Benim bugünkü yaklaşımım şu: Önce projenin doğasına bakıyorum. Veri modeli zengin ve iş kuralları ağırlıklıysa ORM kullanıyorum. Okuma yoğun, sorgu odaklı bir servisse SQL'i doğrudan yazmayı tercih ediyorum. Bazen ikisini aynı projede birlikte kullandığım bile oluyor.
+
+Size tavsiyem, ORM'i bir alışkanlık olarak değil, bilinçli bir karar olarak seçmeniz. Hangi aracı kullanırsanız kullanın, arka planda çalışan SQL'i anlamaktan vazgeçmeyin. Çünkü sonunda her şey o sorgulara çıkıyor.

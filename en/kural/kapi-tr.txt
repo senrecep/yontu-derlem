@@ -1,0 +1,1 @@
+Turkish held-out gate fixed 2026-12-07 before scoring: human held-out raw_1k < 0.5; ratio >= 2 or null; AUC > 0.5; counter held-out >= 5 findings from >= 3 families (model side = held-out prompts only).

@@ -1,11 +1,11 @@
-Geçen hafta, aylardır beklediğim o mülakata nihayet girdim. Sabah erkenden kalktım, kahvemi içerken notlarımı son bir kez gözden geçirdim. Ellerim hafifçe titriyordu ama kendime "Hazırsın, sakin ol" deyip durdum.
+Yıllar önce bir projede, her yerde aynı yardımcı sınıfı çağırdığımı fark ettim: `StringHelper.IsNullOrBlank(name)`, `StringHelper.Truncate(title, 50)`... Kod çalışıyordu ama okuması yorucuydu. Sonra extension method'larla tanıştım ve o satırlar birden `name.IsBlank()` gibi doğal cümlelere dönüştü.
 
-Ofise vardığımda beni güler yüzlü bir İK uzmanı karşıladı. Küçük bir toplantı odasına geçtik, masada iki kişi daha vardı. İlk sorular kolaydı: kendimden, önceki işlerimden, neden bu şirketi seçtiğimden bahsettim. Konuştukça rahatladım, hatta bir ara espri bile yaptım ve herkes güldü. İşte o an "Tamam, bu iş olacak" diye düşündüm.
+Mantığı aslında çok basit. Statik bir sınıf açıyorsun, içine statik bir metot yazıyorsun ve ilk parametrenin başına `this` anahtar kelimesini koyuyorsun. Hepsi bu:
 
-Sonra teknik kısım başladı. Beyaz tahtaya bir problem yazdılar ve çözmemi istediler. Kafamda her şey netti ama kalemi elime aldığım anda zihnim bomboş oldu. Birkaç saniye öylece tahtaya baktım. O sessizlik bana dakikalar gibi geldi. Sonunda derin bir nefes alıp "Biraz düşünerek ilerlemek istiyorum" dedim ve sesli düşünmeye başladım. İlk yaklaşımım hatalıydı, bunu fark edip düzelttim. Mükemmel bir çözüm değildi ama çalışıyordu.
+Artık `title.Truncate(50)` yazabilirsin. Derleyici arka planda bunu yine `StringExtensions.Truncate(title, 50)` çağrısına çeviriyor. Yani ortada bir sihir yok, yalnızca daha okunaklı bir söz dizimi var.
 
-Mülakatın sonunda bana bir sorum olup olmadığını sordular. Takımın nasıl çalıştığını, hatalardan nasıl öğrendiklerini merak ettiğimi söyledim. Görüşmecilerden biri gülümseyip "Az önce tahtada yaptığın gibi" dedi. O cümle hâlâ aklımda.
+Burada birkaç tuzağa dikkat etmeni isterim. Birincisi, extension method sınıfın private üyelerine erişemez, yalnızca dışarıya açık olanları görür. İkincisi, aynı imzaya sahip gerçek bir metot varsa her zaman o kazanır ve seninki sessizce görmezden gelinir. Üçüncüsü, extension method null bir nesne üzerinde de çağrılabilir. Bu yüzden ilk parametreyi kontrol etmeyi unutma.
 
-Eve dönerken kendimi hem yorgun hem de garip bir şekilde hafif hissettim. Sonuç ne olursa olsun, bu deneyimden çok şey öğrendim. En önemlisi de şu: Bilmediğini kabul etmek ve yüksek sesle düşünmek, her şeyi biliyormuş gibi yapmaktan çok daha değerli.
+Bir de ölçü meselesi var. Her şeyi extension method yapma hevesine kapılmak çok kolay. Ben kendime şu soruyu soruyorum: "Bu davranış gerçekten bu türe mi ait, yoksa sadece daha kısa mı yazmak istiyorum?" Cevap ikincisiyse sıradan bir servis sınıfı genellikle daha dürüst bir tercih oluyor. Namespace'leri düzenli tutmak da önemli. IntelliSense'i yüzlerce alakasız öneriyle doldurursan ekip arkadaşlarına iyilik etmiş olmazsın.
 
-Henüz dönüş yapmadılar. Beklerken bu satırları yazıyorum ve itiraf edeyim, telefon her titreştiğinde kalbim biraz hızlanıyor.
+Doğru kullanıldığında extension method'lar kodunu bir hikâye gibi okunur hâle getiriyor. LINQ'in tamamen bu özelliğin üzerine kurulduğunu düşünürsen gücünü küçümsememek gerekir. Sen de bugün projendeki o yardımcı sınıflardan birini açıp bir deneme yap.

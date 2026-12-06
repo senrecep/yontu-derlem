@@ -1,7 +1,11 @@
-İlk hackathonuma giderken çantamda sadece laptop, şarj aleti ve gereksiz bir özgüven vardı. Otuz altı saatte "hayat değiştiren bir uygulama" yapacağımı sanıyordum. Salona girdiğimde yüzlerce insanın aynı masalarda, aynı prizlerin etrafında toplandığını gördüm ve o özgüven bir anda buharlaştı.
+İlk büyük projemde, ekranda yüzlerce satır gösteren bir tabloya her satır için ayrı bir tıklama dinleyicisi bağlamıştım. Kod çalışıyordu, ama liste her yenilendiğinde dinleyicileri baştan kurmak zorunda kalıyor ve sayfa gözle görülür şekilde yavaşlıyordu. Beni bu dertten kurtaran yöntemin adı olay yetkilendirme, yani event delegation.
 
-İlk altı saatte fikrimizi üç kez değiştirdik. Ekip arkadaşım Deniz'le tartıştık, sonra kahve sırasında barıştık. Gece üçte kodum çalışmayı bıraktı; sebebini iki saat aradım, meğer bir virgülü yanlış yere koymuşum. O an bilgisayarı kapatıp gitmek istedim ama yanımdaki çocuk bana yarım sandviçini uzattı, "ben de aynısını yaşadım" dedi. Utandım, kaldım.
+Temeli olay köpürmesi: bir butona tıkladığınızda olay yalnızca o butonda kalmaz, yukarı doğru ilerleyerek sırasıyla hücreye, satıra, tabloya ve en sonunda belgeye ulaşır. Ben de yüz ayrı dinleyici yerine tek bir dinleyiciyi ortak ataya, yani tablonun kendisine bağlıyorum.
 
-Sunum sabahı ürünümüz yarım yamalaktı. Yarısı çalışıyordu, diğer yarısı bizim hayal gücümüzde yaşıyordu. Jüri bunu fark etti tabii ki, ama gülümsedi ve "neden bunu yaptınız?" diye sordu. Cevabımız dürüsttü, o yüzden kazandığımız tek şey mansiyon oldu.
+Dinleyicinin içinde `event.target` bana tıklamanın gerçek hedefini, `event.currentTarget` ise dinleyicinin bağlı olduğu elemanı verir. Hedef, satırın içindeki bir ikon ya da bağlantı olabileceği için doğrudan ona güvenmiyorum; `event.target.closest('tr')` ile en yakın satırı buluyor, `null` dönerse ya da satır tablonun dışındaysa işlemi bırakıyorum. Böylece tek dinleyici, hangi satırın tıklandığını da biliyor. Aynı yöntemi `data-*` öznitelikleriyle birleştirince, hangi işlemin çalışacağını seçmek de çocuk oyuncağına dönüyor.
 
-Dönüş otobüsünde şunu düşündüm: otuz altı saatte öğrenmediğim şeyleri altı ayda öğrenemezdim. Bir de insanın kendi koduna değil, sabrına güvenmesi gerektiğini. Seneye yine gidiyorum, bu kez sandviçimi yanımda götüreceğim.
+En çok hoşuma giden yanı ise dinamik içerikle hiç uğraşmamam. Sunucudan yeni satırlar gelip tabloya eklendiğinde hiçbir şeyi yeniden bağlamıyorum; olay zaten yukarı köpürüyor ve aynı dinleyici yeni elemanları da yakalıyor. Bellek tüketimi de düşüyor, çünkü yüzlerce fonksiyon yerine bir tanesi yaşıyor.
+
+Yine de birkaç tuzağı var. `focus` ve `blur` köpürmez; onların yerine `focusin` ve `focusout` kullanıyorum. Bir alt bileşen `stopPropagation` çağırıyorsa olay bana hiç ulaşmaz. Ayrıca dinleyiciyi gereksiz yere `document`'a asmıyorum; en yakın mantıklı atayı seçmek hem daha hızlı hem daha okunabilir oluyor.
+
+Sana da önerim şu: birden fazla benzer elemana aynı davranışı verirken önce "bunu tek dinleyiciyle yapabilir miyim?" diye sor. Çoğu zaman yanıt evet çıkıyor.

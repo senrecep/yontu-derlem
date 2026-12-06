@@ -1,5 +1,12 @@
-Biliyorum, haftalardır heyecanla takip ettiğiniz o yazı dizisinin devamını bekliyorsunuz. Gelen mesajları okudukça hem çok mutlu oluyorum hem de içimi tatlı bir suçluluk kaplıyor. Bugün dürüstçe itiraf etmem gerekirse, bu seriye biraz mola vermek zorunda kaldım. 
+Kodunu heyecanla çalıştırdığın o anı hatırla: Her şey mükemmel görünüyor, tam dosyadan verileri okuyup harikalar yaratacaksın derken terminalde beliren o kırmızı, can sıkıcı hata mesajı: `UnicodeDecodeError: 'charmap' codec can't decode byte...`. İtiraf edeyim, yazılıma başladığım ilk yıllarda bu hata beni defalarca çıldırttı. Muhtemelen şu an sen de benzer bir çıkmazdasın, ama merak etme; çözümü aslında oldukça basit.
 
-Son zamanlarda hayatın temposu o kadar hızlandı ki, kelimelerimin içinin boşaldığını hissetmeye başladım. Sırf bir takvime uymak ya da “yazmış olmak için yazmak” bana göre değil, biliyorsunuz. Başladığımız bu güzel yolculuğa aceleye getirilmiş, ruhsuz cümlelerle devam etmek hem size hem de bana haksızlık olurdu. Masanın başına oturduğumda o ilk günkü heyecanı duymak, sizlere gerçekten değecek şeyler sunmak istiyorum.
+Peki bu sorun neden kaynaklanıyor? Python’da `open()` fonksiyonunu kullanarak bir metin dosyası açtığında, eğer dosyanın hangi karakter kodlamasıyla yazıldığını açıkça belirtmezsen, Python işletim sisteminin varsayılan kodlamasını kullanmaya çalışır. Özellikle Windows tarafında sistem genellikle `cp1254` veya `cp1252` gibi yerel kodlamaları baz alır. Oysa okumaya çalıştığın dosya günümüz standardı olan UTF-8 ile kaydedilmişse, araya giren Türkçe karakterler (ş, ğ, ı) veya emojiler yüzünden Python karakteri çözümleyemez ve pes eder.
 
-Şimdi biraz durup nefes alma, yeni fikirler biriktirme ve zihnimi dinlendirme zamanı. Bu bir veda değil, sadece pilleri şarj etme molası. Çok yakında, çok daha ilham dolu ve güçlü bölümlerle kaldığımız yerden devam edeceğiz. Anlayışınız ve sabrınız için kalpten teşekkür ederim, iyi ki varsınız!
+Çözüm ise aslında tek bir parametreye bakıyor. Dosyayı okurken `encoding="utf-8"` tanımını açıkça yapmalısın:
+
+`with open('dosya.txt', 'r', encoding='utf-8') as f:`
+`    icerik = f.read()`
+
+Eğer dosyanın kodlamasından emin değilsen, `chardet` kütüphanesiyle dosyanın encoding tipini otomatik tespit edebilirsin. Çok kirli verilerle uğraşıyorsan ve birkaç karakteri feda edebileceksen, `errors='ignore'` veya `errors='replace'` argümanları da hayat kurtarabilir; ancak veri bütünlüğü açısından bunu sadece zorunlu kaldığında kullanmanı öneririm.
+
+Kendi tecrübemden çıkardığım en net ders şudur: Dosya işlemlerinde kodlamayı asla işletim sisteminin insafına bırakma. Hangi platformda çalışırsan çalış `encoding` argümanını daima açıkça belirtmeyi alışkanlık edin. Böylece kodun her yerde aynı kararlılıkla çalışacaktır.

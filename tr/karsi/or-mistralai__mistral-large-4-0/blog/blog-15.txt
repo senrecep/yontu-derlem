@@ -1,1 +1,17 @@
-Sabah kahvemi elime alıp masama oturduğumda ilk işim dünü bugüne bağlayan o minik notları karalamak oluyor. Yıllardır klasik defter tutuyorum ama son bir yıldır dijital ve kağıdı birlikte kullanmaya başladım; bu hibrit sistem bana müthiş geliyor. Sabahları telefonumdaki not uygulamasını açıp günün önemli üç maddesini hızlıca yazıyorum, böylece beynim gereksiz detaylarla dolmuyor ve gün boyu net kalıyorum. Ama asıl büyülü an akşamları yaşanıyor: o gün öğrendiğim her şeyi küçük bir kartona elle yazıyorum. El yazısı beynime kalıcı şekilde kazıyor, dijital kayıt ise daha sonra arayıp bulmamı sağlıyor. Bazen de parkta yürüyüş yaparken aklıma ani bir fikir gelirse hemen sesli not olarak kaydediyorum, böylece hiçbir değerli düşünceyi kaçırmamış oluyorum. Aslında evrensel kusursuz bir sistem yok, önemli olan katı tutarlılık değil, o an sana en çok ne hissettiriyorsa onu seçmek. Benim için bu yöntem hem verimli hem de keyifli. Siz nasıl not alıyorsunuz?
+Önce uygulamamı yerelde, kendi bilgisayarımda çalıştırıyordum. Her şey yolunda gidiyordu ta ki deploy aşamasına gelene kadar. Sunucuda "ama bende çalışıyor" hatalarıyla uğraşmak yorucu olmaya başladı. İşte tam bu yüzden Docker ile tanıştım ve uygulamamı konteynere almayı öğrendim.
+
+Projem basit bir Node.js uygulamasıydı; Express kullanarak yazdığım küçük bir API. İlk işim, proje klasörümün içine boş bir Dockerfile dosyası oluşturmak oldu. Ayrıca node_modules klasörünü dışarıda bırakmak için bir .dockerignore dosyası da ekledim. Şimdi sana Dockerfile'ı adım adım nasıl yazdığımı anlatayım.
+
+İlk satıra FROM node:18-alpine yazdım. Bu, Alpine Linux tabanlı, hafif ve güvenli bir Node.js imajı indiriyor. Production ortamları için ideal çünkü boyutu küçük kalıyor.
+
+Ardından WORKDIR /app ekledim. Bu komut, konteyner içinde çalışacağımız dizini belirliyor; sonraki tüm komutlar bu dizinde çalışıyor.
+
+Sonra COPY package*.json ./ satırını koydum. Neden sadece bu dosyaları önce kopyalıyoruz? Çünkü Docker her satırı bir katman (layer) olarak önbelleğe alıyor. Bağımlılıklar değişmediyse npm install tekrar çalışmıyor, bu da build süresini ciddi şekilde kısaltıyor.
+
+Daha sonra RUN npm install yazdım ve ardından COPY . . ile tüm proje dosyalarını kopyaladım.
+
+EXPOSE 3000 diyerek konteynerin hangi portta dinleyeceğini belirttim. Son olarak CMD ["node", "server.js"] ile uygulamayı başlattım.
+
+Şimdi terminalde docker build -t myapp . komutunu çalıştırdım. İmaj oluşunca docker run -d -p 3000:3000 myapp diyerek konteyneri arka planda başlattım. Tarayıcıdan localhost:3000'e girince "Merhaba Dünya" yazısını gördüm.
+
+Artık uygulamam nerede çalışırsa çalışsın, her ortamda aynı şekilde davranıyor. Ortam farkı tarihe karıştı, geliştirme ve production artık birbirinin kopyası.

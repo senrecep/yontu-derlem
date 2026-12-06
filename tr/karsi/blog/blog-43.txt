@@ -1,9 +1,13 @@
-Yedi yıl boyunca aynı editörü kullandım. Kısayolları parmaklarım ezberlemişti, eklentilerimi tek tek seçmiş, temamı saatlerce kurcalamıştım. Açıkçası onu bırakacağımı hiç düşünmezdim. Ama son birkaç aydır bir şeyler değişmişti. Büyük projeleri açarken dakikalarca bekliyor, her güncellemeden sonra bozulan bir eklentiyle uğraşıyordum. Kendime "Bu alışkanlık mı, gerçekten sevgi mi?" diye sormaya başladım.
+Bir backend projesine başladığımda ilk iş genelde küçük bir REST API ayağa kaldırırım. Bence Node.js ve Express bunun hâlâ en hızlı yolu. Sana da bunu birkaç dakikada nasıl yapabileceğini göstermek istiyorum.
 
-Geçen hafta sonu cesaretimi toplayıp yeni bir editör kurdum. İlk gün tam bir felaketti. Elim sürekli eski kısayollara gidiyor, dosya ağacını bulamıyor, terminali nasıl açacağımı arıyordum. Bir an her şeyi silip eski düzenime dönmeyi bile düşündüm. Kahvemi alıp biraz uzaklaştım, sonra inatla devam ettim.
+Önce boş bir klasör aç ve içinde `npm init -y` komutunu çalıştır. Ardından `npm install express` ile Express'i kur. Ben dosyaya genelde `index.js` adını veriyorum, sen de öyle yapabilirsin.
 
-Üçüncü gün işler yoluna girmeye başladı. Editör hızlıydı, gerçekten hızlı. Ayarlarla boğuşmak yerine kod yazmaya odaklandığımı fark ettim. Eskiden kurmak için uğraştığım pek çok özellik burada hazır geliyordu.
+Şimdi basit bir görev listesi API'si yazalım:
 
-Yine de eski editörüme haksızlık etmek istemiyorum. Bana çok şey öğretti, sayısız gece birlikte hata ayıkladık. Onu hâlâ bilgisayarımda tutuyorum. Belki bir gün nostalji yapıp yeniden açarım.
+Burada dikkat etmeni istediğim birkaç nokta var. `express.json()` ara katmanını eklemezsen `req.body` boş gelir. İlk Express denemelerimde tam da bu yüzden epey vakit kaybetmiştim. Durum kodlarını bilerek seçmek de önemli. Yeni kayıt oluşturduğunda 201, içerik döndürmeyen bir silme işleminde 204 kullanırsan API'ni kullanan kişi ne olduğunu hemen anlar.
 
-Bu deneyimden öğrendiğim en önemli şey şu oldu: Araçlara bağlanmak doğal, ama onlara takılı kalmak gereksiz. Bazen konfor alanından çıkmak, ilk günlerin sancısına değiyor.
+Sunucuyu `node index.js` ile başlat, sonra curl ya da Postman ile istek at. `GET /gorevler` isteği listeyi döndürmeli. POST isteğiyle yeni bir görev ekleyip listeyi tekrar istediğinde yeni görevi orada görürsün.
+
+Bu örneğin verileri bellekte tuttuğunu unutma: sunucuyu yeniden başlattığında her şey sıfırlanır. Gerçek bir projede bir veritabanı bağlaman, gelen veriyi doğrulaman ve hataları tek bir yerde yakalaman gerekir. Yine de işin özü bence burada: rotalar, istekler ve yanıtlar. Bu üçünü kavradığında geri kalan her şey bunların üzerine eklenen katmanlardan ibaret.
+
+Tavsiyem, bu kodu kopyalayıp bırakmak yerine kendin genişletmen. Bir PUT rotası ekle, olmayan bir id gelince 404 döndür. Küçük adımlarla ilerledikçe Express'in ne kadar sade olduğunu kendin göreceksin.

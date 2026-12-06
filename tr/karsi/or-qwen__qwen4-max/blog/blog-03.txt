@@ -1,9 +1,11 @@
-Evden çalışmaya başladığımda en çok korktuğum şey disiplini kaybetmekti. Meğer asıl kaybolan şey zaman duygusuymuş. İlk hafta saat kaç olduğunu bilmeden çalıştım; öğle yemeğini üçte yediğim günler oldu.
+Uygulamayı publish edip sunucudaki IIS'e attım, application pool'u ayarladım, tarayıcıdan açtım: HTTP 500. Kendi makinemde hiçbir sorun yoktu, kodda bir şey değişmemişti, connection string'i de elle kontrol etmiştim. Yarım saat boyunca log dosyalarını, klasör izinlerini, .NET sürümünü kurcaladım. Sonunda sorun tek bir dosyada çıktı: web.config.
 
-Sabahları artık alarma değil, dizüstü bilgisayarın açılma sesine uyanıyorum. Eskiden işe gitmek için giyinirdim, şimdi "toplantı var mı" diye bakıp ona göre karar veriyorum. Üst katı düzgün, alt katı pijama; kamera karşısında hepimizin yaptığı o küçük numara.
+Sana tavsiyem, bu hatayı gördüğün anda kodda değil yapılandırmada arama yapmaya başlaman. Çünkü IIS, uygulaman daha ayağa kalkmadan web.config'i okur; orada anlayamadığı bir şey varsa uygulaman hiç çalışmaz ve sana jenerik bir 500 döner. ASP.NET'in log mekanizması da bu aşamada devreye girmediği için ortada hiçbir kayıt bulamazsın.
 
-Kahve alışkanlığım tamamen değişti. Dışarıda bir fincan kahve bir molaydı, evde ise üçüncü fincandan sonra fark ediyorum ki bütün gün mutfağa gidip gelmişim. Buna karşılık yürümeyi öğrendim. Öğleden sonra o ağırlık çökünce balkona çıkıyor, sokağı bir tur atıyorum. Ofiste bunu yapamazdım, kimse yapmıyordu.
+Gerçek hatayı görmek için tarayıcıyı sunucunun üzerinde açtım. IIS'in detaylı hata sayfası orada gösteriliyor: 500.19, hata kodu 0x8007000d ve hemen altında web.config'in sorunlu satırı işaretlenmiş halde. İşaretlenen satır `<rewrite>` bölümüydü. Yani IIS bu elemanı tanımıyordu. Sebebi basitti: URL Rewrite modülü benim geliştirme makinemde kuruluydu, sunucuda yoktu. Modülü kurup `iisreset` yaptım, uygulama ilk denemede açıldı.
 
-En tuhafı da şu: evle aramdaki ilişki değişti. Salon artık sadece dinlendiğim yer değil, biraz ofis, biraz spor salonu, biraz da sığınağım. Bu yüzden akşam altıdan sonra bilgisayarı kapatıp üstüne bir örtü serpiyorum. Küçük bir tören gibi. İş bitti, ev geri geldi diyorum kendime.
+Detaylı hatayı uzaktan görmek istiyorsan geçici olarak `customErrors`'ı kapatıp `httpErrors` altına `existingResponse="PassThrough"` ekleyebilirsin. Ama işin bitince geri al, yoksa yapılandırma detaylarını dışarıya açmış olursun. Aynı bilgiyi Event Viewer'da ve Failed Request Tracing'i açtığında da bulabilirsin.
 
-Bazen ofisi özlüyorum, yalan söylemeyeceğim. Ama sabah trafiğinde kaybetmediğim o bir buçuk saati de kimseye vermek istemiyorum.
+Bu olaydan sonra deploy kontrol listeme iki satır ekledim: sunucuda hangi IIS modüllerinin kurulu olduğu ve web.config'in içinde sunucuya özgü ne olduğu. Bir de transform dosyalarının gerçekten uygulandığını kontrol ediyorum; Release çıktısında debug ayarlarının kalması da benzer sürprizlere yol açıyor.
+
+500 hatası kulağa korkutucu geliyor ama çoğu zaman sana "buraya bak" diye bağıran bir yapılandırma satırından başka bir şey değil.

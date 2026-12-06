@@ -1,11 +1,16 @@
-Bugün masamın başına oturup geçen bir yıla bakmaya çalıştım. Bir yıl önce bu koltukta oturuyordum ve "bir yıl sonra nerede olacağım?" diye düşünüyordum. Şimdi ise geriye dönüp baktığımda hem gurur duyduğum hem de "bunu daha iyi yapabilirdim" dediğim anlar görüyorum. İlk büyük sunumumda ellerimin titrediği o gün hâlâ aklımda. Şimdi aynı sahnede dururken kendime gülümsüyorum.
+Unity'e adım attığın ilk günlerde muhtemelen sen de benim gibi hissettin: Ekranda duran o küpü veya karakteri klavyeyle hareket ettirmek ne kadar zor olabilir ki? Aslında sandığından çok daha basit. Bugün sana en temel hareket sistemini, sıfırdan başlayarak ve her satırı neden yazdığımızı açıklayarak göstereceğim.
 
-Bu yıl benim için deneme-yanılma yılı oldu desek abartı olmaz sanırım. İşe ilk başladığımda her şeyi kusursuz yapmak istiyordum. Her e-postayı üç kez okuyor, her sunumu prova ediyordum. Zamanla öğrendim ki kusursuzluk değil, dürüstlük önemli. Bir projede hata yaptığımda, bunu saklamak yerine ekibe anlatmak hem beni hafifletti hem de aramızda güven inşa etti. O günden sonra "hata" kelimesi benim için utanılacak bir şey değil, öğrenmenin başlangıcı oldu.
+Öncelikle Hierarchy penceresinde sağ tıkla, 3D Object > Cube seçerek sahnene bir küp ekle. Bu küpe tıklayınca Inspector'da üstte 'Player' etiketi verebilirsin, böylece onu diğer objelerden ayırt edersin. Ardından Assets klasöründe sağ tıklayıp Create > C# Script diyerek yeni bir betik oluştur ve adını 'OyuncuHareket' koy. Bu betiği küpün üzerine sürükleyip bırak.
 
-Teknik olarak da kendimi geliştirdim. Eskiden sadece kod yazardım, şimdi ekibin moraline de katkıda bulunmaya çalışıyorum. Bir junior arkadaşımın ilk büyük projesini tamamlamasını izlemek, belki de bu yılın en büyük kazancım oldu. Onun gözlerindeki o gurur, benim için her şeyden değerliydi.
+Şimdi betiği çift tıklayarak aç. Start metodunun hemen altında public float hiz = 5f; yazarak bir hız değişkeni tanımla. Ardından Update metodunun içine şu satırı ekle:
 
-Tabii her şey güllük gülistanlık değildi. Bazı projeler iptal oldu, bazı günler sabah erkenden kalkıp "bugün de mi böyle geçecek?" diye düşündürdü. Bazı geceler eve giderken omuzlarımda dünya yüküyle yürüdüm. Ama şimdi bakınca, o zor günlerin beni bugünkü ben yaptığını görüyorum.
+Vector3 hareket = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical"));
+transform.Translate(hareket * hiz * Time.deltaTime);
 
-Önümüzdeki yıl için tek dileğim: daha az endişelenmek, daha çok üretmek. Belki de biraz daha sabırlı olmak. Ve tabii ki kahve makinesinin yanında kahve içmeye devam etmek.
+Burada Input.GetAxis("Horizontal") A ve D tuşlarını, "Vertical" ise W ve S tuşlarını algılar. -1 ile 1 arasında değer döndürür.
 
-Bir yıl daha bitti. Yeni bir sayfa açma vakti.
+Peki neden Time.deltaTime kullanıyoruz? Çünkü bu, iki kare arasındaki geçen süreyi saniye cinsinden verir. Böylece 60 FPS'de de 144 FPS'de de aynı hızda hareket edersin. Yani hareket kare hızına bağlı kalmaz, bu çok önemli bir detay.
+
+Eğer küpün diğer objelerle çarpışmasını, yerçekimi ile düşmesini istiyorsan, küpe Rigidbody bileşeni eklemeyi unutma. Bu sayede fizik motoru devreye girer ve her şey daha gerçekçi görünür.
+
+Şimdi yukarıdaki Play butonuna bas ve W, A, S, D veya yön tuşlarıyla küpü hareket ettirmeyi dene. İşte bu kadar basit! Artık kendi kontrol sistemini bu temel üzerine kurarak çok daha karmaşık mekanikler geliştirebilirsin. Bir sonraki yazıda kameranın karakteri takip etmesini göstereceğim.

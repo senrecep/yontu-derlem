@@ -1,0 +1,7 @@
+Geçen akşam yine bir haber sitesinin yorumlarında kaybolmuş halde buldum kendimi. Saat gece bir, okuduğum şeyin ne olduğuyla ilgim bile kalmamış. Tam o an aklıma geldi: bunu bir eklentiyle gizleyemez miyim?
+
+Ertesi gün manifest.json diye bir dosya açtım. İçine adını, sürümünü yazdım, sonra content.js'e üç satır kod ekledim: yorumların olduğu bölümü bulup display: none yapıyorum. Hepsi bu. Manifest'in üçüncü sürümüyle boğuştuğum yarım saati saymıyorum bile; dokümantasyon okumak işin en sıkıcı kısmıydı. Tarayıcının eklentiler sayfasından geliştirici modunu açıp klasörü yüklediğimde, o kalabalık alanın yerinde bomboş bir beyazlık görünce gülmeye başladım. Gerçekten çalışıyordu.
+
+Yıllarca eklentileri mağazadan indirilen, arkasında kim bilir hangi ekip olan gizemli şeyler sanıyordum. Meğer bir metin dosyası ve birkaç satır JavaScript'ten ibaretmiş. Kodun kalitesi berbat, hata yakalaması yok, başka sitelerde muhtemelen hiçbir şey yapmıyor. Ama benim bilgisayarımda, benim istediğim gibi davranıyor. Bir de işin tuhaf tarafı, o küçük dosyayı yazarken kendimi uzun zamandır hissetmediğim kadar işin ehli hissettim.
+
+Kendim için yazdığım ilk şey bu oldu ve tadı damağımda kaldı. Şimdi aklımda sekme sayısını azaltan bir tane var. Sizin canınızı sıkan şey ne? Belki çözümü üç satırdır.

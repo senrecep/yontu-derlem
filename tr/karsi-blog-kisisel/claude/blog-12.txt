@@ -1,0 +1,13 @@
+Geçen hafta beni neredeyse delirtecek bir hatayla tanıştım. Uygulamamız sadece bazı kullanıcılarda, sadece bazen, siparişleri iki kez kaydediyordu. Ne zaman, neden, kimde? Hiçbir fikrim yoktu.
+
+İlk gün kendimden emindim. Logları açtım, birkaç satır kod okudum, "Tamam, şuradadır" dedim. Değildi. İkinci gün veritabanını suçladım, üçüncü gün ağ katmanını. Kahve üstüne kahve içtim. Her akşam bilgisayarı kapatırken "yarın kesin bulurum" diyordum ama sabah yine aynı boşluğa bakıyordum.
+
+En kötüsü, hatayı kendi makinemde bir türlü tekrarlayamamamdı. Testler yeşildi, kod temiz görünüyordu ama canlı ortamda arada bir o çift kayıt beliriyordu. Bir noktada kodun bana inat ettiğini düşünmeye başladım.
+
+Dördüncü gün pes etmek üzereyken bir kullanıcının şikâyet mailini tekrar okudum. "Butona bastım, bir şey olmadı, bir daha bastım" yazıyordu. O cümle kafamda bir şeyi tıklattı. Yavaş bağlantılarda istek geç dönüyor, kullanıcı sabırsızlanıp tekrar basıyor, biz de iki isteği de kabul ediyorduk. Butonu kilitleyen tek bir satır bile yoktu.
+
+Düzeltme toplam üç satırdı. Dört gün, üç satır. Gülsem mi ağlasam mı bilemedim.
+
+Bu hikâyeden kendime şunu not ettim: Bazen hata kodun derinliklerinde değil, kullanıcının ekranın başında yaşadıklarında saklanıyor. Logları okumak kadar insanları dinlemek de işin bir parçası. Bir de "basit bir şeydir" diye başladığım her araştırmaya biraz daha alçakgönüllü yaklaşmayı öğrendim.
+
+Şimdi o üç satıra her baktığımda hem utanıyorum hem de garip bir gurur duyuyorum.

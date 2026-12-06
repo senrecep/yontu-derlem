@@ -1,7 +1,11 @@
-Dolabın köşesinde yıllardır tozlanan eski dizüstümü geçen hafta nihayet çıkardım. Pili çoktan şişmişti, ekranında da bir çizgi vardı ama içimden bir ses "bu daha ölmedi" diyordu. Hafta sonu bir kahve demledim, makineye hafif bir Linux kurdum ve işe koyuldum.
+Angular'a ilk başladığımda veri çekme kodunu doğrudan bileşenlerin içine yazıyordum. Proje büyüdükçe aynı kodu üç farklı yere kopyaladığımı fark ettim. Servislerin değerini o gün gerçekten anladım. Sana bu yolu kısaltmak için basit bir örnek göstermek istiyorum.
 
-İlk iş olarak aile fotoğraflarımızı toplayacağım küçük bir dosya sunucusu kurdum. Sonra reklam engelleyici ekledim; evdeki herkesin telefonu birden ferahladı, annem bile fark etti. Akşam da film arşivimi televizyondan izleyebileceğim bir medya sunucusu ayarladım.
+Önce terminalde `ng generate service kullanici` komutunu çalıştır. Angular CLI senin için buna benzer bir dosya oluşturacak:
 
-Tabii her şey pürüzsüz gitmedi. Bir ara ağ ayarlarını öyle bir bozdum ki bir saat boyunca internetsiz kaldık ve evde hafif bir isyan çıktı. Ama o hatayı çözdüğümde hissettiğim keyif paha biçilemezdi.
+Buradaki `providedIn: 'root'` ifadesi önemli. Servisin tüm uygulamada tek bir örnekle paylaşılmasını sağlıyor. Servis hiçbir yerde kullanılmazsa da derleme sırasında pakete eklenmiyor.
 
-Şimdi o eski makine kapağı kapalı halde modemin yanında sessizce çalışıyor. Elektrik faturasına etkisi neredeyse yok, bana kattığı şey ise epey fazla. Bir şeyi çöpe atmak yerine ona yeni bir hayat vermek gerçekten güzelmiş.
+Şimdi bu servisi bir bileşene enjekte edelim. Eskiden constructor parametresi kullanırdım. Artık `inject()` fonksiyonunu tercih ediyorum, çünkü daha okunaklı:
+
+Hepsi bu kadar. Bileşen artık verinin nereden geldiğini bilmek zorunda değil. Neye ihtiyacı olduğunu söylüyor, gerisini Angular'ın bağımlılık enjeksiyonu sistemi hallediyor.
+
+Bu ayrımın en büyük faydasını test yazarken göreceksin. Servisi sahte bir sürümle değiştirmek birkaç satır sürüyor. Böylece bileşeni gerçek bir API'ye bağlamadan deneyebiliyorsun. Tavsiyem şu: Bir bileşende iş mantığının biriktiğini hissettiğin anda onu bir servise taşı. Başta fazladan bir dosya gibi görünebilir ama birkaç ay sonra kendine teşekkür edeceksin.

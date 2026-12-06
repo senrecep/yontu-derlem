@@ -1,11 +1,13 @@
-Sabah kahveyi koyduğum an elim kendiliğinden telefona gidiyor. Kulaklığı takıp bir bölüm başlatmasam günüm eksik başlamış gibi oluyor. Eskiden müzikle doluydu o boşluklar, şimdi sesler, sohbetler, birilerinin bir şeyi anlatma heyecanı var.
+Yedeklemeyi hep "sonra hallederim" diye erteleyenlerdenim. Bir akşam yanlış `DROP TABLE` komutunu çalıştırıp yarım saat boyunca ekrana baktıktan sonra bu işi otomatikleştirmeye karar verdim. Senin de aynı geceyi yaşamanı istemiyorum.
 
-En sadık kaldığım podcast Fularsız Entellik. Bölüm başlıklarını görünce "bunu anlamam ben" diye düşünüyorum, sonra kırk dakika boyunca adamın peşinden sürüklenip çıkıyorum. Anlatışındaki o alçakgönüllülük hoşuma gidiyor; bilmiyorum demekten hiç çekinmiyor. Ben de bir şeyi bilmediğimi itiraf etmeyi ondan öğrendim sayılır.
+İhtiyacım basitti: her gece veritabanımın ve dosyalarımın bir kopyası alınsın, bir haftadan eski yedekler silinsin. Bash bunun için fazlasıyla yeterli.
 
-Haftada bir de Merdiven Altı Terapi dinliyorum. Adı şaka gibi ama içeriği hiç değil. Kendi kafamın içinde dönüp durduğum şeyleri birinin sakin sakin konuşmasını dinlerken fark ediyorum. Geçen ay bulaşık yıkarken bir bölümde gözlerim doldu, kimse görmediği için iyiydi.
+`set -euo pipefail` satırını atlama. Betik ilk hatada dursun; yoksa boş bir yedek dosyası üretip sana "her şey yolunda" izlenimi verir. Parolayı betiğe gömmek yerine `~/.pgpass` dosyasına yazıyorum ve izinlerini `600` yapıyorum.
 
-Ortamlarda Satılacak Bilgi ise bambaşka bir keyif. Arkadaşlarla buluşmadan önce dinlediğim bölümlerden bir cümle ödünç alıp masaya getiriyorum, itiraf ediyorum. Nereden Başlasam'ı da kitap ve film merakım azdığında açıyorum; bir saatlik sohbetin sonunda listeme beş yeni şey eklenmiş oluyor.
+Betik hazır olunca sıra cron'da. `crontab -e` ile zamanlanmış görevlerimi açıp şu satırı ekliyorum:
 
-Arada yabancıya da kaçıyorum, İngilizcem pas tutmasın diye. Ama en çok, iki kişinin mikrofon başında gerçekten merak ettiği bir şeyi konuşmasını seviyorum. Süslü prodüksiyonlar değil, samimiyet tutuyor beni.
+Her gece 03:30'da çalışıyor, çıktısı ve hataları log dosyasına gidiyor. İki noktaya dikkat et: cron'un PATH'i senin terminalindeki gibi değildir, o yüzden betikte komutların tam yolunu kullan ya da PATH'i betiğin başında tanımla. Bir de betiği çalıştırılabilir yapmayı unutma: `chmod +x`. Betik root'a ait dosyalara dokunuyorsa `sudo crontab -e` ile root'un tablosunu düzenlemen gerekir; sıradan kullanıcının cron'u yetki hatası verir.
 
-Sizin kulağınızda kim var? Yorumlara yazın, listem uzasın; sabah kahvelerim daha çok bölüm kaldıracak.
+Yedekleri aynı diske bırakmak da tek başına yetmiyor. Ben haftada bir `rsync` ile başka bir makineye kopyalıyorum; disk ölürse yedeğin de onunla birlikte gitmesin.
+
+Son olarak, yedeği hiç geri yüklemediğim için kendime kızdığım bir dönem oldu. Artık ayda bir, yedeği boş bir veritabanına açıp gerçekten çalıştığını kontrol ediyorum. Test edilmemiş yedek, yedek değildir.

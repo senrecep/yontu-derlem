@@ -1,0 +1,9 @@
+İlk açık kaynak katkımı yapmadan önce, bir projeye katkıda bulunmak için o projeyi baştan sona anlamam gerektiğini sanıyordum. Depoyu açıyor, dosya isimlerine biraz bakıyor, sonra da “Ben buraya ne katacağım ki?” deyip sekmeyi kapatıyordum. Sonunda o sekmelerden biri, sırf kurulumda takıldığım için açık kaldı.
+
+Proje, notlarımı düzenlemek için kullandığım küçük bir komut satırı aracıydı. Kurulum rehberindeki bir komutu kopyalayıp çalıştırdığımda terminal, öyle bir dosya olmadığını söyledi. Başta yanlış klasörde olduğumu düşündüm. Birkaç dakika sonra rehberdeki dosya adının eski kaldığını fark ettim. Doğru adı yazınca komut çalıştı. Tam notlarıma dönecekken, benden sonra birinin de aynı hatayı görüp kendi klasörlerini didik didik edeceğini düşündüm.
+
+Bir satırı düzelttim. Değişiklik isteğini açmam ise o satırı düzeltmekten uzun sürdü. Açıklamaya önce üç paragraf yazdım, sonra hepsini silip hangi komutun neden çalışmadığını iki cümlede anlattım. Gönder düğmesine basmadan önce de dosya adını son bir kez kontrol ettim. Son bir kez dediğime bakmayın, en az dört kere bakmışımdır.
+
+Ertesi sabah proje sorumlusundan bir bildirim geldi. “İyi yakalamışsın, teşekkürler!” yazmış ve değişikliği birleştirmişti. Kahvaltıda kardeşime haberi verdim. Ne yaptığımı sorunca “Bir dosya adını düzelttim,” dedim. Söyleyince kulağa iyice küçük geldi. Yine de kahvemi içene kadar o bildirimi iki kez daha açtım.
+
+Şimdi bir rehberde takıldığımda çözümü bulur bulmaz sekmeyi kapatmıyorum. Bazen sorun gerçekten bendedir; bazen de benden önce kimsenin fark etmediği bir satır vardır. İkisini ayırt etmek için artık birkaç dakika daha ayırıyorum.

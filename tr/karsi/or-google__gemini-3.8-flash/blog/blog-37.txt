@@ -1,9 +1,18 @@
-Kulaklıklarımı takıp dünyayı sessize aldığım o anlar günümün en sevdiğim kısımları. Bulaşık yıkarken, sabah yürüyüşlerinde ya da trafikte saatlerimi harcarken podcast dinlemek benim için artık bir alışkanlıktan öte, gerçek bir can yoldaşı oldu. Özellikle metroda geçen o ruhsuz dakikaları ya da ev temizliğinin sıkıcılığını unutturmanın en harika yolu bu. Haliyle çalma listem de epey kabardı ama dönüp dolaşıp dinlediğim birkaç favorim var.
+Sunucularımızın güvenliğini şansa bırakamayız, değil mi? Hepimiz bir gün veritabanının çöktüğü veya yanlış bir `rm -rf` komutunun çalıştırıldığı o kabus senaryosunu yaşamaktan korkarız. Bu yüzden bugün seninle, projelerini otomatik olarak güvenceye alabileceğin basit ama hayat kurtaran bir yöntemi paylaşmak istiyorum: Bash betiğiyle günlük yedekleme ve bunu cron ile otomatikleştirmek.
 
-Güne biraz dinginlik ve derinlik katmak istediğimde ilk açtığım yayın kesinlikle Nilay Örnek’in *Nasıl Olunur?* serisi. Farklı mesleklerden insanların hayat mücadelelerini, başarılarını ve en çok da tökezledikleri anları dinlemek bana inanılmaz bir ilham veriyor. Dinlerken insan yalnız olmadığını hissediyor.
+İlk olarak işi yapacak küçük bir Bash betiği yazalım. Boş bir dosya açıp adına `yedekle.sh` diyelim. İçeriğini şu şekilde doldurabilirsin:
 
-Zihnimi biraz daha sorgulamaya, felsefeye ve bilime açmak istediğimde ise Immanuel Tolstoyevski’nin *Fularsız Entellik*’i devreye giriyor. Karmaşık konuları o kadar eğlenceli ve anlaşılır bir dille anlatıyor ki, yürüyüş yaparken kendi kendime gülümsediğimi fark ediyorum.
+Bu betikte ne yapıyoruz? Belirlediğimiz kaynak dizini sıkıştırıp tarih damgasıyla yedekler klasörüne arşivliyoruz. Sondaki `find` komutu ise sunucu diskimizin şişmesini engellemek için 7 günden eski yedekleri otomatik olarak temizliyor.
 
-Bazen de sadece biraz kafa dağıtmaya ve samimi bir sohbete ortak olmaya ihtiyaç duyuyorum. İşte o günlerde *Merdiven Altı Terapi* imdadıma yetişiyor. Sanki çok yakın bir arkadaşımla kahve içiyormuşum da o bana hayatın içinden, tam da kalbime dokunan şeylerden bahsediyormuş gibi geliyor. Dinlerken içim hafifliyor, zihnimdeki karmaşa yavaşça dağılıyor.
+Dosyayı kaydettikten sonra betiğe çalıştırma yetkisi vermeyi unutmuyoruz:
+`chmod +x /home/kullanici/yedekle.sh`
 
-Podcastler benim için sadece ses kaydı değil; farklı dünyalara açılan kapılar. Peki, senin kulaklığında bugünlerde kimlerin sesi yankılanıyor? Yorumlarda buluşalım, yeni önerilere fena halde açığım!
+İşi cron'a bırakmadan önce betiği terminalden `./yedekle.sh` komutuyla doğrudan çalıştırıp arşivin hedef dizinde sorunsuzca oluştuğunu doğrulamak her zaman iyi bir pratiktir.
+
+Şimdi sıra bu süreci her gece bizim yerimize çalıştıracak olan `cron` servisine geldi. Terminalde `crontab -e` komutunu çalıştırarak zamanlanmış görev düzenleyicini aç ve en alt satıra şunu ekle:
+
+`0 2 * * * /home/kullanici/yedekle.sh >/dev/null 2>&1`
+
+Bu sözdizimi, betiğin her gece saat 02:00'de sessiz sedasız çalışmasını sağlar. Çıktıları ve olası hataları yönlendirdiğimiz için arka planda işini tamamlar.
+
+Gördüğün gibi, birkaç satır kod ve temel bir zamanlayıcıyla kritik verilerini koruma altına aldın. Elbette bu arşivleri uzak bir sunucuya ya da S3 benzeri bir bulut depolamaya aktarmak uzun vadede daha güvenli olacaktır; fakat bu ilk adım bile seni büyük felaketlerden kurtarmaya yeter. Yedeksiz kalma, iyi kodlamalar!

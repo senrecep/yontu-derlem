@@ -1,9 +1,13 @@
-Kutuyu açtığım an ellerimin hafifçe titrediğini itiraf etmeliyim. Aylardır para biriktirip beklediğim kamera sonunda masamın üzerindeydi. Pilinin dolmasını bile zor bekledim; şarj göstergesi yarıya gelir gelmez kendimi sokağa attım.
+Yıllar önce bir müşteri projesinde, Firefox'ta kusursuz görünen bir sayfanın Internet Explorer 6'da adeta dağıldığını gördüğüm o sabahı hâlâ hatırlıyorum. İki sütunlu basit bir düzendi: solda menü, sağda içerik. İkisi de float ile yan yana duruyordu. IE'de ise sağ sütun aşağı kaymış, menünün soldaki boşluğu da neredeyse iki katına çıkmıştı.
 
-İlk karem, apartmanın önünde güneşlenen sarı kediydi. Bana öyle umursamaz bir bakış attı ki deklanşöre basarken gülmemek için kendimi zor tuttum. Ekranda fotoğrafa baktığımda tüylerindeki her ayrıntıyı görebiliyordum. O an bu cihazla aramızda güzel bir dostluk başlayacağını hissettim.
+Siz de eski tarayıcıları desteklemek zorunda kaldıysanız bu tabloyu tanıyorsunuzdur. Sorunun kökünde birkaç ünlü hata yatıyor. Bunları bilmek, saatler süren deneme yanılmayı ciddi ölçüde kısaltıyor.
 
-Sonra mahallenin pazarına uğradım. Domateslerin kırmızısı, maydanozların yeşili, satıcıların telaşlı elleri... Her şey birden fotoğraflanmayı bekleyen bir sahneye dönüştü. Tabii her kare başarılı olmadı. Ayarlarla boğuşurken bulanık, karanlık ya da tamamen yamuk onlarca fotoğraf çektim. Bir tanesinde kendi ayağımı bile yakalamışım.
+İlki "double margin" hatası. IE6'da float uygulanmış bir öğeye aynı yönde margin verdiğinizde, örneğin `float: left` ile `margin-left: 20px` yazdığınızda, tarayıcı bu boşluğu 40 piksel olarak çiziyor. Çözümü şaşırtıcı derecede basit: öğeye `display: inline` eklemek. Float uygulanan öğeler zaten blok gibi davrandığı için bu satır başka hiçbir şeyi bozmuyor, ama IE'nin hesabını düzeltiyor.
 
-Akşam eve dönüp fotoğrafları bilgisayara aktardığımda saatlerce ekrana bakakaldım. Mükemmel değillerdi ama her biri o günün küçük bir parçasını taşıyordu. Belki de ilk fotoğrafların güzelliği buradaydı: kusurlarıyla birlikte samimi ve heyecan doluydular.
+İkincisi, kapsayıcının float'ları içine almaması. Bir div'in içindeki tüm öğeler float ise kapsayıcının yüksekliği sıfıra iniyor, arka plan rengi ya da kenarlık kayboluyor. Bu aslında standart davranış. Ama IE'nin "hasLayout" adlı tuhaf iç mekanizması işi daha da karıştırıyor. Bir öğeye layout kazandırdığınızda, yani `zoom: 1` ya da belirli bir genişlik verdiğinizde, IE o öğeyi float'ları kapsayacak şekilde çiziyor. Diğer tarayıcılar için de clearfix tekniğini, yani `:after` sözde öğesiyle `clear: both` eklemeyi kullanıyordum. İkisini birlikte yazmak en güvenli yoldu.
 
-Şimdi kılavuzu baştan sona okuyorum ve hafta sonu sahile gitmeyi planlıyorum. Bakalım deniz bana neler gösterecek.
+Üçüncüsü, "3 piksel kayma" hatası. Float'un yanındaki metin, float'un bittiği yerde birden üç piksel yana sıçrıyordu. Bunu ilk gördüğümde ekranımda bir sorun olduğunu sandım. Komşu öğeye de layout vermek genellikle sorunu çözüyordu.
+
+Son olarak genişliklerin toplamına dikkat etmenizi öneririm. IE'nin quirks modda kullandığı eski kutu modelinde padding ve border genişliğe dahil ediliyordu. Tarayıcılar arasındaki bu fark yüzünden sütunlarınızın toplamı kapsayıcıyı bir piksel bile aşarsa son sütun alt satıra düşüyordu.
+
+Bugün flexbox ve grid sayesinde bu dertlerin çoğu tarihe karıştı. Yine de eski bir kurumsal sistemin bakımını üstlenirseniz bu notların işinize yarayacağını düşünüyorum. Benim tavsiyem şu: IE'ye özel düzeltmeleri koşullu yorumlarla ayrı bir dosyada tutun. Böylece temiz kodunuzu bozmadan o eski tarayıcıyı da memnun edebilirsiniz.

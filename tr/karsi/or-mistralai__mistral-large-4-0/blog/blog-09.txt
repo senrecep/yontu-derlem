@@ -1,7 +1,20 @@
-Sabah erkenden uyandım, kalbim göğsümde deli gibi çarpıyordu. Pencereye baktığımda henüz hava kararmamıştı ama ben çoktan uyanmıştım. Bugün ilk kez bir koşu yarışına katılacaktım ve ellerim hâlâ terliyordu. Ayakkabılarımı bağlarken "Neden buradayım, ne işim var burada?" diye kendi kendime sordum ama içimdeki o tarifsiz heyecanı da bir türlü bastçamıyordum. Sanki midemde binlerce kelebek uçuyordu.
+LINQ'i ilk öğrendiğimde veri üzerinde klasik döngüler yazmaktan kurtulmanın ne kadar keyifli olduğunu fark etmiştim. Bugün sana C#'ta gruplama ve toplama sorgularının nasıl yazıldığını kendi tecrübelerimle anlatacağım.
 
-Başlangıç çizgisinde etrafıma baktığımda yüzlerce insan gördüm. Kimisi sporcu gibiydi, kimisi benim gibi acemi görünüyordu. Hepimiz farklı yaşlardan, farklı hikâyelerden gelmiştik ama o an hepimiz aynı noktadaydık, aynı korku ve aynı umutla. Start düdüğü çaldığında bir anda kalabalığın içinde koşmaya başladım. İlk kilometrelerde kendimi kaptırıp çok hızlı koşmuştum. Nefes nefese kalmıştım, ciğerlerim sanki yanıyordu, kalbim boğazımdaydı ama yine de durmak istemiyordum. "Sadece biraz daha," diyordum kendime.
+Önce basit bir örnekle başlayalım. Elimizde bir Satış listesi olsun ve ürün bazında toplam satış tutarlarını görmek isteyelim. Query syntax ile şöyle yazarız:
 
-Üçüncü kilometrede bacaklarım kurşun gibi ağırlaştı. Soluk soluğa kalmıştım, "Biraz yavaşla, dayanamazsın," dedim kendime ama bu sefer rakiplerim değil, kendi iç sesimdi konuşan. Yavaşladım, etrafımdaki insanları izlemeye başladım. Yanımdan bir nine geçti, yorulmuştu ama bana gülümsedi. O gülümseme beni kendime getirdi. O an anladım ki bu yarış başkalarıyla rekabet değil, kendimle bir hesaplaşma.
+var urunToplamlari = from s in satislar
+                     group s by s.UrunAdi into g
+                     select new
+                     {
+                         Urun = g.Key,
+                         ToplamTutar = g.Sum(x => x.Tutar),
+                         Adet = g.Count()
+                     };
 
-Son kilometreye girerken bacaklarımda kalan son bir gayretle koştum. Bitirme çizgisini uzaktan görünce gözlerim doldu, boğazım düğümlendi. Saati gördüğümde nefes nefeseydim, ayaklarım titriyordu ama yüzümde kocaman bir gülümseme vardı. İlk kez katıldığım bu yarış bana çok şey öğretti: Başlamak en zor kısım, gerisi zaten geliyor. Şimdi sıradaki yarışı sabırsızlıkla bekliyorum.
+Burada group by ifadesi veriyi belirtilen anahtara göre gruplar, ardından her grup üzerinde Sum, Count, Average gibi metotlarla toplama işlemleri yaparız. Method syntax tercih edersen daha akıcı görünür: satislar.GroupBy(s => s.UrunAdi).Select(g => new { Urun = g.Key, Toplam = g.Sum(x => x.Tutar) }).
+
+Toplama işlemlerinde sadece Sum kullanmak zorunda değilsin. Count ile grupta kaç kayıt olduğunu, Average ile ortalamayı, Min ve Max ile sırasıyla en küçük ve en büyük değerleri tek satırda bulabilirsin. Örneğin departman bazında maaş ortalamasını almak için gruplama sonrası doğrudan Average çağırmak yeterli olur.
+
+Bazen gruplama sonrasında filtreleme de gerekir. SQL'deki having benzeri bir etki için Where metodunu gruplama sonrası zincirlersin: satislar.GroupBy(s => s.Departman).Where(g => g.Average(x => x.Maas) > 10000). Bu yaklaşım veritabanı sorgularında da aynı şekilde çalışır, bu yüzden Entity Framework ile çalışırken üretilen SQL sorgusunun nasıl göründüğüne dikkat etmeni öneririm.
+
+Kısacası LINQ ile gruplama ve toplama işlemleri, veriyle çalışırken kodunu hem daha okunabilir hem de genellikle daha performanslı hale getirir. Sen de projelerinde klasik for döngülerinin yerine bu yapıları denemeyi ve lambda ifadeleriyle nasıl çalıştığını iyice kavramayı unutma.

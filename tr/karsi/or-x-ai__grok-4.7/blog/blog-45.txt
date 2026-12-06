@@ -1,5 +1,11 @@
-Kitaplığımı düzenlemeye karar verdiğimde, aslında sadece rafları toparlayacağımı sanıyordum. Oysa her kitabı elime aldığımda bir anı da yerinden oynuyordu. Üniversitede altını çizdiğim sayfalar, yolculukta aldığım ince bir şiir kitabı, bir arkadaşın içine not düştüğü roman... Hepsini masanın üzerine yaydım ve uzun süre öylece baktım. Toz, kâğıt kokusu ve eski bir kahve lekesi aynı anda geri geldi.
+Visual Studio'da hata ayıklarken en çok zaman kaybettiren şey, hatanın yalnızca belirli bir durumda ortaya çıkmasıdır. Döngü binlerce kez döner, metot her istekte çağrılır; sen de doğru ana denk gelene kadar F10'a basarsın. Ben bu kısır döngüden koşullu kesme noktalarıyla çıktım.
 
-Önce okuduklarımı ve hâlâ okumadıklarımı ayırdım. Bazılarını yeniden rafa koymakta zorlandım; veda etmek gibi geldi. Yine de birkaç kitabı bir kutuya koydum, başkalarına ulaşsın diye. Kalanları konuya göre değil, bana hissettirdiklerine göre dizdim. Sabah ışığında rahat okunanlar bir yana, geceleri ağır gelenler öbür yana yerleşti. Arada boşluk bıraktım; yeni kitaplar sıkışmasın diye.
+Bir satıra normal kesme noktası koyduktan sonra üzerine sağ tıklayıp Koşullar'ı açıyorum. İfadeyi true dönecek şekilde yazıyorum: örneğin customerId == 42 ya da index > 1000. Hata ayıklayıcı o satıra her geldiğinde ifadeyi değerlendirir ve yalnızca koşul sağlanırsa durur. Böylece ilgisiz çağrıları tek tek atlamak zorunda kalmazsın.
 
-Tozları silerken fark ettim: düzenlemek, yalnızca yer açmak değilmiş. Kendime de yer açmakmış. Şimdi rafta her kitabın yeri belli. Ama asıl değişen, o raflara bakınca içimin daha sakin olması.
+Bazen koşul yetmez. Aynı metot onlarca iş parçacığından çağrılıyorsa Filtre alanına ThreadId yazarak yalnızca ilgili iş parçacığında durmasını sağlıyorum. İsabet sayısını da ellide duracak biçimde ayarlarsan döngünün tam o turunda durursun, öncesini izlemekle vakit kaybetmezsin.
+
+Koşulu yazarken iki şeye dikkat ederim. İfade yan etki üretmemeli; bir özelliği artıran ya da durumu değiştiren kod, hatayı olduğundan farklı gösterir. Ayrıca ağır bir metot çağrısı her geçişte çalışır ve oturumu yavaşlatır. Kısa, saf bir karşılaştırma genellikle yeter.
+
+Bir de eylem kullanıyorum. Koşul sağlandığında durmak yerine günlüğe bir ileti yazdırabiliyorum, böylece akışı bozmadan değeri görüyorum. Bunu özellikle üretim benzeri veriyle dolu uzun oturumlarda tercih ederim. Kesme noktasını geçici bırakıp işin bitince silmeyi de unutma; birikmiş koşullar sonraki oturumu şaşırtır.
+
+Bir sonraki seansta sonsuz adım atmak yerine koşulu netleştir. Doğru müşteri, doğru tur, doğru iş parçacığı. Hata ayıklama o zaman tahmin değil, hedefli bir inceleme olur.

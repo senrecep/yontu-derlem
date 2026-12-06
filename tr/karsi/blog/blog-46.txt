@@ -1,9 +1,14 @@
-Geçen sonbahar, bölümden bir hocam Elif'i bana yönlendirdi. İkinci sınıftaydı, yazılıma meraklıydı ama kendine hiç güvenmiyordu. İlk buluşmamızda kahvesine neredeyse hiç dokunmadan, "Ben galiba bu işe uygun değilim" dedi. O cümleyi duyunca kendi öğrencilik yıllarım gözümün önüne geldi; ben de tam olarak böyle hissetmiştim.
+Unity'ye yeni başladığım dönemde beni en çok uğraştıran sorunlardan biri, iki nesnenin sahnede birbirinin içinden geçip gitmesiydi. Oyuncu karakterim duvara çarpıyordu ama OnCollisionEnter metodum bir türlü çalışmıyordu. Konsola Debug.Log yazdırıyordum, hiçbir şey çıkmıyordu. Saatlerce kodu inceledim. Oysa sorun kodda değil, Inspector'daydı: Nesnelerin hiçbirinde Rigidbody yoktu.
 
-Haftada bir görüşmeye başladık. Başta ona bir şeyler öğretmem gerektiğini sanıyordum. Çok geçmeden asıl işimin dinlemek olduğunu anladım. Elif'in bilgisi eksik değildi; eksik olan, hata yapmaya kendine izin vermesiydi. Birlikte küçük projeler seçtik, bozduk, düzelttik, yine bozduk. Her seferinde "Bak, ben de hâlâ böyle yapıyorum" dediğimde yüzünde bir rahatlama görüyordum.
+Şunu baştan söyleyeyim: Unity'nin iki nesne arasındaki çarpışmayı algılaması için ikisinde de Collider bileşeni olması gerekir, ama bu tek başına yetmez. Çarpışma mesajlarının gönderilmesi için en az birinde Rigidbody de bulunmalıdır. Collider nesnenin şeklini tanımlar. Rigidbody ise o nesneyi fizik motorunun hesaba kattığı bir cisme dönüştürür. Rigidbody olmayan iki collider'ı transform ile birbirine doğru hareket ettirirseniz, fizik motoruna göre ortada bir çarpışma yoktur.
 
-İtiraf edeyim, bazı günler ben de yorgundum ve ne söyleyeceğimi bilemedim. Öyle günlerde sadece dürüst oldum. Galiba en çok da bu işe yaradı.
+Peki ne yapmalısınız? Hareket eden nesneye, genellikle oyuncuya ya da mermiye, bir Rigidbody ekleyin. Nesnenin yer çekiminden etkilenmesini istemiyorsanız Use Gravity seçeneğini kapatabilirsiniz. Hareketi tamamen kodla kontrol etmek istiyorsanız Is Kinematic'i işaretleyebilirsiniz. Yalnız şuna dikkat edin: Kinematik bir cisim statik bir collider'a ya da başka bir kinematik cisme çarptığında OnCollisionEnter çağrılmaz. Bu durumda collider'lardan birini Is Trigger yapıp OnTriggerEnter kullanmak daha doğru bir çözüm olur.
 
-Geçen ay bana bir mesaj attı: staj başvurusu kabul edilmiş. Telefonun başında bir süre gülümseyerek oturdum. Bu başarı tamamen onun emeğiydi. Yine de o yolculuğun küçük bir parçası olmak bana tarif edemeyeceğim bir mutluluk verdi.
+Rigidbody'yi ekledikten sonra da sorun devam ediyorsa kontrol ettiğim birkaç şey daha var:
 
-Mentorluk yapmaya başlarken birine yol göstereceğimi düşünüyordum. Meğer ben de en az onun kadar öğreniyormuşum: sabrı, dinlemeyi ve kendime karşı biraz daha nazik olmayı.
+- Metot imzası doğru mu? `OnCollisionEnter(Collision collision)` şeklinde yazılmalı. Büyük-küçük harf hatası yaparsanız Unity metodu hiç çağırmaz ve size bir hata da göstermez.
+- 2D ve 3D bileşenleri karıştırmadınız mı? BoxCollider2D kullanan bir nesne 3D Rigidbody ile çalışmaz. 2D projede Rigidbody2D ve OnCollisionEnter2D kullanmanız gerekir.
+- Layer Collision Matrix'te bu iki katman arasındaki etkileşim kapalı olabilir. Project Settings > Physics altından kontrol edin.
+- Nesneyi transform.position ile hareket ettiriyorsanız, özellikle hızlı hareketlerde fizik motoru çarpışmayı kaçırabilir. Bunun yerine Rigidbody.MovePosition kullanmayı ya da hızı doğrudan Rigidbody üzerinden vermeyi deneyin. Gerekirse Collision Detection ayarını Continuous yapın.
+
+Bana en çok yardımcı olan alışkanlık, çarpışma sorunu yaşadığımda önce koda değil, iki nesnenin Inspector'ına bakmak oldu. Collider var mı? Rigidbody var mı? Boyutu doğru mu? Trigger mı? Bu dört soruyu yanıtladığınızda sorunların büyük kısmı kendiliğinden çözülüyor. Bir dahaki sefere nesneleriniz birbirinin içinden geçerse, kodu baştan yazmadan önce bu kontrol listesine bir göz atın.

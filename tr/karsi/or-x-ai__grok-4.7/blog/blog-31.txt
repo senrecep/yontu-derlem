@@ -1,7 +1,13 @@
-Gece yarısını geçeli çok olmuştu, gözlerim yanıyordu ama ekrandan ayrılamıyordum. Üç kişilik ekibimizle ilk kez katıldığımız hackathonun ikinci günüydü ve hâlâ çalışan bir prototipimiz yoktu. Kahve soğumuş, pizzanın kenarı kurumuştu; kimse bunları umursamıyordu.
+Olay yetkilendirmeyi ilk kez bir listeye tıklama dinleyicisi eklerken keşfettim. Her satıra ayrı bir listener bağlamak yerine, tek bir dinleyiciyi üst öğeye koyup tıklamanın nereden geldiğini anlamanın ne kadar temiz olduğunu görünce bir daha eskiye dönemedim. Sen de dinamik arayüzler yazıyorsan bu yöntemi erken benimsemeni öneririm.
 
-Sabah gelen jüri soruları beni germişti. Fikrimizi anlatırken sesim titredi, sonra bir an sustum. Takım arkadaşım masanın altından elimi sıktı. O küçük temas, “devam et” demekti. Sunumu bitirdiğimizde alkış değil, kısa bir sessizlik oldu. İçimden “olmadı” diye geçirdim.
+JavaScript’te olaylar varsayılan olarak yukarı doğru kabarcıklanır. Bir butona tıkladığında olay önce hedefin üzerinde tetiklenir, sonra ebeveynlere, en sonda document’e kadar çıkar. Olay yetkilendirme tam da bu akışa yaslanır. Üst kapsayıcıya bir dinleyici eklersin; gelen olayın event.target özelliğiyle asıl tıklanan öğeyi bulursun. Böylece yüzlerce çocuk için yüzlerce dinleyici açmak zorunda kalmazsın.
 
-Öğleden sonra her şey değişti. Kod bir türlü derlenmiyordu, hata mesajları ekranı doldurmuştu. Sinirlendim, neredeyse vazgeçecektim. Sonra birlikte oturup satır satır baktık. Küçücük bir yazım hatasıymış. Düzelttiğimiz anda ekranda yeşil bir onay belirdi. Üçümüz de aynı anda güldük; yorgunluktan değil, rahatlamaktan.
+Bunu özellikle liste, tablo ve menü gibi sürekli değişen yapılarda kullanıyorum. Yeni bir öğe DOM’a sonradan eklendiğinde ona ayrıca listener bağlamana gerek kalmaz; çünkü dinleyici zaten atada duruyor. Bellek kullanımı düşer, kodun da tek bir yerde toplanır. Bakımı kolaylaşır.
 
-Kazanamadık. Dereceye bile giremedik. Yine de salondan çıkarken omuzlarım daha dikti. Çünkü o iki günde yalnız kod yazmadım; korktuğumda devam etmeyi, hata yapınca utanmamayı ve birinin elini tutmanın ne kadar işe yaradığını öğrendim. Eve dönerken hâlâ gülümsüyordum.
+Pratikte şöyle düşünüyorum: ul öğesine click dinleyicisi eklerim. İçeride event.target.closest("li") ile gerçekten bir liste öğesine mi tıklandığını kontrol ederim. Eşleşme varsa o öğenin verisini okur, ilgili işi çalıştırırım. Buton, bağlantı ya da ikon gibi iç içe öğelerde closest hayatı kurtarır; target her zaman istediğin eleman olmayabilir.
+
+Dikkat etmen gereken birkaç nokta var. stopPropagation kullanan çocuklar olayı yukarı taşımaz; yetkilendirme o zaman çalışmaz. Ayrıca her olayı kökte dinlemek her zaman doğru değildir. Çok genel bir dinleyici, ilgisiz tıklamaları da yakalar ve gereksiz iş yapar. Ben dinleyiciyi mümkün olan en yakın ortak ataya koyarım.
+
+Performans tarafında kazanç, öğe sayısı arttıkça belirginleşir. On öğelik bir listede fark etmezsin; bin satırlık bir tabloda ise farkı hissedersin. Olay yetkilendirme sihir değildir, sadece tarayıcının zaten yaptığı kabarcıklanmayı senin lehine kullanmaktır.
+
+Son olarak şunu söyleyeyim: yeni bir bileşen yazarken önce “bu dinleyici gerçekten her çocuğa mı ait, yoksa atada mı durmalı?” diye sor. Bu soruyu sormaya başladığında kodun hem daha sade hem daha dayanıklı olur.

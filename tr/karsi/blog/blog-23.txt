@@ -1,9 +1,15 @@
-Geçen ay bir sabah trafikte kırk dakikadır yerimde sayarken kendime sordum: "Ben bunu neden her gün yapıyorum?" O akşam eve gelip yıllardır balkonda tozlanan bisikletimi indirdim. Lastiklerini şişirdim, zincirini yağladım ve ertesi sabah ilk kez pedal çevirerek işe gittim.
+Geçen hafta bir özellik üzerinde çalışırken telefonum çaldı. Canlı ortamda acil bir hata vardı ve hemen düzeltilmesi gerekiyordu. Çalışma dizinim yarım kalmış değişikliklerle doluydu. Commit atmak istemiyordum, çünkü kod henüz derlenmiyordu bile. Değişiklikleri silmek ise aklımdan bile geçmedi. Böyle anlarda imdadıma hep aynı komut yetişiyor: `git stash`.
 
-İtiraf edeyim, ilk gün tam bir felaketti. Yokuşta nefesim kesildi, ofise ter içinde vardım ve bütün gün bacaklarım titredi. Ama garip bir şekilde yüzümde aptalca bir gülümseme vardı. Uzun zamandır güne bu kadar uyanık başlamamıştım.
+Stash, çalışma dizinindeki ve staging alanındaki değişiklikleri geçici bir rafa kaldırır. Dizini de son commit'teki temiz haline döndürür. Kullanımı son derece basit:
 
-Şimdi üçüncü haftamdayım. Çantama yedek tişört koymayı, yağmura karşı ince bir yağmurluk taşımayı öğrendim. Sabahları sahil yolundan geçiyorum. Yolda martılar, simitçiler ve işe yetişmeye çalışan başka bisikletliler var. Birbirimizi başımızla selamlıyoruz, sanki gizli bir kulübün üyeleriymişiz gibi.
+`-m` ile verdiğim açıklama sonradan çok işe yarıyor, bunu alışkanlık haline getirmenizi öneririm. Artık rahatça başka bir dala geçip hatayı düzeltebilirim. İşim bittiğinde kendi dalıma dönüp değişikliklerimi geri çağırırım:
 
-En güzeli de şu: Trafik artık beni sinirlendirmiyor. Arabaların arasından geçerken içimden "Kolay gelsin" diyorum. Üstelik benzine verdiğim para da cebimde kalıyor. Akşam eve döndüğümde günün yorgunluğunu yolda bırakmış oluyorum.
+`pop`, en son saklanan değişiklikleri uygular ve listeden siler. Kaydın listede kalmasını istiyorsanız `apply` kullanabilirsiniz. Aynı değişiklikleri birden fazla dalda denemek istediğimde ben bu yolu seçiyorum.
 
-Her şey mükemmel mi? Değil. Bazı sabahlar yataktan çıkmak istemiyorum, rüzgâr karşıdan estiğinde de söylenip duruyorum. Ama hâlâ pedal çeviriyorum. Galiba bu sefer bırakmayacağım.
+Zamanla rafta birden fazla kayıt birikebiliyor. Hepsini görmek için `git stash list` komutunu çalıştırıyorum. Her kayıt `stash@{0}`, `stash@{1}` gibi bir numarayla listeleniyor. Belirli birini geri almak için bu numarayı komutun sonuna eklemeniz yeterli. İçeriğini önceden merak ediyorsanız `git stash show -p` ile farkları inceleyebilirsiniz.
+
+Size bir de tuzaktan bahsedeyim. Stash, varsayılan olarak Git'in henüz takip etmediği yeni dosyaları saklamaz. İlk zamanlarda bu yüzden birkaç kez şaşırdım. Dal değiştirdiğimde yeni oluşturduğum dosyalar ortada kalıyordu. Bunun çözümü `-u` parametresi: `git stash push -u` dediğinizde takip edilmeyen dosyalar da rafa kalkıyor.
+
+Son olarak şunu söylemeliyim: Stash'i bir arşiv gibi değil, kısa süreli bir not defteri gibi düşünmek gerekiyor. Haftalarca rafta bekleyen kayıtlarda neyi neden sakladığınızı unutuyorsunuz. Bir iş uzun sürecekse ayrı bir dal açıp geçici bir commit atmak çok daha sağlıklı. Ben de artık bu kurala uyuyorum ve listem nadiren üç kaydı geçiyor.
+
+Bir dahaki sefere yarım kalan işinizi bırakmanız gerektiğinde panik yapmayın. Tek bir komutla her şeyi güvenle kenara kaldırabilirsiniz.

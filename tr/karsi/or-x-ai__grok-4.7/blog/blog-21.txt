@@ -1,7 +1,11 @@
-Geçen hafta gece yarısına kadar ekranın karşısında oturdum. Belgeselin adı aklımda değil, ama görüntüler hâlâ duruyor. Kameranın yavaşça bir buzulun kenarından aşağı indiği o sahnede nefesimi tuttum. Bilim insanı, “bu buz yirmi yıl önce buradaydı” dediğinde, haritadaki çizgiyle şimdiki kenar arasındaki boşluk bana bir insanın ömründen daha uzun geldi.
+Kırk sekiz saatlik bir oyun geliştirme maratonuna katıldığımda, masanın üstünde yalnızca bir dizüstü bilgisayar, yarım kalmış bir kahve ve net olmayan bir fikir vardı. Sana şunu söyleyeyim: böyle bir maratonda en zor kısım kod yazmak değil, o kodun hangi duyguyu taşıyacağına karar vermek. İlk saatlerde büyük bir dünya kurmayı hayal ettim. Sonra saatin ilerlediğini fark edince kapsamı küçülttüm. Tek bir mekan, tek bir karakter, tek bir amaç. Bu kısıtlama beni yavaşlatmadı; tam tersine netleştirdi.
 
-Sonra köydeki kadın konuştu. Sesi alçaktı, öfkeli değildi. Sadece suyun artık aynı yerden gelmediğini anlattı. Çocukları sabah erkenden yola çıkıyormuş. Ben mutfakta çay demlerken bu cümleyi düşündüm ve bardağı elimde biraz fazla tuttum.
+İkinci günün sabahına doğru oyun hâlâ dağınıktı. Hareketler tutarsızdı, sesler birbirine karışıyordu, menü ise neredeyse kullanılamaz durumdaydı. O an paniklemek yerine kendime küçük bir liste çıkardım: önce oynanabilir hale getir, sonra güzelleştir, en son cilala. Bu sırayı bozduğum her seferde zaman kaybettim. Özellikle gece yarısından sonra “bir özellik daha ekleyeyim” dürtüsü çok güçlüydü. Direnmek, yeni bir sistem yazmaktan daha zor geldi.
 
-Belgesel bitince ışıkları açmadım. Dışarıda yağmur vardı, sıradan bir yağmur. Yine de pencereden bakarken suyun nereden geldiğini, nereye gittiğini ilk kez ciddi ciddi sordum kendime. Büyük laflar etmek istemiyorum. Sadece marketten aldığım şeylerin, açtığım musluğun, ertesi gün bineceğim otobüsün bu hikâyeyle bir şekilde bağlı olduğunu hissettim.
+Maratonun en değerli tarafı yalnız olmadığımı hatırlamamdı. Yan masadaki geliştirici bana çarpışma hatasını gösterdi, ben de ona menü geçişini sadeleştirmesi için küçük bir öneri verdim. Kimse mükemmel bir ürün beklemiyordu. Beklenen şey, sürenin sonunda gerçekten açılan, oynanan ve bir duygu bırakan bir şeydi.
 
-Ertesi sabah işe giderken kulaklığımı taktım ama müziği açmadım. Şehrin sesi yeterince yüksekti. Belgesel bana bir görev listesi vermedi. Daha çok, bakmadığım yerlere bakmam gerektiğini fısıldadı. O fısıltı hâlâ kulağımda.
+Son saatte hata ayıklamayı bıraktım ve oyunu baştan sona bir kez oynadım. Takıldığım yerleri not aldım, yalnızca oyunu kilitleyen sorunları düzelttim. Sonra yayına aldım. Mükemmel değildi. Ama bitmişti. Ve bitmiş bir oyun, hayalimde kalan kusursuz taslaktan her zaman daha değerlidir.
+
+Yayınladıktan sonra ekrana baktım ve garip bir sessizlik hissettim. Yorulmuştum ama o yorgunluğun içinde temiz bir sevinç vardı. Çünkü kırk sekiz saat önce var olmayan bir şey, artık birinin indirip deneyebileceği bir oyundu.
+
+Eğer sen de böyle bir maratona gireceksen, sana tek bir öğüt vereyim: kapsamını küçült, erken oynat, geç cilala. Kırk sekiz saat, her şeyi yapmak için kısa; bir şeyi gerçekten bitirmek için ise yeterince uzun.

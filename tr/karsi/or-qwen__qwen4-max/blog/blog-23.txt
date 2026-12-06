@@ -1,9 +1,13 @@
-Bisiklet iki yıl boyunca balkonumda, üstünde bir örtüyle bekledi. Ara sıra "hafta sonu bir tur atarım" deyip geçiyordum. Sonra bir sabah, trafikte kırk dakika boyunca aynı kırmızı ışığa üç kez takılınca direksiyona vurup "yarın bisikletle gidiyorum" dedim.
+Diyelim ki bir özellik üzerinde çalışıyorsun; dosyaların yarısı değişmiş, kod derlenmiyor bile. Tam o sırada ekip arkadaşın "şu kritik hatayı hemen düzeltir misin?" diye yazıyor. İşte benim yıllardır bu tür anlarda refleks olarak kullandığım komut `git stash`. Yarım kalan işini bir kenara koyar, çalışma dizinini tertemiz yapar; sen de başka bir dala geçip işini halledersin.
 
-İlk gün tam bir fiyaskoydu. Kaskı yanlış ayarlamışım, kafamda sürekli geriye kayıyordu. Ofise vardığımda tişörtüm sırtıma yapışmıştı. Çantamda yedek tişört yoktu tabii. Lavaboda yüzümü yıkayıp masaya oturdum, ilk yarım saat kimseyle konuşmadım.
+En basit hâli şöyle:
 
-Ama ertesi gün yine bindim. Üçüncü gün o yokuşun sandığım kadar dik olmadığını fark ettim. Beşinci gün, sabah fırının önünden geçerken sıcak ekmek kokusunu duydum; arabada camlar kapalı, radyo açık, hiçbir şeyin kokusunu almıyormuşum. İlk hafta akşamları bacaklarım öyle ağrıyordu ki merdivenleri tutunarak çıkıyordum. Eşim "bu kadar eziyete değer mi" diye gülüyordu.
+`-m` ile mesaj vermeyi alışkanlık hâline getirdim, çünkü stash listen üç dört kayıtla dolduğunda `stash@{0}` sana hiçbir şey anlatmıyor. Listeyi görmek için `git stash list`, içeriğini incelemek için `git stash show -p stash@{1}` yeterli.
 
-Şimdi üç ay oldu. Yol yirmi beş dakika, arabayla bazen daha uzun sürüyordu. Zaten mesele süre değil. İşe sinirli gelmiyorum artık. Akşam eve dönerken de günün üstümden akıp gittiğini hissediyorum. Yağmurlu günlerde hâlâ arabaya biniyorum, kendimi de hiç suçlu hissetmiyorum.
+İşin püf noktası şu: varsayılan olarak stash yalnızca izlenen dosyalardaki değişiklikleri alır. Yeni oluşturduğun dosyalar ortada kalır. Onları da almak için `-u`, `.gitignore`'a takılanları da dahil etmek istiyorsan `-a` kullan. Ben genelde `-u` ile çalışıyorum.
 
-Yedek tişörtü çantaya koymayı da öğrendim sonunda.
+Geri dönerken iki seçeneğin var. `git stash pop` değişikliği uygular ve kaydı listeden siler; `git stash apply` ise kaydı listede tutar. Aynı yarım işi birkaç dala denemek istiyorsan `apply` hayat kurtarır. Uygulama sırasında çakışma çıkarsa panikleme: stash kaydın silinmez, çakışmayı çözmen gerekir.
+
+Bir de az bilinen ama çok işime yarayan bir komut var: `git stash branch yeni-dal stash@{0}`. Stash'i, kaydettiğin andaki commit'ten yeni bir dal açarak uygular. Uzun süre beklemiş bir stash ana daldan çok uzaklaştığında çakışma derdini kökten çözüyor.
+
+Son olarak iki uyarı: stash tamamen yereldir, `push` ile uzaktaki depoya gitmez; yani başka makinede o yarım işi bulamazsın. Ve stash'i kalıcı bir arşiv gibi kullanma. Ben bir günden uzun bekleyen stash'leri ya dala çeviriyorum ya da siliyorum. `git stash drop` ve `git stash clear` geri alınamaz, dikkat.

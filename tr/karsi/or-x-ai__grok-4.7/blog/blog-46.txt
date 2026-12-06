@@ -1,7 +1,15 @@
-Bugün yine onunla oturduk. Defterini açtı, kenarına küçük notlar almıştı; bazıları silik, bazıları çok net. İlk karşılaştığımızda gözleri yere bakıyor, sesi kısık çıkıyordu. Şimdi soru sormaktan çekinmiyor. Bu değişim bana en çok dokunan şey.
+Geçen hafta sahnede iki nesneyi birbirine çarptırdım ve konsolda hiçbir şey görmedim. OnCollisionEnter içinde yazdığım Debug.Log hiç çalışmadı. Collider'lar duruyordu, script doğru objeye bağlıydı, layer'lar da Default'tı. Sorun başka yerdeydi: nesnelerden hiçbirinde Rigidbody yoktu.
 
-Mentorluk sandığım gibi tek yönlü bir aktarım değilmiş. Ben anlatırken o dinliyor, o takıldığında ben yol gösteriyorum; ama asıl öğrenen çoğu zaman ben oluyorum. Sabır nedir, yeniden denemek nedir, bir insanın kendi hızında büyümesine alan açmak nedir, bunları onun yanında hatırlıyorum.
+Unity'de çarpışma mesajı, iki statik collider arasında gönderilmez. Fizik motoru bu teması olay olarak raporlamaz; sadece en az bir tarafta Rigidbody varsa OnCollisionEnter, OnCollisionStay ve OnCollisionExit çağrılır. Trigger kullanıyorsan OnTrigger ailesine geçersin, ama orada da aynı kural geçerli: bir Rigidbody şart. Bunu bilmeden saatlerce script'i suçlayabilirsin.
 
-Bazen yanlış bir çözümde ısrar ediyor. Hemen müdahale etmek istiyorum, sonra duruyorum. Kendi hatasını görmesi, o hatadan çıkması, benim vereceğim hazır cevaptan daha değerli. Bunu her zaman söylemiyorum; sadece yanında duruyorum ve bekliyorum.
+Önce her iki nesnede Collider olduğundan emin ol. Box, Sphere ya da Mesh fark etmez; kapalı ya da devre dışı bir collider hiç sayılmaz. Sonra hareket eden tarafa Rigidbody ekle. Genelde oyuncuya ya da fırlatılan nesneye koyarsın, duvarı statik bırakırsın. Rigidbody'si olmayan duvar hâlâ collider taşıyabilir; önemli olan çiftin bir üyesinin fizik gövdesine sahip olması.
 
-Akşam eve dönerken aklımda onun cümlesi kalıyor: bu sefer ben deneyeceğim. Küçük bir cümle, ama içimde büyük bir yer açıyor. Mentorluk birini ileri taşımak değil belki; birinin kendi adımını atmasına tanık olmak, o adıma güvenmek.
+Is Trigger kutusuna da bak. İşaretliyse OnCollisionEnter hiç gelmez, OnTriggerEnter gelir. İkisini karıştırmak en sık ikinci hatadır. Katı çarpışma istiyorsan ikisini de kapalı tut ve en az bir Rigidbody'nin kinematic olmadığından emin ol. Kinematic gövde, başka bir kinematic ya da statik collider ile klasik çarpışma mesajı üretmez; onu da ayrıca dene.
+
+Collision Detection alanını Discrete bırakmak hızlı nesnelerde tünelleme yapar. Mermi gibi hızlanan bir şey duvarın içinden geçerse Continuous ya da Continuous Dynamic seç. Bu, Rigidbody eksikliğinden farklı bir belirti verir ama aynı çarpışma algılanmadı şikâyetine yol açar.
+
+Script tarafında metod imzasını da kontrol et. OnCollisionEnter tam olarak Collision parametresi almalı; OnTriggerEnter ise Collider. Yanlış imza derlenir ama Unity onu mesaj olarak çağırmaz, bu yüzden sessiz kalır. Ben bu yüzden metodun üstüne kısa bir yorum bırakıyorum: hangi gövdede Rigidbody var, trigger mı, değil mi.
+
+Son olarak fizik matrisini ve layer'ları unutma. Edit, Project Settings, Physics altında iki layer'ın çarpışması kapalıysa motor olayı hiç üretmez. Yanlış objeye takılmış bir collider, scale'i sıfırlanmış bir parent ya da uyuyan bir Rigidbody de seni yanıltabilir. Uyuyan gövdeyi harekete geçirmek için hız ver ya da WakeUp çağır.
+
+Çarpışma gelmiyorsa önce şu sırayı izle: collider var mı, biri Rigidbody mi, trigger ayarı mesajınla uyumlu mu, layer çarpışıyor mu, nesne çok mu hızlı. Bu listeyi bir kez içselleştirince konsoldaki sessizlik çoğu zaman otuz saniyede açıklanıyor. Ben artık yeni bir etkileşim kurmadan önce bu sırayı kontrol ediyorum; sen de aynı alışkanlığı edinirsen kayıp saatlerin büyük kısmı geri gelir.

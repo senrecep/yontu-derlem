@@ -1,7 +1,11 @@
-On bir yıl aynı editörü kullandım. Sublime Text'ti bu; lisans uyarısını on bir yıl boyunca sabırla kapattım. Kısayolları parmaklarımda yaşardı; bir şey düşünürdüm, elim çoktan yapmış olurdu. Arkadaşlarım başka araçlardan bahsettiğinde gülümseyip geçerdim, çünkü öğrenmeye üşeniyordum aslında. Alışkanlık insana sadakat gibi görünüyor.
+İlk REST API'mi yazmaya çalıştığımda kafamı en çok karıştıran şey, internetteki örneklerin neden bu kadar karmaşık olduğuydu. Veritabanı, kimlik doğrulama, katmanlı mimari… Oysa başlamak için bunların hiçbirine ihtiyacın yok. Sana anlatacağım şey, on beş dakikada çalışan bir API olacak.
 
-Değiştirmeye bir salı akşamı karar verdim. Büyük bir sebep yoktu; sadece küçük bir eklenti kurulmadı ve o an yorgundum. Yeni editörü indirip açtım, ilk on dakika berbat geçti. Ctrl ile yaptığım her şey yanlış yere gitti, imleç kayboldu, dosya ağacı beni sinirlendirdi. Kendimi eve girip ayakkabılarını yanlış dolaba koyan biri gibi hissettim.
+Önce boş bir klasör açıp terminalde npm init -y çalıştırıyorum, ardından npm install express ile Express'i kuruyorum. Projeye bir app.js dosyası ekliyorum. İçinde Express'i çağırıp bir uygulama nesnesi oluşturuyorum ve app.use(express.json()) satırını yazıyorum. Bu son satırı sakın atlama; gelen isteklerin gövdesini JSON olarak okuyabilmen için gerekli.
 
-Üçüncü gün bir şey oldu: eski editöre dönmem gerekti ve dönemedim. Yani döndüm, ama elim artık yeni hareketleri arıyordu. Bir de eski editörümde yazdığım notlar vardı, kenarda duran, kimsenin okumadığı küçük TODO'lar. Onları taşırken biraz utandım. Bir hafta sonra eski ayar dosyamı yedekleyip sildim; içimde tuhaf bir hüzün vardı, sanki birinin telefon numarasını siler gibi.
+Şimdi sıra uç noktalarda. Bellekte tuttuğum basit bir notes dizisiyle başlıyorum. app.get('/notes', ...) ile tüm notları döndürüyorum, app.get('/notes/:id', ...) ile tek bir notu buluyorum. Yeni not eklemek için app.post('/notes', ...) içinde req.body'den başlığı alıp diziye ekliyorum ve 201 durum koduyla geri gönderiyorum. Silme işlemi de benzer: app.delete ile id'ye göre filtreliyorum. Gördüğün gibi kalıp hep aynı: metot, yol ve o yola gelen isteği karşılayan fonksiyon.
 
-Şimdi mutluyum. Yeni editörde her şey biraz daha hızlı, ama asıl hoşuma giden yeniden acemi olabilmek. Şunu öğrendim: sevgi sandığım şeyin yarısı kas hafızasıymış. Değişmek zor değil, sadece ilk üç gün biraz utanç verici.
+Son olarak app.listen(3000) ile sunucuyu ayağa kaldırıyorum. node app.js deyip tarayıcıda http://localhost:3000/notes adresini açtığında notların JSON olarak geldiğini göreceksin. POST isteğini denemek için tarayıcı yetmez; ben Postman ya da curl kullanıyorum, sen de birini seç.
+
+Sana iki tavsiyem var. Birincisi, nodemon kur; her değişiklikten sonra sunucuyu elle yeniden başlatma derdinden kurtulursun. İkincisi, hata durumlarını en baştan düşün: bulunamayan kayıt için 404, eksik alan için 400 döndür. Bu alışkanlık, projen büyüdüğünde seni epey yorulmaktan kurtarır.
+
+Veritabanını sonra eklersin. Önce HTTP'nin mantığını, istek ve cevap döngüsünü kavra; gerisi çok daha kolay geliyor.

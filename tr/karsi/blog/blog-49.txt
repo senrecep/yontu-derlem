@@ -1,11 +1,11 @@
-Uzun süredir kablolu kulaklıkla idare ediyordum, ama çantamda sürekli düğümlenen o kablolardan artık bıkmıştım. Geçen ay sonunda kendime bir kablosuz kulaklık hediye ettim. Birkaç haftalık deneyimimi sizinle paylaşmak istedim.
+Yıllarca JavaScript'i yalnızca tarayıcıda butonlara tıklama olayı bağlamak için kullanılan bir dil olarak gördüm. Sunucu tarafında Java ya da PHP vardı, JavaScript ise "ciddi" işlere karışmazdı. Node.js ile tanıştığımda bu önyargım hızla dağıldı.
 
-İlk dikkatimi çeken şey kutusu oldu. Avucuma rahatça sığıyor, kapağı da tatmin edici bir "klik" sesiyle kapanıyor. Küçük bir detay ama her gün elime aldığım bir şey olunca önemsiyorum. Kulaklıkları ilk taktığımda birkaç dakika biraz yabancılık çektim. Silikon uçları değiştirip bir küçük boyu deneyince her şey yerine oturdu. Artık saatlerce taksam da rahatsız olmuyorum.
+Beni ilk etkileyen şey, tek dille çalışabilmek oldu. Ön yüzde yazdığım doğrulama fonksiyonunu olduğu gibi sunucuya taşıyabiliyor, aynı tip tanımlarını iki tarafta paylaşabiliyordum. Küçük bir ekipte çalışıyorsanız bunun ne kadar zaman kazandırdığını siz de fark edeceksiniz. Diller arasında gidip gelmeniz gerekmeyince işinize odaklanmanız kolaylaşıyor.
 
-Ses kalitesi açıkçası beklentimin üzerinde çıktı. Baslar dolgun ama boğucu değil, vokaller de net. Sabah koşularımda en sevdiğim çalma listesini açınca gerçekten motive oluyorum. Aktif gürültü engelleme de metroda hayat kurtarıyor. O uğultu bir anda kayboluyor ve kendimi küçük bir baloncuğun içindeymişim gibi hissediyorum.
+İkinci büyük fark, olay döngüsüne dayanan ve işlemleri bekletmeyen giriş-çıkış modeli. Node.js bir veritabanı sorgusunun sonucunu beklerken boşta durmuyor, bu sırada diğer isteklerle ilgilenmeye devam ediyor. Gerçek zamanlı sohbet uygulamaları, API geçitleri ya da çok sayıda eşzamanlı bağlantı gerektiren servisler için bu yaklaşım son derece verimli.
 
-Tabii her şey kusursuz değil. Telefon görüşmelerinde, özellikle rüzgârlı havalarda, karşımdakiler sesimi zaman zaman boğuk duyduklarını söyledi. Dokunmatik kontroller de bazen fazla hassas. Saçımı düzeltirken yanlışlıkla şarkıyı durdurduğum oldu.
+Ama size dürüst olmalıyım: her şey pembe değil. İşlemciyi yoğun kullanan hesaplamalarda olay döngüsünü kilitlemek çok kolay. Görüntü işleme ya da büyük veri setleri üzerinde karmaşık hesaplamalar yapacaksanız worker thread'leri kullanmayı veya bu işi başka bir servise devretmeyi düşünmelisiniz. Ayrıca npm ekosisteminin genişliği bir nimet olduğu kadar bir risk de. Ben her paketi projeye eklemeden önce bakımının sürüp sürmediğine ve bağımlılıklarına göz atmayı alışkanlık hâline getirdim.
 
-Pil ömrü ise gayet iyi. Gün boyu arada bir kullanıyorum ve kutuyla birlikte neredeyse bir hafta şarj etmeden idare edebiliyorum.
+Bugün Node.js'in yanında Deno ve Bun gibi alternatifler de olgunlaştı. Yerleşik TypeScript desteği, daha güvenli varsayılan izinler ve hız konusundaki iddialarıyla dikkat çekiyorlar. Hangisini seçerseniz seçin, temel kavramlar aynı kalıyor.
 
-Kısacası, fiyatına göre yaptığım en mantıklı teknoloji alışverişlerinden biri oldu. Kablolara geri dönmeyi hiç düşünmüyorum. Siz de benzer bir kulaklık arıyorsanız kulak uçlarını mutlaka deneyin. Fark gerçekten büyük.
+Henüz denemediyseniz küçük bir REST API yazarak başlamanızı öneririm. Bir akşamınızı ayırın, birkaç uç nokta oluşturun ve isteklerin nasıl aktığını gözlemleyin. Bence JavaScript'in sunucuda ne kadar rahat hissettirdiğine siz de şaşıracaksınız.

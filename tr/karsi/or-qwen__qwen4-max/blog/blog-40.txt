@@ -1,7 +1,13 @@
-Biliyorum, "Pazar Defteri" serisinin son bölümünü şubat ortasında bıraktım, üstünden bir buçuk ay geçti. Kimse hesap sormadı ama ben her pazar sabahı o boşluğu hissettim. Birkaç kişi "iyi misin?" diye mail attı; tek tek cevaplayamadım, kusuruma bakmayın.
+Geçen hafta küçük bir log analiz betiği yazdım ve daha ilk satırda şu mesajla karşılaştım: `UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9f in position 12`. Tanıdık geldi mi? Sana da olmuştur muhtemelen.
 
-Sebebi tembellik değildi, ya da sadece tembellik değildi. Babamın hastanede kaldığı günlerde yazmayı bırakmak zorunda kaldım. Klavyenin başında oturup kendimi zorladım ama çıkan her cümle bana sahte geldi. Acıyı düzgün bir paragrafa sığdırmak, o paragrafın altına da güzel bir fotoğraf koymak… Yapamadım.
+Sorun şu: Python 3'te `open()` varsayılan olarak metin kipinde çalışır ve dosyayı sistem kodlamasıyla çözmeye kalkar. Windows'ta bu genelde cp1254, Linux'ta UTF-8'dir. Yani aynı betik benim makinemde sorunsuz çalışırken senin makinende patlayabilir. Dosyanın gerçek kodlamasıyla Python'un varsayımı uyuşmadığında da o hatayı görürsün.
 
-Bir de şunu fark ettim: yazmak için yaşamayı unutmuşum. Her güzel anı "bunu yazsam mı" diye bölüyormuşum. Kahvemi içerken, sahilde yürürken bile bir yerlerde taslak kuruyorum. Hayatım yavaş yavaş bir içerik deposuna dönüşmüş.
+Kafa karıştıran bir ayrıntı: hata `open()` satırında değil, `f.read()` çağrısında ya da `for satır in f` döngüsünde patlar. Çünkü çözme işlemi tembelce, sen okudukça yapılır; dosyayı açmak tek başına hiçbir şeyi doğrulamaz.
 
-Şimdi biraz sadece yaşamaya çalışıyorum. Defteri kapatmadım, kenara koydum. Yazacak bir şeyim olduğunda — gerçekten olduğunda — buradayım. Beklediğiniz için teşekkürler.
+İlk yapman gereken tahmin etmeyi bırakmak. Dosyayı binary kipinde açıp ilk birkaç bayta bakıyorum; BOM varsa dosya UTF-8-BOM'dur, yani `encoding="utf-8-sig"` demen gerekir. Emin değilsen chardet veya charset-normalizer ile tahmin yürütebilirsin, ama unutma: bunlar kesin sonuç vermez, sadece olasılık söyler.
+
+Kalıcı çözüm, kodlamayı açıkça yazmak: `open("log.txt", encoding="utf-8")`. Kaynağı kontrol edebiliyorsan dosyayı UTF-8'e çevir ve işi orada bitir. Acil durumda `PYTHONUTF8=1` ortam değişkeniyle UTF-8 kipini zorlayabilirsin, ama ben bunu gizli bir varsayım olarak bırakmayı sevmiyorum.
+
+Peki dosya gerçekten bozuksa? O zaman `errors="replace"` kullanabilirsin. `errors="ignore"` ise sessizce veri kaybettirir; log ayrıştırmada kabul edilebilir, finansal veride asla.
+
+Son bir not: kodlamayı fonksiyon parametresi olarak dışarıdan al. Betiğin yarın başka bir ekipten gelen CSV'yi okumak zorunda kalabilir.

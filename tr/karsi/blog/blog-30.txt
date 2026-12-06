@@ -1,7 +1,13 @@
-Geçen hafta hayatımın ilk teknik sunumunu yaptım ve hâlâ biraz heyecanlıyım. Konu, ekipte birkaç aydır kullandığımız önbellekleme yapısıydı. Kâğıt üzerinde kolay görünüyordu, sonuçta her gün içinde olduğum bir sistemi anlatacaktım. Ama sunumdan önceki gece slaytları belki on kez baştan düzenledim.
+Silverlight ile uygulama geliştirmeye başladığımda arayüzdeki her TextBox'ı kod tarafında tek tek dolduruyor, sonra değerleri yine tek tek geri okuyordum. Bir süre sonra bu yaklaşımın ne kadar yorucu ve hataya açık olduğunu fark ettim. Tam o sırada veri bağlamayla (data binding) gerçekten tanıştım ve çalışma biçimim tamamen değişti.
 
-Sahneye çıktığımda ellerim titriyordu, ilk iki dakika ne dediğimi tam hatırlamıyorum. Sonra canlı demoya geçtim ve tabii ki terminal hata verdi. O an panik yapmak yerine gülmeyi seçtim, "Canlı demonun ruhu bu" dedim, salon da güldü. İşte o kahkahadan sonra her şey rahatladı.
+Temel fikir basit: Arayüzdeki bir öğenin özelliğini, XAML üzerinden bir nesnenin özelliğine bağlıyorsunuz. Örneğin `Text="{Binding Ad, Mode=TwoWay}"` yazdığınızda TextBox, nesnenizdeki Ad özelliğini gösteriyor. Kullanıcı değeri değiştirince nesne de kendiliğinden güncelleniyor. Bunun çalışması için sayfanın ya da kapsayıcı panelin DataContext özelliğine nesnenizi atamanız yeterli.
 
-Soru-cevap kısmı beni en çok korkutan bölümdü ama en keyif aldığım yer oldu. Bir soruya "Bilmiyorum, araştırıp döneceğim" demek düşündüğüm kadar utanç verici değilmiş. Bunu söylediğimde başını sallayan birkaç kişi bile oldu.
+İlk tavsiyem şu: Bağladığınız sınıflarda INotifyPropertyChanged arayüzünü mutlaka uygulayın. Ben ilk projelerimde bunu atlamıştım. Kodda değeri değiştirdiğim halde ekranın neden güncellenmediğini saatlerce aradım. PropertyChanged olayını tetiklemediğiniz sürece Silverlight değişiklikten haberdar olmuyor.
 
-Sunumdan sonra yanıma gelip teşekkür eden iki arkadaş, o uykusuz gecenin tüm yorgunluğunu unutturdu. En büyük dersim şu oldu: Mükemmel olmak zorunda değilsin, samimi olman yeterli. Bir sonrakine şimdiden hazırım.
+Listelerle çalışırken List<T> yerine ObservableCollection<T> kullanmanızı öneririm. Koleksiyona eleman eklediğinizde ya da çıkardığınızda ListBox veya DataGrid kendini otomatik olarak yeniliyor.
+
+Bağlama modlarını da iyi tanıyın. OneTime yalnızca ilk değeri alır. OneWay veriyi kaynaktan arayüze taşır. TwoWay ise iki yönde de çalışır. Varsayılan modun OneWay olduğunu unutmayın. Form alanlarında TwoWay yazmayı ihmal ederseniz kullanıcının girdiği veri nesnenize hiç ulaşmaz.
+
+Biçimlendirme gerektiğinde IValueConverter yazmak da çok işe yarıyor. Tarihleri ve para birimlerini biçimlendirmek ya da bool değerlerini Visibility'ye çevirmek için küçük dönüştürücüler hazırlıyorum. Bunları projeler arasında yeniden kullanıyorum.
+
+Veri bağlamayı benimsediğinizde arka plandaki kodunuz ciddi biçimde sadeleşiyor ve MVVM gibi desenlere geçmek de kolaylaşıyor. Bir sonraki ekranınızda bunu denemenizi gerçekten tavsiye ederim.

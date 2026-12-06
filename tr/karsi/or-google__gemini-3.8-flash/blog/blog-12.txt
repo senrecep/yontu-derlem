@@ -1,7 +1,19 @@
-Geçen hafta hayatımın en yıpratıcı ama bir o kadar da komik yazılım maceralarından birini yaşadım. Yeni geliştirdiğim projede her şey tıkır tıkır işliyordu; ta ki kullanıcı profilini güncelleme butonuna basana kadar. Ekranda beliren o anlamsız hata kodu, tam dört gün boyunca kabusum oldu.
+Projeler büyüdükçe controller sınıflarımızın zamanla şiştiğini, aynı kod bloklarını tekrar tekrar yazdığımızı fark ederiz. Özellikle loglama, yetkilendirme, model doğrulama ya da performans takibi gibi uygulamayı enine kesen ortak ihtiyaçlar söz konusu olduğunda, kendini tekrar eden kodlar tam bir baş belasına dönüşür. Temiz kod prensiplerini korumak ve controller sınıflarını hafif tutmak için ASP.NET MVC’nin bize sunduğu en zarif çözümlerden biri Action Filter mimarisidir.
 
-İlk gün "Aman canım, en fazla yarım saate çözerim" kibriyle oturdum bilgisayarın başına. Kodları satır satır okudum, veritabanı bağlantılarını deştim, yetmedi API isteklerini yüzlerce kez simüle ettim. İkinci günün sonunda kahve tüketimim tavan yapmış, kendimi "Acaba mesleği mi bıraksam?" aşamasında bulmuştum. Üçüncü gün artık kodun içine onlarca anlamsız log mesajı bırakmış, ekranla doğrudan kavga ediyordum. Hata o kadar saçma bir yerdeydi ki, sistem bazen çalışıyor, bazen patlıyordu.
+Bugün seninle birlikte, bir action metodunun çalışma süresini milisaniye cinsinden ölçen özel bir action filter geliştireceğiz. Amacımız, controller metotlarımızın ana iş mantığını kirletmeden bu ölçümü arka planda, şık bir biçimde gerçekleştirmek.
 
-Dün gece, gözlerim artık monitörün ışığından kan çanağına dönmüşken son bir kez fonksiyonları gözden geçireyim dedim. Ve işte oradaydı: Küçük, masum ama bir o kadar hain bir yazım hatası. İki farklı yerde kullandığım değişken adının arasına fazladan bir alt çizgi koymuşum. Evet, sadece tek bir alt çizgi! Otomatik tamamlama yüzünden gözümden kaçmış ve sistem boş değer döndürdüğü için zincirleme bir reaksiyon başlatmış.
+Özel bir filtre yazmak için temel olarak `ActionFilterAttribute` sınıfından kalıtım alırız. Bu sınıf, bize istek yaşam döngüsünün farklı aşamalarına müdahale etme şansı tanıyan sanal metotlar sunar. Yapımızda en sık kullanılan aşamalar şunlardır:
+- `OnActionExecuting`: Aksiyon çalışmadan hemen önce tetiklenir.
+- `OnActionExecuted`: Aksiyon çalıştıktan hemen sonra devreye girer.
+- `OnResultExecuting`: Sonuç view katmanına gönderilmeden önce çalışır.
+- `OnResultExecuted`: View tamamen render edildikten sonra çalışır.
 
-O an hissettiğim rahatlama ile monitörü pencereden atma isteği arasındaki o ince çizgiyi tarif edemem. Sinirden kahkahalar atarken bir yandan da kaybettiğim dört güne yandım. Ama yazılımcı olmak tam da böyle bir şey galiba; seni günlerce delirtmeye yetecek minicik bir karakterin peşinden koşup, onu bulunca dünyanın en mutlu insanı olmak.
+Biz senaryomuz için ilk iki metodu override edeceğiz. Hemen projemize `ExecutionTimeAttribute` adında bir sınıf ekleyelim.
+
+İlk aşamada `OnActionExecuting` metodunu ele alıyoruz. İstek henüz aksiyona ulaşmadan önce zamanlayıcıyı başlatacağız. Başlattığımız `Stopwatch` nesnesini bir sonraki adımda yakalayabilmek için `HttpContext.Items` koleksiyonunu kullanıyoruz; çünkü bu alan tek bir HTTP isteği boyunca veri taşımak için en güvenli yerdir:
+
+İkinci adımda, action işlemi tamamlandığında sayacı durdurup geçen süreyi çıktı olarak alacağız:
+
+Filtremiz hazır! Artık dilediğin metodun üzerine `[ExecutionTime]` attribute'unu ekleyerek performansı izleyebilirsin. İstersen bunu doğrudan controller sınıfının tepesine koyup tüm metotları kapsayabilir, hatta `FilterConfig.cs` dosyasına kaydederek tüm projede global olarak çalışmasını sağlayabilirsin.
+
+Kodlarını modüler, temiz ve tek bir sorumluluğa odaklanmış tutmak istiyorsan bu filtre mekanizmasını mutlaka projelerinde değerlendirmelisin. Kendi geliştirdiğin filtreleri de yorumlarda benimle paylaşmayı unutma!

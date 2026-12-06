@@ -1,9 +1,13 @@
-İstanbul'da geçen on iki yılın ardından sonunda karar verdim: taşınıyorum. Hem de şehir dışına, Ege'de küçük bir kasabaya.
+Bir arayüzde en çok önemsediğim küçük ayrıntılardan biri, butonların üzerine gelindiğinde nasıl tepki verdiği. İmleci bir butonun üstüne getirdiğinizde hiçbir şey olmuyorsa sayfa bana biraz cansız geliyor. Renk bir anda değişip sıçrıyorsa da bu kez sert ve özensiz duruyor. İşte tam burada CSS geçişleri devreye giriyor.
 
-Bu kararı bir gecede vermedim aslında. Uzun zamandır sabahları trafikte geçen o bir buçuk saat içimi kemiriyordu. Akşam eve geldiğimde ne kitap okuyacak hâlim kalıyordu ne de sevdiklerimle doğru düzgün sohbet edecek enerjim. Bir gün balkonda otururken fark ettim ki en son ne zaman gökyüzüne baktığımı hatırlamıyorum. İşte o an bir şeylerin değişmesi gerektiğini anladım.
+İşe hep `transition` özelliğiyle başlıyorum. Mantığı basit: Bir özelliğin değeri değiştiğinde tarayıcıya bu değişimi ne kadar sürede ve hangi eğriyle yapacağını söylüyorsunuz.
 
-Korkmuyor muyum? Elbette korkuyorum. Arkadaşlarımı, alıştığım sokakları, köşedeki kahveciyi bırakmak kolay değil. Ailem de ilk duyduğunda biraz şaşırdı, "Orada ne yapacaksın?" diye sordular. Dürüst olmak gerekirse her sorunun cevabını bilmiyorum. Ama uzaktan çalışabildiğim bir işim var ve bu bana cesaret veriyor.
+Burada dikkat etmenizi istediğim bir nokta var: `transition` tanımını `:hover` içine değil, butonun kendi kuralına yazıyorum. Böylece imleç butondan ayrıldığında da geçiş yumuşak oluyor. `transition: all` yazmaktan da kaçınıyorum. Neyin canlandırıldığını açıkça belirtmek hem okunabilirliği hem de performansı artırıyor. Performans demişken, mümkün olduğunca `transform` ve `opacity` ile çalışmanızı öneririm. Bu iki özellik yerleşimi yeniden hesaplatmadığı için çok daha akıcı bir sonuç veriyor.
 
-Hayalim basit: sabah kahvemi denize bakarak içmek, akşamüstü yürüyüşe çıkmak, bahçede birkaç domates yetiştirmek. Belki ilk aylar zor geçecek, belki yalnız hissedeceğim. Yine de denemeden hiçbir şeyi bilemem.
+Bazen tek seferlik bir geçiş yetmiyor, butonun dikkat çekmesini istiyorum. O zaman `@keyframes` ile bir animasyon tanımlıyorum:
 
-Kutular yavaş yavaş doluyor. Her birine eşyalarımla birlikte biraz da umut koyuyorum. Bakalım bu yeni sayfa bana neler getirecek.
+Geçişle animasyon arasındaki farkı şöyle düşünüyorum: Geçiş, iki durum arasında kurulan bir köprü. Animasyon ise kendi zaman çizelgesi olan küçük bir hikâye. İkisini birlikte kullanmaktan çekinmeyin ama abartmayın da. Her butonun nabız gibi atması sayfayı yorucu hâle getirir.
+
+Son olarak erişilebilirliği unutmamanızı rica ediyorum. Hareketten rahatsız olan kullanıcılar için şu küçük bloğu her projeye ekliyorum:
+
+Aynı stilleri `:focus-visible` için de uyguluyorum, böylece klavyeyle gezinenler de aynı geri bildirimi alıyor. Küçük bir dokunuş gibi görünse de bu, kullanıcıya "seni duyuyorum" demenin en zarif yollarından biri.

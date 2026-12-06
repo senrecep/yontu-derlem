@@ -1,0 +1,9 @@
+Her şey, bir kış akşamı yatağa uzandıktan sonra salonun ışığını açık bırakmamla başladı. Kalkmak istemedim, açıkçası üşendim. Ertesi gün kendime küçük bir Raspberry Pi sipariş ettim ve işin içine girdim.
+
+Home Assistant kurmak sandığım kadar kolay olmadı. İlk akşam ekrana boş boş baktım, ikinci akşam çalışan her şeyi bozdum. Bir Zigbee adaptörü, üç akıllı ampul ve iki hareket sensörüyle devam ettim. Kutuları açarken kendimi yılbaşında gibi hissettim.
+
+En güzel an, koridora girdiğimde ışığın kendiliğinden yanmasıydı. Abartıyorum ama o gece eve girip çıkıp durdum, sırf sensör çalışsın diye. Sonra işler ciddileşti: güneş batınca perdeler iniyor, kimse yokken kombi kısıyor, gece telefonum sessize alınınca ev de uykuya geçiyor. En çok kullandığım otomasyon ise en basiti: yatarken tek tuşla bütün ışıklar sönüyor.
+
+Tabii her şey tozpembe değil. İnternet kesildiğinde eşim bana bakıp "hani akıllı evindi?" diyor, ben de gülüp geçiyorum. Bir de yedek alma alışkanlığımı, sistemi çökerttikten sonra edindim.
+
+Yine de bırakamıyorum. Bu ev artık sadece dört duvar değil; benimle konuşan, hatalarımı hatırlatan, sabahları kahve kokusundan önce ışıkla uyandıran bir şey. Sıradaki hedefim bahçe sulaması. Belli ki tembelliğim beni daha çok uğraştıracak.

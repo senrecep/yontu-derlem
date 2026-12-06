@@ -1,5 +1,11 @@
-Geçen hafta sonu nihayet kitaplığımı düzenlemeye karar verdim. Aylardır raflara sığmayan kitaplar masamın köşesinde, yatağın yanında, hatta mutfakta birikiyordu. Önce hepsini yere indirdim ve salonun ortasında devasa bir kâğıt dağı oluştu. İtiraf edeyim, o an biraz pişman oldum.
+Bir döngünün içinde, binlerce kayıttan yalnızca birinde patlayan bir hatayı ararken F5'e defalarca basıp durduğum günleri hatırlıyorum. Sonra koşullu kesme noktalarını keşfettim ve o günler geride kaldı. Siz de aynı çileyi çekiyorsanız, bu küçük özellik size ciddi zaman kazandıracak.
 
-Renklerine göre dizmeyi düşündüm ama sonra aradığımı asla bulamayacağımı fark ettim. Sonunda türlere ayırdım: romanlar bir rafa, denemeler bir rafa, şiir kitapları da en üste. Bu sırada unuttuğum ne kadar çok kitap çıktı! Birinin arasından yıllar önceki bir sinema bileti düştü, bir diğerinde lise arkadaşımın notunu buldum. Elbette her birini biraz karıştırdım, bu yüzden iş beklediğimden çok uzun sürdü.
+Visual Studio'da önce normal bir kesme noktası koyun. Ardından kırmızı noktaya sağ tıklayıp "Conditions..." seçeneğini açın. Karşınıza çıkan pencerede "Conditional Expression" seçili olsun ve buraya bir C# ifadesi yazın; örneğin `siparis.Id == 4821` ya da `musteri == null`. Artık hata ayıklayıcı yalnızca bu koşul doğru olduğunda duracak.
 
-En zor kısmı vedalaşmaktı. Bir daha okumayacağımı bildiğim birkaç kitabı mahalledeki kütüphaneye bağışlamaya karar verdim. Şimdi raflarıma baktıkça içim ferahlıyor; sanki evde nefes alacak yer açılmış. Galiba düzenlediğim yalnızca kitaplığım değildi.
+Bununla da bitmiyor. "Is true" yerine "When changed" seçerseniz, ifadenin değeri değiştiği anda durursunuz. Bir değişkeni kimin bozduğunu bulmak için birebirdir. "Hit Count" ile kesme noktasının örneğin ancak elli birinci geçişte tetiklenmesini sağlayabilirsiniz. Çok iş parçacıklı kodda ise "Filter" seçeneğiyle belirli bir thread'e odaklanabilirsiniz.
+
+"Actions" kutusunu da işaretlemenizi öneririm. Buraya `{siparis.Id} işlendi` gibi bir mesaj yazdığınızda kesme noktası bir izleme noktasına dönüşür. Program durmadan Output penceresine log basar. Böylece koda tek satır `Console.WriteLine` eklemeden iz sürebilirsiniz.
+
+Dikkat etmeniz gereken bir nokta var: Koşullar her geçişte değerlendirildiği için çok sık çalışan döngülerde uygulamayı yavaşlatabilir. Ben böyle durumlarda koşulu olabildiğince basit tutuyorum.
+
+Bir sonraki inatçı hatada F5'e yüklenmeden önce kesme noktanıza sağ tıklayın. Hata ayıklayıcı sizin yerinize beklesin, siz de yalnızca doğru anda devreye girin.

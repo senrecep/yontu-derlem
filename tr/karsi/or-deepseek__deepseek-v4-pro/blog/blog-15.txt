@@ -1,1 +1,17 @@
-Not alma konusunda uzun yıllar bocaladım. Defterler, renkli kalemler, uygulamalar... Hepsi bir süre sonra karmaşaya dönüştü. Sonra bir arkadaşımın önerisiyle basit bir yönteme geçtim: her şeyi tek bir yere yazmak. Şu an sadece düz metin dosyaları kullanıyorum. Bilgisayarımda her gün için ayrı bir not oluşturuyorum; dosya adı olarak tarihi kullanıyorum, örneğin 2025-04-07.txt gibi. İş notları, kişisel fikirler, okuduğum makalelerden alıntılar hepsi aynı yerde. Arama yaparak ihtiyacım olanı saniyeler içinde buluyorum. Klasörler, etiketler ya da karmaşık uygulamalarla hiç uğraşmıyorum. Bu yöntem zihnimi inanılmaz rahatlattı. Artık "nerede yazmıştım?" stresi yaşamıyorum. Üstelik yazdıkça düşüncelerimin berraklaştığını fark ettim. Zamanla notlarım arasında gezindikçe, farklı fikirler arasında bağlantılar kurmaya başladım; bu da yaratıcılığımı besledi. Belki de en büyük keşfim, mükemmel sistemi aramak yerine, işleyen en basit yolu seçmek oldu. Not almak benim için artık bir yük değil, keyifli bir alışkanlık ve düşünme biçimi haline geldi.
+Docker, uygulama geliştirme ve dağıtım sürecini inanılmaz kolaylaştıran bir konteyner platformu. Bugün sizlere bir web uygulamasını Docker’la nasıl konteynere alacağımı, adım adım Dockerfile yazarak göstereceğim.
+
+İlk adım olarak projenin kök dizininde bir Dockerfile oluşturuyorum. Bu dosya, konteyner imajının tarifidir. Örneğimiz basit bir Node.js uygulaması olsun; fakat prensip diğer diller için de benzer.
+
+İlk satırı FROM node:18-alpine ile başlıyorum. Alpine tabanlı imajlar küçük boyutlarıyla bilinir, böylece daha hızlı indirilir ve daha az yer kaplar.
+
+İkinci olarak WORKDIR /app ile çalışma dizinini ayarlıyorum. Konteyner içinde tüm komutlar bu dizin altında çalışacak; aynı zamanda düzenli bir yapı sağlıyor.
+
+Şimdi bağımlılık dosyalarını kopyalama zamanı. COPY package*.json ./ satırını yazıyorum. Burada sadece package.json ve package-lock.json dosyalarını kopyalıyorum. Bunu neden önce yapıyorum? Çünkü Docker, katman önbelleği sayesinde, eğer bu dosyalar değişmemişse sonraki RUN npm install adımını atlayarak inşa süresini kısaltır.
+
+Ardından RUN npm install ile bağımlılıkları yüklüyorum. Bundan sonra uygulama kodumun tamamını COPY . . ile konteynere aktarıyorum.
+
+Uygulama 3000 portunu dinliyor; EXPOSE 3000 satırı bu portu belgelemenin yanı sıra, konteynerin bu port üzerinden erişilebileceğini bildirir. Ancak asıl port eşleştirmesini docker run sırasında -p bayrağıyla yapacağım.
+
+Son olarak CMD ["node", "app.js"] komutu, konteyner başladığında çalıştırılacak varsayılan programı tanımlar. Böylece kullanıcı ekstra komut vermedikçe uygulama otomatik başlar.
+
+Dockerfile tamamlandıktan sonra terminalde docker build -t web-app . diyerek imajı oluşturuyorum. Ardından docker run -p 3000:3000 web-app ile uygulamayı ayağa kaldırıp tarayıcıdan localhost:3000 adrese giderek test ediyorum. İşte bu kadar basit! Artık uygulamam her yerde aynı şekilde çalışıyor.

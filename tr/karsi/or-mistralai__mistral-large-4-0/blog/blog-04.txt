@@ -1,7 +1,35 @@
-Geçen ay nihayet cesaretimi toplayıp Python öğrenmeye başladım. Uzun zamandır erteliyordum, "zaten çok zor", "yaşlandım artık bu saatten sonra", "benim için değil" diyordum ama bir gün YouTube'da gördüğüm rastgele bir video beni fena tetikledi. Adam basit bir oyun yazıyordu ve sanki sihir yapıyordu.
+Sen de bir web sayfasını baştan sona dizerken en çok hangi kısmında zorlanıyorsun? Benim için hep sayfa düzeni olmuştur. Eskiden float'larla, sonra flexbox'la uğraşır dururdum; margin'leri hesaplar, satır kaymalarını düzeltmeye çalışırdım. Ama son birkaç yıldır projelerimde neredeyse tek satırlık kodla üç sütunlu düzen kuruyorum: CSS Grid.
 
-İlk gün tam bir felaketti açıkçası. Bilgisayarımın karşısında saatlerce hareketsiz oturdum ama ekran sadece o kasvetli siyah terminal kutusu gibi görünüyordu. Sadece "print('Merhaba Dünya')" yazmak bile beni terletiyordu. Her satırda bir hata mesajı, her denemede yeni bir kırmızı "SyntaxError" yazısı. Neredeyse pes edecektim, hani o "bu iş bana göre değil" dediğim, laptopu kapatıp gitmek istediğim o anlar...
+Bugün sana en sık kullandığım üç sütunlu düzeni nasıl kurduğumu anlatacağım. Tıpkı bir gazete düzeni gibi: solda navigasyon menüsü, ortada ana içerik, sağda reklam veya ilgili yazılar paneli. Veya klasik blog düzeni: sol kenar çubuğu, geniş makale alanı ve sağ yan çubuk.
 
-Ama sonra garip bir şey oldu. Üçüncü denememde nihayet basit bir hesap makinesi yazmayı başardım. Ekranda rakamların toplandığını, bölündüğünü görmek... İnanılmaz bir his. O an anladım ki kod yazmak aslında sadece soğuk mantık değil, aynı zamanda bir yaratma süreciymiş. Küçük bir komutla bilgisayarın sana itaat etmesini sağlamak, kendi ellerinle bir şey inşa etmek kadar tatmin ediciymiş.
+İşin püf noktası grid-template-columns özelliğinde saklı. Şöyle bir yapı kurduğunda container'ına, düzen anında hazır hale geliyor:
 
-Şimdi her akşam en az yirmi dakika ayırıyorum bu işe. Hâlâ çok acemiyim tabii, hatta dün akşam iki saat "IndentationError" ile boğuştum ve pes etmeye çok yaklaştım. Ama artık o ilk günkü o boğucu korku yok içimde. Yerine yavaş yavaş büyüyen bir merak var, her küçük ama çalıştığında nefesimi tutan o sevinç anları. Sıradaki hedefim kendi küçük web sitemi yapmak. Kim bilir, belki bir gün bu bloga kendi yazdığım kodları da eklerim.
+display: grid;
+grid-template-columns: 250px 1fr 300px;
+gap: 24px;
+
+İşte bu kadar. Sol sütun 250 piksel sabit genişlikte, sağ sütun 300 piksel sabit, ortadaki içerik alanı ise ekranın kalan tüm genişliğini kaplıyor. Buradaki 1fr ifadesi "boş kalan alanın tamamını bana ver" anlamına geliyor. Eğer üç sütunun da eşit genişlikte olmasını istersen, sadece repeat(3, 1fr) yazman yeterli oluyor. Ayrıca minmax() fonksiyonuyla sütunların minimum ve maksimum genişliklerini de belirleyebilirsin; bu sayede dar ekranlarda taşma sorununu baştan önlemiş olursun.
+
+Flexbox tek eksenli düzenler için harikadır ama iki boyutta, yani hem satır hem sütun birlikte kontrol etmek istediğinde yetersiz kalır. İşte tam bu noktada Grid devreye giriyor ve sana iki boyutlu bir kontrol alanı sunuyor.
+
+Ama her ekran boyutu aynı mı peki? Tabii ki değil. İşte burada devreye responsive tasarım giriyor. Tablet görünümünde yan sütunları daraltabilir veya tamamen alta taşıyabilirsin. Ben genelde şöyle media query'ler kullanıyorum:
+
+@media (max-width: 900px) {
+  grid-template-columns: 1fr 2fr;
+}
+
+@media (max-width: 600px) {
+  grid-template-columns: 1fr;
+}
+
+Böylece tabletlerde sağ sütun alta iniyor, mobilde ise tüm sütunlar tek sütun halinde alt alta diziliyor ve kullanıcı yatay kaydırma yapmadan tüm içeriği rahatça okuyor.
+
+Grid'in en sevdiğim yanı alanları isimlendirme kolaylığı aslında. grid-template-areas ile düzeni görsel olarak görebilirsin:
+
+grid-template-areas:
+  "kenar icerik yan"
+  "kenar icerik yan";
+
+Sonra her bölüme karşılık gelen grid-area değerini atarsın ve kodun neredeyse bir taslak gibi okunur. Hangi eleman nerede duruyor, kodun içinden anında anlarsın; sekme değiştirmeye gerek kalmaz.
+
+Sen de bir sonraki projen de flexbox yerine grid denemeni öneririm. Özellikle karmaşık sayfa düzenlerinde, satır ve sütunları aynı anda kontrol etmek istediğinde grid sana çok daha fazla güç ve esneklik veriyor. Bir kez alıştığında, eski yöntemlere dönmek istemeyeceksin. Denediğinde ne kadar sezgisel ve keyifli olduğunu göreceksin.

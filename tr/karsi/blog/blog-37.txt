@@ -1,13 +1,13 @@
-Sabahları kahvemi demlerken kulaklığımı takmak artık neredeyse bir ritüel oldu benim için. Podcast dinlemeye birkaç yıl önce, uzun otobüs yolculuklarında sıkılmamak için başlamıştım. Şimdi ise onlarsız bir günü düşünemiyorum.
+Sunucumda yıllarca "yarın yedek alırım" diyerek yaşadım. Sonra bir disk arızası bütün haftamın emeğini sildi. O günden beri her gece çalışan küçük bir Bash betiğine güveniyorum. Sana da nasıl kurduğumu anlatayım.
 
-Listemin en başında bir tarih podcasti var. Sunucunun anlatımı o kadar akıcı ki, okulda ezberlemekten nefret ettiğim olaylar bir anda sürükleyici bir romana dönüşüyor. Bazen bir bölümü bitirince durup "Gerçekten böyle mi olmuş?" diye kendi kendime araştırmaya dalıyorum.
+Önce betiği yazıyorum. Ben `~/bin/yedek.sh` adını verdim:
 
-İkinci favorim, iki arkadaşın her hafta gündelik konular üzerine sohbet ettiği bir program. Ne bilgi vermeye çalışıyorlar ne de bir şey kanıtlamaya. Sadece konuşuyorlar, gülüyorlar, bazen saçmalıyorlar. Ama tam da bu yüzden, dinlerken yalnız olmadığımı hissediyorum. Sanki onların masasında oturmuş, çayımı yudumluyormuşum gibi.
+Kaynak ve hedef dizinleri kendi sistemine göre değiştirmen yeterli. `set -euo pipefail` satırını atlama. Bir komut hata verdiğinde betiğin sessizce devam etmesini engelliyor. `date +%F` her arşivin adına 2026-12-07 gibi bir tarih ekliyor. Böylece dünkü yedeğin üzerine yazılmıyor. `find` satırı da yedi günden eski arşivleri silip diskin dolmasını önlüyor.
 
-Bir de bilim podcastlerine zaafım var. Uzayın derinliklerinden beynimizin nasıl çalıştığına kadar her şeyi merak ediyorum. Yürüyüşe çıktığımda genellikle onları açıyorum; adım attıkça kafamda yeni sorular beliriyor.
+Betiği çalıştırılabilir yapmayı unutma: `chmod +x ~/bin/yedek.sh`. Cron'a eklemeden önce betiği bir kez elle çalıştır ve arşivin oluştuğunu kendi gözünle gör. Ben bir keresinde bu adımı atladım ve iki hafta boyunca yanlış dizini yedeklediğimi fark etmedim.
 
-İtiraf etmeliyim, abone olduğum ama hiç dinlemediğim bir sürü program da var. Listem gittikçe uzuyor, bölümler birikiyor. Bazen bu birikim beni biraz strese sokuyor, sonra kendime hatırlatıyorum: Bu bir yarış değil, keyif için dinliyorum.
+Sırada zamanlama var. `crontab -e` komutuyla düzenleyiciyi aç ve şu satırı ekle:
 
-Podcastlerin bana en büyük katkısı, sıradan anları değerli kılmaları oldu. Bulaşık yıkarken, trafikte beklerken ya da uykuya dalmadan önce bir şey öğreniyorum, gülüyorum, düşünüyorum.
+Bu satır betiği her gece 02.30'da çalıştırıyor. Beş alan sırasıyla dakikayı, saati, ayın gününü, ayı ve haftanın gününü gösteriyor. Burada iki noktaya dikkat etmeni istiyorum. Birincisi, cron senin kabuk ortamını yüklemez. Bu yüzden betiğin yolunu tam olarak yaz. İkincisi, çıktıyı bir log dosyasına yönlendir. Bir şey ters gittiğinde ilk bakacağın yer orası olacak. Ben log dosyasına haftada bir göz atmayı alışkanlık hâline getirdim.
 
-Sizin de vazgeçemediğiniz podcastler varsa yorumlarda yazın. Belki listem biraz daha uzar, ama buna hiç itirazım yok.
+Son olarak şunu hatırlatayım: Aynı diskte duran bir yedek gerçek bir yedek sayılmaz. Arşivleri `rsync` ile başka bir makineye ya da bir bulut depolama alanına kopyalayan bir satırı da betiğe eklemeni öneririm. Ayda bir de yedeklerden birini gerçekten geri yüklemeyi dene. Geri yüklenemeyen bir yedek, hiç alınmamış bir yedekle aynıdır.

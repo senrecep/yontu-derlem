@@ -1,7 +1,11 @@
-Hackathon sabahı salona girdiğimde ilk işim kahve almak oldu. Kimseyi tanımıyordum ve açıkçası herkesin ne yaptığını bildiğini, bir tek benim yanlışlıkla oraya düştüğümü düşünüyordum. Sonra kahve sırasındaki biri bana dönüp “Sen de ekip arıyor musun?” diye sordu. On dakika sonra dört kişiydik ve kampüsteki boş çalışma alanlarını gösteren bir uygulama yapmaya karar vermiştik.
+JavaScript’te bir listedeki her düğmeye ayrı ayrı tıklama dinleyicisi eklemek yerine, çoğu zaman listenin kendisine tek bir dinleyici ekliyorum. Bu yönteme olay yetkilendirme (event delegation) deniyor. Özellikle listeye sonradan öğe ekliyorsam işime yarıyor: Yeni düğmeler için tekrar `addEventListener` çağırmam gerekmiyor.
 
-İlk üç saati neredeyse tamamen haritanın nasıl görüneceğini tartışarak geçirdim. Akşam olunca elimizde güzel bir harita vardı ama bir kütüphanenin açık mı kapalı mı olduğunu hâlâ gösteremiyorduk. Bir ara ekipten Ece, “Bunu yarın birine versek ilk neye basar?” diye sordu. Ekrana baktım. Ben bile emin değildim. Haritayı bir kenara bıraktım ve en yakındaki açık yerleri gösteren basit bir liste yaptım.
+Yöntem, olayın DOM ağacında yukarı doğru yayılmasına dayanıyor. Bir düğmeye tıkladığında `click` olayı, düğmenin üst öğelerine de ulaşıyor. Dinleyiciyi listeye bağladığımda `event.currentTarget` listeyi, `event.target` ise tıklamanın başladığı öğeyi gösteriyor. Bu ikisi her zaman aynı değil: Düğmenin içinde bir simge varsa, tıklamanın hedefi düğme değil, simge olabilir.
 
-Ertesi sabah sunumda jüri üyelerinden biri telefonunu çıkarıp kendi fakültesini aradı. Fakültesi listede yoktu. Bunu söyleyince bir an bozuldum ama ardından “Olsa kullanırdım, bizim orada priz bulmak dert,” dedi. O an, bütün gece uğraştığım renklerden çok o prizi düşünmem gerektiğini anladım.
+Örneğin, `#gorevler` listesindeki her `li` öğesinin içinde `data-islem="sil"` özniteliğine sahip bir düğme olduğunu düşün. Silme işlemini şöyle yönetiyorum:
 
-Ödül alamadım. Eve dönünce de uyumadan önce yaptığım ilk şey, ertesi gün unutmamak için kendime “Listeye priz bilgisi ekle” diye mesaj atmak oldu.
+Burada `closest()` aramaya tıklanan öğeden başlıyor ve eşleşme bulana kadar üst öğelere çıkıyor. Böylece düğmenin yazısına da içindeki simgeye de tıklasan aynı sonuç çıkıyor. `contains()` kontrolü, bulunan düğmenin gerçekten listeye ait olmasını sağlıyor. Listenin boş bir yerine tıklarsan silme işlemi çalışmıyor.
+
+Bu örneği denemek için dinleyiciyi bağladıktan sonra listeye yeni bir görev ekle. Yeni satırdaki düğme de aynı özniteliği taşıyorsa, başka bir kod yazmadan o satırı silebilirsin. Ancak listenin tamamını yeni bir DOM öğesiyle değiştirirsen dinleyici eski listede kalır. Böyle bir durumda dinleyiciyi yeniden bağlarım ya da değişmeyen en yakın üst öğeye taşırım.
+
+Her olayın yukarı yayılmadığını da aklımda tutuyorum. Örneğin, bir form alanına odaklanmayı üst öğeden izlemek istediğimde `focus` yerine yukarı yayılan `focusin` olayını kullanıyorum. Birkaç sabit düğme için doğrudan dinleyici eklemek daha okunaklı olabilir; sık değişen listelerdeyse tek dinleyici, yeni öğelerin de aynı kurala uymasını kolaylaştırıyor.

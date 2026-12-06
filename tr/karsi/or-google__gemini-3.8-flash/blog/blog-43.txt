@@ -1,5 +1,19 @@
-Yıllardır elim ayağım olmuş, kısayollarını uykumda bile ezbere tuşladığım o emektar editörümle sonunda yollarımızı ayırdık. Başlarda sadece küçük bir meraktı aslında; “Bir bakayım, herkesin dilinden düşürmediği bu yeni araç neymiş?” diyerek kurcalamaya başladım. Sonra ne mi oldu? O yeni editör, masamdaki yerini sessizce ama sağlam bir şekilde aldı. 
+Bugün seninle modern web geliştirmenin en temel taşlarından birine adım atıyoruz: Node.js ve Express kullanarak sıfırdan çalışan bir REST API geliştireceğiz. Eğer backend dünyasına yeni adım atıyorsan hiç gözün korkmasın; JavaScript ekosisteminin sunduğu bu esneklik işini fazlasıyla kolaylaştıracak. İhtiyacımız olan tek ön koşul, bilgisayarında Node.js ortamının kurulu olması.
 
-İtiraf edeyim, bu geçiş hiç kolay olmadı. Yılların getirdiği o inatçı kas hafızası beni sürekli geriye çekti. Bir dosyayı kaydederken ya da arama yaparken parmaklarım otomatik olarak eski kombinasyonlara gidiyor, ekranda beliren anlamsız tepkiler yüzünden kendi kendime söyleniyordum. Kendi çalışma odamda yabancı bir misafir gibiydim. 
+Hemen terminalini aç, boş bir klasör oluştur ve projeyi başlatmak için `npm init -y` komutunu çalıştır. Ardından Express çatısını projeye dahil etmek için `npm install express` yazman yeterli. Express, HTTP isteklerini yönetmeyi, rotaları kurgulamayı ve ara yazılımları (middleware) kullanmayı oldukça basitleştiren minimalist bir kütüphanedir.
 
-Fakat birkaç gün sabredip temamı ve ayarlarımı oturttukça, üzerimdeki o hantallıktan kurtulduğumu hissettim. Yeni editörün sunduğu akıcılık, sade arayüz ve beni gereksiz eklenti karmaşasından kurtarması inanılmaz bir hafiflik verdi. Meğer konfor sandığım şey aslında biraz da alışkanlığın getirdiği bir tembellikmiş. Bir yazılıma bu kadar anlam yüklemek belki garip gelebilir ama günün büyük bölümünü ekrana bakarak geçiren biri için bu, yeni bir hayata başlamak gibi. Şimdilik aramız harika; bakalım bu heves ne kadar sürecek.
+Şimdi ana dosyamız olan `app.js`'i oluşturalım ve Express'i içe aktaralım:
+
+Buradaki `express.json()` satırı kritik bir öneme sahip; çünkü istemciden gelen JSON gövdelerini (body) parse ederek doğrudan nesne olarak okumamızı sağlar.
+
+Veritabanı karmaşasına girmeden mantığı kavramak adına bellekte basit bir kitap listesi tutalım:
+
+Tüm listeyi istemciye döndüren ilk GET rotamızı oluşturalım:
+
+Listeye yeni bir kayıt eklemek için ise POST metodunu kullanıyoruz:
+
+Son olarak sunucumuzu belirli bir port üzerinden dinlemeye alalım:
+
+Terminalden `node app.js` komutunu çalıştırdığın an API'n hazır! Artık Postman veya curl yardımıyla `http://localhost:3000/api/kitaplar` adresine GET ve POST istekleri göndererek sistemini test edebilirsin.
+
+Gördüğün gibi dakikalar içinde işlevsel bir REST API kurduk. Şimdi sıra sende; bu projeyi bir adım öteye taşıyıp PUT ve DELETE rotalarını ekleyerek tam kapsamlı bir CRUD yapısı kurabilir, ardından verilerini gerçek bir veritabanına bağlamayı deneyebilirsin. Keyifli kodlamalar!

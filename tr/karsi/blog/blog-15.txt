@@ -1,9 +1,15 @@
-Yıllarca not almayı denedim, yıllarca da bıraktım. Pahalı defterler aldım, uygulamalar indirdim, renkli kalemlerle sayfalar süsledim. Hiçbiri tutmadı. Sonunda fark ettim ki sorun araçta değil, karmaşıklıktaymış.
+Docker'ı ilk kullandığımda "benim makinemde çalışıyordu" bahanesinin artık geçmeyeceğini fark ettim. Bugün sana basit bir Node.js web uygulamasını nasıl konteynere aldığımı adım adım anlatacağım.
 
-Şimdi çok basit bir yöntem kullanıyorum: cebimde küçük bir defter, telefonumda da tek bir not dosyası. Aklıma bir şey geldiğinde, ne kadar saçma görünürse görünsün, hemen yazıyorum. Düzenlemeye ya da başlık koymaya çalışmıyorum. Sadece yazıyorum.
+İşe proje kök dizininde `Dockerfile` adında bir dosya oluşturarak başlıyorum. İlk satır her zaman temel imajı belirler: `FROM node:20-alpine`. Alpine sürümünü imaj küçük kalsın diye seçiyorum. Sen de gereksiz megabaytlarla uğraşmak istemezsin.
 
-Asıl sihir pazar akşamları oluyor. Bir fincan çay demleyip haftanın notlarını okuyorum. Bazıları gülümsetiyor, bazıları utandırıyor, bazılarıysa beni yeni bir fikre götürüyor. İşe yarayanları ayrı bir dosyaya aktarıyor, gerisini gönül rahatlığıyla siliyorum.
+Ardından `WORKDIR /app` ile konteyner içindeki çalışma dizinini tanımlıyorum. Bundan sonraki komutların hepsi bu dizinde çalışacak.
 
-Bu küçük ritüel bana şunu öğretti: Not almak her şeyi hatırlamak için değil, zihnimi boşaltmak için. Kafamda dönüp duran düşünceleri kâğıda döktüğümde daha rahat uyuyorum, daha net düşünüyorum.
+Şimdi işin püf noktasına geldik. Önce yalnızca `package.json` ve `package-lock.json` dosyalarını kopyalıyorum, sonra `RUN npm ci` ile bağımlılıkları kuruyorum. Neden tüm kodu bir anda kopyalamıyorum? Çünkü Docker her katmanı önbelleğe alır. Bağımlılıklar değişmediği sürece bu adım yeniden çalışmaz ve derleme süren ciddi biçimde kısalır.
 
-Belki sizin için de en iyi sistem en basit olanıdır. Bir deneyin derim.
+Bağımlılıklar hazır olunca `COPY . .` ile kaynak kodunu ekliyorum. Bu noktada bir `.dockerignore` dosyası oluşturmanı ve `node_modules` ile `.git` klasörlerini dışarıda bırakmanı şiddetle öneririm.
+
+Uygulamam 3000 numaralı portu dinlediği için `EXPOSE 3000` satırını ekliyorum. Son olarak `CMD ["node", "server.js"]` ile konteyner başladığında çalışacak komutu belirliyorum.
+
+Geriye yalnızca derlemek kalıyor. Önce `docker build -t benim-uygulamam .` komutunu çalıştırıyorum. Ardından `docker run -p 3000:3000 benim-uygulamam` ile konteyneri ayağa kaldırıyorum. Tarayıcında `localhost:3000` adresini açtığında uygulamanı göreceksin.
+
+Hepsi bu kadar. Artık uygulaman nereye giderse gitsin aynı şekilde çalışacak. Bir sonraki yazıda çok aşamalı derlemelerle imaj boyutunu nasıl daha da küçülttüğümü anlatacağım.

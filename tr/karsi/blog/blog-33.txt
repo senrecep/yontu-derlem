@@ -1,9 +1,21 @@
-Sabahları beni yataktan kaldıran şey alarm değil, kahve kokusu. Yıllar içinde evde kahve demlemeyi küçük bir ritüele dönüştürdüm ve itiraf edeyim, bu konuda biraz takıntılıyım.
+Python'da bir REST API'den veri çekmem gerektiğinde neredeyse her zaman `requests` kütüphanesini kullanıyorum. Standart kütüphanedeki `urllib` de bu işi görür, ama `requests`'in sade arayüzüyle daha az ve daha okunaklı kod yazıyorum. Bu yazıda sana temel kullanımı göstermek istiyorum.
 
-Hafta içi genellikle French press kullanıyorum. Kalın çekilmiş kahveyi kaba koyuyor, kaynamaya yakın suyu üzerine döküyor ve dört dakika bekliyorum. Bu bekleme süresinde pencereden dışarı bakıp günü planlamak bana iyi geliyor. Çıkan kahve gövdeli, yoğun ve tam kahvaltılık oluyor.
+Önce kütüphaneyi kurman gerekiyor:
 
-Hafta sonları ise işler biraz değişiyor. Acelem olmadığı için V60'ı çıkarıyorum. Kahveyi tartıyla ölçüyor, suyu ince ağızlı demlikten yavaş yavaş, daireler çizerek döküyorum. Sabır istiyor ama karşılığında aldığım meyvemsi, berrak tat her saniyeye değiyor.
+Ardından basit bir GET isteğiyle başlayabiliriz. Örnekte herkese açık bir test API'si olan JSONPlaceholder'ı kullanacağım:
 
-Bir de Türk kahvesi var tabii. Misafir geldiğinde ya da annemle telefonda uzun uzun konuşacağım akşamlarda cezveyi ocağa koyuyorum. Köpüğünü tutturduğumda hâlâ küçük bir zafer kazanmış gibi hissediyorum. Fincanı kapatıp fal bakmayı ise hâlâ beceremiyorum.
+Bu kısa kodda dikkatini çekmek istediğim birkaç nokta var.
 
-Denediğim her yöntem bana bir şey öğretti: Kahve aslında sadece bir içecek değil, güne nasıl başlamak istediğimin bir yansıması. Siz evde nasıl demliyorsunuz? Merak ediyorum, yorumlarda buluşalım.
+İlki `params` parametresi. Sorgu dizesini URL'ye elle eklemiyorum, bunun yerine bir sözlük veriyorum. Kodlamayı `requests` benim yerime yapıyor, böylece özel karakterlerle uğraşmam gerekmiyor.
+
+İkincisi `timeout`. Bunu vermezsen ve sunucu yanıt vermezse istek sonsuza kadar bekleyebilir. Ben `timeout` vermeyi alışkanlık haline getirdim ve sana da aynısını öneririm.
+
+Üçüncüsü `raise_for_status()`. `requests`, 404 ya da 500 gibi hata kodlarında kendiliğinden istisna fırlatmaz. Bu metodu çağırdığında başarısız yanıtlar `HTTPError` olarak karşına çıkar. `RequestException` ise bağlantı hatalarını ve zaman aşımlarını da kapsayan üst sınıftır. Bu yüzden tüm bu hataları tek bir `except` bloğunda yakalayabiliyorsun.
+
+Son olarak `response.json()`. Bu metot yanıt gövdesini doğrudan Python sözlüklerine ve listelerine çeviriyor. Bunun için ayrıca `json` modülünü içe aktarman gerekmiyor.
+
+Kimlik doğrulaması isteyen bir API ile çalışıyorsan başlıkları `headers` parametresiyle gönderebilirsin:
+
+Aynı API'ye çok sayıda istek göndereceksen `requests.Session` kullanmanı tavsiye ederim. Oturum aynı bağlantıları yeniden kullandığı için performansı artırıyor. Ortak başlıkları da yalnızca bir kez tanımlaman yetiyor.
+
+Gördüğün gibi, birkaç satırla sağlam bir istemci yazmak mümkün. Bir sonraki adım olarak POST istekleriyle veri göndermeyi denemeni öneririm.

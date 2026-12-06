@@ -1,9 +1,11 @@
-Geçen ay bir akşam ekran süresi raporuma baktım ve donup kaldım: günde ortalama beş saat. Beş saat! O an telefonumu elime alıp acımasız bir temizliğe giriştim. Kırk yedi uygulamadan geriye on iki tane kaldı.
+Geçen perşembe akşamı iş çıkışı yorgunluğuna rağmen kendimi şehrin küçük JavaScript buluşmasında buldum. Kadıköy'de dar ama sıcak bir ortak çalışma alanındaydık. Elimde karton bardakta çayla, kırk kadar kişiyle birlikte üç oturum dinledim. Aklımda kalanları seninle de paylaşmak istiyorum.
 
-İlk günler tuhaftı, itiraf edeyim. Parmağım alışkanlıkla ana ekranda artık olmayan bir ikonu arıyordu. Asansörde, kahve sırasında, hatta kırmızı ışıkta beklerken elim cebime gidiyor, telefonu açıyor, sonra yapacak hiçbir şey bulamayınca öylece kapatıyordum. Biraz komik, biraz da utandırıcıydı.
+İlk konuşma sinyaller üzerineydi. Konuşmacı bir form bileşenini önce alışılmış state yönetimiyle, ardından sinyallerle yeniden yazdı. Gereksiz render sayısının nasıl düştüğünü de canlı olarak gösterdi. Beni asıl etkileyen, "her yeni araç bir ödünleşimdir" sözü oldu. Sinyallerin her derde deva olmadığını, küçük projelerde fazladan karmaşıklık getirebileceğini açıkça söylemesi hoşuma gitti.
 
-İkinci haftada bir şey değişti. Sıkılmaya başladım ve bu sıkılmanın aslında ne kadar kıymetli olduğunu fark ettim. Otobüste camdan dışarı bakarken aklıma yıllardır ertelediğim bir yazı fikri geldi. Akşamları yarım bıraktığım romanı nihayet bitirdim. Annemi daha sık aramaya başladım, çünkü artık "bir dakika bakayım" diye girip kaybolduğum bir yer yoktu.
+İkinci oturum benim için gecenin sürpriziydi: Node.js'te bellek sızıntılarını bulmak. Heap snapshot almayı biliyordum. Ama iki snapshot'ı karşılaştırıp sızıntının kaynağını adım adım daraltmayı hiç bu kadar düzenli bir şekilde görmemiştim. Kapatılmayan tek bir event listener'ın birkaç saat içinde koca bir servisi nasıl dize getirebileceğini izlemek biraz ürkütücüydü. Eve döner dönmez kendi projemdeki setInterval çağrılarını kontrol ettim. Sen de bir göz atmak isteyebilirsin.
 
-Tabii her şey pembe değil. Bir arkadaşımın düğün fotoğraflarını kaçırdım, grup sohbetlerinde geri kaldım. Bazen kendimi biraz dışarıda hissediyorum. Ama bu bedeli ödemeye razıyım.
+Son konuşma daha hafifti ama en az diğerleri kadar değerliydi. Genç bir geliştirici, açık kaynak bir kütüphaneye ilk katkısını yaparken yaşadıklarını anlattı. Reddedilen ilk pull request'ini, bakımcıyla yaptığı uzun yazışmayı ve sonunda kodunun birleştirildiği anı paylaştı. Teknik ayrıntıdan çok cesaretle ilgili bir konuşmaydı. Salonda en çok soru alan oturum da o oldu.
 
-Şu an ekran sürem günde bir buçuk saat civarında. Mükemmel değil, ama zamanımın yeniden bana ait olduğunu hissediyorum. Belki siz de bir akşam o rapora bakarsınız, kim bilir.
+Oturumlar arasındaki aralar da konuşmalar kadar öğreticiydi. Pizza kuyruğunda TypeScript'in katı modunu tartıştık. Biri de test yazma alışkanlığını nasıl edindiğini anlattı. Bu tür sohbetler, ekran başında tek başına öğrenemeyeceğin şeyleri öğretiyor.
+
+Senin şehrinde de böyle bir topluluk varsa ama "ben daha yeterince iyi değilim" diye çekiniyorsan, lütfen bu düşünceyi bir kenara bırak. Oradaki herkes bir zamanlar oraya ilk kez gelmişti. Bir sonraki buluşmada belki ben dinleyici değil konuşmacı olurum, belki de sen. Kim bilir?

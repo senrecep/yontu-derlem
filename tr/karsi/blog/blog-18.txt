@@ -1,9 +1,13 @@
-Yıllardır kendime aynı sözü veriyorum: "Yarın sabah altıda kalkacağım." Ve yıllardır alarm çaldığında aynı şeyi yapıyorum: ertele, ertele, bir daha ertele. Bu sonbahar artık bu döngüyü kırmaya karar verdim.
+Geçen ay bir arkadaşım, bir belediyenin duyuru sayfasını yeniden yazdığını anlattı. Sayfada birkaç metin, birkaç fotoğraf ve bir iletişim formu vardı. Kullandığı yığın ise React, istemci tarafı yönlendirme, bir global durum yönetimi kütüphanesi ve bir buçuk megabaytlık JavaScript paketinden oluşuyordu. Ona neden böyle yaptığını sorduğumda verdiği cevap tanıdıktı: "Artık her şey böyle yapılıyor."
 
-İlk hafta tam bir felaketti, itiraf edeyim. Alarmı altıya kurdum ama gece yarısına kadar telefonda gezinmeye devam ettim. Sonuç? Sabah zombi gibi dolaştım, öğleden sonra da masada uyukladım. Asıl sorunun sabah değil gece olduğunu o zaman anladım.
+Bu cevabı ben de yıllarca verdim. Yeni bir projeye başlarken kendime ne yapacağımı değil, hangi çerçeveyi kullanacağımı sordum. Tek sayfa uygulaması varsayılan seçenekti. Sunucunun HTML üretmesi ise sanki geçmişte kalmış bir alışkanlıktı. Oysa bu tercihin bedeli küçük değil ve çoğu zaman o bedeli biz değil, kullanıcılarımız ödüyor.
 
-Sonra küçük adımlarla ilerlemeye başladım. Alarmı bir anda altıya kurmak yerine her gün on beş dakika erkene aldım. Telefonu yatak odasının dışında şarja taktım, böylece susturmak için kalkmak zorunda kaldım. Akşamları da kitap okumayı denedim. Üç sayfa sonra gözlerim kendiliğinden kapanıyordu.
+Şunu bir düşünün: Eski bir Android telefonla, zayıf bir mobil bağlantıda sayfanızı açan biri ne görüyor? Muhtemelen boş bir ekran ve dönen bir yükleme simgesi. Tarayıcı önce paketi indiriyor, sonra çözümlüyor, sonra çalıştırıyor. Ancak bunlardan sonra API'ye istek atıp içeriği getiriyor. Sunucudan doğrudan gelen bir HTML sayfası bu işi tek adımda halledebilirdi.
 
-Şimdi üçüncü haftadayım ve çoğu sabah altı buçukta ayaktayım. Her gün mü? Hayır. Geçen salı yine yorganın altında kaldım ve kendime kızmamayı öğrendim. Ama o sessiz saatlerin tadını bir kez aldıktan sonra vazgeçmek zor. Kahvemi pencerenin önünde içiyor, şehir uyanmadan önce birkaç satır yazıyorum.
+Bedel sadece performansla sınırlı değil. Tarayıcı bize pek çok şeyi bedavaya veriyor: geri tuşu, bağlantıyı yeni sekmede açmak, kaydırma konumunun korunması, ekran okuyucuların sayfa değişimini fark etmesi. Tek sayfa uygulamasında bunların hepsini elle yeniden yazmak zorunda kalıyoruz ve çoğunlukla eksik yazıyoruz. Arama motorlarında görünmek için sunucu tarafı oluşturma ekliyoruz, sonra hidrasyon hatalarıyla boğuşuyoruz. Yani başta kaçtığımız sunucuya dolambaçlı bir yoldan geri dönüyoruz.
 
-Belki hiçbir zaman gerçek bir "sabah insanı" olmayacağım. Ama artık güne koşturarak değil, kendime biraz zaman ayırarak başlıyorum. Bu da bana yetiyor.
+Yanlış anlaşılmasın, tek sayfa uygulamalarına karşı değilim. Bu mimari bazı işler için gerçekten anlamlı: bir tasarım aracı, çevrim dışı çalışması gereken bir not uygulaması ya da kullanıcının saatlerce açık tuttuğu, yoğun etkileşimli bir panel. Sorun şu ki, istisnai ihtiyaçlar için geliştirilmiş bir çözüm her projede varsayılan hale geldi.
+
+Bu yüzden artık yeni bir işe başlarken kendime basit bir soru soruyorum: Bu uygulama, sayfalar arasında gezinilen bir belge mi, yoksa tarayıcıda çalışan bir program mı? Cevap çoğu zaman ilki çıkıyor. O durumda sunucuda üretilen HTML fazlasıyla yetiyor. Yanına gerekirse htmx ya da küçük bir JavaScript dosyası ekliyorum.
+
+Siz de bir sonraki projenizde çerçeveyi seçmeden önce bu soruyu sorun. Belki de ihtiyacınız olan şey sandığınızdan çok daha sadedir.

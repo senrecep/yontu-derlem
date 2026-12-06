@@ -1,11 +1,15 @@
-Uzun zamandır içimde bir Mardin özlemi vardı, sonunda geçen hafta sonu çantamı kapıp yola çıktım. Sadece iki günüm vardı ama itiraf edeyim, o iki gün bana bir haftalık tatilden daha iyi geldi.
+Konuşmacı sahneye çıkınca ilk iş gözlerine bir bant bağladı. Ekran okuyucuyu açtı ve bir alışveriş sitesinde sepete ürün eklemeye çalıştı. Beş dakika boyunca "düğme, düğme, düğme" sesinden başka bir şey duymadık. Salonda önce gülüşmeler oldu, sonra yavaş yavaş sessizlik çöktü. Çünkü o sitenin, aramızdan birinin yazdığı koda çok benzediğini hepimiz biliyorduk.
 
-İlk sabah otelin terasında kahvaltı ederken Mezopotamya ovası önümde uçsuz bucaksız uzanıyordu. Çayımı yudumlarken bir süre hiçbir şey düşünmeden öylece manzaraya baktım. Sonra kendimi eski çarşının dar sokaklarına bıraktım. Bakırcıların çekiç sesleri, baharat kokuları, bir de her köşede karşıma çıkan taş kemerler... Bir dükkânda yaşlı bir amca bana ısrarla mırra ikram etti. İlk yudumda yüzümü buruşturdum, o da kahkahayı bastı. Sonra oturup yarım saat sohbet ettik; meğer oğlu benim şehrimde yaşıyormuş.
+Konuşmanın ana fikri basitti: Erişilebilirlik sonradan eklenen bir özellik değildir, en baştan verilen bir karardır. Konuşmacı bunu üç örnekle anlattı. Ben de her örnekte kendi projelerimi düşündüm.
 
-Öğleden sonra Zinciriye Medresesi'ne çıktım. Avluda oturup rüzgârın sesini dinlemek, telefonu cebimden çıkarmayı bile unutturdu. Akşam yemeğinde kaburga dolması yedim ve dürüst olmak gerekirse hâlâ rüyalarıma giriyor.
+İlk örnek semantik HTML'di. Tıklama olayı bağlanmış bir div ile gerçek bir button arasındaki farkı canlı olarak gösterdi. Button klavyeyle odaklanabiliyor, Enter ve boşluk tuşlarına tepki veriyor, ekran okuyucuya kendini tanıtıyor. Div ise bunların hiçbirini yapmıyor. Eksikleri kapatmak için yazdığınız onlarca satır JavaScript, tarayıcının zaten bedavaya verdiği şeyin kötü bir kopyası oluyor. Açıkçası kendi bileşen kütüphanemizde kaç tane "tıklanabilir div" olduğunu düşünmek bile istemedim.
 
-İkinci gün biraz daha yavaş geçti. Dara Antik Kenti'ne gittim; yer altındaki kaya mezarlarında dolaşırken insanın kendini ne kadar küçük hissettiğini anlatamam. Öğle yemeğini köy yolunda küçük bir lokantada yedim; ev yapımı ayran ve sıcacık lavaş, bütün yorgunluğumu aldı. Dönüşte Deyrulzafaran Manastırı'na uğradım, oradaki sessizlik bambaşkaydı.
+İkinci örnek ARIA'ydı. "ARIA kullanmamanın en iyi yolu, ona ihtiyaç duymamaktır" dedi. Yanlış yere konmuş bir role ya da aria-label, hiç olmamasından daha kötü sonuç verebiliyor, çünkü yardımcı teknolojiye yanlış bilgi vermiş oluyorsunuz. Bu cümleyi not defterime büyük harflerle yazdım.
 
-Son akşam yine o terasa döndüm. Güneş batarken ovanın renkleri turuncudan mora dönüyordu. Telefonla birkaç fotoğraf çektim ama hiçbiri o anı tam yakalayamadı. Biraz hüzünlendim açıkçası, çünkü ayrılmak istemiyordum.
+Üçüncü örnek odak yönetimiydi. Bir modal pencere açıldığında odak pencerenin içinde kalmalı, pencere kapandığında da onu açan öğeye geri dönmeli. Küçük bir ayrıntı gibi görünüyor. Ama klavyeyle gezinen biri için sayfada kaybolmakla işini bitirmek arasındaki fark tam olarak bu.
 
-Eve döndüğümde çantamda birkaç paket badem şekeri, bir kalıp bıttım sabunu ve kafamda bolca hatıra vardı. Mardin'e bir daha gideceğim, bu kesin. Ama bu sefer en az bir hafta.
+Beni en çok etkileyen kısım sona doğru geldi. Konuşmacı, erişilebilirliği yalnızca engelli kullanıcılara yapılan bir iyilik olarak görmememizi istedi. Kolu alçıda olan, güneşin altında telefonuna bakan ya da gürültülü bir trende videoyu sessiz izleyen herkes bir noktada bu çözümlere ihtiyaç duyuyor. Yani aslında hepimiz için tasarlıyoruz.
+
+Peki bu yazıyı okuduktan sonra siz ne yapabilirsiniz? Benim önerim şu: Bugün farenizi bir kenara bırakın ve kendi uygulamanızda yalnızca Tab tuşunu kullanarak bir işlemi tamamlamayı deneyin. Sonra ekran okuyucuyu açın ve aynı akışı bir de dinleyin. Otomatik test araçları sorunların bir kısmını yakalar. Ama bu beş dakikalık deneme size hiçbir raporun anlatamayacağı şeyleri gösterecek.
+
+Konferanstan dönünce ilk iş ekibime bu denemeyi önerdim. Sonuçlar pek iç açıcı değildi, ama en azından artık nereden başlayacağımızı biliyoruz.

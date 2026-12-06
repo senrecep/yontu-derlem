@@ -1,7 +1,19 @@
-Uzun zamandır aklımın bir köşesinde tozlanan o fikri nihayet hayata geçirdim: Kod yazmayı öğrenmek. Aslında her şey yağmurlu bir pazar akşamı, kahvemin yanında izlediğim rastgele bir video ile başladı. Ekranda hızla akan o renkli yazılar bana hep başka bir gezegenin dili gibi gelirdi. İçimdeki sese kulak verip kendimi Python indirme butonuna tıklarken buldum.
+Web geliştirme serüvenimde layout tasarlamak benim için her zaman en kritik aşamalardan biri oldu. Hatırlarsan, CSS Grid hayatımıza girmeden önce çok sütunlu bir yapı kurabilmek için float, clear ve negatif margin labirentlerinde kaybolurduk. Sonrasında Flexbox imdadımıza yetişti; tek boyutlu dizilimlerde harikalar yaratsa da iki boyutlu sayfa düzenlerinde tam istediğimiz kontrolü sağlamak yine de bizi biraz uğraştırıyordu. İşte tam bu noktada CSS Grid, iki boyutlu ızgara yapısıyla sihirli bir değnek gibi devreye giriyor. Bugün seninle, modern web projelerinin vazgeçilmezi olan üç sütunlu bir sayfa düzenini CSS Grid kullanarak nasıl sıfırdan ve zahmetsizce kurabileceğimizi adım adım paylaşmak istiyorum.
 
-İlk günüm gerçekten tam bir komediydi. Karşımdaki o simsiyah editör ekranına boş boş baktığım ilk yarım saati sanırım hiç unutamayacağım. Herkes gibi ben de o meşhur "Hello World" yazısını yazdırıp kendimi bir dahi gibi hissettim tabii. Fakat iş değişkenlere, döngülere gelince işler hızla karıştı. Basit bir iki nokta üst üste işaretini unuttuğum için saatlerce ekrana küstüğümü, "Galiba ben bu iş için yeterince analitik düşünemiyorum" diye kendi kendimi yediğimi çok iyi hatırlıyorum.
+Senaryomuz oldukça klasik ve pratik: Sol tarafta navigasyon menümüz, ortada geniş ana içerik alanımız ve sağ tarafta ise bileşenlerin yer aldığı bir yan panelimiz olacak.
 
-Fakat sonra o sihirli an geldi. Kendi yazdığım küçücük bir hesap makinesi kodu, tam da kafamda kurguladığım gibi hatasız çalıştı. O an içimde patlayan sevinci tarif etmem imkânsız. Sanki klavyenin tuşları aracılığıyla cansız bir makineyle konuşmuş gibi hissettim. Çocuklar gibi sevinip çalışma masamın başında küçük bir zafer dansı bile yaptım.
+İlk olarak HTML tarafında sade bir iskelet oluşturalım. Ana kapsayıcımızın içine sol panel, ana içerik ve sağ panel olmak üzere üç farklı semantik etiket yerleştirelim. İşin asıl büyüsü ise CSS tarafında gerçekleşiyor. Kapsayıcı sınıfımıza yalnızca birkaç satır kural yazmamız yeterli oluyor:
 
-Şimdi henüz yolun çok başındayım, biliyorum. Önümde çözülmeyi bekleyen yüzlerce kırmızı hata mesajı ve anlaşılması gereken onlarca karmaşık konu var. Bazen yine ekrana dakikalarca şaşkınlıkla bakıyorum ama artık korkmuyorum. Çünkü anladım ki yazılımcılık sadece kod ezberlemek değilmiş; inat etme kasını geliştirmek ve hata yapmaktan korkmamakmış. Bakalım bu serüven beni nerelere götürecek?
+display: grid;
+grid-template-columns: 260px 1fr 280px;
+gap: 24px;
+
+Burada ne yaptığımızı hemen senin için özetleyeyim. display: grid tanımıyla kapsayıcıyı ızgara moduna geçirdik. grid-template-columns özelliğinde kullandığımız değerler sayesinde sol sütunu 260 piksel, sağ sütunu 280 piksel sabit genişliğe sabitledik. Ortadaki 1fr değeri ise ekran boyutu ne olursa olsun kalan tüm boş alanın ana içeriğe ayrılmasını sağladı. fr (fraction) birimi, CSS Grid’in bize sunduğu en büyük kolaylıklardan biri. gap: 24px özelliği ise sütunlar arasına eşit boşluklar bırakmamızı sağladı; böylece elemanlara tek tek margin verip hesap kitap yapma derdinden kurtulduk.
+
+Peki, mobil cihazlarda bu düzen nasıl davranacak? Küçük ekranlarda üç sütunun sıkışıp okunmaz hale gelmesini engellemek için tek bir medya sorgusu işimizi çözüyor:
+
+@media (max-width: 900px) {
+  .container { grid-template-columns: 1fr; }
+}
+
+Ekran 900 pikselin altına indiğinde sütun yapısını tek sütuna çevirerek tüm blokların alt alta akmasını sağlıyoruz. İstersen grid-template-areas mantığıyla mobil görünümde ana içeriği en üste, yan menüyü ise alta taşıyabilirsin. CSS Grid karmaşık hesaplamaları, taşma problemlerini ve hizalama zorluklarını tamamen ortadan kaldırıyor. Birkaç temel özellikle esnek, temiz ve modern bir web sayfası inşa etmek işte bu kadar kolay. Sen projelerinde grid mi yoksa flexbox mı tercih ediyorsun? Deneyimlerini yorumlarda mutlaka paylaş.

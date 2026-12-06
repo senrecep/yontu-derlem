@@ -1,15 +1,13 @@
-Teknolojiyle ilişkim hep duygusal oldu. Yıllardır kullandığım yazılım araçlarına bağlanırım, ama bazen onlardan vazgeçmek gerekir. İşte en son bıraktığım araç Evernote ve neden veda ettiğimi anlatmak istiyorum.
+Docker’ı ilk kullanmaya başladığımda en çok kafa karışıklığı yaşadığım konulardan biri, konteyner içindeki bir uygulamanın bilgisayarımdaki veritabanına bağlanamamasıydı. Uygulama geliştirme ortamında her şey çalışıyor, konteynerı ayağa kaldırdığımda ise “connection refused” hatalarıyla karşılaşıyordum. Eğer sen de benzer bir sorun yaşıyorsan, yalnız değilsin.
 
-Evernote ile 2015 yılında tanıştım. Not alma alışkanlığımı değiştirdi. Fikirlerimi, makaleleri, toplantı notlarını ve hatta fotoğrafları onun içinde biriktiriyordum. Her şey elime ulaşabiliyordu ve bu özgürlük hissini seviyordum. Günlük hayatımın bir parçası olmuştu.
+Docker, her konteyner için yalıtılmış bir ağ ortamı oluşturur. Yani konteynerın içindeki “localhost”, senin ana bilgisayarını değil, bizzat o konteynerin kendisini ifade eder. PostgreSQL, MySQL ya da MongoDB gibi bir veritabanını doğrudan bilgisayarında çalıştırıyorsan, bağlantı dizesinde “localhost” yazdığında Docker konteyneri bu adresi kendi içinde arar ve bulamadığı için bağlantı hatası verir.
 
-Ama zamanla işler bozuldu. Uygulama güncellemeleriyle yavaşladı. Notlar arasında gezinirken ‘yükleniyor’ yazısını görmek sinir bozucuydu. Özellikle iş görüşmelerinde hızlıca bir nota erişmek istediğimde donduğu anlar oldu. Verimliliğim düştü ve stresim arttı.
+Peki bu sorunu nasıl çözeriz? İlk ve en kolay yöntem, Docker’ın sağladığı özel DNS adı olan host.docker.internal kullanmaktır. Eğer Docker Desktop (Windows veya Mac) kullanıyorsan, bağlantı dizesinde “localhost” yerine “host.docker.internal” yazman yeterli. Bu adres, konteynerin ana bilgisayara erişmesini sağlar. Örneğin PostgreSQL için bağlantı adresini `host.docker.internal:5432` olarak güncellediğimde sorun hemen çözülmüştü.
 
-Fiyatlandırma da ayrı bir dertti. Ücretsiz sürüm iki cihazla sınırlıydı ve sürekli yükseltme uyarıları alıyordum. Ücretli plana geçmiştim ama yeni özellikler için ek ücretler çıktı. Bir ay sonunda ne ödediğimi hesaplarken, bu kadarına değmez dedim.
+Linux ortamında ise host.docker.internal varsayılan olarak tanımlı değildir. Bu durumda birkaç alternatifin var. En basit seçenek, konteyneri çalıştırırken `--network="host"` parametresini eklemek. Bu, konteynerin ana bilgisayarın ağını doğrudan kullanmasını sağlar; böylece localhost gerçekten ana bilgisayarı işaret eder. Ancak bu yöntem, konteynerler arası ağ izolasyonunu ortadan kaldırdığı için her zaman ideal değildir.
 
-Asıl kopuş ise yeniliklerin durmasıyla oldu. Diğer uygulamalar yapay zeka desteği, takvim entegrasyonu gibi şeyler sunarken Evernote bunlara ayak uyduramadı. Notlarımın sadece metin olarak kalması canımı sıktı. Daha fazlasını istiyordum.
+Diğer bir yöntem ise ana bilgisayarının yerel ağdaki IP adresini kullanmak. Örneğin, `ifconfig` veya `ip addr` komutuyla IP adresini öğrenip (genellikle 192.168.x.x veya 10.x.x.x gibi), veritabanı bağlantısında bu IP’yi kullanabilirsin. Veritabanı sunucunun sadece localhost’u değil, bu IP üzerinden gelen bağlantıları da kabul edecek şekilde yapılandırıldığından emin olmalısın; genellikle `bind_address` veya `pg_hba.conf` ayarlarını kontrol etmen gerekir.
 
-Bir arkadaşım Notion’dan bahsetti. Başta karmaşık geldi ama kurcaladıkça sevdim. Sayfaları veritabanı gibi kullanmak, ilişkili tablolar oluşturmak harikaydı. Ekiplerle aynı anda çalışma özelliği ise işbirliğimi artırdı. Kısacası, sadece not değil, bütün işlerimi yönetebileceğim bir platform bulmuştum.
+Ben kendi projelerimde genelde host.docker.internal kullanmayı tercih ediyorum. Docker Compose kullanıyorsan, `extra_hosts` alanına bir girdi ekleyerek de aynı işlevi sağlayabilirsin. Önemli olan, Docker’ın ağ yapısını anlamak. Unutma, konteynerlar kendi küçük dünyalarında yaşarlar; onlara ana bilgisayarına giden yolu göstermen gerekir. Bu küçük dokunuşla, geliştirme deneyimin çok daha akıcı hale gelecektir.
 
-Geçiş süreci zor oldu. Binlerce notumu taşımak haftalarımı aldı. Ama bittiğinde rahatladım. Evernote’u silerken hüzünlendim, evet, ama bu bir özgürleşme gibiydi.
-
-Şimdi anlıyorum ki araçlar amaçtır, ama eğer amacına hizmet etmiyorsa veda etmeli. Belki bir gün yine değişirim, ama şu an doğru yerdeyim.
+Umarım bu yazı, karşılaştığın “connection refused” sorununu çözmene yardımcı olur. Eğer hâlâ takıldığın bir nokta olursa, yorumlarda paylaşmaktan çekinme.

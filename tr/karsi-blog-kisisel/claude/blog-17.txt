@@ -1,0 +1,11 @@
+Yıllardır açık kaynak projeleri kullanıyordum ama hiçbirine katkı vermeye cesaret edememiştim. Her seferinde aynı ses kafamda yankılanıyordu: "Senin kodun oraya yakışmaz." Geçen ay bu sesi nihayet susturdum.
+
+Her şey küçük bir hatayla başladı. Sık kullandığım bir komut satırı aracında, Türkçe karakter içeren dosya adları yanlış görüntüleniyordu. Önce birinin düzeltmesini bekledim, sonra sorunun kayıtlı olup olmadığına baktım. Kimse bildirmemişti. İşte o an "neden ben olmayayım?" diye düşündüm.
+
+Depoyu çatalladım, kodu bilgisayarıma indirdim ve saatlerce dosyalar arasında dolaştım. Sorunun kaynağını bulduğumda neredeyse sevinçten bağıracaktım; meğer tek bir satırdaki kodlama ayarıymış. Düzeltmeyi yaptım, küçük bir test ekledim ve katkı rehberini üç kez okudum. Commit mesajımı bile defalarca yeniden yazdım.
+
+Çekme isteğini gönderdiğimde ellerim gerçekten titriyordu. İki gün boyunca bildirimlerimi dakikada bir kontrol ettim. Sonunda projenin bakımcılarından biri yorum yazdı: değişken adlarından birini değiştirmemi ve testi biraz genişletmemi istiyordu. Eleştiri beklerken nazik, açıklayıcı bir geri bildirim almak beni şaşırttı. İstenenleri yaptım ve birkaç saat sonra o güzel mor "Merged" etiketini gördüm.
+
+Belki dünyayı değiştiren bir katkı değildi ama benim için çok şey ifade ediyordu. Artık kullandığım bir aracın küçük bir parçası bana ait. Daha önemlisi, korktuğum şeyin aslında ne kadar insani ve sıcak bir süreç olduğunu öğrendim.
+
+Eğer siz de benim gibi tereddüt ediyorsanız, şunu söylemek isterim: mükemmel olmanız gerekmiyor. Küçük bir belge düzeltmesiyle, bir yazım hatasıyla başlayın. Bakımcılar sandığınızdan çok daha anlayışlı. İlk adımı attıktan sonra gerisi kendiliğinden geliyor.

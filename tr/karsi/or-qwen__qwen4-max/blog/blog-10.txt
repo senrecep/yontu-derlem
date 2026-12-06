@@ -1,5 +1,13 @@
-Dile kolay, tam yedi yıl. İlk yazımı yayınladığımda elim titriyordu; kimse okumasa bile bir şeyler söylemek istiyordum işte. O eski platform bana çok şey öğretti ama son aylarda her yazıyı yayına alırken bir şeylerle boğuşuyordum: yavaş açılan sayfalar, bozulan tema, kaybolan yorumlar. Bir sabah kahvemi alıp oturdum ve "artık yeter" dedim.
+Cuma akşamı, "küçük bir düzeltme" diye commit'imi doğrudan main'e attığımı fark ettiğimde saat altıyı geçmişti. Panikle `git reset --hard` yazmaya başladım, sonra elimi klavyeden çektim: o commit çoktan uzak depoya gitmişti ve ekip arkadaşlarım çoktan pull yapmıştı.
 
-Taşınmak sandığımdan zor oldu. Üç farklı platform denedim, ikisinden ilk gün vazgeçtim. Sonra bütün arşivi tek tek elle düzenledim, kırılan bağlantıları onardım, fotoğrafların yarısını yeniden yüklemek zorunda kaldım. İki hafta boyunca uykusuz kaldım ama değdi. Burası artık tam istediğim gibi: sade, hızlı, göz yormayan bir yer.
+Sana da aynı şey olduysa ilk kural şu: paylaşılan bir dalda tarihi yeniden yazma. `reset` + `push --force` kombinasyonu, arkadaşlarının yerel deposunu senin geçmişinle uyuşmaz hale getirir; bir sonraki pull'da işler iyice karışır.
 
-Yazılarımın hepsi duruyor, hiçbirini silmeye kıyamadım. Yorumlarınızı da taşıdım; o eski tartışmaları kaybetmek istemedim. Belki adres değişti ama anlatma isteğim aynı. Yeni bir defterin ilk sayfasına yazmak gibi hissediyorum şu an. Hoş geldiniz, çayınızı alın, oturun; anlatacak çok şey var.
+Onun yerine revert kullanıyorum. `git revert <commit-hash>` komutu, o commit'in yaptığı değişiklikleri tersine çeviren yeni bir commit üretir. Geçmiş silinmez, üzerine eklenir; herkes için tutarlı kalır. Hash'i bulmak için `git log --oneline -5` yeterli. Son commit'i geri almak istiyorsan `git revert HEAD` de olur. Editör açıldığında mesajı düzenleyip kaydediyorum, ardından `git push origin main`.
+
+Geri aldığın şey bir merge commit'iyse `-m 1` parametresini eklemen gerekiyor, yoksa Git hangi ebeveyni esas alacağını bilemez: `git revert -m 1 <hash>`.
+
+Peki gerçekten geçmişi temizlemek zorundaysan? O zaman önce ekiple konuş, dal korumasını geçici olarak kaldır, `git reset --hard <hash>` sonrası `git push --force-with-lease` kullan. `--force-with-lease`, sen fetch ettikten sonra başkası push yaptıysa işlemi durdurur; körlemesine ezmez.
+
+Bir de şu detayı atlamayalım: revert ettiğin değişikliği sonra tekrar devreye almak istersen, aynı commit'i yeniden merge etmek işe yaramaz. Revert commit'ini revert etmen gerekir.
+
+Son olarak, main'e doğrudan push'u engellemeyi ertesi gün ayarladım. Sen de bugün ayarla.

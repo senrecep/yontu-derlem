@@ -1,11 +1,7 @@
-Geçen yılın bu haftası, masamda soğumuş bir kahveyle oturmuş, "acaba yanlış yerde miyim" diye düşünüyordum. Bugün aynı masadayım, kahve yine soğuk ama kafam biraz daha net.
+Unity'yi ilk açtığımda yaptığım şey, sahneye bir küp atıp onu klavyeyle gezdirmeye çalışmak olmuştu. O acemi betik hâlâ aklımda. Sana da aynı yerden başlamanı öneririm, çünkü basit bir hareket betiği Unity'nin çalışma mantığını kavramak için harika bir başlangıç.
 
-Bu yıl bana en çok yarayan şey, çok çalışmak değil, doğru şeyi çalışmak oldu. Aylarca kimsenin açmadığı bir raporu hazırlamaya ne kadar emek verdiğimi hatırlıyorum. Kimse sormadı, kimse kullanmadı. O gün öğrendim: emeğin değeri, onu isteyen biri varsa var. Artık bir işe başlamadan önce "bunu kim, ne için kullanacak?" diye soruyorum. Basit ama beni çok zaman kaybından kurtardı.
+Önce sahneye bir küp ekleyelim: GameObject > 3D Object > Cube. Ardından Project penceresinde sağ tıklayıp Create > C# Script seç ve dosyaya Hareket adını ver. Betiği küpün üzerine sürüklemeyi sakın unutma; component olarak eklenmezse kod hiç çalışmaz. İçine şunu yazıyorum:
 
-İkinci ders, "bilmiyorum" demenin utanılacak bir şey olmadığı. Yıllarca toplantılarda anlamadığım şeylere kafa salladım. Sonra bir gün, herkesin sustuğu bir anda sordum. Meğer odadaki yarısı da anlamamış. Şimdi ekipte en çok soru soran kişi benim ve bundan utanmıyorum.
+Update metodunu Unity her karede çağırır, ben de girdiyi tam burada okurum. Input.GetAxis("Horizontal") A/D ve ok tuşlarından, "Vertical" ise W/S'den -1 ile 1 arasında bir değer döndürür. Bu değerleri bir Vector3 içinde birleştirip Translate ile nesneyi kaydırıyorum. Buradaki Time.deltaTime çok önemli: onsuz hareketin kare hızına bağlı olur, güçlü bir bilgisayarda küp uçar gider. deltaTime sayesinde saniyede kaç birim yol alacağını söylemiş olursun. hiz değişkenini public bıraktığım için Inspector'dan istediğin gibi ayarlayabilirsin; Play modunda 3 ile 10 arasında değerler deneyip farkı gör.
 
-Bir de hayır demeyi öğrendim, gerçi hâlâ kekeleyerek söylüyorum. Mart ayında üç projeyi birden üstlenip nisanı uykusuz geçirdim. O haftalarda kendime söz verdim: takvimimde yer yoksa, niyetim ne kadar iyi olursa olsun cevap hayır. İki kere bozdum sözü, ama üç kere de tuttum.
-
-Zam alamadım, terfi de gelmedi. Ama yılın sonunda iki şeyi beceriyorum: işimi daha hızlı bitiriyorum ve akşam yedi buçukta bilgisayarı kapatabiliyorum. Kulağa küçük geliyor ama bana kocaman. Kariyer dediğim şeyin unvandan çok gündelik hayatımın kalitesi olduğunu bu yıl anladım.
-
-Gelecek yıl için büyük hedefler yazmayacağım. Sadece üç şey: daha az toplantı, daha çok yazmak ve bir kişiye gerçekten mentorluk yapmak. Bakalım, seneye aynı masada bunu okuyunca yüzüm kızacak mı.
+Küpün zeminde kalmasını istiyorsan y eksenini sıfırda tuttuğuma dikkat et. Fizikle etkileşim kuracaksan Translate yerine Rigidbody kullanmanı öneririm, yoksa nesne duvarların içinden geçebilir. Bir de not: projede yeni Input System paketini etkinleştirdiysen Input.GetAxis hata verir; Player Settings'teki Active Input Handling'i Both yaparsan bu betik sorunsuz çalışır. Şimdi kaydet, Unity'ye dön ve Play'e bas.

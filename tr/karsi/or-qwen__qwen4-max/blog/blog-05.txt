@@ -1,7 +1,9 @@
-Kürk Mantolu Madonna'yı ilk kez okuduğumda, hayatımda her şey yolunda görünüyordu ama içimde bir şey eksikti. Kitabı bir çırpıda bitirdim, sonra kapağını kapatıp uzun süre oturdum. Raif Efendi'nin o sessizliği bana tanıdık geldi; insanın içinde koca bir dünya taşıyıp kimseye gösterememesi ne acı bir şey.
+Bir projeye başlarken ilk sorduğum sorulardan biri şu: veritabanına gerçekten bir ORM üzerinden mi erişmek istiyorum? Yıllarca bu soruyu sormadım, refleks gibi Entity Framework ya da Hibernate ekledim. Sonra bir raporda üç satır SQL için kırk satır LINQ yazdığımı fark edince durup düşündüm.
 
-Sabahattin Ali'nin cümleleri bağırmıyor. Sadece anlatıyor, ama anlatırken içinize bir şey yerleştiriyor. Berlin'de geçen o kısacık mutluluğun ardından gelen sessizlik, kitabın en gürültülü yeri gibi geliyor bana. Okurken insan istemeden kendi suskunluklarını sayıyor.
+ORM'in kazandırdıklarını küçümsemiyorum. Nesne modeliyle veritabanı arasındaki eşlemeyi elle yazmaktan kurtarıyor, migration'ları düzenli tutuyor, SQL injection riskini büyük ölçüde azaltıyor. Şema değişikliklerini kod incelemesinde görmek de cabası. Ekip kalabalıksa ve iş kuralları hızla değişiyorsa, bana göre hâlâ en makul varsayılan seçim.
 
-Aradan yıllar geçti, geçenlerde yeniden okudum. Bu kez Raif'e değil, kendime kızdım: söylemediğim şeyler, ertelediğim konuşmalar, "nasıl olsa sonra" dediğim her şey için.
+Ama her proje bu profile uymuyor. Küçük bir mikro serviste tablo sayısı üçse, ağır bir ORM bana gereksiz bir soyutlama katmanı gibi geliyor. Raporlama ve toplu veri işleme tarafında ise işler daha net: karmaşık join'ler, pencere fonksiyonları, CTE'ler... Bunları ORM üzerinden ifade etmeye çalışırken hem okunabilirliği hem performansı kaybediyorum. Böyle yerlerde ham SQL'i bir repository'nin arkasına saklıyorum; çağıran kod yine temiz kalıyor.
 
-Sanırım sevdiğim kitaplar böyle oluyor; beni baştan aşağı değiştirmiyorlar ama kendime biraz daha dürüst bakmamı sağlıyorlar. Rafımda hep aynı yerde duruyor, sırtı biraz yıpranmış, sayfaları sararmış. Biri ödünç istediğinde içim biraz burkuluyor, itiraf edeyim.
+Dikkat ettiğim bir tuzak da şu: ORM kullanmak SQL bilmemek anlamına gelmiyor. N+1 sorgularını, beklenmedik lazy load'ları ve transaction sınırlarını ancak üretilen sorguyu okuyabiliyorsan yakalıyorsun. Bu yüzden hangi yolu seçersem seçeyim, sorgu loglarını açık tutuyorum.
+
+Sana önerim net: ORM'i bir zorunluluk değil, bir araç olarak gör. Karmaşıklığın nerede olduğunu belirle; iş mantığında mı, sorgularda mı? Cevap, hangi katmanın ince kalması gerektiğini söyler. Hibrit gitmekten de korkma; ben en sağlıklı sonuçları çoğu zaman orada alıyorum.

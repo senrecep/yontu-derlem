@@ -1,13 +1,9 @@
-Üç yıldır kullandığım bir kütüphanenin dokümantasyonunda küçücük bir hata vardı. Her karşılaştığımda içimden "bir gün düzeltirim" der, sonra sekmeyi kapatırdım. O bir gün geçen salı geldi.
+Bir zamanlar "her kategorinin en pahalı üç ürününü getir" gibi istekleri alt sorgularla, hatta uygulama tarafında döngülerle çözdüğümü hatırlıyorum. Pencere fonksiyonlarıyla tanıştıktan sonra bu tür işleri tek sorguda yapıyorum ve sana da aynı yolu öneriyorum.
 
-Aslında kod yazmaya hiç niyetim yoktu. Sadece örnek kullanımda yanlış parametre adı geçiyordu ve ben o hataya düşüp yarım saatimi kaybetmiştim. Sinirle "fork" düğmesine tıkladım. Sonra elim ayağım birbirine dolaştı: ya yanlış bir şey yaparsam? Ya herkes bana gülerse? CONTRIBUTING dosyasını üç kez okudum, sanki içinde "acemi kabul edilmez" yazan gizli bir madde arıyormuşum gibi.
+ROW_NUMBER, sonuç kümesindeki her satıra birden başlayan kesintisiz bir numara verir. Numarayı neye göre vereceğini OVER içinde söylüyorsun: ORDER BY sıralamayı, PARTITION BY ise numaraların nerede baştan başlayacağını belirler. GROUP BY'dan farkı şu: satırları birleştirmez, hepsini olduğu gibi bırakır, yanına yalnızca bir kolon ekler. Tek kısıt, bu numarayı doğrudan WHERE içinde kullanamaman; o yüzden sorguyu bir CTE'ye ya da alt sorguya sarıyorum:
 
-Branch adı ne olsun? On dakika bunu düşündüğümü söylemek utanç verici ama gerçek. Commit mesajını da İngilizce gramer açısından iki kez kontrol ettim. Sonunda gönderdim.
+Dikkat etmen gereken nokta eşitlikler. İki ürünün fiyatı aynıysa ROW_NUMBER yine de farklı numaralar üretir ve hangisinin önce geleceği belirsizdir. Bu yüzden ORDER BY'ın sonuna id gibi benzersiz bir kolon eklemeyi alışkanlık haline getirdim; yoksa aynı sorgu iki çalıştırmada farklı sonuç döndürebilir. Eşitlerin aynı sırayı paylaşmasını istiyorsan RANK (arada boşluk bırakır) veya DENSE_RANK (boşluk bırakmaz) tercih et.
 
-Pull request'i açtığım an kalbim tuhaf bir şekilde hızlandı. Bir cümlelik değişiklik için. Alt tarafı bir kelime.
+Bu kalıbı sadece "ilk N" için kullanmıyorum. Tekrarlanan kayıtları temizlerken de aynı numaralandırmayı kurup sira = 1 olanı tutuyorum. Kullanıcı başına en son siparişi bulmak, her cihazın en güncel ölçümünü seçmek gibi işler de aynı şablonla çözülüyor.
 
-Ertesi sabah bildirimi gördüm. Projenin sahibi, yüzü bile görünmeyen bir profil fotoğrafıyla, "Good catch, thanks!" yazmıştı. Hepsi bu. Üç kelime ve bir ünlem. Ama ben o bildirimin ekran görüntüsünü alıp arkadaşıma attım, "bak" diye.
-
-Şimdi anlıyorum ki açık kaynak, dâhilerin birbirine kod attığı uzak bir gezegen değilmiş. Çoğunlukla benim gibi, bir hataya sinirlenip yarım saatini kaybetmiş insanlarmış. Ve o kapıyı açmak için kimseden izin almak gerekmiyormuş; sadece biraz utanmayı göze almak yeterliymiş.
-
-Sizin de aylardır açık duran böyle bir sekmeniz varsa, kapatmayın.
+Son bir not: (kategori_id, fiyat DESC) gibi uygun bir indeks varsa veritabanı sıralama adımını atlayabiliyor. Filtrelerini de mümkün olduğunca CTE'nin içine taşı; tüm tabloyu numaralandırıp sonra elemek, büyük tablolarda gereksiz maliyet demek.

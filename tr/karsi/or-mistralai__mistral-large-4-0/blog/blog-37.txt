@@ -1,11 +1,21 @@
-Son bir buçuk yıldır podcastler hayatımın vazgeçilmezi oldu, diyebilirim. Sabah metroda işe giderken, akşam mutfakta bulaşık yıkarken, spor yaparken ya da yatmadan önce yorgana sarınıp uzanırken... Kulaklığım neredeyse hiç çıkmıyor. Bu küçük radyo programları benim için hem bilgi kaynağı hem de günün stresini atmak için bir kaçış alanı artık.
+Sunucundaki verilerin ne kadar değerli olduğunu ancak bir gün her şeyin gittiğinde anlıyorsun. Ben de öyle öğrendim; bir sabah uyandığımda veritabanımın boş olduğunu görünce. O yüzden sana bugünden itibaren her gece uyumadan önce düşünmen gereken tek şeyi anlatayım: otomatik günlük yedek almak.
 
-En çok dinlediğim podcastlerden biri gazeteci Merve'nin hazırladığı 'Kahve Kokusu'. Her bölümünde farklı bir konuyu o kadar samimi ve içten anlatıyor ki sanki kahve içerken sohbet ediyormuşuz gibi hissediyorum. Özellikle teknoloji, edebiyat ve günlük hayat üzerine olan bölümleri beni hep ilgilendiriyor. Bir saatten fazla süren bölümleri bile fark etmeden dinliyorum.
+Önce basit ama etkili bir Bash betiği yazalım. Terminalde backup.sh adında bir dosya oluştur ve içine şu kodları yapıştır:
 
-Bir diğeri de İngilizce öğrenmeye çalıştığım için takip ettiğim 'Daily English' podcasti. Orada ana dili İngilizce olanların doğal konuşmalarını dinlemek hem telaffuzumu geliştirmeme yarıyor hem de farklı aksanları, deyimleri tanımamı sağlıyor. Artık sokakta yabancı biriyle karşılaşınca daha az çekingen hissediyorum.
+#!/bin/bash
+TARIH=$(date +%Y-%m-%d)
+YEDEK_DIZINI="/yedekler"
+KAYNAK_DIZINI="/var/www/html"
+mkdir -p $YEDEK_DIZINI
+tar -czf $YEDEK_DIZINI/yedek-$TARIH.tar.gz $KAYNAK_DIZINI
+find $YEDEK_DIZINI -type f -mtime +7 -delete
 
-Son zamanlarda tarih üzerine olan 'Geçmişten Günümüze' adlı bir podcast de keşfettim. Orada antik çağlardan günümüze kadar farklı medeniyetleri anlatıyorlar. Tarih derslerinde sıkıcı gelen konular podcast formatında dinleyince ne kadar ilginç olduğunu fark ediyorum.
+Burada tar komutu ile sıkıştırma yapıyor, dosya adına tarih damgası ekliyor ve yedi günden eski yedekleri otomatik silerek diskin zamanla dolmasını engelliyoruz. Betiği çalıştırılabilir yapmayı unutma: chmod +x backup.sh komutunu ver. Ardından ./backup.sh yazarak hemen elle çalıştır ve yedek klasöründe dosyanın oluşup oluşmadığını kontrol et. Hata varsa terminalde göreceksin. Her şey yolunda görünüyorsa, şimdi otomasyon kısmına geçebiliriz.
 
-Spor tutkunu biri olarak haftalık futbol analizlerini de kaçırmıyorum. Maç izleyemediğim yoğun günlerde bile o haftanın nabzını, transfer haberlerini ve taktiksel gelişmeleri oradan öğrenebiliyorum.
+Şimdi asıl önemli kısma geldik: cron. Bu, Linux'un zamanlanmış görev yöneticisi. Terminale crontab -e yazarak kullanıcının zamanlanmış görevler dosyasını aç. Dosyanın en altına şu satırı ekle:
 
-Bazen de sadece arka plan müziği gibi dinlediğim komedi podcastleri var. İki saatlik yolculuklarda kahkaha atmak, günün stresini gerçekten unutmama yarıyor. Siz de podcast dinliyor musunuz? En sevdiğiniz hangisi, bana da önerir misiniz?
+0 3 * * * /home/kullanici/backup.sh >> /var/log/backup.log 2>&1
+
+Bu satır, her gece saat 03:00'te betiğinin otomatik çalışmasını sağlar ve tüm çıktıları ile olası hataları backup.log dosyasına yönlendirir. Saat 03:00 ideal çünkü sunucu genellikle o saatlerde en az yoğun olur. crontab -l komutuyla görevin doğru eklendiğinden emin ol.
+
+Ertesi sabah uyandığında log dosyasını tail -f /var/log/backup.log ile kontrol et ve /yedekler klasöründe yeni tarihli dosyanın oluştuğunu gör. Artık manuel yedek almayı unutma derdi kalmadı. Ama unutma, yedeklerini farklı bir fiziksel konumda veya bulutta da sakla; aynı diskte duran yedek, gerçek bir felaket anında işine yaramaz.

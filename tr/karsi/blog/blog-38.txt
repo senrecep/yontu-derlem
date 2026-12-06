@@ -1,9 +1,13 @@
-Her şey bir sabah, mutfağın ışığını kapatmayı unutup işe gittiğimi fark etmemle başladı. Akşam eve döndüğümde yanan lambaya bakarken kendime şunu sordum: Bunu neden hâlâ elle yapıyorum?
+Birkaç yıl önce çalıştığım bir ekipte, monolitimizin "artık sürdürülemez hâle geldiğine" karar verdik. Toplantı odasında beyaz tahtaya kutular çizdik, oklar ekledik, her kutuya havalı bir isim verdik. Altı ay sonra elimizde on iki servis, üç farklı mesaj kuyruğu vardı. Bir de kimsenin tam olarak anlamadığı, dağıtık bir hata ayıklama kâbusu. Ürün ise eskisinden daha yavaş gelişiyordu.
 
-O hafta sonu çekmecede tozlanan eski bir Raspberry Pi'yi çıkardım ve Home Assistant kurdum. İlk denemede tabii ki hiçbir şey çalışmadı. Ağ ayarlarıyla boğuşurken gecenin ikisini ettim, bir ara her şeyi bırakmayı bile düşündüm. Ama o ilk lamba telefonumdan yandığında hissettiğim sevinci anlatamam; çocuk gibi odada zıpladım.
+Bu yazıyı o dönemden aldığım dersleri paylaşmak için yazıyorum, çünkü aynı hatayı yapan ekipleri hâlâ sık sık görüyorum.
 
-Sonrası çorap söküğü gibi geldi. Önce birkaç ucuz Zigbee sensörü aldım. Şimdi banyonun nemi artınca fan kendiliğinden çalışıyor, gün batarken salonun ışıkları yavaşça açılıyor, ben evden çıkınca kombi kendini kısıyor. Elektrik faturasında küçük ama gurur verici bir düşüş bile oldu.
+Önce kendinize şunu sorun: Asıl sorununuz gerçekten mimari mi? Bizim derdimiz kodun tek parça olması değildi. Sorun, modüller arasındaki sınırların bulanık olmasıydı. Kötü ayrılmış bir monoliti mikroservislere bölerseniz iyi ayrılmış bir sistem elde etmezsiniz. Ağ üzerinden konuşan, kötü ayrılmış bir monolit elde edersiniz. Karmaşa aynı kalır, üstüne bir de gecikme ve tutarsızlık eklenir.
 
-Tabii her şey pürüzsüz değil. Bir keresinde yazdığım hatalı bir otomasyon yüzünden gece üçte bütün ışıklar yandı. Ev arkadaşım bunu hâlâ yüzüme vuruyor.
+İkincisi, mikroservislerin gizli bir faturası var. Her servis kendi dağıtım hattını, izleme panosunu, log düzenini ve sürüm yönetimini ister. Servisler arası iletişim koptuğunda ne olacağını düşünmek zorundasınız. Veri tutarlılığını artık tek bir veritabanı işlemi garanti etmiyor. Bunları yönetecek operasyonel olgunluğunuz yoksa kazandığınız esneklik kısa sürede yüke dönüşür.
 
-Yine de en sevdiğim kısım, evin bana göre şekillenmesi. Hazır bir sistem almak yerine her parçayı kendim kurmak, bir şeyi gerçekten anlamanın en keyifli yolu oldu. Şimdi sırada perdeler var.
+Üçüncüsü, ekip yapınıza bakın. Mikroservisler en çok, bağımsız çalışması gereken birden fazla ekip olduğunda işe yarar. Beş kişilik bir ekip on servisi yönetmeye çalışırsa herkes her şeyden sorumlu olur. Ama kimse hiçbir şeye tam olarak hâkim olamaz.
+
+Peki ne yapmalı? Benim önerim, önce monolitin içinde düzen kurmanız. Modülleri net sınırlarla ayırın. Aralarındaki bağımlılıkları açık arayüzler üzerinden kurun. Her modülün kendi verisi olsun. Bu disiplini kazandığınızda, gerçekten ayrılması gereken parça zaten kendini belli eder. Bu, ölçeklenme ihtiyacı farklı olan bir ödeme modülü olabilir. Çok sık değişen bir bildirim sistemi de olabilir. Önce o parçayı ayırın ve bu süreçten öğrenin. Sonra bir sonrakine geçin.
+
+Mikroservis bir hedef değil, bir araç. Ona aceleyle değil, gerçekten ihtiyaç duyduğunuzda başvurmalısınız. Bugün elinizdeki monolit sandığınız kadar kötü olmayabilir. Belki sadece biraz özen bekliyordur.

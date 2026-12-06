@@ -1,9 +1,11 @@
-Kararı verdiğim anı hatırlıyorum: salı akşamı, korna sesleri yüzünden telefonda annemin dediklerini üç kez tekrarlatmıştım. Camı kapattım, perdeyi çektim, olmadı. Şehrin gürültüsü artık kulağıma değil, göğsüme yerleşiyordu.
+Bir butonun üzerine geldiğinde hafifçe yükselmesi, gölgesinin belirginleşmesi... Küçük bir detay gibi görünür ama arayüzü ucuz mu yoksa özenli mi hissettirdiğini belirleyen şey çoğu zaman tam olarak bu. Ben ilk kez fark ettiğimde sırf bu yüzden saatlerce butonlarla oynamıştım. Sana da aynı keyfi yaşatmak istiyorum.
 
-On bir yıl bu şehirde yaşadım. İlk işimi burada buldum, ilk kalp kırıklığımı burada atlattım, sabaha karşı açık olan tek çorbacıyı ezbere biliyorum. Ama son bir yıldır eve dönerken kendimi bir yere sığınmış gibi değil, bir yere kapatılmış gibi hissediyordum.
+İşi yapan sihirli kelime `transition`. Mantığı çok basit: `:hover` içinde butonun son halini tanımlıyorsun, `transition` ise tarayıcıya "bu değişimi anında değil, belirtilen süre boyunca yumuşatarak yap" diyor. Sen iki durumu yazıyorsun, aradaki kareleri tarayıcı çiziyor.
 
-Küçük bir ilçeye, denizden iki sokak içeride bir eve taşınıyorum. Bahçesinde limon ağacı varmış; ev sahibi telefonda bunu üç kez söyledi, sanki en büyük kozu oymuş. Haklı da. Kira yarıya indi, mutfak iki kat büyüdü. Sabahları kuş sesiyle uyanacağım diye umuyorum; şu an alarm ve komşunun matkabı var. İnternet yavaşmış, buna hazırlıklı olmalıyım.
+Kodda üç ayrıntıya bilerek dikkat ettim. Önce `transition: all` yazmadım; çünkü "all" demek, ileride eklediğin her özelliği — istemedikler dahil — animasyona sokmak demek. Neyi hareket ettireceğini tek tek söylemek hem daha öngörülebilir hem de daha hızlı. İkincisi, `transform` seçtim. `transform` ve `opacity` compositor katmanında çalıştığı için layout'u tetiklemez; `width`, `height` veya `left` değiştirirsen her karede yeniden hesaplama yapılır ve o güzel efekt düşük donanımda takılmaya başlar. Üçüncüsü, süreyi 200 ms civarında tuttum. 100 ms altı fark edilmiyor, 400 ms üstü ise arayüzü ağır hissettiriyor.
 
-Korkmuyor desem yalan olur. Arkadaşlarım "sen orada ne yapacaksın?" diye soruyor, gülüp geçiyorum çünkü cevap verecek kadar emin değilim henüz. Belki sıkılacağım, belki altı ay sonra geri dönerim. Ama ilk kez bir karar, kaybetme ihtimalinden çok kazanma ihtimaliyle ilgili geliyor bana.
+Peki `transition` yetmediği zaman? Fare üzerindeyken sürekli tekrar eden bir şey istiyorsan — mesela dikkat çekmek için nabız gibi atan bir halka — `@keyframes` ile bir `animation` tanımlayıp `:hover` içinde devreye sokuyorum. Kural şu: tek seferlik A'dan B'ye değişimlerde `transition`, döngüsel veya çok adımlı hareketlerde `animation`. Bu ayrımı kafanda netleştirince hangi aracı seçeceğin konusunda hiç tereddüt etmiyorsun.
 
-Kamyon cumartesi geliyor. Kahve makinesini en üste koyacağım.
+Son olarak iki şeyi asla atlamıyorum. `:hover` efektinin aynısını `:focus-visible` için de yazıyorum, yoksa klavyeyle gezen kullanıcı hiçbir geri bildirim almıyor. Ve `prefers-reduced-motion: reduce` sorgusuyla hareketleri kapatıyorum; bazı insanlar için bu animasyonlar gerçekten rahatsız edici olabiliyor. Beş satırlık bir jest, ama erişilebilirlik açısından değeri büyük.
+
+Küçük bir dokunuş, ama kullanıcının arayüzde kendini evinde hissetmesini sağlayan şeylerin başında geliyor.

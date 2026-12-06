@@ -1,9 +1,17 @@
-Bon Iver'ın *For Emma, Forever Ago*'sunu ilk dinlediğimde ne düşündüğümü hatırlamıyorum bile. Sanırım hiçbir şey düşünmedim. Kulaklığı taktım, otobüste cam kenarına yaslandım ve bir süre sadece dışarıyı izledim.
+Bir sorgu yavaşladığında eskiden refleks olarak indeks eklerdim. Bazen işe yarardı, bazen hiçbir şey değişmezdi ve nedenini bilmezdim. Artık ters sırayla çalışıyorum: önce sorgu planına bakıyorum, indeksi ondan sonra yazıyorum. Sana da aynı sırayı öneririm.
 
-Sonradan öğrendim ki adam bütün albümü kışın, ormanın ortasında bir kulübede, tek başına kaydetmiş. Bunu duyunca her şey oturdu yerine. O boğuk gitar, o çatlayan ses, arka planda kalan tuhaf uğultu... Hepsi bir odanın içinde gerçekten var olmuş şeyler gibi. Stüdyoda cilalanmış bir kayıt değil bu; birinin üstüne sinmiş bir kış.
+Planı görmek için SSMS'te Ctrl+M'ye basıp (Include Actual Execution Plan) sorguyu çalıştırıyorum. Planı sağdan sola okuyorum; veri oradan akar. Operatörlerin üzerindeki yüzdeler tahmine dayalıdır, o yüzden onlara fazla güvenmiyorum. Beni asıl ilgilendiren operatörün adı, Estimated Rows ile Actual Rows arasındaki fark ve okların kalınlığı. Tahminle gerçek arasında büyük uçurum varsa sorun genellikle istatistiklerde ya da indeksin kendisindedir.
 
-"Flume"u ilk kez gece yürürken dinlemiştim. Sesin katman katman üst üste bindiği yerde adımlarım kendiliğinden yavaşladı, sokak lambalarının altından geçerken üşüdüğümü fark ettim. "Skinny Love"ı ise hâlâ zorlanmadan dinleyemiyorum; şarkının ortasında sesi kırıldığı yerde ben de her seferinde bir şeyleri hatırlıyorum.
+Clustered Index Scan görüyorsam SQL Server tabloyu baştan sona taramış demektir. Küçük tablolarda bu tamamen normaldir, hattaseek'ten ucuz olabilir. Ama milyonlarca satırlık bir tabloda WHERE ile birkaç satır arıyorsam, bu bana indeks eksikliğini söyler. Index Seek ise aradığım şey: B-tree'de doğrudan ilgili aralığa inilmiş.
 
-Albümün en sevdiğim yanı, nasıl bittiğini belli etmemesi. "re: Stacks" öyle sessizce dağılıyor ki bittiğini fark etmiyorum bile. Hep bir süre daha oturuyorum, telefon elimde, hiçbir şey yapmadan.
+İndeksi yazarken WHERE, JOIN ve ORDER BY'da geçen kolonlara bakıyorum. Eşitlikle filtrelediğim kolonu anahtarın başına, aralık olarak filtrelediğimi sonuna koyuyorum. SELECT'te dönen ama filtrede kullanılmayan kolonları da INCLUDE ile ekliyorum:
 
-Kış gelince yeniden açıyorum. Bu yüzden kimseye "çok güzel" diye öneremiyorum; sadece "kışın dinle" diyorum. Bazı albümler dinlenmiyor, ziyaret ediliyor.
+CREATE NONCLUSTERED INDEX IX_Orders_CustomerId_OrderDate
+ON dbo.Orders (CustomerId, OrderDate)
+INCLUDE (TotalAmount, Status);
+
+Buradaki INCLUDE önemli. Onu atladığımda planda Key Lookup görüyorum: SQL Server indekste satırı buluyor, kalan kolonlar için clustered indekse geri dönüyor. Satır sayısı azsa sorun değil, ama on binlerce satırda bu gidiş-dönüş sorguyu öldürüyor. Key Lookup'ı görünce ya INCLUDE listesini genişletiyorum ya da gerçekten o kolonlara ihtiyacım olup olmadığını sorguluyorum.
+
+Sonra ölçüyorum. SET STATISTICS IO ON ile logical reads değerini indeks öncesi ve sonrası karşılaştırıyorum; süre değişken olabilir ama okunan sayfa sayısı yalan söylemez.
+
+Son bir uyarı: her sorguya indeks eklemek bir çözüm değil. Her indeks INSERT, UPDATE ve DELETE'i yavaşlatır, yer kaplar, bakım ister. sys.dm_db_index_usage_stats'tan hiç okunmayan indeksleri düzenli olarak temizliyorum. Az sayıda, iyi tasarlanmış indeks; çok sayıda rastgele indeksten her zaman daha iyidir.

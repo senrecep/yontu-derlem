@@ -1,7 +1,9 @@
-Geçen hafta annemin dolabının üst rafında unutulmuş bir ayakkabı kutusu buldum. İçi tıka basa fotoğraf doluydu: sararmış kenarlar, arkasına kurşun kalemle yazılmış tarihler, kime ait olduğunu hatırlamadığım düğün kareleri. O an karar verdim, bunları kaybolmadan dijitale aktaracaktım.
+Geçen hafta bir üniversitenin bilgisayar mühendisliği bölümünde Git üzerine bir seminer verdim. Salona girdiğimde yaklaşık seksen öğrenci vardı. İlk sorum basitti: "Kaçınız projelerini 'final_son_gercekten_son.zip' gibi dosyalarla sakladı?" Neredeyse herkes gülerek el kaldırdı. İşte o an anlatacağım şeyin neden önemli olduğunu herkes anlamıştı.
 
-İlk akşam telefonla çekmeyi denedim ama yansımalar her şeyi mahvetti. Sonunda eski bir tarayıcının tozunu alıp masaya kurdum. Fotoğrafları tek tek yerleştirmek sabır istiyor, itiraf edeyim. Ama bir yandan da tuhaf bir huzur veriyor. Çay demleniyor, tarayıcı vızıldıyor, ben de geçmişle sohbet ediyorum.
+Seminere komutlarla değil, bir hikâyeyle başladım. Git'i bir zaman makinesi gibi düşünmelerini istedim: her commit, geri dönebileceğin bir an. Ardından terminali açtık ve birlikte küçük bir depo oluşturduk. init, add ve commit üçlüsünü yazarken bazı yüzlerde kafa karışıklığı gördüm. Buna hiç şaşırmadım, çünkü ben de ilk başta aynı yerden geçmiştim.
 
-En çok dedemin gençlik fotoğrafına takıldım. Bıyıkları, yana yatırılmış şapkası… Babama ne kadar da benziyormuş! Annemin çocukluk fotoğraflarını görünce de kahkahayı bastım. Dosyaları yıllara göre klasörledim, arkalarındaki notları da dosya adlarına ekledim.
+Asıl eğlence branch konusunda başladı. İki gönüllüyü sahneye çağırdım ve aynı dosyanın aynı satırını farklı şekilde değiştirmelerini istedim. Sonra merge ettik ve o meşhur çakışma ekrana düştü. Salonda bir "eyvah" sesi yükseldi. Oysa conflict bir hata değil, Git'in size "burada karar vermen gerekiyor" demesidir. Çakışmayı birlikte çözünce gerginlik yerini rahatlamaya bıraktı.
 
-Şimdi yarısını bitirdim. Hedefim bayramda herkese birer USB bellek hediye etmek. Bakalım annem ilk hangi fotoğrafa gülecek, hangisinde gözleri dolacak. Belki de en güzel hediye, unuttuğumuz anıları yeniden hatırlamaktır.
+Salondakilere verdiğim tavsiyeyi size de vereyim: Git'i ezberlemeye çalışmayın, deneyin. Bir deneme deposu açın, bilerek bozun, sonra geri almaya çalışın. Özellikle reflog'un hayat kurtardığını bir kez gördüğünüzde korkunuz azalacak. Hata yapmaktan çekinmeyin, Git tam da bunun için var.
+
+Seminer bittiğinde birkaç öğrenci yanıma gelip ilk pull request'lerini nasıl açacaklarını sordu. Bir öğrenci de akşam GitHub profilinin bağlantısını e-postayla gönderdi. Benim için en güzel geri bildirim buydu. Siz de projelerinizi hâlâ zip dosyalarıyla saklıyorsanız, bugün ilk commit'inizi atmak için harika bir gün.

@@ -1,9 +1,15 @@
-Sekiz hafta boyunca cumartesilerimi feda ettiğime söylenip duruyordum; meğer kendime iyilik yapmışım. Dün kursun sonunda sertifikamı aldım. Elimdeki şey aslında A4 boyutunda, üstünde adımın yazdığı, kenarları süslü bir kâğıt. Yine de buzdolabına asarken gülümseyip durdum.
+İlk ciddi projemde tasarımı masaüstünde bitirip sonra telefona uydurmaya çalışmıştım. Sonuç, dosyanın dibine eklenmiş yüzlerce satırlık `max-width` yaması oldu. O günden sonra sırayı tersine çevirdim: önce küçük ekran, sonra genişleyen düzen. Sana da bunu öneririm, çünkü işin en zor kısmı neyi ekleyeceğine değil, neyi çıkaracağına karar vermek.
 
-Kayıt olurken içimde o bildik ses vardı: "Şimdi mi sırası, beceremezsen bırakırsın, boşuna para." İlk derste makineyi otomatik moddan çıkaramadığımı hatırlıyorum. Hocam kadrajıma bakıp "Burada ne anlatmak istiyorsun?" diye sorduğunda cevap veremedim. O soru bir hafta boyunca peşimi bırakmadı.
+Yaklaşımın adı mobil öncelikli. Temel stilleri tek sütunlu, akışkan ve dokunmatik dostu yazıyorum; medya sorgularını yalnızca alan genişledikçe devreye giren eklemeler için kullanıyorum:
 
-Sonra yavaş yavaş bir şeyler oldu. Sınıfta ellisinde ilk kez eline makine alan bir abla vardı; onun heyecanı bana şikâyet etme payı bırakmadı. Sabahları işe giderken ışığın apartman aralarından nasıl süzüldüğünü fark etmeye başladım. Otobüs camında yansıyan yüzleri, çay bardağının kenarındaki buğuyu çektim. Çoğu kötüydü, silip attım. Ama aralarından üç beş kare kaldı ve onlara bakınca "bunu ben gördüm" dedim.
+HTML tarafında viewport meta etiketini de unutma; o olmadan sorguların telefonda hiç tetiklenmez.
 
-Sertifika bana fotoğrafçı olduğumu söylemiyor; öyle olmadığımı zaten biliyorum. Söylediği şey çok daha basit: başladığın bir şeyi bitirdin. Sekiz cumartesi, bir sürü berbat deneme ve pes etmemiş bir hâl. Kâğıt bunun makbuzu sadece. Kimse bana bakıp iş teklif etmeyecek, gururum da öyle bir beklentiye girmiyor.
+Dikkat ettiğim nokta şu: kırılma noktalarını cihaz modellerine göre değil, içeriğe göre seçiyorum. Tarayıcı penceresini yavaşça genişletiyorum; satır uzunluğu okunmaz hale geldiğinde ya da kartlar arasındaki boşluk gülünç göründüğünde tam orada bir sorgu ekliyorum. `em` birimi kullanıyorum ki kullanıcı yazı tipini büyüttüğünde düzen de onunla birlikte uyum sağlasın.
 
-Şimdi akşam saatlerinde verilen başka bir kursun sayfasına bakıyorum. İçimdeki ses yine konuşuyor ama artık onu tanıyorum, ne dediğini de biliyorum. Bir kâğıt daha asarım buzdolabına; asıl mesele o kâğıda gelene kadar geçen yolda kendime ne kattığım.
+Bir de medya sorgularının yalnızca genişlikten ibaret olmadığını hatırlatmak isterim. `hover: none` ile dokunmatik cihazlarda hover'a bağlı arayüzleri sadeleştiriyor, `prefers-reduced-motion: reduce` ile animasyonları kapatıyor, `prefers-color-scheme` ile koyu temayı destekliyorum. Bunlar küçük dokunuşlar ama siteni kullanan kişinin deneyimini doğrudan etkiliyor.
+
+Yine de her sorunu medya sorgusuyla çözmeni önermem. `grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr))` tek satırı, üç ayrı sorgunun işini yapıyor. `clamp()` ile yazı boyutlarını akışkan ölçekleyebiliyor, Flexbox'ın `flex-wrap` özelliğiyle satırları kendiliğinden kırabiliyorum. Kuralım basit: önce esnek bir düzen kur, medya sorgusunu ancak düzenin mantığı değiştiğinde kullan. Yeni projelerde konteyner sorgularını da deniyorum; bileşenin kendi genişliğine tepki vermesi, sayfayı bütün olarak düşünmekten çok daha rahatlatıcı.
+
+Son olarak, tasarımı gerçek cihazlarda test etmeyi ihmal etme. Emülatör bana çoğu zaman yeterli oluyor ama kaydırma çubuğunun yer kaplaması, sanal klavyenin açılması ya da tarayıcının adres çubuğunun gizlenmesi gibi ayrıntılar ancak elde hissediliyor. Bir de sayfayı %200 yakınlaştırıp denerim; erişilebilirlik açısından öğretici bir alışkanlık.
+
+Duyarlı tasarım bana göre bir teknik değil, bir alışkanlık: ekranın ne kadar yer verdiğini değil, içeriğin ne kadar yere ihtiyacı olduğunu sormak. Bir sonraki projende tek bir `min-width` sorgusuyla başla; gerisi kendiliğinden geliyor.

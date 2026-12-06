@@ -1,9 +1,19 @@
-Üç yıl boyunca her sabah aynı ritüelle başladım: bilgisayarı aç, kahveyi koy, not uygulamamı aç. Etiketler, şablonlar, otomatik bağlantılar, renk kodlu klasörler... Kendimi çok düzenli biri sanıyordum. Arkadaşlarıma bile önerir, kurulumumu gururla gösterirdim. Geçen ay bir şeyi fark ettim ve hepsini bıraktım.
+Geçen hafta, aslında beş dakikada çözülecek bir sorunla bir saatimi harcadım. Uygulamamı Docker konteynerine koydum, bilgisayarımda çalışan PostgreSQL'e bağlanmasını bekledim ve karşılığında "connection refused" hatasını aldım. Oysa aynı uygulama konteyner dışında sorunsuz çalışıyordu. Sanırım her geliştirici bu yoldan en az bir kez geçiyor. Sen de bu hatayla karşılaştıysan, büyük ihtimalle aynı tuzağa düştün.
 
-Fark ettiğim şu: Not almaktan çok, not alma sistemimle uğraşıyordum. Yeni bir eklenti çıktığında heyecanlanıyor, bir akşamımı onu kurmaya harcıyordum. Şablonlarımı "biraz daha iyi" hale getirmek için forumlarda saatler geçiriyordum. Ama dönüp baktığımda, o üç yılda yazdığım gerçekten işe yarar notların sayısı bir elin parmaklarını geçmiyordu.
+Sorunun kökü tek bir kelimede saklı: localhost. Bağlantı dizesine localhost yazdığında uygulama, çalıştığı makineye bağlanmaya çalışır. Ama konteynerin içinde "kendi makinesi" artık senin bilgisayarın değil, konteynerin kendisi. Konteynerin kendine ait bir ağ alanı var ve içindeki localhost yalnızca konteyneri gösteriyor. Orada çalışan bir veri tabanı olmadığı için de bağlantı reddediliyor.
 
-Bir de şu his vardı: Uygulama her güncellendiğinde bir şeylerin bozulacağı korkusu. Bir eklenti çalışmayı bıraktığında, yüzlerce notum garip sembollerle dolu anlamsız metinlere dönüşüyordu. Bir keresinde önemli bir toplantı notunu bulmak için yarım saat uğraştım ve sonunda kâğıda yazdığım hâlini buldum. Kendi düşüncelerime erişmek için bir yazılımın insafına kalmak bana giderek daha tuhaf gelmeye başladı.
+Peki çözüm ne? Docker Desktop kullanıyorsan, yani macOS ya da Windows'taysan, işin kolay. Docker sana host.docker.internal adında özel bir adres veriyor. Bu adı Docker Desktop kendisi çözdüğü için ek bir ayar yapmana gerek kalmıyor. Bağlantı dizesindeki localhost'u bu adresle değiştirdiğinde konteyner bilgisayarına ulaşabiliyor.
 
-Şimdi ne mi kullanıyorum? Düz metin dosyaları. Bir klasör, içinde tarihle adlandırılmış dosyalar. Arama yapmam gerekince terminalden basit bir komut yazıyorum. Hepsi bu. Ne eklenti var ne senkronizasyon derdi ne de abonelik ücreti. İlk birkaç gün eksiklik hissettim, itiraf edeyim. Parmaklarım hâlâ olmayan kısayollara uzanıyordu.
+Linux'ta ise bu ad varsayılan olarak tanımlı değil. Ben konteyneri başlatırken şu parametreyi ekliyorum:
 
-Ama sonra garip bir şey oldu: Yazmaya başladım. Gerçekten yazmaya. Sistemi düşünmeden, sadece aklımdakini kaydetmeye. Belki bir gün yine süslü bir araca dönerim, kim bilir. Şimdilik sadeliğin tadını çıkarıyorum ve o kahveyi soğumadan içebiliyorum.
+`--add-host=host.docker.internal:host-gateway`
+
+Docker Compose kullanıyorsan aynı ayarı servisin altına `extra_hosts` anahtarıyla yazabilirsin. Böylece kodun her ortamda aynı adresi kullanır ve takım arkadaşların hangi işletim sistemini kullanırsa kullansın sorun yaşamaz.
+
+Ama dikkat et, iş burada bitmeyebilir. Adresi düzelttiğin hâlde bağlanamıyorsan sıradaki şüpheli veri tabanının kendisi. Özellikle Linux'ta birçok PostgreSQL ya da MySQL kurulumu yalnızca 127.0.0.1 adresini dinler. Konteynerden gelen istek ise başka bir ağ arayüzünden, genellikle 172.17.0.1 gibi bir köprü adresinden geliyor ve veri tabanı bu arayüzü hiç dinlemiyor. PostgreSQL'de `postgresql.conf` içindeki `listen_addresses` ayarını, MySQL'de `bind-address` değerini gözden geçir. PostgreSQL kullanıyorsan ardından `pg_hba.conf` dosyasına Docker ağının adres aralığını eklemeyi unutma, yoksa bu kez de kimlik doğrulama aşamasında reddedilirsin.
+
+Bir de güvenlik duvarı var. Linux'ta ufw ya da firewalld, Docker köprüsünden gelen trafiği sessizce engelleyebiliyor. Bu durumda genellikle "connection refused" yerine zaman aşımı hatası alırsın. Bu farkı bilmek, sorunun hangi katmanda olduğunu çok daha hızlı bulmanı sağlar.
+
+Kestirme bir yol arıyorsan Linux'ta `network_mode: host` ayarıyla konteyneri doğrudan bilgisayarının ağına bağlayabilirsin. Bu durumda localhost yeniden senin bilgisayarını gösterir. Yine de ben bunu yalnızca geliştirme ortamında, bir şeyi hızlıca denerken kullanıyorum, çünkü bu ayar konteynerin sağladığı ağ yalıtımını ortadan kaldırıyor.
+
+Son tavsiyem şu: Bağlantı bilgilerini koda gömme, ortam değişkenlerinden oku. Böylece aynı imajı yerelde, test ortamında ve sunucuda yalnızca bir değişkeni değiştirerek çalıştırabilirsin. Bir dahaki "connection refused" hatasında ilk iş localhost'a bak, cevap büyük ihtimalle orada.

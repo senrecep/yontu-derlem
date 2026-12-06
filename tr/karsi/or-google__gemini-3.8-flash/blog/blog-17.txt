@@ -1,7 +1,14 @@
-Yıllardır GitHub’da gezinirken o meşhur “Pull Request” butonuna hep uzaktan, biraz da çekinerek bakardım. Dünyanın dört bir yanındaki yazılımcıların bir araya gelip devasa projeler üretmesi bana hep ulaşılamaz bir kulüp gibi gelirdi. “Ben kimim ki milletin koduna katkı yapacağım?” düşüncesi, yani o bildiğimiz sahtekarlık sendromu, klavyemin üzerine bir sis gibi çökerdi.
+Veritabanıyla çalışan herkesin başına en az bir kez gelmiştir: Bir tablodaki verileri belirli bir kritere göre gruplamak, ancak `GROUP BY` kullandığınızda kaybolan o detay satırlarını da korumak istersiniz. Örneğin, her müşterinin verdiği "en son siparişi" veya her departmandaki "en yüksek maaşlı çalışanı" bulmak gibi klasik bir senaryoyu düşünün. İşte tam bu noktada SQL'in hayat kurtaran pencere fonksiyonları (window functions), özellikle de `ROW_NUMBER()` imdadımıza yetişiyor.
 
-Geçen hafta bu korkuyu kırmaya karar verdim. Her gün severek kullandığım, küçük ama işlevsel bir açık kaynak kütüphanesinin dokümantasyonunu incelerken bariz bir mantık hatası ve çalışmayan bir kod örneği fark ettim. Kalbim hızla çarpmaya başladı. “İşte bu,” dedim kendi kendime, “arada kaynamayacak, gerçekten fayda sağlayacak ilk fırsat!”
+Geleneksel toplama fonksiyonlarının aksine pencere fonksiyonları satırları tek bir sonuca indirgemez; her satır için ayrı bir hesaplama yapar. `ROW_NUMBER()` ise adından da anlaşılacağı gibi, tanımladığınız pencere içindeki satırlara 1'den başlayarak ardışık ve benzersiz bir sıra numarası atar.
 
-Hemen projeyi fork’ladım, yerel bilgisayarıma çektim ve yeni bir dal oluşturdum. Hatayı düzelttikten sonra birkaç kez yerel ortamda test ettim; her şey tıkır tıkır çalışıyordu. Sadece üç satırlık ufacık bir değişiklikti ama o satırları yazarken hissettiğim heyecanı tarif edemem. Değişiklikleri push edip PR oluştur butonuna bastığımda ellerim titriyordu. Açıklama kısmına neredeyse özür dilercesine nazik bir not iliştirip beklemeye koyuldum.
+Kullanımı aslında son derece sezgiseldir. Bütün sihir `OVER()` ifadesinin içinde gerçekleşir. Burada genellikle iki anahtar kelimeden güç alırız: `PARTITION BY` ve `ORDER BY`. `PARTITION BY` ile veriyi hangi kümeler halinde ele alacağınızı belirlersiniz; yani sanal gruplar oluşturursunuz. `ORDER BY` ise bu grup içindeki sıralama kuralınızı tanımlar.
 
-Ertesi sabah uyandığımda telefonumda parlayan bildirimi gördüm: “Merged!” Proje sahibinin “Eline sağlık, harika bir yakalama!” yorumuyla birlikte gelen o mor rozet içimi kıpır kıpır etti. Dünyayı kurtarmadım belki ama o gün açık kaynak dünyasının kapısından içeri ilk adımı attım. Yazdığım o üç satır, artık binlerce insanın projesinde yaşıyor. Meğer o büyülü kulübün kapısı kilitli değilmiş; sadece cesurca tıklanacak bir butondan ibaretmiş.
+Diyelim ki bir e-ticaret veritabanında her kategorideki en pahalı ürünleri listelemek istiyorsunuz. Şöyle bir ifade yazmanız yeterli:
+`ROW_NUMBER() OVER (PARTITION BY kategori_id ORDER BY fiyat DESC) AS sira_no`
+
+Bu sorguyu bir CTE (Common Table Expression) içine aldığınızda, dış sorguda sadece `WHERE sira_no = 1` diyerek her kategorinin zirvesindeki ürünü tek hamlede çekebilirsiniz.
+
+Peki, neden `RANK()` yerine `ROW_NUMBER()`? İki ürünün fiyatı eşit olduğunda `RANK()` ikisine de aynı sırayı verirken, `ROW_NUMBER()` eşitliği bozar ve kesinlikle benzersiz bir indeks üretir. Bu yüzden tekil kayıt seçimi veya sayfalama (pagination) yaparken en güvenilir dostunuzdur. 
+
+Projelerinizde karmaşık alt sorgularla boğuşmak yerine bu fonksiyona mutlaka şans verin; sorgularınızın hem daha okunabilir hem de çok daha şık hale geldiğini göreceksiniz.

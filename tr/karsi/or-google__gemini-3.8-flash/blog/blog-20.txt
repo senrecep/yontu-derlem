@@ -1,5 +1,9 @@
-Dolabın derinliklerinde yıllardır tozlanan emektar laptopumu çöpe atmaya bir türlü kıyamıyordum. Geçen hafta sonu ani bir kararla onu hayata döndürmeye karar verdim ve kolları sıvadım. Güzelce temizleyip hafif bir Linux dağıtımı kurdum. Amacım aylık abonelik parası döktüğüm bulut servislerinden kurtulup kendi kişisel sunucumu yapmaktı.
+Angular projelerimizde iş mantığını bileşenlerin içine yığmak, bir süre sonra projeyi yönetilemez hale getiriyor. Sen de bileşenlerinin sadece arayüze odaklanmasını ve verinin tek bir merkezden yönetilmesini istiyorsan, servisler tam da burada imdadımıza yetişiyor. Bugün seninle basit bir servis yazıp, onu bir bileşene nasıl enjekte edeceğimize bakalım.
 
-Biraz terminal komutlarıyla boğuştum, yalan yok; ağ ayarları ve port yönlendirmeleri beni biraz terletti. Ama sonunda Nextcloud ve Plex kurulumunu tamamladığımda aldığım hazzı tarif edemem. Artık bütün fotoğraflarım, dizi arşivim ve yedeklerim evin köşesinde sessizce çalışan bu küçük makinede güvende. Üstelik dışarıdayken bile cep telefonumdan tek tıkla dosyalarıma erişebiliyorum. 
+İlk olarak terminalimizi açıp `ng g s services/user` komutuyla servis dosyamızı oluşturalım. Angular, `@Injectable({ providedIn: 'root' })` dekoratörüyle bu servisin uygulamanın her yerinde tekil bir örnek olarak çalışmasını sağlar. Servisimizin içine kullanıcı listesini döndüren basit bir metot ekleyelim:
 
-Eski donanımlara ikinci bir şans vermek inanılmaz bir tatmin hissi yaratıyor. Çöpe gidecek olan bir alet, şu an evin dijital kalbi oldu resmen. Eğer sizin de bir köşede yatan eski bir bilgisayarınız varsa, mutlaka bu maceraya atılın derim.
+İş mantığımız hazır. Şimdi bu veriyi bileşende kullanma vakti. Bunun için Angular'ın güçlü Bağımlılık Enjeksiyonu mekanizmasından yararlanıyoruz. İlgili bileşenimizin TypeScript dosyasına geçip servisimizi içeri aktarıyoruz. Modern Angular sürümlerinde `inject()` fonksiyonunu tercih etsem de klasik yapıcı metot yöntemi hala oldukça yaygın:
+
+Burada yaptığımız tek şey, yapıcı fonksiyonda `private userService: UserService` tanımını yaparak Angular'a "Bana bu servisin örneğini ver" demek oldu. Ardından `ngOnInit` yaşam döngüsünde metodumuzu çağırıp verimizi çektik. 
+
+Gördüğün gibi, bileşeni karmaşık veri çekme operasyonlarından kurtarıp hafiflettik. Kodumuz hem daha temiz hem de test edilebilir bir yapıya kavuştu. Bir sonraki projende verilerini bileşenlerde tutmak yerine mutlaka servislere devretmeyi dene.

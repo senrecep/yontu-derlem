@@ -1,7 +1,9 @@
-Cumartesi sabahı kahvemi alıp kitaplığın önüne oturdum ve kendime söz verdim: bu sefer yarım bırakmayacağım. Rafları boşaltınca evin bir köşesi küçük bir kitapçıya dönüştü. Toz bezini elime aldığımda saatin kaç olduğunu hatırlamıyorum bile.
+Bir hatayı avlarken en sinir bozucu an, döngünün içinde bir yerde bozulan ama hangi turda olduğunu bilmediğim değişkeni izlemektir. F9 ile kesme noktası koyup kırk kez F5'e basmak yerine, Visual Studio'ya ne zaman durması gerektiğini söyleyebilirim.
 
-En zoru ayırmak oldu. Okuduklarım, okumayı bekleyenler, bir türlü ısınamadıklarım… Üçüncü gruba gelince elim gitmedi tabii. İnsan okumadığı kitaptan da vazgeçemiyor, sanki içindeki ihtimali çöpe atıyormuş gibi.
+Kesme noktasına sağ tıklayıp Koşullar'ı (Conditions) seçiyorum, açılan pencerede Koşullu İfade'yi işaretliyorum. Buraya geçerli bir C# ifadesi yazıyorum: `siparis.Tutar < 0` ya da `musteri.Id == 4711`. İki seçenek var: Is True, ifade doğru olduğunda durur; Has Changed ise ifadenin değeri bir önceki kontrole göre farklıysa durur. İkincisini, bir değişkenin beklenmedik şekilde değiştiği anı yakalamak için kullanıyorum. İfade, o satırın kapsamındaki değişkenlerle değerlendiriliyor; IntelliSense bile çalışıyor, yani yazarken alan adlarını tahmin etmem gerekmiyor.
 
-Bir kitabın arasından yıllar önce gittiğim bir konserin bileti düştü. On dakika orada oturup kaldım, düzenleme işi falan unutuldu. Sonra heveslenip renklerine göre dizmeye kalktım, vazgeçtim; yazarlara göre dizdim, o da içime sinmedi. En sonunda kendime en çok benzeyen sırayı buldum: en sevdiklerim göz hizasında, gerisi yukarılarda.
+Koşul yazmak istemediğim durumlar için İsabet Sayısı (Hit Count) var. "Eşittir 47" diyerek yalnızca kırk yedinci turda durmasını sağlayabiliyorum; katı veya büyük eşittir seçenekleri de işime yarıyor.
 
-Akşama doğru bitti. Kitaplar aynı kitaplar ama odaya yeni taşınmışım gibi hissediyorum. Bir de okunmayı bekleyen yedi kitap saydım; bu ay için fena bir başlangıç değil.
+Bir de sevdiğim numara: Eylemler (Actions) bölümüne bir günlük mesajı yazıp "Continue execution" kutusunu işaretliyorum. Program hiç durmuyor, ama Output penceresine `{siparis.Id} - {siparis.Tutar}` gibi satırlar düşüyor. Console.WriteLine ekleyip projeyi yeniden derlemekten çok daha hızlı. En güzel yanı, bu ayarları hata ayıklama sürerken değiştirebilmem; oturumu yeniden başlatmadan koşulu güncelleyip devam ediyorum.
+
+Tek uyarım: koşullu kesme noktaları her geçişte değerlendirildiği için hata ayıklamayı yavaşlatabilir. Sıcak döngülerde koşulu olabildiğince basit tutuyorum, işim bitince Ctrl+Alt+B ile açtığım Breakpoints penceresinden gereksizleri kapatıyorum. Bir sonraki tuhaf hatanda kırk kez F5'e basmadan önce koşulu yazmayı dene.

@@ -1,5 +1,11 @@
-Geçen pazar, çalışma masasının altında yıllardır toz toplayan eski bilgisayarımı çıkardım. En son ne zaman açtığımı bile hatırlamıyordum. Güç düğmesine basınca fan öyle bir uğuldadı ki bir an fişi geri çekmeyi düşündüm. Neyse ki kasayı açıp tozunu alınca ses epey azaldı.
+Angular’da bir bileşenin hem arayüzü yönetip hem de veriyle ilgili kararlar vermeye başladığını gördüğümde, önce hangi işi servise taşıyabileceğime bakıyorum. Örneğin bir görev listesinde, görevleri nereden aldığımı bileşenin bilmesi gerekmiyor. Bileşen listeyi ekrana çizsin; servis de listeyi sağlasın.
 
-Bilgisayara hafif bir Linux dağıtımı kurdum, sonra da onu Ethernet kablosuyla modeme bağladım. İlk işim, evdeki fotoğraflar için ortak bir klasör açmak oldu. Salondaki dizüstünden o klasöre ilk kez girip yıllar önce çektiğim bir tatil fotoğrafını açınca, bütün öğleden sonramı buna harcadığıma değdiğini hissettim. Şimdilik sunucuya yalnızca ev ağından erişiyorum. Fotoğrafların bir kopyasını da harici diskte tutuyorum; ne de olsa o eski diskin emekliliği çok uzak olmayabilir.
+Önce terminalde `ng generate service gorev` komutunu çalıştırıyorum. Ardından servis dosyasını şöyle düzenliyorum:
 
-Tek hesabım, bilgisayarı sürekli açık bırakmanın elektrik faturasına ne kadar yansıyacağı. Şimdilik ihtiyacım olduğunda açıyorum. Bir de kasanın üstüne “KAPATMA” diye not yapıştırdım. Evde o notu en çok benim unutmam da işin komik tarafı.
+`providedIn: 'root'` ile servisi uygulamanın kök enjektörüne kaydediyorum. Böylece her bileşenin `providers` listesine aynı servisi eklemem gerekmiyor. Varsayılan olarak, bu servisi isteyen bileşenler aynı örneği kullanıyor. Ama aynı servis örneğini kullanmak, bu örnekte aynı diziyi paylaşmak anlamına gelmiyor: `listele()` her çağrıda yeni bir dizi döndürüyor.
+
+Sonra bileşende servisi `inject()` ile alıyorum:
+
+Burada `new GorevService()` yazmıyorum; servis örneğini oluşturma işini Angular’a bırakıyorum. `inject()` çağrısını sınıf alanını başlatırken yapıyorum, çünkü Angular bu sırada bir enjeksiyon bağlamı sağlıyor. Aynı çağrıyı sonradan bir tıklama metoduna taşımak yerine, o metotta zaten aldığım `gorevService` alanını kullanırım.
+
+Bu ayrımın faydasını en çok test yazarken görüyorum. Bileşeni sınarken gerçek servis yerine birkaç örnek görev döndüren bir test servisi verebiliyorum. Böylece testim görevlerin nereden geldiğine değil, bileşenin gelen görevleri doğru gösterip göstermediğine odaklanıyor.

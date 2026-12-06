@@ -1,0 +1,7 @@
+Gece yarısını geçeli çok olmuştu, gözlerim yanıyordu ama ekrandan ayrılamıyordum. Üç kişilik ekibimizle ilk kez katıldığımız hackathonun ikinci günüydü ve hâlâ çalışan bir prototipimiz yoktu. Kahve soğumuş, pizzanın kenarı kurumuştu; kimse bunları umursamıyordu.
+
+Sabah gelen jüri soruları beni germişti. Fikrimizi anlatırken sesim titredi, sonra bir an sustum. Takım arkadaşım masanın altından elimi sıktı. O küçük temas, “devam et” demekti. Sunumu bitirdiğimizde alkış değil, kısa bir sessizlik oldu. İçimden “olmadı” diye geçirdim.
+
+Öğleden sonra her şey değişti. Kod bir türlü derlenmiyordu, hata mesajları ekranı doldurmuştu. Sinirlendim, neredeyse vazgeçecektim. Sonra birlikte oturup satır satır baktık. Küçücük bir yazım hatasıymış. Düzelttiğimiz anda ekranda yeşil bir onay belirdi. Üçümüz de aynı anda güldük; yorgunluktan değil, rahatlamaktan.
+
+Kazanamadık. Dereceye bile giremedik. Yine de salondan çıkarken omuzlarım daha dikti. Çünkü o iki günde yalnız kod yazmadım; korktuğumda devam etmeyi, hata yapınca utanmamayı ve birinin elini tutmanın ne kadar işe yaradığını öğrendim. Eve dönerken hâlâ gülümsüyordum.

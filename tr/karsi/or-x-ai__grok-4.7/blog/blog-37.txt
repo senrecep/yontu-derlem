@@ -1,9 +1,13 @@
-Podcast dinlemek benim için günün en sakin anlarından biri haline geldi. Sabahları işe yürürken kulaklığımı takar takmaz dünya biraz yavaşlıyor. En çok takip ettiğim program, iki arkadaşın sohbet ettiği bir kültür podcast’i. Konuları bazen bir kitaptan, bazen sıradan bir anıdan, bazen de hiç beklemediğim bir sorudan açılıyor. Ben de yol boyunca onlarla birlikte düşünüyorum. Ciddi bir ders gibi değil; mutfakta çay içerken yapılan, arada gülünen bir sohbet gibi hissettiriyor. O sesleri duymaya başlayınca omuzlarım gevşiyor.
+Her gün elle yedek almak hem unutuluyor hem de zaman kaybettiriyor. Bu yüzden kendi sunucumda Bash betiği yazıp işi cron'a bıraktım. Sana da aynı düzeni kurmanı öneririm; adımlar kısa, kazancı büyük.
 
-Öğle arasında kısa bölümler tercih ediyorum. On, on beş dakika yetiyor. Birisi bir filmi anlatıyor, bir başkası yeni keşfettiği bir şarkıdan söz ediyor. Ekrana bakmadan bir şeyler öğrenmek bana iyi geliyor. Not almıyorum, her şeyi hatırlamaya da çalışmıyorum. Aklımda kalan bir cümle olursa, o gün için kâfi.
+Önce neyi yedekleyeceğime karar veriyorum. Genelde uygulama dizini, yapılandırma dosyaları ve veritabanı dökümü yeterli oluyor. Betiğin başında set -euo pipefail koyuyorum ki bir adım patlarsa devam etmesin. Tarih damgasını date ile üretip arşiv adının sonuna ekliyorum. Böylece dünün kopyası bugünün üzerine yazılmıyor.
 
-Akşamları daha sakin şeyler arıyorum. Uyku podcast’lerini seviyorum; yumuşak bir ses, arka planda hafif bir müzik, hepsi bu. Günün gürültüsünü kapatmak için bana yetiyor. Bazen bir bölümü sonuna kadar dinlemeden uyuyakalıyorum, ertesi gece kaldığım yerden devam ediyorum. Bu düzensizlik bile hoşuma gidiyor. Kimse benden bir şey beklemiyor.
+Asıl işi tar ile yapıyorum. Kaynak dizini sıkıştırıp belirlediğim yedek klasörüne bırakıyorum. Ardından find ile belirli günden eski dosyaları siliyorum; aksi halde disk bir süre sonra doluyor. Mümkünse yedeği aynı diske değil, ayrı bir bölüme veya uzak bir makineye kopyalıyorum. Tek disk çökerse yerel arşiv de gider.
 
-Bir de haber podcast’lerim var. Her gün uzun uzun ekran kaydırmak yerine yirmi dakikalık bir özeti tercih ediyorum. Dünyada ne olup bittiğini öğreniyorum ama kendimi haberlere boğmuyorum. Sunucunun sesi tanıdık geldiğinde günün ritmine daha kolay giriyorum.
+Veritabanı kullanıyorsan dökümü de aynı betiğin içine alabilirsin, fakat parola gibi sırları betiğin içine düz metin yazma. Onları ortam değişkeninden veya kısıtlı izinli bir dosyadan oku. Betik dosyasının iznini de başkaları okuyamayacak şekilde daralt.
 
-Podcast seçerken mükemmel olmasını beklemiyorum. Samimi olsun, acele etmesin, beni bir yere yetiştirmeye çalışmasın; bu bana yetiyor. Kulaklığımdayken hem yalnızım hem de birinin sesi yanımda. Galiba bu yüzden vazgeçemiyorum.
+Betiği chmod ile çalıştırılabilir yapıp bir kez elle çalıştırıyorum. Arşivi açıp içindeki dosyaların sağlam olduğunu görüyorum. Bu kontrolü atlama; bozuk bir yedek, hiç yedek almaktan daha tehlikelidir.
+
+Cron'a geçerken crontab -e kullanıyorum. Cron'un PATH'i senin kabuğundan farklı olduğu için betiğe ve tar, date gibi komutlara tam yol vermek daha güvenli. Her gece düşük trafikli bir saatte çalışacak bir satır ekliyorum ve standart çıktı ile hatayı bir log dosyasına yönlendiriyorum. İlk denemede saati birkaç dakika sonraya kurup gerçekten tetiklendiğini doğruluyorum. Sabah loga bakmak, sessiz bir başarısızlığı erken fark etmemi sağlıyor.
+
+Son olarak ayda bir geri yükleme denemesi yapıyorum. Yedek almak alışkanlık, geri yüklemek ise gerçek sınav. Bu küçük rutin bana hem zaman hem de iç rahatlığı kazandırdı.

@@ -1,5 +1,13 @@
-Dün akşam ilk teknik sunumumu yaptım ve hâlâ ellerimin titremesini hatırlıyorum. Konu basitti aslında: iki yıldır uğraştığım bir caching katmanı. Aynanın karşısında o kadar prova yapmıştım ki komşum çoktan ezberlemiştir. Ama salona girip o yirmi kişiyi görünce, üç haftada hazırladığım her şey buharlaştı. İlk slaytta sesim çatladı, ikincide suyu devirdim. Sonra arka sıradan biri "Biraz daha yüksek konuşabilir misin?" diye sordu ve ben güldüm. O gülüş beni kurtardı. Meğer insanlar kusursuz bir anlatıcı değil, işini seven birini dinlemek istiyormuş.
+Silverlight'la ilk ciddi uygulamamı yazarken en çok zorlandığım konu veri bağlamaydı. Kod tarafında TextBox'ın Text özelliğini elle güncelliyor, model değişince ekranın neden eski kaldığını anlamaya çalışıyordum. Mantığı kavradığımda işler bir anda kolaylaştı; sana da aynı sırayla anlatmak istiyorum.
 
-Kırk dakika boyunca kod anlattım, hata yaptım, düzelttim, "şimdi hatırlamadım, slayta bakayım" dedim. Kimse yüzüme bakıp "bu adam bilmiyor" demedi. Bitince üç kişi soru sordu; biri kendi projesinde aynı sorunu yaşadığını anlattı. O an anladım: sunum bir sınav değil, sohbetmiş.
+İlk adım DataContext. XAML'de {Binding Ad} yazdığında Silverlight o özelliği DataContext'te arar. Ben genelde UserControl'ün kurucusunda DataContext = new MusteriViewModel(); satırını ekliyorum. Bunu atlarsan bağlama sessizce boş kalır, hata da almazsın; en sinir bozucu kısım burası.
 
-Eve dönerken otobüste notlarımı açtım, düzelteceğim on yedi şey yazdım. Korkum geçmedi ama artık korkunun işin parçası olduğunu biliyorum. Sonraki etkinlik için şimdiden gönüllü oldum.
+İkinci adım INotifyPropertyChanged. Sınıfın bu arayüzü uygulamazsa değişiklikler ekrana yansımaz. Setter içinde PropertyChanged olayını tetiklemeyi bir kez öğrenip her projede kullanıyorum. Özellik adını string olarak verdiğin için yazım hatası yapmak çok kolay, dikkat et.
+
+Listeler için ObservableCollection<T> şart. List<T> kullanırsan eleman eklediğinde ListBox haberdar olmaz; ben bunu saatlerce debug ederek öğrenmiştim.
+
+Son olarak Mode. Varsayılan OneWay'dir; kullanıcının girdiği değerin modele dönmesini istiyorsan Mode=TwoWay yazmalısın. Tarih ve para gibi biçimlendirme işlerinde StringFormat yeterli olmazsa IValueConverter yazıyorum; Convert ve ConvertBack metotlarını doldurmak beş dakika sürüyor.
+
+Bir de bağlama hatalarını ayıklamaktan bahsedeyim: Silverlight bu hataları ekranda göstermez, çıkış penceresine yazar. Bu yüzden uygulamayı debugger'a bağlı çalıştırıp Output'u açık tutmayı alışkanlık haline getirdim. ElementName ile bir kontrolün değerini başka bir kontrole bağlamak da çok işime yarıyor; Slider'ın Value'sunu bir TextBlock'a bağlayıp sonucu anında görebiliyorsun.
+
+Sana önerim: küçük bir deneme projesi aç, tek bir TextBox ile TextBlock'u aynı özelliğe bağla. İki yönlü akışı gözünle gördüğünde konunun geri kalanı kendiliğinden oturuyor.

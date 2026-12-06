@@ -1,5 +1,9 @@
-Mekanik klavyelere olan merakım, ofiste duyduğum tok bir sesle başladı. Herkes ince ve sessiz klavyeler kullanırken bir arkadaşımın masasında başka bir ritim vardı. Önce sadece o sese takıldım. Sonra tuşa bastığımda parmağıma gelen net geri bildirimi fark ettim. Yazmak, ekrana bakmaktan ibaret olmaktan çıktı; ellerim de işin içine girdi.
+Birim testi yazmak pahalı diye düşünüyorsan, aslında sadece faturayı yanlış yerde görüyorsun. Ben de uzun süre aynı hataya düştüm. Bir fonksiyonu yazıp geçmek on dakika sürerken, ona anlamlı testler eklemek yirmi dakika daha alabiliyor. O an maliyet net görünüyor: zaman, dikkat ve bazen sabır. Ama yazmadığın testin maliyetini o anda görmezsin; o borç, en kötü anda faiziyle gelir.
 
-İlk klavyemi seçerken switch, keycap ve yay gibi terimler beni biraz korkuttu. Hepsini ezberlemeye çalışmadım. Birkaç farklı his denedim. Kimi tuş fazla sertti, kimi fazla kaygandı. Yanlış tercih yaptığımı hemen anlamam hoşuma gitti. Klavye, bana kendi ritmimi gösteriyordu.
+Getiri ise hemen gelmiyor. İlk hafta testler sana bir şey kazandırmaz gibi duruyor. Sonra bir refactor yapıyorsun. Bir bağımlılığı değiştiriyorsun. Bir kenar durumu unutuyorsun. Testler kırılıyor ve sen, üretimde bir kullanıcının kırılmasını beklemeden hatayı görüyorsun. İşte o anda o yirmi dakika, gece yarısı acil düzeltmesinin yerine geçiyor.
 
-Bugün yazarken yalnızca hız peşinde değilim. Sesin sıcaklığına, tuş aralığına ve ellerimin ne zaman yorulduğuna bakıyorum. Bu merak benim için bir koleksiyon yarışı değil. Aynı cümleyi başka bir tonda kurma isteği. Yeni bir klavye, yazmaya yeniden başlamak için küçük bir bahane oluyor.
+Ben maliyeti üç kalemde sayıyorum. Birincisi yazma süresi. İkincisi testleri güncel tutma yükü. Üçüncüsü yanlış test yazmanın bedeli: kırılgan, uygulamayı değil detayı kilitleyen testler sana güven vermez, sadece gürültü üretir. Bu yüzden her satırı test etmek zorunda değilsin. Davranışı, sözleşmeyi ve pahalı hataları test et.
+
+Getiri tarafında ise regresyon korkusu azalır. Kod incelemesi hızlanır çünkü inceleyen kişi “bu gerçekten çalışıyor mu” diye sormak zorunda kalmaz. Yeni biri projeye girdiğinde testler, dokümantasyonun çalışır hali olur. Ve en önemlisi, değişiklik yapma cesaretin artar.
+
+Sana şunu söylüyorum: birim testi bir lüks değil, borcu erken ödemektir. Hepsini bir anda yazmana gerek yok. Bugün en çok korktuğun modüle bir test ekle. Yarın o test, sana zaman olarak geri dönecek.

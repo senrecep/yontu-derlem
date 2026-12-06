@@ -1,9 +1,13 @@
-Geçen pazar hayatımın ilk koşu yarışına katıldım. Bacaklarım hâlâ sızlıyor ama yüzümdeki gülümseme bir türlü geçmiyor. Aslında her şey birkaç ay önce bir arkadaşımın "Hadi, 10K'ya beraber yazılalım" demesiyle başladı. Ben de o anki cesaretle "Olur" deyiverdim. Sonra haftalarca sabah erken kalkıp sahilde koşmaya çalıştım. Bazen yağmurda, bazen de hiç istemeye istemeye.
+LINQ'i ilk keşfettiğimde en çok hoşuma giden şey, veritabanında yazdığım GROUP BY sorgularını doğrudan C# içinde kurabilmek olmuştu. Döngüler ve sözlüklerle uğraştığım günleri hiç özlemiyorum. Bugün sana gruplama ve toplama işlemlerini nasıl sade tutabileceğini anlatmak istiyorum.
 
-Yarış sabahı alarmdan önce uyandım. Midemde garip bir kıpırtı vardı, sanki sınava giriyordum. Göğüs numaramı tişörtüme takarken ellerim titriyordu, itiraf edeyim. Başlangıç noktasına vardığımda yüzlerce insan vardı. Kimi esneme yapıyor, kimi kulaklığını ayarlıyor, kimi de benim gibi etrafa şaşkın şaşkın bakıyordu.
+Diyelim ki elinde bir sipariş listesi var ve her müşterinin toplam harcamasını görmek istiyorsun. İşin kalbinde GroupBy metodu duruyor:
 
-Start verildiğinde kalabalığa kapılıp ne kadar hızlı koştuğumu fark etmedim bile. İlk iki kilometre uçarak geçti, sonra gerçeklerle yüzleştim. Yedinci kilometrede nefesim daralmıştı ve kendime "Ben burada ne arıyorum?" diye sormaya başlamıştım. Tam o sırada yol kenarında hiç tanımadığım bir teyze "Haydi, az kaldı, bırakma!" diye bağırdı. İnanın, o tek cümle bana bütün enerji içeceklerinden daha çok güç verdi.
+Burada her grup bir IGrouping nesnesi olarak gelir. Key özelliği gruplama anahtarını verir, grubun kendisi ise o anahtara ait öğelerin koleksiyonudur. Yani gruplamanın sonucu düz bir liste değil, iç içe koleksiyonlardır. Bunu kavradığında gerisi çorap söküğü gibi gelir. Sum, Count, Average, Min ve Max gibi metotları bu koleksiyon üzerinde rahatça çağırabilirsin.
 
-Son kilometrede bitiş çizgisini görünce gözlerim doldu. Saatim bir saat altı dakikayı gösteriyordu. Çok etkileyici bir derece değil, biliyorum. Ama boynuma o madalyayı taktıklarında kendimi dünyanın en hızlı koşucusu gibi hissettim. Bitişte arkadaşımla ter içinde sarılıp fotoğraf çektirdik. O fotoğrafta ikimiz de berbat görünüyoruz ama şimdiden en sevdiğim kare oldu.
+Birden fazla alana göre gruplamak istersen anonim tip kullanman yeterli: `GroupBy(s => new { s.MusteriId, s.Yil })`. Ben özellikle raporlama ekranlarında bu kalıba sık sık başvuruyorum.
 
-Şimdi bir sonraki yarışın tarihine bakıyorum. Kendime söz verdim: Bu sefer ilk kilometrelerde uçmaya çalışmayacağım, enerjimi sona saklayacağım. Galiba bu iş bende alışkanlık olacak.
+Dikkat etmeni istediğim birkaç nokta var. Entity Framework ile çalışıyorsan sorgunun SQL'e çevrilebildiğinden emin ol. Gruplama içinde çevrilemeyen C# ifadeleri kullanırsan EF Core genellikle çalışma zamanında hata verir. Ayrıca gruplamanın dışında, boş bir koleksiyonda Average çağırmanın istisna fırlatacağını unutma. Değeri nullable bir tipe dönüştürmek seni bu dertten kurtarır.
+
+Son bir ipucu: Yalnızca sayım ya da basit bir toplam istiyorsan .NET 9 ile gelen CountBy ve AggregateBy metotlarına göz at. Gereksiz ara nesneler oluşturmadan aynı sonuca ulaşırsın.
+
+Kendi projendeki bir rapor sorgusunu bu şekilde yeniden yazmayı dene. Kodunun ne kadar okunaklı hale geldiğine şaşıracaksın.

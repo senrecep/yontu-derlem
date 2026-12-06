@@ -1,9 +1,11 @@
-Cumartesi sabahı sekizde, elimde soğumuş bir kahveyle salona girdiğimde aslında ne yaptığımı pek bilmiyordum. İlk hackathon'umdu ve takımımdaki üç kişiyi o gün tanıyacaktım. Konu "şehirde sürdürülebilir ulaşım"dı; kulağa hoş geliyordu ama nereden başlayacağımızı kimse bilmiyordu.
+Bir listeye yüzlerce öğe eklediğinizi ve her birine ayrı ayrı tıklama dinleyicisi bağladığınızı düşünün. Kariyerimin başında ben tam olarak bunu yapıyordum. Sayfa yavaşlıyordu, sonradan eklenen öğeler tıklamalara tepki vermiyordu ve nedenini bir türlü anlayamıyordum. Sonra olay yetkilendirmesini (event delegation) öğrendim ve kod yazma biçimim değişti.
 
-İlk iki saati beyaz tahtaya fikir yazıp silmekle geçirdik. Sonunda bisiklet paylaşım istasyonlarının doluluğunu tahmin eden basit bir uygulamada karar kıldık. Ben arayüzü üstlendim, Elif veriyle uğraştı, Can ve Mert sunucuyu kurdu.
+Fikir aslında çok basit. DOM'da bir olay gerçekleştiğinde yalnızca hedef öğede kalmaz, üst öğelere doğru kabarcık gibi yükselir. Buna "bubbling" diyoruz. Bir düğmeye tıkladığınızda bu tıklama sırayla düğmenin ebeveynine, onun ebeveynine ve en sonunda `document` nesnesine ulaşır. Bunu neden kendi lehimize kullanmayalım? Her çocuğa ayrı dinleyici eklemek yerine ortak ebeveyne tek bir dinleyici koyarız ve olayın nereden geldiğine bakarız.
 
-Gece ikide her şey bozuldu. API yanıt vermiyor, harita yüklenmiyor, ben de ekrana boş boş bakıyordum. Tam pes etmek üzereyken Mert bir yazım hatası buldu: tek bir eksik harf yüzünden üç saat kaybetmiştik. Hep birlikte öyle bir güldük ki yan masadakiler dönüp baktı.
+Burada `closest` metodunu bilerek kullanıyorum, çünkü kullanıcı `li` içindeki bir `span`'a ya da ikona tıklayabilir. Bu durumda `event.target` doğrudan `li` olmaz. `closest` ise yukarı doğru çıkarak eşleşen en yakın üst öğeyi bulur. `contains` kontrolü de iç içe listelerde yanlış öğeyi yakalamanızı önler.
 
-Sabaha karşı uygulama nihayet çalıştı. Sunumda ellerim titriyordu, demo bir kez donunca kalbim duracaktı. Birincilik almadık ama jüriden biri yanımıza gelip fikri gerçekten sevdiğini söyledi.
+Bu yaklaşım bana üç şey kazandırdı. Birincisi, bellekte yüzlerce fonksiyon yerine tek bir fonksiyon tutuluyor. İkincisi, sonradan eklenen öğeler de kendiliğinden çalışıyor ve yeniden dinleyici bağlamaya gerek kalmıyor. Üçüncüsü, mantık tek bir yerde toplandığı için bakım çok daha kolay oluyor.
 
-Eve döndüğümde yirmi dört saattir uyumamıştım ve tuhaf bir şekilde hiç yorgun hissetmiyordum. O hafta sonundan aklımda kalan kod değil; yabancı olarak başlayıp arkadaş olarak ayrıldığımız üç insan. Bir sonrakine şimdiden kayıt oldum.
+Yine de her durumda işe yaramaz. `focus` ve `blur` gibi bazı olaylar yukarı yükselmez. Bunların yerine `focusin` ve `focusout` kullanmanız gerekir. Ayrıca `mousemove` gibi çok sık tetiklenen olayları en üst seviyede dinlerseniz her harekette gereksiz kontroller çalışır. Dinleyiciyi `document` yerine mümkün olan en yakın ortak ebeveyne bağlamanızı öneririm.
+
+Bir dahaki sefere döngü içinde `addEventListener` yazarken bir an durun ve kendinize sorun: Bu işi tek bir dinleyici yapamaz mı? Çoğu zaman cevap evet olacak.

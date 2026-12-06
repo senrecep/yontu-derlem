@@ -1,5 +1,11 @@
-Geçen hafta hayatımın ilk teknik sunumunu verdim ve hâlâ heyecanı damağımda hissediyorum. İtiraf etmeliyim, ellerim titriyordu, kalbim göğsümden çıkacak gibiydi. Sahneye çıkana kadar sürekli "Ne yapıyorum ben burada?" diye düşünüyordum, hatta bir ara geri dönmeyi bile aklımdan geçirdim. Mikrofon elimdeydi ama sesim kısılmış gibiydi.
+Silverlight projemde UI katmanını düzenlerken en çok işime yarayan özelliklerden biri veri bağlama (data binding) oldu. Sana da bu mekanizmanın ne kadar zahmetten kurtardığını anlatmak istiyorum.
 
-Ama ilk slaytı açtığım an her şey değişti. Kodun arkasındaki mantığı kendi ellerimle yazdığımı, o can sıkıcı hataları nasıl saatlerce çözdüğümü anlattığımı görünce heyecanın yerini saf bir tutku aldı. İzleyicilerin gözlerinde o "anladım" ışığını, başlarını onayladığını görünce korkunun yerini tarifsiz bir keyif aldı. Bir soru geldi, bildiklerimi içtenlikle anlattım. Bir itiraz oldu, saygıyla tartıştık, hatta gülüştük. Sunum bittiğinde o alkış sesleri arasında kendimi biraz daha büyümüş, biraz daha cesur hissettim.
+Önce model sınıfını oluşturuyorum. Ama basit bir POCO yeterli değil; eğer arayüzün anlık güncellenmesini istiyorsan INotifyPropertyChanged arabirimini uygulamalısın. Property setter'ında PropertyChanged olayını tetiklediğinde, bağlı kontroller otomatik olarak yeni değeri gösteriyor. Bu sayede manuel olarak TextBlock.Text ataması yapmak zorunda kalmıyorsun.
 
-Teknik sunum vermek sadece slayt göstermek değil, gerçekten deneyim paylaşmakmış. Şimdi anlıyorum ki o ilk adımı atmak en zor olanıymış. Bir dahaki sefere çok daha rahat olacağım, eminim. Çünkü artık kalbimle biliyorum: ben de yapabilirim.
+XAML tarafında ise iş çok daha sezgisel. Örneğin bir TextBox'a şöyle bağlayabilirsin: Text="{Binding Ad, Mode=TwoWay}". Burada Mode=TwoWay kullanmak önemli çünkü kullanıcı girdisinin de modele geri yazılmasını sağlar. Eğer veri bağlamını (DataContext) kod arkasında atarsan, tüm alt kontroller bu nesneyi miras alır. Yani this.DataContext = yeniKisi; dediğinde, içindeki tüm binding'ler o nesneye bağlanır ve anında değerleri doldurur.
+
+Bir liste göstermek istiyorsan ItemsControl veya DataGrid kullanabilirsin. Ben genellikle ObservableCollection<T> tercih ediyorum çünkü koleksiyona yeni öğe eklendiğinde veya çıkarıldığında UI da anında tepki veriyor, ekstra yenileme kodu yazmana gerek kalmıyor.
+
+Ayrıca değer dönüştürme (converter) gerektiğinde IValueConverter arabirimini uygulayarak tarih formatlarını veya boolean değerleri görsel temsile çevirebilirsin.
+
+Sonuç olarak, veri bağlama sayesinde kod arkasındaki manuel atamalarla uğraşmıyorsun. Değişiklik anında yansıyor, bu da hem kodu temiz tutuyor hem de hata payını azaltıyor. Sen de bir sonraki Silverlight uygulamanı yazarken binding'i aktif kullan, özellikle TwoWay binding ile form yönetiminin ne kadar kolaylaştığını göreceksin.

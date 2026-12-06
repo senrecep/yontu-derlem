@@ -1,7 +1,17 @@
-Uzun yıllar not alma konusunda kendimi kandırdım. Renkli kalemler, ayrı defterler, üç farklı uygulama... Hepsi bir hafta sürdü. Sonunda işe yarayan şey inanılmaz sıkıcı çıktı: tek bir defter, tek bir kalem.
+İlk kez bir web uygulamasını konteynere aldığımda en çok zorlandığım şey Docker'ın kendisi değil, "hangi dosya nereye gidecek" sorusuydu. Sana aynı yolu adım adım göstereyim.
 
-Artık her sabah masaya oturduğumda defteri açıp tarihi atıyorum. Altına o gün aklıma düşen her şeyi yazıyorum: okuduğum bir cümle, toplantıda duyduğum bir fikir, arkadaşıma sormayı unuttuğum bir soru. Düzen yok, kategori yok. Sadece alt alta. Bazı sayfalar yarım kalmış cümlelerle dolu ve artık bunda utanılacak bir şey görmüyorum.
+Önce projenin kökünde bir Dockerfile oluşturuyorum. Temel imaj olarak `node:20-alpine` seçiyorum; küçük olduğu için indirmesi ve dağıtması hızlı: `FROM node:20-alpine`.
 
-Pazar akşamları on dakika ayırıp haftayı baştan sona okuyorum. İşe yarayanları ayırıp ilgili sayfaya taşıyorum, gerisini bırakıyorum. Bu on dakika olmasa defter bir çöp kutusuna dönüşürdü, eminim.
+Sonra çalışma dizinini belirliyorum: `WORKDIR /app`. Bundan sonra tüm komutlar bu dizinde çalışır, dosya yollarıyla uğraşmam.
 
-En sevdiğim tarafı şu: notlarımı kaybetme korkum yok. Nerede olduğunu biliyorum. Mükemmel bir sistem ararken harcadığım zamanı, sonunda sistemle değil işimle uğraşarak geçiriyorum. Belki de aradığım şey buydu.
+Bağımlılıkları koddan önce kopyalıyorum: `COPY package*.json ./` ve ardından `RUN npm ci --omit=dev`. Bu sıralama önemli; package.json değişmediği sürece Docker bu katmanı önbellekten kullanır, her düzenlemede npm install beklemem.
+
+Ardından kaynak kodu kopyalıyorum: `COPY . .` Ancak `.dockerignore` dosyasına node_modules, .git ve .env yazmayı unutmuyorum; yoksa hem imaj şişer hem gizli anahtarlarım imaja sızar.
+
+Uygulamanın dinlediği portu belirtiyorum: `EXPOSE 3000`. Bu sadece bir belgelendirme, gerçek yönlendirmeyi çalıştırırken yapacağım.
+
+Son satır: `CMD ["node", "server.js"]`. Konteyner ayağa kalktığında çalışacak komut bu. Bir de küçük bir güvenlik alışkanlığı: konteyneri root yerine hazır gelen node kullanıcısıyla çalıştırıyorum, bunun için CMD'den önce `USER node` satırını ekliyorum.
+
+Şimdi sıra sende: `docker build -t web-uygulamam .` ile imajı derle, sonra `docker run -p 3000:3000 web-uygulamam` ile çalıştır. Tarayıcıda localhost:3000 açıldığında uygulamanın artık senin makinene değil, imaja bağlı olduğunu göreceksin.
+
+İlk denemede hata alırsan `docker logs` ile konteynerin çıktısına bak; genelde sorun Dockerfile'da değil, uygulamanın 0.0.0.0 dışında bir adrese bağlanmasında oluyor. İmaj boyutu canını sıkarsa çok aşamalı (multi-stage) derlemeye geçmeni öneririm; derleme araçlarını son imajda taşımanın gereği yok.

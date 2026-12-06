@@ -1,1 +1,13 @@
-Yıllarca mükemmel not alma uygulamasını arayıp durdum. Notion, Evernote, Apple Notlar derken dijital bir çöplüğün ortasında kaybolmuştum. Sonunda çareyi basitliğe sığınmakta buldum ve kendime hibrit bir yöntem geliştirdim. Artık masamdan asla eksik etmediğim çizgisiz bir defterim var. Sabahları kahvemi yudumlarken aklıma üşüşen her şeyi, görevleri, hatta saçma sapan fikirleri bu deftere hızlıca karalıyorum. Kalemin kâğıda dokunuşu zihnimi inanılmaz sakinleştiriyor. Günün sonunda ise bu dağınık notları elden geçiriyorum; gerçekten kalıcı olması gerekenleri, okuduğum kitaplardan altını çizdiğim alıntıları ya da proje fikirlerini tek bir dijital klasöre aktarıyorum. Kısa, net ve etiketli. Önemsiz olanlar ise o sayfada kalıp unutuluyor. Bu sistem beni hem o mükemmeliyetçi dijital düzenleme takıntısından kurtardı hem de gerçekten ihtiyacım olan bilgiye saniyeler içinde ulaşmamı sağladı. Eğer siz de benim gibi karmaşadan yorulduysanız, bir defter ve tek bir dijital alandan oluşan bu sadeliği mutlaka denemelisiniz.
+"Benim bilgisayarımda çalışıyordu ama sunucuda patladı" cümlesini muhtemelen sen de en az bir kez kurmuşsundur. İşte bu kabusu tarihe gömmek için bugün seninle basit bir web uygulamasını Docker ile nasıl konteyner haline getireceğimizi adım adım inceleyeceğiz.
+
+Her şeyin kalbi olan o sihirli dosya ile başlıyoruz: `Dockerfile`. Projenin kök dizininde bu dosyayı oluşturduğunda ilk adımımız bir temel imaj seçmek. Örneğin bir Node.js projesi yapıyorsan, `FROM node:18-alpine` diyerek hafif ve güvenli bir taban belirliyoruz.
+
+İkinci adımda, konteyner içinde çalışacağımız alanı belirlemek için `WORKDIR /app` komutunu yazıyoruz. Bu komut, sanal ortamımızın ana çalışma klasörünü tanımlıyor.
+
+Sıradaki adım bağımlılıkları içeri taşımak. Önce `package.json` dosyasını kopyalayıp (`COPY package*.json ./`), ardından `RUN npm install` ile paketleri indiriyoruz. Kodlar değiştiğinde Docker'ın önbellek mekanizmasından faydalanmak için tüm kaynak kodlarımızı bu aşamadan hemen sonra `COPY . .` komutuyla projeye dahil ediyoruz.
+
+Artık sona yaklaştık. Uygulamanın dış dünyayla haberleşeceği portu `EXPOSE 3000` ile belirtiyor ve konteyner çalıştığında tetiklenecek ana komutu `CMD ["npm", "start"]` şeklinde tanımlıyoruz.
+
+Dockerfile hazır! Terminali açıp `docker build -t web-uygulamam .` komutuyla imajını üretebilirsin. Ardından `docker run -p 3000:3000 web-uygulamam` dediğin anda uygulaman, arkasındaki işletim sisteminden tamamen bağımsız, izole bir dünyada yayına giriyor.
+
+Gördüğün gibi süreç son derece basit ve öngörülebilir. Artık uygulamanı ister kendi makinende ister canlı sunucuda sıfır sürprizle güvenle çalıştırabilirsin.

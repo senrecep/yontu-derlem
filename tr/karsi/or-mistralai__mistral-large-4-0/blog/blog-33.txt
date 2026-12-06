@@ -1,5 +1,17 @@
-Sabahları gözlerimi açtığımda ilk işim mutfağa gidip su ısıtmak oluyor. Kahve benim için sadece bir içecek değil, günün başlangıcını müjdeleyen küçük bir ritüel sanki. Yıllardır evde farklı demleme yöntemlerini deniyorum ve her birinin ayrı bir karakteri olduğunu düşünüyorum.
+Günümüzde hemen hemen her uygulama bir REST API ile konuşuyor. Hava durumunu gösteren uygulamadan, favori müzik uygulamana kadar her şey arka planda HTTP istekleri gönderiyor. Peki sen kendi Python projende bu verilere nasıl ulaşırsın? İşte tam bu noktada `requests` kütüphanesi devreye giriyor ve hayatını inanılmaz kolaylaştırıyor.
 
-French press ile başladım yıllar önce. Kalın camdan yağımsı dokuyu görmek, o dört dakikalık sabırlı bekleyiş... çok keyifli ama bazen fincana tortu kaçabiliyor, onu sevmiyorum. Sonra V60'a geçtim, ince filtre kağıtlarıyla o berrak, hafif gövdeli kahveyi keşfettim. Ama en çok cezveyle aram iyi. O minik bakır cezvenin üzerindeki o kalın köpük, mutfağa yayılan yoğun koku... sanki her yudumda kendimi gerçekten şımartıyorum. Özellikle hafta sonları kahvaltıya eşlik ederken vazgeçilmezim.
+Öncelikle `requests` kütüphanesini kurman gerekiyor. Eğer henüz kurmadıysan, terminalde şu komutu çalıştırman yeterli: `pip install requests`. Kurulumu tamamladıktan sonra projende kullanmaya başlayabilirsin.
 
-Son zamanlarda ise AeroPress deniyorum. Özellikle sabah acelem varken veya seyahatlerde yanımda taşıması pratik oluyor. Tohumları taze öğütmek de ayrı bir zevk tabii, o öğütücüden çıkan ses bile beni uyanık tutuyor. Her yöntemin kendi havası, kendi temposu var aslında. Bazen yavaş ve ritüel tadında, bazen hızlı ve pratik. Önemli olan o anın tadını çıkarmak, değil mi?
+En basit haliyle bir GET isteği göndermek için `requests.get()` fonksiyonunu kullanırsın. Diyelim ki JSONPlaceholder gibi ücretsiz bir test API'sinden kullanıcı listesi çekmek istiyorsun. Kodun şöyle görünür:
+
+Bu isteği gönderdiğinde sunucu sana bir yanıt döndürür. Yanıtın başarılı olup olmadığını kontrol etmek için `response.status_code` değerine bakmalısın. Eğer 200 dönerse her şey yolunda demektir. Veriyi JSON formatında almak için ise `response.json()` metodunu kullanabilirsin:
+
+Bazen API'lere sorgu parametreleri göndermen gerekebilir. Örneğin belirli bir kullanıcı ID'sine göre veri çekmek istediğinde, `params` parametresini kullanırsın:
+
+Ayrıca bazı API'ler kimlik doğrulama için başlık (header) ister. Örneğin bir API anahtarın varsa, bunu şöyle eklersin:
+
+Unutma, ağ istekleri her zaman hatasız çalışmayabilir. Sunucu kapalı olabilir, bağlantın kesilmiş olabilir veya 404, 500 gibi hatalar dönebilir. Bu yüzden her zaman `try-except` bloğu kullanarak `requests.exceptions.RequestException` hatalarını yakalamalısın. Ayrıca `response.raise_for_status()` metodu, HTTP hatası varsa otomatik olarak exception fırlatır; bu sayede kodunu daha temiz tutarsın. Bu şekilde uygulaman çökmez, kullanıcıya anlamlı bir hata mesajı gösterebilirsin.
+
+Bir de `timeout` parametresi eklemek her zaman iyi bir pratiktir. Eğer sunucu yanıt vermezse istek sonsuza kadar beklenebilir, bu da uygulamanı dondurur. `requests.get(url, timeout=5)` diyerek 5 saniye sonra otomatik olarak hata almasını sağlayabilirsin.
+
+`requests` kütüphanesi, HTTP dünyasının karmaşıklığını senin için sadeleştiriyor. POST isteği gönderip veri eklemek istediğinde de `requests.post()` kullanırsın ve veriyi `json` parametresiyle gönderirsin. Bir kez kavradığında, veri çekmek senin için çocuk oyuncağı olacak. Şimdi git ve kendi API projende dene!

@@ -1,9 +1,13 @@
-Bir süredir buraya uğramadığımı fark etmişsinizdir. "Şehrin Unutulan Köşeleri" dizisinin yedinci yazısını aylardır bekletiyorum. Artık bunun nedenini dürüstçe anlatmam gerektiğini düşünüyorum.
+Geçen hafta bir CSV dosyasını okuyan küçük bir Python betiği yazdım. İş arkadaşımın Windows bilgisayarında sorunsuz çalışıyordu. Aynı betiği Linux sunucuda çalıştırdığımda ise ekrana şu satır düştü: `UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfe`. İlk aklıma gelen, dosyanın bozuk olduğuydu. Yanılmışım.
 
-Açıkçası yoruldum. Her hafta yeni bir sokak, yeni bir hikâye bulmak başta çok keyifliydi. Sonra bir gün kendimi fotoğraf çekerken değil, "bu yazıya yeter mi" diye hesap yaparken yakaladım. Merakımın yerini teslim tarihleri almıştı. Yazdıklarım da bunu hissettiriyordu. Siz fark etmediyseniz bile ben ediyordum.
+Bu hata aslında şunu söylüyor: Python dosyadaki baytları bir karakter kodlamasına göre çözmeye çalışıyor ama bazı baytlar o kodlamada bir anlam taşımıyor. `open()` fonksiyonuna `encoding` parametresini vermezseniz Python işletim sisteminin varsayılan kodlamasını kullanır. Linux'ta bu genellikle UTF-8'dir. Windows'ta ise çoğu zaman cp1254 ya da başka bir yerel kodlamadır. Yani aynı kod ve aynı dosya, farklı makinelerde farklı davranabilir.
 
-Bir de hayat araya girdi tabii. İş değiştirdim, taşındım, annem ameliyat oldu. Akşamları bilgisayarı açtığımda kelimeler gelmiyordu.
+Benim dosyam Excel'den dışa aktarılmıştı ve UTF-8 ile değil, Windows-1254 ile kaydedilmişti. Çözüm tek satırdı:
 
-Diziyi bırakmıyorum, bundan emin olun. Sadece ona yeniden âşık olmak için biraz zamana ihtiyacım var. Yeni mahallemde yürüyüşe çıkıyorum, defterime notlar alıyorum ama hiçbirini yazıya dökmek zorunda hissetmiyorum. Bu his bana iyi geliyor.
+Bunu bulmak on dakikamı aldı. Kodlamayı baştan açıkça yazsaydım hiç uğraşmayacaktım.
 
-Döndüğümde daha sakin, daha meraklı biri olarak döneceğim. O zamana kadar sabrınız ve mesajlarınız için teşekkür ederim.
+Size önerim şu: Her `open()` çağrısında kodlamayı açıkça yazın. Dosyanın kodlamasını bilmiyorsanız önce öğrenin. Linux'ta `file -i` komutu, Python'da da `chardet` ya da `charset-normalizer` kütüphanesi iyi bir tahmin verir. Dosyanın başında BOM varsa `encoding="utf-8-sig"` işinizi görür.
+
+Bir de tuzağa dikkat edin: `errors="ignore"` ya da `errors="replace"` eklemek hatayı susturur ama sorunu çözmez. Türkçe karakterleriniz sessizce kaybolur. Örneğin "şiş" kelimesinden geriye yalnızca "i" kalabilir ve bunu ancak çok sonra fark edersiniz. Bu seçenekleri yalnızca neyi kaybettiğinizi bildiğinizde kullanın.
+
+Kısacası `UnicodeDecodeError` bir uyarı ışığıdır. Python size "bu dosyanın dilini bilmiyorum" diyor. Tahmin etmesine izin vermeyin, dili ona siz söyleyin.

@@ -1,0 +1,7 @@
+On bir yıl aynı editörü kullandım. Sublime Text'ti bu; lisans uyarısını on bir yıl boyunca sabırla kapattım. Kısayolları parmaklarımda yaşardı; bir şey düşünürdüm, elim çoktan yapmış olurdu. Arkadaşlarım başka araçlardan bahsettiğinde gülümseyip geçerdim, çünkü öğrenmeye üşeniyordum aslında. Alışkanlık insana sadakat gibi görünüyor.
+
+Değiştirmeye bir salı akşamı karar verdim. Büyük bir sebep yoktu; sadece küçük bir eklenti kurulmadı ve o an yorgundum. Yeni editörü indirip açtım, ilk on dakika berbat geçti. Ctrl ile yaptığım her şey yanlış yere gitti, imleç kayboldu, dosya ağacı beni sinirlendirdi. Kendimi eve girip ayakkabılarını yanlış dolaba koyan biri gibi hissettim.
+
+Üçüncü gün bir şey oldu: eski editöre dönmem gerekti ve dönemedim. Yani döndüm, ama elim artık yeni hareketleri arıyordu. Bir de eski editörümde yazdığım notlar vardı, kenarda duran, kimsenin okumadığı küçük TODO'lar. Onları taşırken biraz utandım. Bir hafta sonra eski ayar dosyamı yedekleyip sildim; içimde tuhaf bir hüzün vardı, sanki birinin telefon numarasını siler gibi.
+
+Şimdi mutluyum. Yeni editörde her şey biraz daha hızlı, ama asıl hoşuma giden yeniden acemi olabilmek. Şunu öğrendim: sevgi sandığım şeyin yarısı kas hafızasıymış. Değişmek zor değil, sadece ilk üç gün biraz utanç verici.

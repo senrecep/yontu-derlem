@@ -1,7 +1,52 @@
-Geçen hafta başıma geleni anlatmak istiyorum çünkü hâlâ inanamıyorum. Dört gündür kodun içinde boğuluyordum, gözlerim yanıyordu. Uygulama production ortamında ara sıra çöküyor, ama loglarda hiçbir şey görünmüyordu. Hata mesajı bile yoktu, sadece sessizce, hiçbir iz bırakmadan kapanıyordu. Sanki hiçbir şey olmamış gibi.
+Geçen hafta bir projemde loglama mekanizmasını baştan yazmak zorunda kaldım. Her controller'a tek tek loglama kodu eklemek hem yorucu hem de hata yapmaya açık bir yöntem. İşte tam bu noktada ASP.NET MVC'nin Action Filter'ları devreye giriyor ve hayat kurtarıyor.
 
-İlk gün "belki deploy sırasında bir şeyler ters gitmiştir" diyerek kendimi ikna etmeye çalıştım. İkinci gün cache'i temizledim, veritabanı bağlantılarını tek tek kontrol ettim, environment değişkenlerini gözden geçirdim. Üçüncü gün sabah erkenden kalktım, büyük boy kahvemi aldım ve kodun başında saatlerce, belki de günlerce gibi gelen bir süre oturdum. Satır satır inceledim, debugger kullandım ama hiçbir şey bulamadım. Artık yorulmuştum, uyumaya gittim ama kafamda hâlâ o kod dönüp duruyordu.
+Sana özel bir action filter'ın nasıl yazılacağını adım adım anlatayım. Öncelikle ActionFilterAttribute sınıfından türeyen bir sınıf oluşturmalıyız. Bu sınıf, action metodunun çalışmadan önce ve çalıştıktan sonra müdahale etmeni sağlar.
 
-Dördüncü günün akşamı, artık pes etmek üzereyken, tesadüfen bir satıra gözüm takıldı. Orada, görünmeyen bir karakter vardı. Evet, kelimenin tam anlamıyla görünmeyen bir boşluk karakteri. Binlerce satır kodun arasında, tek başına duran bir "zero-width space". O minicik karakter yüzünden JSON parse edilmiyordu ama sistem hata da fırlatmıyordu. Sadece sessiz kalıyor, uygulamayı çökertiyordu.
+Basit bir loglama filter'ı yazalım mesela. Yeni bir sınıf oluştur ve şu şekilde kodla:
 
-Bulunca gülmek mi ağlamak mı gerektiğine karar veremedim. Dört gün! Dört gün tek bir boşluk karakteri için harcadım. Ama o an hissettiğim rahatlama tarifsizdi. Artık koduma her zaman sıkı bir "linter" koymayı düşünüyorum, görünmeyen karakterleri anında yakalamak için. Çünkü bazen en büyük felaketler, en küçük, en görünmez detaylarda saklanıyor. Ve sen onu bulana kadar saatlerce, günlerce kodun içinde dönüp duruyorsun.
+public class LogActionFilter : ActionFilterAttribute
+{
+    public override void OnActionExecuting(ActionExecutingContext filterContext)
+    {
+        var controllerName = filterContext.ActionDescriptor.ControllerDescriptor.ControllerName;
+        var actionName = filterContext.ActionDescriptor.ActionName;
+
+        Log($"[{DateTime.Now}] {controllerName}.{actionName} başladı.");
+
+        base.OnActionExecuting(filterContext);
+    }
+
+    public override void OnActionExecuted(ActionExecutedContext filterContext)
+    {
+        var controllerName = filterContext.ActionDescriptor.ControllerDescriptor.ControllerName;
+        var actionName = filterContext.ActionDescriptor.ActionName;
+
+        Log($"[{DateTime.Now}] {controllerName}.{actionName} tamamlandı.");
+
+        base.OnActionExecuted(filterContext);
+    }
+
+    private void Log(string message)
+    {
+        System.Diagnostics.Debug.WriteLine(message);
+    }
+}
+
+Gördüğün gibi oldukça basit. OnActionExecuting metodu action çalışmadan hemen önce tetiklenir, OnActionExecuted ise action bittikten sonra çalışır. Ayrıca OnResultExecuting ve OnResultExecuted metodlarıyla da view render edilmeden önce ve sonra müdahale edebilirsin. Filter context'leri sana birçok kullanışlı bilgi verir; örneğin filterContext.HttpContext ile isteğe ait tüm verilere ulaşabilir, filterContext.RouteData ile route parametrelerini görebilirsin.
+
+ActionExecutingContext içindeki Result değişkenini değiştirerek action'ın çalışmasını tamamen engelleyebilir veya başka bir sonuca yönlendirebilirsin. Bu özellik özellikle yetkilendirme senaryolarında çok işine yarar. Örneğin, kullanıcının yetkisi yoksa doğrudan bir hata sayfasına yönlendirebilirsin.
+
+Bu filter'ı tek bir action'a uygulamak için attribute olarak eklemen yeterli. Ya da tüm controller'a uygulamak için sınıfın üstüne koyabilirsin. Hatta tüm uygulamada global olarak çalışmasını istersen, Global.asax içindeki FilterConfig.RegisterGlobalFilters metoduna ekle:
+
+public static void RegisterGlobalFilters(GlobalFilterCollection filters)
+{
+    filters.Add(new LogActionFilter());
+}
+
+Global filter'lar tüm action'larda çalışır, bu yüzden dikkatli olmalısın. Eğer sadece belirli controller'larda çalışmasını istiyorsan, o controller sınıfına attribute olarak ekle. Ayrıca Order parametresini kullanarak birden fazla filter'ın hangi sırada çalışacağını da belirleyebilirsin.
+
+Unutma ki filter'ların sırası önemli. Birden fazla filter varsa, OnActionExecuting yukarıdan aşağıya, OnActionExecuted ise aşağıdan yukarıya doğru çalışır. Yani bir nevi stack yapısı gibi düşünebilirsin.
+
+Özel filter'lar sayesinde tekrar eden kodları tek bir yerde toplayabilir, cross-cutting concern'leri loglama, yetkilendirme veya hata yönetimi gibi ana iş mantığından soyutlayabilirsin. Böylece controller'ların içinde gereksiz kod kalabalığı oluşmaz. Bu da kodunu hem daha temiz hem de bakımı daha kolay hale getirir. İleride performans ölçümü veya cache yönetimi gibi yeni bir özellik eklemek istediğinde, tek bir yerde değişiklik yaparak tüm uygulamaya yayabilirsin.
+
+Sen de kendi projende hangi senaryolar için özel filter yazmayı düşünüyorsun? Belki bir sonraki sprint'te kendi filter'ını yazarsın. Yorumlarda paylaşırsan sevinirim.

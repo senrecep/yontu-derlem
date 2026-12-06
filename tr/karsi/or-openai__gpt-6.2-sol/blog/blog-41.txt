@@ -1,7 +1,13 @@
-Tatile çıkmadan önce bilgisayarımı çantaya koyup çıkardım, sonra bir daha koydum. Sanki üç gün yanımda olmayınca evde başına bir şey gelecek. En sonunda masanın üstünde bıraktım. Kapıyı kilitlerken de kendi kendime “Alt tarafı üç gün,” dedim. Bunu iki kere söylemem gerekmesi biraz komikti.
+Bir web uygulamasında tema seçimini ya da yarım kalmış bir formu sayfayı yeniledikten sonra da hatırlamak istediğimde, ilk baktığım araçlardan biri `localStorage`. Bunun için sunucuya istek göndermem gerekmiyor. Üstelik `sessionStorage`’dan farklı olarak, sekmeyi kapatıp yeniden açtığımda da veri genellikle yerinde duruyor.
 
-İlk sabah kahvemi alınca elim masanın soluna gitti. Evde bilgisayarı hep oraya koyuyorum. Bir süre telefonumdan e-postalara bakmayı düşündüm. Sonra kahvaltıya indim, bir dilim ekmek daha kızarttım. Normalde ikinci dilimin kızarmasını beklerken bile bir şeyler okurum. Bu kez makinenin başında durup ekmeğin fırlamasını bekledim. Meğer bizim evdekinden çok daha uzun sürüyormuş.
+Örneğin, okurun seçtiği temayı kaydedip bir sonraki ziyarette şöyle okuyabilirim:
 
-Öğleden sonra sahilde yürürken aklıma işle ilgili bir şey geldi. Unutmayayım diye peçeteye yazdım. Akşam cebimden çıkarınca ne demek istediğimi ben bile anlamadım. “Salı, mavi olan” yazmışım. Mavi olan neyse artık.
+Burada `getItem`, anahtar yoksa `null` döndürüyor. Ben de `??` ile varsayılan temayı seçiyorum. Son satır, `<html>` öğesine `data-tema` niteliği ekliyor; böylece CSS’te `[data-tema="koyu"]` seçicisiyle koyu temanın stillerini uygulayabiliyorum.
 
-Eve döndüğümde bilgisayarı açtım tabii. Biriken e-postaların arasında gerçekten bekleyemeyecek bir şey yoktu. Ama en çok buna değil, üçüncü sabah kahvemi içerken elimin masanın soluna gitmediğini hatırlayınca sevindim. Bir sonraki tatile de bilgisayarsız çıkar mıyım, bilmiyorum. En azından bu sefer çantaya koyup çıkarmayı bir kereyle sınırlayabilirim.
+İşin püf noktası şu: `localStorage` hem anahtarları hem değerleri metin olarak saklıyor. Bir nesneyi doğrudan verirsem nesnenin kendisini değil, `"[object Object]"` metnini kaydetmiş olurum. Bu yüzden nesneleri `JSON.stringify` ile yazıyor, geri okurken `JSON.parse` kullanıyorum. Kayıt biçimi zamanla değişebileceği için okuduğum değeri kullanmadan önce beklediğim yapıda olup olmadığına da bakıyorum.
+
+Bir tercihi sıfırlamak için `localStorage.removeItem("tema")` yeterli. `clear()` kullanırken daha dikkatliyim: Yalnızca benim seçtiğim anahtarı değil, aynı kökene ait bütün `localStorage` kayıtlarını siliyor. Aynı köken derken protokol, alan adı ve bağlantı noktasının aynı olmasını kastediyorum; örneğin sitenin HTTP ve HTTPS sürümleri aynı kayıtları paylaşmıyor.
+
+Yazma işleminin her zaman başarılı olacağını da varsaymıyorum. Tarayıcı depolamayı engelleyebilir veya kota dolmuş olabilir. Bir taslağı kaydedemezsem kullanıcıya bunu söylemek, kaydedilmiş gibi davranmaktan daha iyi. Ayrıca işlemler eşzamanlı olduğu için her tuş vuruşunda büyük bir taslağı yazmak yerine, yazmaya kısa bir ara verildiğinde kaydediyorum.
+
+Ben `localStorage`’ı küçük ve hassas olmayan verilerle sınırlı tutuyorum. Aynı kökende çalışan JavaScript bu kayıtları okuyabildiği için parola veya oturum belirteci saklamıyorum. Bir tema tercihi silinirse açık temaya dönebilirim; kaybı ciddi sonuç doğuracak bir veriyi ise yalnızca tarayıcıya emanet etmem.

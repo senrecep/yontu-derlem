@@ -1,5 +1,17 @@
-Dün akşam Kadıköy'deki o bildik kahveciye oturduk, Ayşe'yle. Uzun zamandır planlıyorduk bu görüşmeyi ama iş temposu, koşuşturmaca derken bir türlü denk getiremiyorduk. İki saat geçtikten sonra fark ettim ki aslında ne kadar çok şey biriktirmiştik içimizde, konuşulmayı bekleyen.
+Merhaba! Bugün seninle birlikte sayfayı yenilemeden veri çekmenin en pratik yollarından birini konuşacağız: jQuery ile AJAX. Eğer hâlâ butona basınca tüm sayfanın yeniden yüklendiğini görüyorsan, bu yazı tam senlik.
 
-Konuşmaya her zamanki gibi işten başladık, projelerden, patronun son taleplerinden... Ama sonra bir yerden sonra nereden geldiysek oraya gittik. Hayattan, korkulardan, "acaba doğru bir seçim mi yaptık" diye kendi kendimize sorduğumuz o sessiz sorulardan konuştuk saatlerce. Ayşe son zamanlarda çok yorulduğunu, bazen sabahları yataktan kalkmakta zorlandığını söyledi; ben de ona kendi endişelerimi, gelecek kaygımı anlattım dürüstçe. İlginç olan şu ki, söyleyince hafifledi her şey sanki. Sırtımızdaki yükü başkasıyla paylaşınca ağırlığı azalıyormuş gibi geliyor insana.
+jQuery'in en sevdiğim yanlarından biri AJAX isteklerini inanılmaz sadeleştirmesi. Eskiden XMLHttpRequest yazarken satırlarca kod yazar, tarayıcı uyumluluğu için ek kontroller yapardık. Şimdi ise tek bir fonksiyonla tüm işi hallediyoruz ve kodumuz hem kısa hem okunaklı oluyor.
 
-Masadan kalkarken gülümsüyorduk ikimiz de, gözler dolmuştu biraz. Bazen en çok ihtiyacımız olan şey, sıcak bir bardak çay eşliğinde "ben de öyleyim ya" diyen samimi bir ses. Meslektaş olmakla kalmayıp gerçek dost olabilmek ne güzel şeymiş, diye düşündüm eve dönerken metroda. Yarın gene o karmaşık projeyle uğraşacağız, deadline'lara yetişmeye çalışacağız ama en azından yalnız değiliz, bunu bilmek bile büyük bir şey.
+En basit haliyle bir GET isteği şöyle gönderilir:
+
+Burada `$.get()` ile sunucuya istek atıyoruz, gelen `veri` değişkenini doğrudan `#sonuc` id'li elementin içine yazdırıyoruz. İsteğe bağlı olarak URL'ye parametre de ekleyebilirsin: `$.get("api.php", {sayfa: 1}, function(veri) {...})`. Sayfa yenilenmeden içerik anında değişiyor, kullanıcı hiçbir yükleme ekranı görmüyor.
+
+Ama gerçek projelerde genellikle daha fazla kontrole ihtiyacın olur. İşte o zaman `$.ajax()` tüm ayarlarıyla devreye girer:
+
+Ayrıca `$.post()` ve `$.getJSON()` gibi kısa yollar da var. Örneğin JSON veri çekmek için `$.getJSON("veri.json", function(data) { ... })` kullanabilirsin. Bu, `dataType: "json"` ayarını otomatik yapar ve kodu kısaltır.
+
+Görüyor musun, `beforeSend` ile istek başlamadan önce bir yükleniyor animasyonu gösterebilir, `complete` ile işlem bittiğinde gizleyebilirsin. `data` olarak formu `serialize()` ile otomatik gönderebilirsin. `success` ve `error` geri çağırımlarıyla hem başarılı hem hatalı durumları profesyonelce yönetebilirsin.
+
+Sonucu sayfaya yazdırırken `.html()` yerine `.text()` kullanmaya dikkat et; çünkü `.html()` gelen veriyi HTML olarak yorumlar, bu da XSS güvenlik açığına yol açabilir. Düz metin için her zaman `.text()` tercih et, HTML temizliği içinse ek kütüphaneler kullanmalısın. Özellikle kullanıcı girdisi içeren verileri ekrana basarken bu çok önemli.
+
+Unutma, AJAX'ın en büyük avantajı kullanıcı deneyimini kesintiye uğratmaması. Form gönderirken veya liste güncellerken sayfa yenilenmiyorsa, muhtemelen arkada sessiz sedasız bir AJAX isteği çalışıyordur. Modern web uygulamalarının neredeyse tamamı bu yöntemi kullanıyor; sosyal medya akışları, canlı arama sonuçları, form doğrulamaları... Hepsi AJAX sayesinde akıcı çalışıyor. Sen de projelerinde bu tekniği denedin mi, yoksa hâlâ klasik sayfa yenilemeli formlar mı kullanıyorsun? Deneyimlerini yorumlarda paylaşırsan çok sevinirim.

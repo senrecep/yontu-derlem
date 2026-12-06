@@ -1,11 +1,19 @@
-İspanyolca öğrenmeye başladığımda kendime fazlasıyla güveniyordum. Okulda İngilizce görmüştüm, telefonuma birkaç uygulama indirmiştim; ne kadar zor olabilirdi ki? Meğer epey zormuş, üstelik bu zorluğun yarısını kendi ellerimle yaratmışım.
+Bu hatayla ilk karşılaştığımda saatlerce ekrana baktığımı hatırlıyorum. Belki sen de benzer bir an yaşamışsındır. Şu koda bir göz at:
 
-İlk hatam, her şeyi kusursuz öğrenmeden konuşmaya cesaret edememekti. Aylarca gramer kitaplarının arasında kayboldum, fiil çekimlerini ezberledim ama tek bir cümleyi yüksek sesle söyleyemedim. Sonunda Madrid'de bir kafede kahve sipariş ederken kekeleyip kıpkırmızı olduğumda anladım: Kitaptaki bilgi ağzımdan çıkmadıkça hiçbir işe yaramıyordu.
+Bir saniye sonra konsolda 0, 1 ve 2 görmeyi bekliyorsun, değil mi? Ben de öyle bekliyordum. Ama ekrana üç kez 3 yazılıyor. İlk bakışta JavaScript'in seninle dalga geçtiğini düşünebilirsin. Oysa olan şey gayet mantıklı.
 
-İkinci hatam her şeyi Türkçeden çevirerek düşünmekti. Kafamda önce Türkçe cümleyi kuruyor, sonra kelime kelime aktarmaya çalışıyordum. Bir akşam utandığımı anlatmak için güvenle "estoy embarazada" dedim. Masadakilerin kahkahaları arasında aslında hamile olduğumu ilan ettiğimi öğrendim. O anı hâlâ unutamıyorum.
+Sorunun kökünde iki kavram var: closure ve `var` ile tanımlanan değişkenlerin kapsamı. setTimeout'a verdiğin fonksiyon, tanımlandığı ortamdaki değişkenlerin değerini kopyalamaz, değişkenin kendisine bağlı kalır. `var` ise blok kapsamını tanımaz, fonksiyon kapsamlıdır. Yani döngü boyunca tek bir `i` vardır ve üç fonksiyonun üçü de aynı `i`'yi gösterir.
 
-Üçüncüsü belki de en sinsi olanıydı: düzensizlik. Bir hafta her gün iki saat çalışıp sonraki üç hafta kitabın kapağını bile açmıyordum. Motivasyonum dalgalandıkça öğrendiklerim de su gibi akıp gidiyordu. Günde on beş dakikanın haftada bir yapılan maratondan çok daha etkili olduğunu çok sonra kavradım.
+Zamanlamayı da unutmamak lazım. Döngü senkron çalışır ve bir anda biter. Zamanlayıcıların callback'leri ise ancak çağrı yığını boşaldıktan sonra, olay döngüsünde sıraları geldiğinde çalışır. O anda `i` çoktan 3 olmuştur, fonksiyonlar da bu son değeri okur.
 
-Bir de kendimi başkalarıyla kıyaslamam vardı tabii. Altı ayda akıcı konuştuğunu söyleyen YouTuber'ları izleyip kendimi yetersiz hissettim. Oysa herkesin yolu, hızı ve hayatı farklı.
+En temiz çözüm `var` yerine `let` kullanmak:
 
-Şimdi geriye dönüp bakınca hatalarıma kızmıyorum, hatta onlara minnettarım. Her utanç anı, her yanlış kelime bana bir şey öğretti. Dil öğrenmek biraz da rezil olmayı göze almakmış. Artık rahat rahat yanılıyorum, çünkü her hatanın beni bir adım daha ileri taşıdığını biliyorum.
+`let` blok kapsamlıdır ve for döngüsünde özel bir davranışı vardır: her tur için yeni bir `i` oluşturulur. Böylece her callback kendi `i`'sini yakalar ve çıktı beklediğin gibi 0, 1, 2 olur.
+
+Eski bir kod tabanında çalışıyorsan ve `let` kullanamıyorsan, ES6 öncesinin klasik yöntemi olan IIFE işini görür:
+
+Burada her turda hemen çalışan bir fonksiyon oluşturup `i`'nin o anki değerini `j` parametresine kopyalıyorsun. Her çağrı yeni bir kapsam açtığı için her callback'in elinde ayrı bir `j` olur.
+
+Bir başka seçenek de setTimeout'un ek parametreleri. Gecikme süresinden sonra yazdığın argümanlar callback'e aktarılır: `setTimeout(console.log, 1000, i)`. Pek bilinmez ama oldukça pratiktir.
+
+Benim tavsiyem şu: yeni kod yazıyorsan `var`'ı tamamen bırak. `let` ve `const` bu tür sürprizleri ortadan kaldırır, kodunu okuyan kişinin de işini kolaylaştırır. Yine de sorunun neden ortaya çıktığını anlamak önemli. Closure mantığını kavradığında event listener'larda ya da asenkron işlemlerde karşına çıkacak benzer hataları çok daha hızlı teşhis edeceksin.

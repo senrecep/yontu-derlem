@@ -1,5 +1,13 @@
-Sonunda o büyük adımı attım ve dijital evimi yeni bir mahalleye taşıdım! Uzun zamandır kullandığım eski platform artık hem bana dar geliyordu hem de yazma hevesimi biraz törpülüyordu. Açıkçası, eski yazıları tek tek yedeklemek, temayı ayarlamak ve kırık linkleri düzeltmek gözümde inanılmaz büyümüştü. Fakat birkaç uykusuz gecenin ardından işte buradayım; daha hızlı, sade ve tam da içime sinen yeni bir alandayım.
+O soğuk terin sırtından aktığı o anı çok iyi biliyorum. Yanlışlıkla `git push origin main` yazdın, değil mi? Üstelik henüz test edilmemiş, yarım yamalak kodlarla dolu bir commit artık uzak sunucuda, herkesin gözü önünde duruyor. Derin bir nefes al, kahvenden bir yudum çek. Yalnız değilsin; en kıdemlimizden sektördeki ilk gününü yaşayan stajyere kadar hepimiz bu hatayı en az bir kere yaptık.
 
-Yeni platformun o minimalist havası bana inanılmaz bir ferahlık verdi. Sayfaların hızla açılması, karmaşadan uzak tasarımı ve yazı yazarken sunduğu odaklanma hissi resmen içimdeki o eski üretme heyecanını canlandırdı. Sanki bahar temizliği yapmış da odamın pencerelerini sonuna kadar açmış gibi hissediyorum.
+Şimdi paniği bir kenara bırakalım ve durumu en güvenli şekilde toparlayalım. Aklına hemen `git reset --hard` yapıp arkasından zorla göndermek (`--force`) gelebilir. Lütfen buna yeltenme. Eğer ekip arkadaşların bu dalı kendi bilgisayarlarına çoktan çektiyse, onların yerel geçmişini darmadağın edersin ve çözülmesi zor çakışmalar yaratırsın. Bizim aradığımız asıl can simidi: `git revert`.
 
-Eski içeriklerin hepsini buraya sağ salim aktardım. Kahvenizi alıp etrafta biraz dolaşın, yeni köşeleri keşfedin derim. Eğer gözünüze çarpan bir eksiklik ya da teknik bir aksaklık olursa bana yazmaktan çekinmeyin. Yeni başlangıçlar her zaman iyi gelir; umarım siz de bu yeni çatıyı en az benim kadar seversiniz.
+İlk olarak terminalini aç ve `git log --oneline` komutunu yazarak geri almak istediğin o talihsiz commit'in kimlik kodunu (hash) bul. Diyelim ki bu kod `a1b2c3d` olsun. Ardından şu komutu çalıştır:
+
+`git revert a1b2c3d`
+
+Bu komut, hatalı commit’te yaptığın tüm değişikliklerin tam tersini uygulayan yepyeni bir commit üretir. Eklediğin satırları siler, sildiğin satırları ise geri getirir. Böylece geçmişi silip tarihi yeniden yazmak yerine, hatayı şeffafça telafi eden yeni bir adım atmış olursun. Açılan ekranda commit mesajını kaydet ve kapat. Son olarak bunu ana dala gönder:
+
+`git push origin main`
+
+İşte hepsi bu kadar! Kod tabanının bütünlüğünü bozmadan ve kimsenin başını ağrıtmadan günü kurtardın. Şimdi ilk iş olarak GitHub veya GitLab ayarlarına git, ana dalı korumaya (branch protection) al ve doğrudan push atılmasını engelle. Bir sonraki panik anında görüşmemek dileğiyle, iyi kodlamalar!

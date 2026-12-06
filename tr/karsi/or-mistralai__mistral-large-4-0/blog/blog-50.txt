@@ -1,9 +1,9 @@
-On yıl oldu. On yıl önce bu sayfalara ilk cümlemi yazdığımda, bu kadar uzun soluklu olacağını düşünmemiştim elbette. Ama işte buradayız; hâlâ yazıyorum, hâlâ buradayım, hâlâ aynı heyecanı hissediyorum.
+Tarayıcının konsolunda kırmızı bir hata gördüğünde muhtemelen kalbim yerinden oynuyordu. "Access to fetch at '...' from origin '...' has been blocked by CORS policy" yazısını gördüğümde defalarca başımı masaya vurdum. Sana itiraf edeyim: Bu hata ilk kez karşına çıktığında sen de muhtemelen "Ama kodum çalışıyor ki!" diye bağırmış, klavyene sertçe vurmuşsundur.
 
-Bu blog benim için sadece bir dijital defter değil, zamanın içinden geçen bir mektup oldu. Burada büyüdüm, hata yaptım, bazen sustum, bazen çok konuştum. Kimisi beni tanımadan okudu, kimisi uzun yol arkadaşım oldu. Hepsine minnettarım.
+Peki bu CORS denen şey neden sürekli başımızın başımızın bela oluyor? İşin temeli aslında tarayıcının güvenlik önlemi olan Same-Origin Policy'de yatıyor. Tarayıcın, senin açık iznin olmadan başka bir domain'e istek atmana izin vermek istemiyor. Front-end'in localhost:3000'de çalışırken back-end'in localhost:8000'de olduğunda, bu iki adres farklı "origin" olarak kabul edildiği için tarayıcın isteği anında engelliyor.
 
-On yılda teknoloji değişti, ben değiştim, dünya değişti. Ama buraya geri dönmek, eski yazılara bakmak hâlâ iyi geliyor. Sanki kendi sesimi duymak gibi, geçmişimle yüzleşmek gibi.
+En can sıkıcı olanı ise bu hatanın sadece tarayıcıda çıkması. Postman'den veya cURL'den aynı isteği gönderdiğinde her şey tıkırında çalışıyor, veri akışı harika görünüyor. Bu seni delirtmiyor mu? Çünkü sunucu aslında isteği alıyor, işliyor, yanıt dönüyor ama tarayıcın tam o anda "Hayır, bu yanıt sana gelmeyecek" diyerek kapıyı kapatıyor.
 
-Bugün kutlama günü. Kendime bir fincan çay aldım, klavyemin başına geçtim. Önümüzdeki on yılda ne olur bilmiyorum, ama bu satırları yazarken umutluyum. Çünkü yazmak, hâlâ en sevdiğim şey, en samimi yanım.
+Çözüm aslında göründüğü kadar karmaşık değil: Sunucu tarafında Access-Control-Allow-Origin başlığını doğru şekilde ayarlaman gerekiyor. Ama production ortamında "*" kullanmaman gerektiğini asla unutma; bu tüm dış domain'lere kapını ardına kadar açmak demek olur ve ciddi güvenlik açıklarına yol açar. Belirli origin'leri tek tek belirtmek her zaman çok daha güvenli bir yaklaşımdır.
 
-Buraya kadar geldiğiniz için teşekkürler. Biraz daha kalın.
+Bir dahaki sefere konsolda bu kırmızı yazıyı gördüğünde derin bir nefes al. Artık bunun senin kodundaki mantıksal bir bug olmadığını, aksine tarayıcının seni kötü niyetli sitelerden korumaya çalıştığını biliyorsun. Sunucuna doğru header'ları ekle, tarayıcına güven ve isteklerin yoluna devam etsin.

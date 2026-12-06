@@ -1,9 +1,17 @@
-Sabahları mutfağa girip ilk iş olarak su ısıtıcısını çalıştırmak benim için küçük bir tören gibi. Kahveyi dışarıdan almak yerine evde demlemeye başladığımdan beri günlerim daha sakin geçiyor.
+İlk kez bir REST API'den veri çekmem gerektiğinde elimde sadece bir uç nokta adresi ve yarım yamalak bir dokümantasyon vardı. Saatlerce uğraşacağımı sanıyordum; meğer `requests` kütüphanesi bu işi birkaç satıra indiriyormuş. Senin de benzer bir işin varsa, benim izlediğim yolu anlatayım.
 
-Hafta içi acelem olduğunda French press'e sarılıyorum. İri çekilmiş kahveyi içine atıp sıcak suyu ekliyorum, dört dakika bekliyorum ve süzüyorum. Suyun fokur fokur kaynar olmamasına dikkat ediyorum, yoksa kahve acılaşıyor. Temizliği on saniye sürüyor, fincanım dolu dolu ve yumuşak oluyor.
+Kurulum basit: `pip install requests`. Ardından ihtiyacın olan şey tek bir GET isteği:
 
-Hafta sonu vaktim bol olduğunda V60'ımı çıkarıyorum. Suyu ince ince, daireler çizerek dökmek bana garip bir şekilde meditasyon gibi geliyor. İlk otuz saniyede kahvenin kabarmasını izlemeyi çok seviyorum; o an mutfağın içi mis gibi kokuyor. Demleme üç dakikayı buluyor ama ben o esnada tezgâhın başında oyalanmayı seviyorum.
+Buradaki her satırın bir nedeni var. `params` sözlüğünü URL'ye elle eklemek yerine kütüphaneye bırakıyorum; Türkçe karakterlerin kodlanması gibi angaryaları o hallediyor. `timeout` parametresini ise asla atlamıyorum, çünkü süresiz bekleyen bir istek uygulamanı sessizce kilitleyebilir. `raise_for_status()` HTTP 4xx ve 5xx yanıtlarında istisna fırlatıyor; böylece hata dönmüş bir yanıtı yanlışlıkla geçerli veri sanmıyorum. Son olarak `.json()`, gelen metni Python sözlüğüne çeviriyor.
 
-Kışın akşamları ise moka potası devreye giriyor. Ocaktan gelen o fokurdama sesi bana çocukluğumu hatırlatıyor. Sert ve yoğun bir kahve oluyor, sütle karıştırınca tam istediğim kıvama geliyor.
+Kimlik doğrulama gerekiyorsa `headers={"Authorization": "Bearer TOKEN"}` ekliyorum. Token'ı koda gömmek yerine ortam değişkeninden okumak, sonradan pişman olmamanı sağlar.
 
-Eskiden pahalı ekipmanlar olmadan iyi kahve içilemeyeceğini sanıyordum. Şimdi biliyorum ki asıl mesele taze çekirdek, doğru öğütme ve biraz sabır. Siz de bir yöntem seçip birkaç hafta ona sadık kalın; gerisi kendiliğinden geliyor.
+İstekleri de mutlaka bir `try/except` bloğuna alıyorum:
+
+Bağlantı kopması, zaman aşımı, geçersiz JSON — hepsi burada yakalanıyor.
+
+Aynı API'ye arka arkaya onlarca istek atacaksan `requests.Session()` kullanmanı öneririm. TCP bağlantısını yeniden kullandığı için gözle görülür biçimde hızlanıyor, üstelik ortak başlıkları tek yerde tanımlıyorsun.
+
+Son bir tavsiye: sayfalama ve istek limiti olan API'lerde nazik ol. Döngü içinde `time.sleep()` ile küçük bir bekleme koymak, hem sunucuyu yormaz hem de IP'nin engellenmesini önler.
+
+Küçük bir betikle başla, yanıtın yapısını `print(veriler)` ile gör, sonra modeli kur. Ben hep böyle yapıyorum.
